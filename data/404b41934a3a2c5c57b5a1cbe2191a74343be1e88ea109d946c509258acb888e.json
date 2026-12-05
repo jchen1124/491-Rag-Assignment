@@ -1,0 +1,571 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BRCA1&page=3",
+    "retrieved_at": "2026-12-05T23:07:02.516504+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34820332",
+                "pmid": 34820332,
+                "pmcid": "PMC8606581",
+                "title": "Prognostic Relevance of BRCA1 Expression in Survival of Patients With Cervical Cancer",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Paik ES",
+                    "Chang CS",
+                    "Chae YL",
+                    "Oh SY",
+                    "Byeon SJ",
+                    "Kim CJ",
+                    "Lee YY",
+                    "Kim TJ",
+                    "Lee JW",
+                    "Kim BG",
+                    "Choi CH"
+                ],
+                "date": "2021-11-08T00:00:00Z",
+                "doi": "10.3389/fonc.2021.770103",
+                "meta_date_publication": "2021",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "770103",
+                "score": 250.1301,
+                "text_hl": "It has been shown that miRNA regulation of @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ mRNA stability might contribute to @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ silencing. ",
+                "citations": {
+                    "NLM": "Paik ES, Chang CS, Chae YL, Oh SY, Byeon SJ, Kim CJ, Lee YY, Kim TJ, Lee JW, Kim BG, Choi CH. Prognostic Relevance of BRCA1 Expression in Survival of Patients With Cervical Cancer Front Oncol. 2021;11():770103. PMID: 34820332",
+                    "BibTeX": "@article{34820332, title={Prognostic Relevance of BRCA1 Expression in Survival of Patients With Cervical Cancer}, author={Paik ES and Chang CS and Chae YL and Oh SY and Byeon SJ and Kim CJ and Lee YY and Kim TJ and Lee JW and Kim BG and Choi CH}, journal={Front Oncol}, volume={11}, pages={770103}}"
+                }
+            },
+            {
+                "_id": "36716349",
+                "pmid": 36716349,
+                "pmcid": "PMC9910797",
+                "title": "Differential requirement for BRCA1-BARD1 E3 ubiquitin ligase activity in DNA damage repair and meiosis in the Caenorhabditis elegans germ line",
+                "journal": "PLoS Genet",
+                "authors": [
+                    "Li Q",
+                    "Kaur A",
+                    "Okada K",
+                    "McKenney RJ",
+                    "Engebrecht J"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.1371/journal.pgen.1010457",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "e1010457",
+                "score": 250.12468,
+                "text_hl": "While @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ alone is capable of monoubiquitylation, @GENE_BRD_1 @GENE_175959 @@@BARD1@@@ is required with @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ to promote polyubiquitylation. ",
+                "citations": {
+                    "NLM": "Li Q, Kaur A, Okada K, McKenney RJ, Engebrecht J. Differential requirement for BRCA1-BARD1 E3 ubiquitin ligase activity in DNA damage repair and meiosis in the Caenorhabditis elegans germ line PLoS Genet. 2023 Jan;19(1):e1010457. PMID: 36716349",
+                    "BibTeX": "@article{36716349, title={Differential requirement for BRCA1-BARD1 E3 ubiquitin ligase activity in DNA damage repair and meiosis in the Caenorhabditis elegans germ line}, author={Li Q and Kaur A and Okada K and McKenney RJ and Engebrecht J}, journal={PLoS Genet}, volume={19}, number={1}, pages={e1010457}}"
+                }
+            },
+            {
+                "_id": "39080120",
+                "pmid": 39080120,
+                "pmcid": "PMC11522089",
+                "title": "Alterations in the expression of homologous recombination repair (HRR) genes in breast cancer tissues considering germline BRCA1/2 mutation status",
+                "journal": "Breast Cancer Res Treat",
+                "authors": [
+                    "Izabela L",
+                    "Rafal M",
+                    "Stanislaw S",
+                    "Pawel K",
+                    "Mariola A",
+                    "Lukasz L",
+                    "Adam M",
+                    "Ewelina C",
+                    "Ewelina I",
+                    "Piotr K",
+                    "Bart\u0142omiej S",
+                    "Maria S"
+                ],
+                "date": "2024-07-30T00:00:00Z",
+                "doi": "10.1007/s10549-024-07441-4",
+                "meta_date_publication": "2024 Jul 30",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 250.00415,
+                "text_hl": "Summary descriptives table by groups of <m>BRCA1</m>/2 status",
+                "citations": {
+                    "NLM": "Izabela L, Rafal M, Stanislaw S, Pawel K, Mariola A, Lukasz L, Adam M, Ewelina C, Ewelina I, Piotr K, Bart\u0142omiej S, Maria S. Alterations in the expression of homologous recombination repair (HRR) genes in breast cancer tissues considering germline BRCA1/2 mutation status Breast Cancer Res Treat. 2024 Jul 30;():. PMID: 39080120",
+                    "BibTeX": "@article{39080120, title={Alterations in the expression of homologous recombination repair (HRR) genes in breast cancer tissues considering germline BRCA1/2 mutation status}, author={Izabela L and Rafal M and Stanislaw S and Pawel K and Mariola A and Lukasz L and Adam M and Ewelina C and Ewelina I and Piotr K and Bart\u0142omiej S and Maria S}, journal={Breast Cancer Res Treat}}"
+                }
+            },
+            {
+                "_id": "33536037",
+                "pmid": 33536037,
+                "pmcid": "PMC7860626",
+                "title": "Neoadjuvant therapy of BRCA1-driven ovarian cancer by combination of cisplatin, mitomycin C and doxorubicin",
+                "journal": "Hered Cancer Clin Pract",
+                "authors": [
+                    "Gorodnova TV",
+                    "Sokolenko AP",
+                    "Kotiv KB",
+                    "Sokolova TN",
+                    "Ivantsov AO",
+                    "Guseynov KD",
+                    "Nekrasova EA",
+                    "Smirnova OA",
+                    "Berlev IV",
+                    "Imyanitov EN"
+                ],
+                "date": "2021-02-03T00:00:00Z",
+                "doi": "10.1186/s13053-021-00173-2",
+                "meta_date_publication": "2021 Feb 3",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "14",
+                "score": 249.96356,
+                "text_hl": "The landscape of the treatment <m>BRCA1</m>/2-mutated @DISEASE_Ovarian_Neoplasms @DISEASE_MESH:D010051 @@@HGSOC@@@ is rapidly evolving. ",
+                "citations": {
+                    "NLM": "Gorodnova TV, Sokolenko AP, Kotiv KB, Sokolova TN, Ivantsov AO, Guseynov KD, Nekrasova EA, Smirnova OA, Berlev IV, Imyanitov EN. Neoadjuvant therapy of BRCA1-driven ovarian cancer by combination of cisplatin, mitomycin C and doxorubicin Hered Cancer Clin Pract. 2021 Feb 3;19(1):14. PMID: 33536037",
+                    "BibTeX": "@article{33536037, title={Neoadjuvant therapy of BRCA1-driven ovarian cancer by combination of cisplatin, mitomycin C and doxorubicin}, author={Gorodnova TV and Sokolenko AP and Kotiv KB and Sokolova TN and Ivantsov AO and Guseynov KD and Nekrasova EA and Smirnova OA and Berlev IV and Imyanitov EN}, journal={Hered Cancer Clin Pract}, volume={19}, number={1}, pages={14}}"
+                }
+            },
+            {
+                "_id": "37762697",
+                "pmid": 37762697,
+                "pmcid": "PMC10532266",
+                "title": "Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Matth\u00e4us T",
+                    "St\u00f6\u00dfer S",
+                    "Seren HY",
+                    "Haberland VMM",
+                    "Hartwig A"
+                ],
+                "date": "2023-09-21T00:00:00Z",
+                "doi": "10.3390/ijms241814395",
+                "meta_date_publication": "2023 Sep 21",
+                "meta_volume": "24",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 249.94777,
+                "text_hl": "With this approach, native @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-deficient UWB1.289 and transfected @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-proficient UWB1.289 + <m>BRCA1</m> cells were compared. ",
+                "citations": {
+                    "NLM": "Matth\u00e4us T, St\u00f6\u00dfer S, Seren HY, Haberland VMM, Hartwig A. Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability Int J Mol Sci. 2023 Sep 21;24(18):. PMID: 37762697",
+                    "BibTeX": "@article{37762697, title={Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability}, author={Matth\u00e4us T and St\u00f6\u00dfer S and Seren HY and Haberland VMM and Hartwig A}, journal={Int J Mol Sci}, volume={24}, number={18}}"
+                }
+            },
+            {
+                "_id": "40495194",
+                "pmid": 40495194,
+                "pmcid": "PMC12150576",
+                "title": "BRCA1 promoter hypermethylation is not associated with germline variants in Polish breast cancer patients",
+                "journal": "Hered Cancer Clin Pract",
+                "authors": [
+                    "Prajzendanc K",
+                    "Domaga\u0142a P",
+                    "Hybiak J",
+                    "Klu\u017aniak W",
+                    "Cybulski C",
+                    "Bia\u0142kowska K",
+                    "Ogrodniczak A",
+                    "Ry\u015b J",
+                    "Sejda A",
+                    "Szwiec M",
+                    "Tomiczek-Szwiec J",
+                    "Kluz T",
+                    "Dwornik R",
+                    "Cylwik D",
+                    "Gronwald J",
+                    "Lubi\u0144ski J",
+                    "Jakubowska A"
+                ],
+                "date": "2025-06-10T00:00:00Z",
+                "doi": "10.1186/s13053-025-00317-8",
+                "meta_date_publication": "2025 Jun 10",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "18",
+                "score": 249.91875,
+                "text_hl": "...@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ expression",
+                "citations": {
+                    "NLM": "Prajzendanc K, Domaga\u0142a P, Hybiak J, Klu\u017aniak W, Cybulski C, Bia\u0142kowska K, Ogrodniczak A, Ry\u015b J, Sejda A, Szwiec M, Tomiczek-Szwiec J, Kluz T, Dwornik R, Cylwik D, Gronwald J, Lubi\u0144ski J, Jakubowska A. BRCA1 promoter hypermethylation is not associated with germline variants in Polish breast cancer patients Hered Cancer Clin Pract. 2025 Jun 10;23(1):18. PMID: 40495194",
+                    "BibTeX": "@article{40495194, title={BRCA1 promoter hypermethylation is not associated with germline variants in Polish breast cancer patients}, author={Prajzendanc K and Domaga\u0142a P and Hybiak J and Klu\u017aniak W and Cybulski C and Bia\u0142kowska K and Ogrodniczak A and Ry\u015b J and Sejda A and Szwiec M and Tomiczek-Szwiec J and Kluz T and Dwornik R and Cylwik D and Gronwald J and Lubi\u0144ski J and Jakubowska A}, journal={Hered Cancer Clin Pract}, volume={23}, number={1}, pages={18}}"
+                }
+            },
+            {
+                "_id": "38053165",
+                "pmid": 38053165,
+                "pmcid": "PMC10698991",
+                "title": "Prenatal BRCA1 epimutations contribute significantly to triple-negative breast cancer development",
+                "journal": "Genome Med",
+                "authors": [
+                    "Nikolaienko O",
+                    "Eikesdal HP",
+                    "Ognedal E",
+                    "Gilje B",
+                    "Lundgren S",
+                    "Blix ES",
+                    "Espelid H",
+                    "Geisler J",
+                    "Geisler S",
+                    "Janssen EAM",
+                    "Yndestad S",
+                    "Minsaas L",
+                    "Leirvaag B",
+                    "Lillest\u00f8l R",
+                    "Knappskog S",
+                    "L\u00f8nning PE"
+                ],
+                "date": "2023-12-06T00:00:00Z",
+                "doi": "10.1186/s13073-023-01262-8",
+                "meta_date_publication": "2023 Dec 6",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "104",
+                "score": 249.84875,
+                "text_hl": "...@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ PV assessment",
+                "citations": {
+                    "NLM": "Nikolaienko O, Eikesdal HP, Ognedal E, Gilje B, Lundgren S, Blix ES, Espelid H, Geisler J, Geisler S, Janssen EAM, Yndestad S, Minsaas L, Leirvaag B, Lillest\u00f8l R, Knappskog S, L\u00f8nning PE. Prenatal BRCA1 epimutations contribute significantly to triple-negative breast cancer development Genome Med. 2023 Dec 6;15(1):104. PMID: 38053165",
+                    "BibTeX": "@article{38053165, title={Prenatal BRCA1 epimutations contribute significantly to triple-negative breast cancer development}, author={Nikolaienko O and Eikesdal HP and Ognedal E and Gilje B and Lundgren S and Blix ES and Espelid H and Geisler J and Geisler S and Janssen EAM and Yndestad S and Minsaas L and Leirvaag B and Lillest\u00f8l R and Knappskog S and L\u00f8nning PE}, journal={Genome Med}, volume={15}, number={1}, pages={104}}"
+                }
+            },
+            {
+                "_id": "38398132",
+                "pmid": 38398132,
+                "pmcid": "PMC10887177",
+                "title": "Functional Homologous Recombination (HR) Screening Shows the Majority of BRCA1/2-Mutant Breast and Ovarian Cancer Cell Lines Are HR-Proficient",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Meijer TG",
+                    "Martens JWM",
+                    "Prager-van der Smissen WJC",
+                    "Verkaik NS",
+                    "Beaufort CM",
+                    "van Herk S",
+                    "Robert-Finestra T",
+                    "Hoogenboezem RM",
+                    "Ruigrok-Ritstier K",
+                    "Paul MW",
+                    "Gribnau J",
+                    "Bindels EMJ",
+                    "Kanaar R",
+                    "Jager A",
+                    "van Gent DC",
+                    "Hollestelle A"
+                ],
+                "date": "2024-02-10T00:00:00Z",
+                "doi": "10.3390/cancers16040741",
+                "meta_date_publication": "2024 Feb 10",
+                "meta_volume": "16",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 249.62111,
+                "text_hl": "...2.4. <m>BRCA1</m>/2 Western Blotting",
+                "citations": {
+                    "NLM": "Meijer TG, Martens JWM, Prager-van der Smissen WJC, Verkaik NS, Beaufort CM, van Herk S, Robert-Finestra T, Hoogenboezem RM, Ruigrok-Ritstier K, Paul MW, Gribnau J, Bindels EMJ, Kanaar R, Jager A, van Gent DC, Hollestelle A. Functional Homologous Recombination (HR) Screening Shows the Majority of BRCA1/2-Mutant Breast and Ovarian Cancer Cell Lines Are HR-Proficient Cancers (Basel). 2024 Feb 10;16(4):. PMID: 38398132",
+                    "BibTeX": "@article{38398132, title={Functional Homologous Recombination (HR) Screening Shows the Majority of BRCA1/2-Mutant Breast and Ovarian Cancer Cell Lines Are HR-Proficient}, author={Meijer TG and Martens JWM and Prager-van der Smissen WJC and Verkaik NS and Beaufort CM and van Herk S and Robert-Finestra T and Hoogenboezem RM and Ruigrok-Ritstier K and Paul MW and Gribnau J and Bindels EMJ and Kanaar R and Jager A and van Gent DC and Hollestelle A}, journal={Cancers (Basel)}, volume={16}, number={4}}"
+                }
+            },
+            {
+                "_id": "37804357",
+                "pmid": 37804357,
+                "pmcid": "PMC10725364",
+                "title": "Deleterious and ethnic-related BRCA1/2 mutations in tissue and blood of Egyptian colorectal cancer patients and its correlation with human papillomavirus",
+                "journal": "Clin Exp Med",
+                "authors": [
+                    "Youssef ASE",
+                    "Zekri ARN",
+                    "Mohanad M",
+                    "Loutfy SA",
+                    "Abdel Fattah NF",
+                    "Elberry MH",
+                    "El Leithy AA",
+                    "El-Touny A",
+                    "Rabie AS",
+                    "Shalaby M",
+                    "Hanafy A",
+                    "Lotfy MM",
+                    "El-Sisi ER",
+                    "El-Sayyad GS",
+                    "Nassar A"
+                ],
+                "date": "2023-10-07T00:00:00Z",
+                "doi": "10.1007/s10238-023-01207-w",
+                "meta_date_publication": "2023 Oct 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 249.46303,
+                "text_hl": "...Ethnic-related variants of <m>BRCA1</m>/2 in our cohort",
+                "citations": {
+                    "NLM": "Youssef ASE, Zekri ARN, Mohanad M, Loutfy SA, Abdel Fattah NF, Elberry MH, El Leithy AA, El-Touny A, Rabie AS, Shalaby M, Hanafy A, Lotfy MM, El-Sisi ER, El-Sayyad GS, Nassar A. Deleterious and ethnic-related BRCA1/2 mutations in tissue and blood of Egyptian colorectal cancer patients and its correlation with human papillomavirus Clin Exp Med. 2023 Oct 7;():. PMID: 37804357",
+                    "BibTeX": "@article{37804357, title={Deleterious and ethnic-related BRCA1/2 mutations in tissue and blood of Egyptian colorectal cancer patients and its correlation with human papillomavirus}, author={Youssef ASE and Zekri ARN and Mohanad M and Loutfy SA and Abdel Fattah NF and Elberry MH and El Leithy AA and El-Touny A and Rabie AS and Shalaby M and Hanafy A and Lotfy MM and El-Sisi ER and El-Sayyad GS and Nassar A}, journal={Clin Exp Med}}"
+                }
+            },
+            {
+                "_id": "36861435",
+                "pmid": 36861435,
+                "pmcid": "PMC9978892",
+                "title": "Cancer risk in relatives of BRCA1/2 pathogenic variant carriers in a large series of unselected patients with breast cancer",
+                "journal": "Cancer Biol Med",
+                "authors": [
+                    "Liu J",
+                    "Yao L",
+                    "Sun J",
+                    "Hu L",
+                    "Chen J",
+                    "Zhang J",
+                    "Xu Y",
+                    "Xie Y"
+                ],
+                "date": "2023-03-02T00:00:00Z",
+                "doi": "10.20892/j.issn.2095-3941.2022.0593",
+                "meta_date_publication": "2023 Mar 2",
+                "meta_volume": "20",
+                "meta_issue": "2",
+                "meta_pages": "147-54",
+                "score": 249.26468,
+                "text_hl": "P1, @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ vs. non-carriers; P2, @GENE_BRCA2 @GENE_675 @@@BRCA2@@@ vs. non-carriers; P3, @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ vs. ",
+                "citations": {
+                    "NLM": "Liu J, Yao L, Sun J, Hu L, Chen J, Zhang J, Xu Y, Xie Y. Cancer risk in relatives of BRCA1/2 pathogenic variant carriers in a large series of unselected patients with breast cancer Cancer Biol Med. 2023 Mar 2;20(2):147-54. PMID: 36861435",
+                    "BibTeX": "@article{36861435, title={Cancer risk in relatives of BRCA1/2 pathogenic variant carriers in a large series of unselected patients with breast cancer}, author={Liu J and Yao L and Sun J and Hu L and Chen J and Zhang J and Xu Y and Xie Y}, journal={Cancer Biol Med}, volume={20}, number={2}, pages={147-54}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 2416
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1862
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1653
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1532
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1363
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 59755
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15167
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 808
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 550
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 533
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6393
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6120
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5915
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4632
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4505
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4424
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3497
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2892
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2758
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2475
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2251
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1865
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1692
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1534
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1237
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1078
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 927
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 794
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 680
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 573
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 538
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 467
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 450
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 396
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 369
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 317
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 304
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 176
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 29
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 3,
+        "count": 62262,
+        "total_pages": 6227
+    }
+}

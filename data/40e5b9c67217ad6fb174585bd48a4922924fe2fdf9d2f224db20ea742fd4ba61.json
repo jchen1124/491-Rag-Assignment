@@ -1,0 +1,580 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=EGFR&page=4",
+    "retrieved_at": "2026-12-05T23:07:12.600364+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33713086",
+                "pmid": 33713086,
+                "title": "What is the prognostic value of reduced eGFR?",
+                "journal": "Pol Merkur Lekarski",
+                "authors": [
+                    "Knysak M",
+                    "Moczulska B",
+                    "Stomp\u00f3r T"
+                ],
+                "date": "2021-02-24T00:00:00Z",
+                "meta_date_publication": "2021 Feb 24",
+                "meta_volume": "49",
+                "meta_issue": "289",
+                "meta_pages": "13-18",
+                "score": 246.13548,
+                "text_hl": "What is the prognostic value of reduced <m>eGFR</m>?",
+                "citations": {
+                    "NLM": "Knysak M, Moczulska B, Stomp\u00f3r T. What is the prognostic value of reduced eGFR? Pol Merkur Lekarski. 2021 Feb 24;49(289):13-18. PMID: 33713086",
+                    "BibTeX": "@article{33713086, title={What is the prognostic value of reduced eGFR?}, author={Knysak M and Moczulska B and Stomp\u00f3r T}, journal={Pol Merkur Lekarski}, volume={49}, number={289}, pages={13-18}}"
+                }
+            },
+            {
+                "_id": "34157804",
+                "pmid": 34157804,
+                "pmcid": "PMC8246388",
+                "title": "1 EGFR                 ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang S",
+                    "Min X",
+                    "Yang Y",
+                    "Pei G",
+                    "Liu Q",
+                    "Liu J",
+                    "Huang Y"
+                ],
+                "date": "2021-06-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.101.20",
+                "meta_date_publication": "2021 Jun 20",
+                "meta_volume": "24",
+                "meta_issue": "6",
+                "meta_pages": "447-452",
+                "score": 246.13548,
+                "text_hl": "1 @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                 ",
+                "citations": {
+                    "NLM": "Wang S, Min X, Yang Y, Pei G, Liu Q, Liu J, Huang Y. 1 EGFR                  Zhongguo Fei Ai Za Zhi. 2021 Jun 20;24(6):447-452. PMID: 34157804",
+                    "BibTeX": "@article{34157804, title={1 EGFR                 }, author={Wang S and Min X and Yang Y and Pei G and Liu Q and Liu J and Huang Y}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={6}, pages={447-452}}"
+                }
+            },
+            {
+                "_id": "40640100",
+                "pmid": 40640100,
+                "pmcid": "PMC12257172",
+                "title": "EGFR ROS-1           1   ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Zhao J",
+                    "Yu J",
+                    "Fu Y",
+                    "Zhao Y",
+                    "Zhao M"
+                ],
+                "date": "2025-06-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.102.26",
+                "meta_date_publication": "2025 Jun 20",
+                "meta_volume": "28",
+                "meta_issue": "6",
+                "meta_pages": "482-486",
+                "score": 246.13548,
+                "text_hl": "<m>EGFR</m> ROS-1           1   ",
+                "citations": {
+                    "NLM": "Zhao J, Yu J, Fu Y, Zhao Y, Zhao M. EGFR ROS-1           1    Zhongguo Fei Ai Za Zhi. 2025 Jun 20;28(6):482-486. PMID: 40640100",
+                    "BibTeX": "@article{40640100, title={EGFR ROS-1           1   }, author={Zhao J and Yu J and Fu Y and Zhao Y and Zhao M}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={6}, pages={482-486}}"
+                }
+            },
+            {
+                "_id": "41622936",
+                "pmid": 41622936,
+                "pmcid": "PMC12883945",
+                "title": "  EGFR               1 ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang X",
+                    "Mu N",
+                    "Li F",
+                    "Liu M",
+                    "Xu Y",
+                    "Wu S",
+                    "Lv H",
+                    "Ma C"
+                ],
+                "date": "2025-11-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.102.44",
+                "meta_date_publication": "2025 Nov 20",
+                "meta_volume": "28",
+                "meta_issue": "11",
+                "meta_pages": "882-886",
+                "score": 246.13548,
+                "text_hl": "  @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@               1 ",
+                "citations": {
+                    "NLM": "Wang X, Mu N, Li F, Liu M, Xu Y, Wu S, Lv H, Ma C.   EGFR               1  Zhongguo Fei Ai Za Zhi. 2025 Nov 20;28(11):882-886. PMID: 41622936",
+                    "BibTeX": "@article{41622936, title={  EGFR               1 }, author={Wang X and Mu N and Li F and Liu M and Xu Y and Wu S and Lv H and Ma C}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={11}, pages={882-886}}"
+                }
+            },
+            {
+                "_id": "35340158",
+                "pmid": 35340158,
+                "pmcid": "PMC8976208",
+                "title": "76   EGFR                                    ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Yin W",
+                    "Zhang H",
+                    "Gu Y",
+                    "Yi F",
+                    "Li Q",
+                    "Liu Y",
+                    "Yao Y",
+                    "Liu Z",
+                    "Cao B"
+                ],
+                "date": "2022-03-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.101.13",
+                "meta_date_publication": "2022 Mar 20",
+                "meta_volume": "25",
+                "meta_issue": "3",
+                "meta_pages": "156-166",
+                "score": 245.85507,
+                "text_hl": "76   @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                                    ",
+                "citations": {
+                    "NLM": "Yin W, Zhang H, Gu Y, Yi F, Li Q, Liu Y, Yao Y, Liu Z, Cao B. 76   EGFR                                     Zhongguo Fei Ai Za Zhi. 2022 Mar 20;25(3):156-166. PMID: 35340158",
+                    "BibTeX": "@article{35340158, title={76   EGFR                                    }, author={Yin W and Zhang H and Gu Y and Yi F and Li Q and Liu Y and Yao Y and Liu Z and Cao B}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={3}, pages={156-166}}"
+                }
+            },
+            {
+                "_id": "36872052",
+                "pmid": 36872052,
+                "pmcid": "PMC10033239",
+                "title": "      EGFR   20               ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang Y",
+                    "Chu T"
+                ],
+                "date": "2023-02-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2023.102.06",
+                "meta_date_publication": "2023 Feb 20",
+                "meta_volume": "26",
+                "meta_issue": "2",
+                "meta_pages": "135-147",
+                "score": 245.85507,
+                "text_hl": "      @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@   20               ",
+                "citations": {
+                    "NLM": "Wang Y, Chu T.       EGFR   20                Zhongguo Fei Ai Za Zhi. 2023 Feb 20;26(2):135-147. PMID: 36872052",
+                    "BibTeX": "@article{36872052, title={      EGFR   20               }, author={Wang Y and Chu T}, journal={Zhongguo Fei Ai Za Zhi}, volume={26}, number={2}, pages={135-147}}"
+                }
+            },
+            {
+                "_id": "42131879",
+                "pmid": 42131879,
+                "title": "Pattern of resistance on first-line EGFR-directed therapy in EGFR-positive metastatic NSCLC.",
+                "journal": "Ecancermedicalscience",
+                "authors": [
+                    "Addagalla SSKR",
+                    "Noronha V",
+                    "Menon N",
+                    "Shah M",
+                    "Joshi A",
+                    "Shah A",
+                    "Prabhash K"
+                ],
+                "date": "2026-03-09T00:00:00Z",
+                "doi": "10.3332/ecancer.2026.2086",
+                "meta_date_publication": "2026",
+                "meta_volume": "20",
+                "meta_issue": "",
+                "meta_pages": "2086",
+                "score": 245.56538,
+                "text_hl": "Pattern of resistance on first-line <m>EGFR</m>-directed therapy in <m>EGFR</m>-positive metastatic @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@.",
+                "citations": {
+                    "NLM": "Addagalla SSKR, Noronha V, Menon N, Shah M, Joshi A, Shah A, Prabhash K. Pattern of resistance on first-line EGFR-directed therapy in EGFR-positive metastatic NSCLC. Ecancermedicalscience. 2026;20():2086. PMID: 42131879",
+                    "BibTeX": "@article{42131879, title={Pattern of resistance on first-line EGFR-directed therapy in EGFR-positive metastatic NSCLC.}, author={Addagalla SSKR and Noronha V and Menon N and Shah M and Joshi A and Shah A and Prabhash K}, journal={Ecancermedicalscience}, volume={20}, pages={2086}}"
+                }
+            },
+            {
+                "_id": "42627408",
+                "pmid": 42627408,
+                "title": "Longitudinal eGFR data in the estimation of missing baseline eGFR in patients with glomerular disease.",
+                "journal": "Nephrol Dial Transplant",
+                "authors": [
+                    "Han J",
+                    "Canney M",
+                    "Er L",
+                    "Barbour SJ"
+                ],
+                "date": "2026-08-21T00:00:00Z",
+                "doi": "10.1093/ndt/gfag194",
+                "meta_date_publication": "2026 Aug 21",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 245.56538,
+                "text_hl": "Longitudinal <m>eGFR</m> data in the estimation of missing baseline <m>eGFR</m> in @SPECIES_9606 @@@patients@@@ with @DISEASE_Kidney_Diseases @DISEASE_MESH:D007674 @@@glomerular disease@@@.",
+                "citations": {
+                    "NLM": "Han J, Canney M, Er L, Barbour SJ. Longitudinal eGFR data in the estimation of missing baseline eGFR in patients with glomerular disease. Nephrol Dial Transplant. 2026 Aug 21;():. PMID: 42627408",
+                    "BibTeX": "@article{42627408, title={Longitudinal eGFR data in the estimation of missing baseline eGFR in patients with glomerular disease.}, author={Han J and Canney M and Er L and Barbour SJ}, journal={Nephrol Dial Transplant}}"
+                }
+            },
+            {
+                "_id": "36056825",
+                "pmid": 36056825,
+                "title": "In vivo PET imaging of EGFR expression: an overview of radiolabeled EGFR TKIs.",
+                "journal": "Curr Top Med Chem",
+                "authors": [
+                    "Zhu J",
+                    "Li Y",
+                    "Wu X",
+                    "Li Y",
+                    "Wang L",
+                    "Fan H"
+                ],
+                "date": "2022-09-03T00:00:00Z",
+                "doi": "10.2174/1568026622666220903142416",
+                "meta_date_publication": "2022 Sep 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 245.50562,
+                "text_hl": "In vivo PET imaging of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ expression: an overview of radiolabeled @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ TKIs.",
+                "citations": {
+                    "NLM": "Zhu J, Li Y, Wu X, Li Y, Wang L, Fan H. In vivo PET imaging of EGFR expression: an overview of radiolabeled EGFR TKIs. Curr Top Med Chem. 2022 Sep 3;():. PMID: 36056825",
+                    "BibTeX": "@article{36056825, title={In vivo PET imaging of EGFR expression: an overview of radiolabeled EGFR TKIs.}, author={Zhu J and Li Y and Wu X and Li Y and Wang L and Fan H}, journal={Curr Top Med Chem}}"
+                }
+            },
+            {
+                "_id": "41481838",
+                "pmid": 41481838,
+                "title": "Finerenone and eGFR Slope across Different Levels of Baseline Albuminuria and eGFR: Insights from FINEARTS-HF.",
+                "journal": "Clin J Am Soc Nephrol",
+                "authors": [
+                    "Mc Causland FR",
+                    "Heerspink HJL",
+                    "Vaduganathan M",
+                    "Claggett BL",
+                    "Desai AS",
+                    "Jhund PS",
+                    "McGrath MM",
+                    "Rohwedder K",
+                    "Amarante F",
+                    "Brinker M",
+                    "Schloemer P",
+                    "Lam CSP",
+                    "Senni M",
+                    "Shah SJ",
+                    "Voors AA",
+                    "Zannad F",
+                    "Pitt B",
+                    "McMurray JJV",
+                    "Solomon SD"
+                ],
+                "date": "2025-11-25T00:00:00Z",
+                "doi": "10.2215/CJN.0000000849",
+                "meta_date_publication": "2025 Nov 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 245.34853,
+                "text_hl": "Finerenone and <m>eGFR</m> Slope across Different Levels of Baseline @DISEASE_Albuminuria @DISEASE_MESH:D000419 @@@Albuminuria@@@ and <m>eGFR</m>: Insights from FINEARTS-HF.",
+                "citations": {
+                    "NLM": "Mc Causland FR, Heerspink HJL, Vaduganathan M, Claggett BL, Desai AS, Jhund PS, McGrath MM, Rohwedder K, Amarante F, Brinker M, Schloemer P, Lam CSP, Senni M, Shah SJ, Voors AA, Zannad F, Pitt B, McMurray JJV, Solomon SD. Finerenone and eGFR Slope across Different Levels of Baseline Albuminuria and eGFR: Insights from FINEARTS-HF. Clin J Am Soc Nephrol. 2025 Nov 25;():. PMID: 41481838",
+                    "BibTeX": "@article{41481838, title={Finerenone and eGFR Slope across Different Levels of Baseline Albuminuria and eGFR: Insights from FINEARTS-HF.}, author={Mc Causland FR and Heerspink HJL and Vaduganathan M and Claggett BL and Desai AS and Jhund PS and McGrath MM and Rohwedder K and Amarante F and Brinker M and Schloemer P and Lam CSP and Senni M and Shah SJ and Voors AA and Zannad F and Pitt B and McMurray JJV and Solomon SD}, journal={Clin J Am Soc Nephrol}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8341
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7399
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 6625
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 6249
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5238
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 270529
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 55246
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 6555
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5008
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2883
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 32815
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 30629
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 28575
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 24397
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 23803
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 21879
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 16098
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 13754
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 12688
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11079
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10834
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 9634
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 8319
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 7163
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6007
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4572
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3628
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2868
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2314
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1488
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1233
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 954
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 817
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 388
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 287
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 269
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 246
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 4,
+        "count": 281129,
+        "total_pages": 28113
+    }
+}

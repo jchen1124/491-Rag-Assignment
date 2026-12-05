@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=JAK1",
+    "retrieved_at": "2026-12-05T23:25:23.193777+00:00",
+    "response": [
+        {
+            "_id": "@GENE_JAK1",
+            "biotype": "gene",
+            "db_id": "3716",
+            "db": "ncbi_gene",
+            "name": "JAK1",
+            "description": "All Species",
+            "match": "Matched on name <m>JAK1</m>"
+        },
+        {
+            "_id": "@GENE_JAK1.S",
+            "biotype": "gene",
+            "db_id": "446697",
+            "db": "ncbi_gene",
+            "name": "jak1.S",
+            "description": "All Species",
+            "match": "Matched on name <m>jak1.S</m>"
+        },
+        {
+            "_id": "@VARIANT_p.V658F_JAK1_human",
+            "biotype": "variant",
+            "db_id": "rs1057519753##",
+            "db": "litvar",
+            "name": "p.V658F",
+            "description": "JAK1 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.A634D_JAK1_human",
+            "biotype": "variant",
+            "db_id": "rs869312953##",
+            "db": "litvar",
+            "name": "p.A634D",
+            "description": "JAK1 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.S703I_JAK1_human",
+            "biotype": "variant",
+            "db_id": "#3716#p.S703I",
+            "db": "litvar",
+            "name": "p.S703I",
+            "description": "JAK1 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

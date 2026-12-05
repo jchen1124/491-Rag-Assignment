@@ -1,0 +1,532 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL6&page=5",
+    "retrieved_at": "2026-12-05T23:07:22.147116+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39229261",
+                "pmid": 39229261,
+                "title": "IL6 receptor inhibitors: exploring the therapeutic potential across multiple diseases through drug target Mendelian randomization.",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Fu C",
+                    "Wang L",
+                    "Cai W"
+                ],
+                "date": "2024-08-20T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1452849",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1452849",
+                "score": 248.63939,
+                "text_hl": "<m>IL6</m> receptor inhibitors: exploring the therapeutic potential across multiple diseases through drug target Mendelian randomization.",
+                "citations": {
+                    "NLM": "Fu C, Wang L, Cai W. IL6 receptor inhibitors: exploring the therapeutic potential across multiple diseases through drug target Mendelian randomization. Front Immunol. 2024;15():1452849. PMID: 39229261",
+                    "BibTeX": "@article{39229261, title={IL6 receptor inhibitors: exploring the therapeutic potential across multiple diseases through drug target Mendelian randomization.}, author={Fu C and Wang L and Cai W}, journal={Front Immunol}, volume={15}, pages={1452849}}"
+                }
+            },
+            {
+                "_id": "42187713",
+                "pmid": 42187713,
+                "title": "The Evolution of IL6-IL6R-JAK-STAT Signaling Pathway in Metazoan.",
+                "journal": "Biology (Basel)",
+                "authors": [
+                    "Yu H",
+                    "Chang R",
+                    "Wang H",
+                    "He M",
+                    "Sun J",
+                    "Song L"
+                ],
+                "date": "2026-05-09T00:00:00Z",
+                "doi": "10.3390/biology15100753",
+                "meta_date_publication": "2026 May 9",
+                "meta_volume": "15",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 248.63939,
+                "text_hl": "The Evolution of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-@GENE_IL6R @GENE_3570 @@@IL6R@@@-JAK-STAT Signaling Pathway in Metazoan.",
+                "citations": {
+                    "NLM": "Yu H, Chang R, Wang H, He M, Sun J, Song L. The Evolution of IL6-IL6R-JAK-STAT Signaling Pathway in Metazoan. Biology (Basel). 2026 May 9;15(10):. PMID: 42187713",
+                    "BibTeX": "@article{42187713, title={The Evolution of IL6-IL6R-JAK-STAT Signaling Pathway in Metazoan.}, author={Yu H and Chang R and Wang H and He M and Sun J and Song L}, journal={Biology (Basel)}, volume={15}, number={10}}"
+                }
+            },
+            {
+                "_id": "38107530",
+                "pmid": 38107530,
+                "pmcid": "PMC10719970",
+                "title": "Introducing Albumin and Interleukin 6 as Common Critical Dysregulated Proteins Between Migraine and Gliosarcoma",
+                "journal": "Basic Clin Neurosci",
+                "authors": [
+                    "Arjmand B",
+                    "Mansouri V",
+                    "Hamzeloo Moghadam M",
+                    "Tavirani SR"
+                ],
+                "date": "2023-03-01T00:00:00Z",
+                "doi": "10.32598/bcn.2021.1483.2",
+                "meta_date_publication": "2023 Mar-Apr",
+                "meta_volume": "14",
+                "meta_issue": "2",
+                "meta_pages": "185-191",
+                "score": 248.51952,
+                "text_hl": "To better understand the role of @GENE_ALB @GENE_213 @@@ALB@@@ and @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@, Figures 1-3 shows 10 first neighbors of @GENE_ALB @GENE_213 @@@ALB@@@, @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@, and @GENE_ALB @GENE_213 @@@ALB@@@-@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@.",
+                "citations": {
+                    "NLM": "Arjmand B, Mansouri V, Hamzeloo Moghadam M, Tavirani SR. Introducing Albumin and Interleukin 6 as Common Critical Dysregulated Proteins Between Migraine and Gliosarcoma Basic Clin Neurosci. 2023 Mar-Apr;14(2):185-191. PMID: 38107530",
+                    "BibTeX": "@article{38107530, title={Introducing Albumin and Interleukin 6 as Common Critical Dysregulated Proteins Between Migraine and Gliosarcoma}, author={Arjmand B and Mansouri V and Hamzeloo Moghadam M and Tavirani SR}, journal={Basic Clin Neurosci}, volume={14}, number={2}, pages={185-191}}"
+                }
+            },
+            {
+                "_id": "38015538",
+                "pmid": 38015538,
+                "title": "PPARA and IL6: exploring associations with athletic performance and genotype polymorphism.",
+                "journal": "Cell Mol Biol (Noisy-le-grand)",
+                "authors": [
+                    "Kazanc\u0131 D",
+                    "Polat T",
+                    "Kaynar \u00d6",
+                    "Bilici MF",
+                    "Tacal Aslan B",
+                    "Ulucan K"
+                ],
+                "date": "2023-11-15T00:00:00Z",
+                "doi": "10.14715/cmb/2023.69.11.12",
+                "meta_date_publication": "2023 Nov 15",
+                "meta_volume": "69",
+                "meta_issue": "11",
+                "meta_pages": "69-75",
+                "score": 248.4486,
+                "text_hl": "@GENE_PPARA @GENE_5465 @@@PPARA@@@ and @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@: exploring associations with athletic performance and genotype polymorphism.",
+                "citations": {
+                    "NLM": "Kazanc\u0131 D, Polat T, Kaynar \u00d6, Bilici MF, Tacal Aslan B, Ulucan K. PPARA and IL6: exploring associations with athletic performance and genotype polymorphism. Cell Mol Biol (Noisy-le-grand). 2023 Nov 15;69(11):69-75. PMID: 38015538",
+                    "BibTeX": "@article{38015538, title={PPARA and IL6: exploring associations with athletic performance and genotype polymorphism.}, author={Kazanc\u0131 D and Polat T and Kaynar \u00d6 and Bilici MF and Tacal Aslan B and Ulucan K}, journal={Cell Mol Biol (Noisy-le-grand)}, volume={69}, number={11}, pages={69-75}}"
+                }
+            },
+            {
+                "_id": "37062842",
+                "pmid": 37062842,
+                "pmcid": "PMC10105967",
+                "title": "Brevilin A is a potent anti-metastatic CRC agent that targets the VEGF-IL6-STAT3 axis in the HSCs-CRC interplay",
+                "journal": "J Transl Med",
+                "authors": [
+                    "Fan X",
+                    "Meng M",
+                    "Li B",
+                    "Chen H",
+                    "Tan J",
+                    "Xu K",
+                    "Xiao S",
+                    "Kwan HY",
+                    "Liu Z",
+                    "Su T"
+                ],
+                "date": "2023-04-16T00:00:00Z",
+                "doi": "10.1186/s12967-023-04087-6",
+                "meta_date_publication": "2023 Apr 16",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "260",
+                "score": 248.42915,
+                "text_hl": "Besides, @GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@ levels in the liver tissues were also reduced (Fig. 5H). ",
+                "citations": {
+                    "NLM": "Fan X, Meng M, Li B, Chen H, Tan J, Xu K, Xiao S, Kwan HY, Liu Z, Su T. Brevilin A is a potent anti-metastatic CRC agent that targets the VEGF-IL6-STAT3 axis in the HSCs-CRC interplay J Transl Med. 2023 Apr 16;21(1):260. PMID: 37062842",
+                    "BibTeX": "@article{37062842, title={Brevilin A is a potent anti-metastatic CRC agent that targets the VEGF-IL6-STAT3 axis in the HSCs-CRC interplay}, author={Fan X and Meng M and Li B and Chen H and Tan J and Xu K and Xiao S and Kwan HY and Liu Z and Su T}, journal={J Transl Med}, volume={21}, number={1}, pages={260}}"
+                }
+            },
+            {
+                "_id": "37097445",
+                "pmid": 37097445,
+                "pmcid": "PMC10354134",
+                "title": "Role of interleukin 4 (IL4) and interleukin 6 (IL6) in the pathogenesis and prognosis of childhood primary immune thrombocytopenia",
+                "journal": "Eur J Pediatr",
+                "authors": [
+                    "Zakaria M",
+                    "Beshir M",
+                    "Hassan T",
+                    "Esh A",
+                    "Abdelaziz E",
+                    "Tayib R",
+                    "Nafea A"
+                ],
+                "date": "2023-04-25T00:00:00Z",
+                "doi": "10.1007/s00431-023-04945-x",
+                "meta_date_publication": "2023 Apr 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.2872,
+                "text_hl": "Test principle for @GENE_IL4 @GENE_3565 @@@IL4@@@, @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ measurement",
+                "citations": {
+                    "NLM": "Zakaria M, Beshir M, Hassan T, Esh A, Abdelaziz E, Tayib R, Nafea A. Role of interleukin 4 (IL4) and interleukin 6 (IL6) in the pathogenesis and prognosis of childhood primary immune thrombocytopenia Eur J Pediatr. 2023 Apr 25;():. PMID: 37097445",
+                    "BibTeX": "@article{37097445, title={Role of interleukin 4 (IL4) and interleukin 6 (IL6) in the pathogenesis and prognosis of childhood primary immune thrombocytopenia}, author={Zakaria M and Beshir M and Hassan T and Esh A and Abdelaziz E and Tayib R and Nafea A}, journal={Eur J Pediatr}}"
+                }
+            },
+            {
+                "_id": "38338642",
+                "pmid": 38338642,
+                "pmcid": "PMC10855816",
+                "title": "Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Widjaja AA",
+                    "Cook SA"
+                ],
+                "date": "2024-01-23T00:00:00Z",
+                "doi": "10.3390/ijms25031363",
+                "meta_date_publication": "2024 Jan 23",
+                "meta_volume": "25",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 248.24666,
+                "text_hl": "Nonspecific Inhibition of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Family Cytokine Signalling by Soluble @GENE_IL6ST @GENE_3572 @@@gp130@@@",
+                "citations": {
+                    "NLM": "Widjaja AA, Cook SA. Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130 Int J Mol Sci. 2024 Jan 23;25(3):. PMID: 38338642",
+                    "BibTeX": "@article{38338642, title={Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130}, author={Widjaja AA and Cook SA}, journal={Int J Mol Sci}, volume={25}, number={3}}"
+                }
+            },
+            {
+                "_id": "37205490",
+                "pmid": 37205490,
+                "pmcid": "PMC10187381",
+                "title": "Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6",
+                "journal": "Res Sq",
+                "authors": [
+                    "Peralta S",
+                    "Grenier JK",
+                    "Webb SM",
+                    "Miller AD",
+                    "Miranda IC",
+                    "Parker JSL"
+                ],
+                "date": "2023-05-03T00:00:00Z",
+                "doi": "10.21203/rs.3.rs-2852140/v1",
+                "meta_date_publication": "2023 May 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.24666,
+                "text_hl": "Transcriptomic signatures of feline chronic @DISEASE_Stomatitis_Herpetic @DISEASE_MESH:D013283 @@@gingivostomatitis@@@ are influenced by upregulated @GENE_IL6 @GENE_493687 @@@<m>IL6</m>@@@",
+                "citations": {
+                    "NLM": "Peralta S, Grenier JK, Webb SM, Miller AD, Miranda IC, Parker JSL. Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6 Res Sq. 2023 May 3;():. PMID: 37205490",
+                    "BibTeX": "@article{37205490, title={Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6}, author={Peralta S and Grenier JK and Webb SM and Miller AD and Miranda IC and Parker JSL}, journal={Res Sq}}"
+                }
+            },
+            {
+                "_id": "38524816",
+                "pmid": 38524816,
+                "pmcid": "PMC10955753",
+                "title": "Association of the IL1A and IL6 polymorphisms with posttraining changes in body mass, composition, and biochemical parameters in Caucasian women",
+                "journal": "Biol Sport",
+                "authors": [
+                    "Leo\u0144ska-Duniec A",
+                    "Lepionka W",
+                    "Brodkiewicz A",
+                    "Buryta M"
+                ],
+                "date": "2024-03-01T00:00:00Z",
+                "doi": "10.5114/biolsport.2024.131415",
+                "meta_date_publication": "2024 Mar",
+                "meta_volume": "41",
+                "meta_issue": "2",
+                "meta_pages": "47-56",
+                "score": 248.02968,
+                "text_hl": "These inconsistent results related to individual SNP analysis led us to study the haplotypes of all @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ promoter variants and @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-@GENE_IL1A @GENE_3552 @@@IL1A@@@ interactions. ",
+                "citations": {
+                    "NLM": "Leo\u0144ska-Duniec A, Lepionka W, Brodkiewicz A, Buryta M. Association of the IL1A and IL6 polymorphisms with posttraining changes in body mass, composition, and biochemical parameters in Caucasian women Biol Sport. 2024 Mar;41(2):47-56. PMID: 38524816",
+                    "BibTeX": "@article{38524816, title={Association of the IL1A and IL6 polymorphisms with posttraining changes in body mass, composition, and biochemical parameters in Caucasian women}, author={Leo\u0144ska-Duniec A and Lepionka W and Brodkiewicz A and Buryta M}, journal={Biol Sport}, volume={41}, number={2}, pages={47-56}}"
+                }
+            },
+            {
+                "_id": "34576335",
+                "pmid": 34576335,
+                "pmcid": "PMC8470126",
+                "title": "Novel Insights into Epigenetic Regulation of IL6 Pathway: In Silico Perspective on Inflammation and Cancer Relationship",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Candido S",
+                    "Tomasello BMR",
+                    "Lavoro A",
+                    "Falzone L",
+                    "Gattuso G",
+                    "Libra M"
+                ],
+                "date": "2021-09-21T00:00:00Z",
+                "doi": "10.3390/ijms221810172",
+                "meta_date_publication": "2021 Sep 21",
+                "meta_volume": "22",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 247.9917,
+                "text_hl": "Furthermore, some of the miRNAs targeting @GENE_IL6R @GENE_3570 @@@IL6R@@@ and @GENE_IL6ST @GENE_3572 @@@IL6ST@@@ were positively correlate with @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@, indicating that @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ may repress the <m>IL6</m> receptor complex expression as negative feedback on the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ signaling. ",
+                "citations": {
+                    "NLM": "Candido S, Tomasello BMR, Lavoro A, Falzone L, Gattuso G, Libra M. Novel Insights into Epigenetic Regulation of IL6 Pathway: In Silico Perspective on Inflammation and Cancer Relationship Int J Mol Sci. 2021 Sep 21;22(18):. PMID: 34576335",
+                    "BibTeX": "@article{34576335, title={Novel Insights into Epigenetic Regulation of IL6 Pathway: In Silico Perspective on Inflammation and Cancer Relationship}, author={Candido S and Tomasello BMR and Lavoro A and Falzone L and Gattuso G and Libra M}, journal={Int J Mol Sci}, volume={22}, number={18}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2927
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2866
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2795
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2717
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1257
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 67583
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 12354
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 632
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 369
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 9640
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 9129
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 8202
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6457
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5838
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3722
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3026
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2646
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2224
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2111
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1877
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1621
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1395
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 575
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 368
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 263
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 4
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 5,
+        "count": 68891,
+        "total_pages": 6890
+    }
+}

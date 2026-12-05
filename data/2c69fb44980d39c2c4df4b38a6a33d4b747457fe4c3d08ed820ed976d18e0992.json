@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=EGFR",
+    "retrieved_at": "2026-12-05T23:26:31.677653+00:00",
+    "response": [
+        {
+            "_id": "@GENE_EGFR",
+            "biotype": "gene",
+            "db_id": "1956",
+            "db": "ncbi_gene",
+            "name": "EGFR",
+            "description": "All Species",
+            "match": "Matched on name <m>EGFR</m>"
+        },
+        {
+            "_id": "@VARIANT_p.T790M_EGFR_human",
+            "biotype": "variant",
+            "db_id": "rs121434569##",
+            "db": "litvar",
+            "name": "p.M790T",
+            "description": "EGFR (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.L858R_EGFR_human",
+            "biotype": "variant",
+            "db_id": "rs121434568##",
+            "db": "litvar",
+            "name": "p.L858X",
+            "description": "EGFR (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@GENE_EGFRA",
+            "biotype": "gene",
+            "db_id": "378478",
+            "db": "ncbi_gene",
+            "name": "egfra",
+            "description": "All Species",
+            "match": "Matched on name <m>egfra</m>"
+        },
+        {
+            "_id": "@VARIANT_p.L861Q_EGFR_human",
+            "biotype": "variant",
+            "db_id": "rs121913444##",
+            "db": "litvar",
+            "name": "p.L861I",
+            "description": "EGFR (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

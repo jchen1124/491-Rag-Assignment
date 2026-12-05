@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=TNF",
+    "retrieved_at": "2026-12-05T23:26:31.999823+00:00",
+    "response": [
+        {
+            "_id": "@GENE_TNF",
+            "biotype": "gene",
+            "db_id": "24835",
+            "db": "ncbi_gene",
+            "name": "Tnf",
+            "description": "All Species",
+            "match": "Matched on name <m>Tnf</m>"
+        },
+        {
+            "_id": "@GENE_TNFSF11",
+            "biotype": "gene",
+            "db_id": "8600",
+            "db": "ncbi_gene",
+            "name": "TNFSF11",
+            "description": "All Species",
+            "match": "Matched on name <m>TNFSF11</m>"
+        },
+        {
+            "_id": "@GENE_TNFSF10",
+            "biotype": "gene",
+            "db_id": "8743",
+            "db": "ncbi_gene",
+            "name": "TNFSF10",
+            "description": "All Species",
+            "match": "Matched on name <m>TNFSF10</m>"
+        },
+        {
+            "_id": "@GENE_TNFRSF1A",
+            "biotype": "gene",
+            "db_id": "21937",
+            "db": "ncbi_gene",
+            "name": "Tnfrsf1a",
+            "description": "All Species",
+            "match": "Matched on name <m>Tnfrsf1a</m>"
+        },
+        {
+            "_id": "@GENE_TNFRSF8",
+            "biotype": "gene",
+            "db_id": "943",
+            "db": "ncbi_gene",
+            "name": "TNFRSF8",
+            "description": "All Species",
+            "match": "Matched on name <m>TNFRSF8</m>"
+        }
+    ]
+}

@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "BRCA1",
+    "query": "Which chemicals negatively correlate with BRCA1, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 47,
+    "total_chunks": 188,
+    "retrieved_passages": [
+        {
+            "pmid": "34421362",
+            "title": "BRCA1 Antibodies Matter.",
+            "text": "are specific with high quality performance in the indicated assays. We share these results here with the goal of helping the community combat the common challenges associated with anti-BRCA1 antibody specificity and reproducibility and, hopefully, better understanding BRCA1 functions at cellular and tissue levels.",
+            "score": 0.6848952770233154
+        },
+        {
+            "pmid": "38359745",
+            "title": "BRCA1 protein dose-dependent risk for embryonic oxidative DNA damage, embryopathies and neurodevelopmental disorders with and without ethanol exposure.",
+            "text": "with a greater BRCA1 deficiency vs. cKO mice provide the first evidence for BRCA1 protein dose-dependent susceptibility to developmental disorders caused by physiological and drug-enhanced oxidative stress.",
+            "score": 0.6516178846359253
+        },
+        {
+            "pmid": "36716349",
+            "title": "Differential requirement for BRCA1-BARD1 E3 ubiquitin ligase activity in DNA damage repair and meiosis in the Caenorhabditis elegans germ line.",
+            "text": "suggest that in addition to E3 ligase activity, BRCA1 may serve a structural role for DNA damage signaling and repair while BARD1 plays an accessory role to enhance BRCA1 function.",
+            "score": 0.6438405513763428
+        },
+        {
+            "pmid": "35432218",
+            "title": "BRCA1: An Endocrine and Metabolic Regulator.",
+            "text": "in a substantial portion of families with inherited breast and/or ovarian cancer. While the genomic and cancer-related actions of BRCA1 have been extensively investigated, not much information exists regarding the cellular and circulating factors involved in regulation of BRCA1 expression and action. The present review article dissects the emerging role of BRCA1 as an important regulator of various endocrine and metabolic axes. Experimental and clinical evidence links BRCA1 with a number of peptide and steroid hormones. Furthermore, comprehensive analyses identified",
+            "score": 0.6384410858154297
+        },
+        {
+            "pmid": "34736119",
+            "title": "Novel mechanisms in alcohol neurodevelopmental disorders via BRCA1 depletion and BRCA1-dependent NADPH oxidase regulation.",
+            "text": "suggesting ROS-dependent mechanisms. This is the first in vivo evidence of NOX regulation by BRCA1, and of EtOH-induced, ROS-mediated depletion of BRCA1, revealing novel mechanisms of BRCA1 protection in FASD.",
+            "score": 0.6217424869537354
+        },
+        {
+            "pmid": "36270245",
+            "title": "BRCA1 protects against its own fragility.",
+            "text": "Deshpande et al. (2022) demonstrate that BRCA1, a tumor suppressor tasked with protecting the genome, is encoded by a gene that is intrinsically fragile.",
+            "score": 0.6180296540260315
+        },
+        {
+            "pmid": "37762697",
+            "title": "Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability.",
+            "text": "BRCA1 inactivation. Although BRCA1 bound to DNA DSBs induced via ionizing radiation, its dissociation was impaired, similarly to the downstream proteins RAD51 and RAD54. A shift from HR to NHEJ by arsenite was further supported by corresponding reporter gene assays. Taken together, arsenite appears to negatively affect HR via functional inactivation of BRCA1, possibly by interacting with its RING finger structure, which may compromise genomic stability.",
+            "score": 0.5999014377593994
+        },
+        {
+            "pmid": "39080120",
+            "title": "Alterations in the expression of homologous recombination repair (HRR) genes in breast cancer tissues considering germline BRCA1/2 mutation status.",
+            "text": "any tested HR genes, except BRCA1. However, the significant differences observed in BRCA1 expression between germline BRCA1mut, germline BRCA2mut and BRCA1/2wt tissues may indicate a compensatory mechanism at the mRNA level to mitigate the loss of BRCA1 function in the cells.",
+            "score": 0.5963581800460815
+        },
+        {
+            "pmid": "42826492",
+            "title": "The BRCA1-A complex: At the edge of resection and the beauty of restraint.",
+            "text": "HR, the BRCA1-A complex occupies a distinctive and still somewhat paradoxical position. Through ABRAXAS1-dependent BRCA1 docking and RAP80-mediated recognition of ubiquitin-marked chromatin, the BRCA1-A complex contributes to BRCA1 accumulation at DSBs. Genetic and biochemical studies, however, have demonstrated that BRCA1 recruitment to breaks is not solely channeled via BRCA1-A, but is partially redundant with BARD1-mediated localization to damage-associated nucleosomes. Moreover, while loss of BRCA1-A components reduces BRCA1 foci formation at break sites, it increases CtIP/MRE11-dependent DNA end resection and mutagenic",
+            "score": 0.5910917520523071
+        },
+        {
+            "pmid": "33996823",
+            "title": "BRCA1 and BRCA2 Tumor Suppressor Function in Meiosis.",
+            "text": "and organism-specific functions. BRCA1 forms an E3 ubiquitin ligase as a heterodimer with BARD1 and appears to have regulatory roles in a number of key meiotic processes. BRCA2 is a very large protein that plays an intimate role in homologous recombination. As women with no indication of cancer but carrying BRCA mutations show decreased ovarian reserve and accumulated oocyte DNA damage, studies in these systems may provide insight into why BRCA mutations impact reproductive success in addition to their established",
+            "score": 0.5899596214294434
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with BRCA1.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 34421362\nTitle: BRCA1 Antibodies Matter.\nText: are specific with high quality performance in the indicated assays. We share these results here with the goal of helping the community combat the common challenges associated with anti-BRCA1 antibody specificity and reproducibility and, hopefully, better understanding BRCA1 functions at cellular and tissue levels.\n\nPMID: 38359745\nTitle: BRCA1 protein dose-dependent risk for embryonic oxidative DNA damage, embryopathies and neurodevelopmental disorders with and without ethanol exposure.\nText: with a greater BRCA1 deficiency vs. cKO mice provide the first evidence for BRCA1 protein dose-dependent susceptibility to developmental disorders caused by physiological and drug-enhanced oxidative stress.\n\nPMID: 36716349\nTitle: Differential requirement for BRCA1-BARD1 E3 ubiquitin ligase activity in DNA damage repair and meiosis in the Caenorhabditis elegans germ line.\nText: suggest that in addition to E3 ligase activity, BRCA1 may serve a structural role for DNA damage signaling and repair while BARD1 plays an accessory role to enhance BRCA1 function.\n\nPMID: 35432218\nTitle: BRCA1: An Endocrine and Metabolic Regulator.\nText: in a substantial portion of families with inherited breast and/or ovarian cancer. While the genomic and cancer-related actions of BRCA1 have been extensively investigated, not much information exists regarding the cellular and circulating factors involved in regulation of BRCA1 expression and action. The present review article dissects the emerging role of BRCA1 as an important regulator of various endocrine and metabolic axes. Experimental and clinical evidence links BRCA1 with a number of peptide and steroid hormones. Furthermore, comprehensive analyses identified\n\nPMID: 34736119\nTitle: Novel mechanisms in alcohol neurodevelopmental disorders via BRCA1 depletion and BRCA1-dependent NADPH oxidase regulation.\nText: suggesting ROS-dependent mechanisms. This is the first in vivo evidence of NOX regulation by BRCA1, and of EtOH-induced, ROS-mediated depletion of BRCA1, revealing novel mechanisms of BRCA1 protection in FASD.\n\nPMID: 36270245\nTitle: BRCA1 protects against its own fragility.\nText: Deshpande et al. (2022) demonstrate that BRCA1, a tumor suppressor tasked with protecting the genome, is encoded by a gene that is intrinsically fragile.\n\nPMID: 37762697\nTitle: Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability.\nText: BRCA1 inactivation. Although BRCA1 bound to DNA DSBs induced via ionizing radiation, its dissociation was impaired, similarly to the downstream proteins RAD51 and RAD54. A shift from HR to NHEJ by arsenite was further supported by corresponding reporter gene assays. Taken together, arsenite appears to negatively affect HR via functional inactivation of BRCA1, possibly by interacting with its RING finger structure, which may compromise genomic stability.\n\nPMID: 39080120\nTitle: Alterations in the expression of homologous recombination repair (HRR) genes in breast cancer tissues considering germline BRCA1/2 mutation status.\nText: any tested HR genes, except BRCA1. However, the significant differences observed in BRCA1 expression between germline BRCA1mut, germline BRCA2mut and BRCA1/2wt tissues may indicate a compensatory mechanism at the mRNA level to mitigate the loss of BRCA1 function in the cells.\n\nPMID: 42826492\nTitle: The BRCA1-A complex: At the edge of resection and the beauty of restraint.\nText: HR, the BRCA1-A complex occupies a distinctive and still somewhat paradoxical position. Through ABRAXAS1-dependent BRCA1 docking and RAP80-mediated recognition of ubiquitin-marked chromatin, the BRCA1-A complex contributes to BRCA1 accumulation at DSBs. Genetic and biochemical studies, however, have demonstrated that BRCA1 recruitment to breaks is not solely channeled via BRCA1-A, but is partially redundant with BARD1-mediated localization to damage-associated nucleosomes. Moreover, while loss of BRCA1-A components reduces BRCA1 foci formation at break sites, it increases CtIP/MRE11-dependent DNA end resection and mutagenic\n\nPMID: 33996823\nTitle: BRCA1 and BRCA2 Tumor Suppressor Function in Meiosis.\nText: and organism-specific functions. BRCA1 forms an E3 ubiquitin ligase as a heterodimer with BARD1 and appears to have regulatory roles in a number of key meiotic processes. BRCA2 is a very large protein that plays an intimate role in homologous recombination. As women with no indication of cancer but carrying BRCA mutations show decreased ovarian reserve and accumulated oocyte DNA damage, studies in these systems may provide insight into why BRCA mutations impact reproductive success in addition to their established\n    ",
+    "answer": "Based on the provided article passages, there is evidence for one chemical that has a negative relationship with BRCA1:\n\n1. **Chemical Name:** Arsenite\n\n2. **Supporting PMID:** 37762697\n\n3. **Excerpt from Passage:**\n   \"Arsenite Impairs BRCA1-Dependent DNA Double-Strand Break Repair, a Mechanism Potentially Contributing to Genomic Instability.\"\n   \n4. **Explanation of Evidence:**\n   The evidence supports that arsenite negatively affects the function of BRCA1 by impairing its ability to dissociate from DNA double-strand breaks (DSBs) induced via ionizing radiation. This functional inactivation of BRCA1, possibly through interaction with its RING finger structure, compromises genomic stability.\n\nThere is insufficient evidence provided for other chemicals to support a negative relationship with BRCA1 based on the given passages."
+}

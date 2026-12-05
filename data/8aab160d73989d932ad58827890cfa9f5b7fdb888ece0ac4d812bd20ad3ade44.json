@@ -1,0 +1,535 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL6&page=4",
+    "retrieved_at": "2026-12-05T23:07:21.943546+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38831470",
+                "pmid": 38831470,
+                "pmcid": "PMC11149187",
+                "title": "IFI16 promotes the progression of clear cell renal cell carcinoma through the IL6/PI3K/AKT axis",
+                "journal": "J Transl Med",
+                "authors": [
+                    "Lu K",
+                    "Zhao Y",
+                    "Li Y",
+                    "Fu Z",
+                    "Chen Y",
+                    "Kong Y",
+                    "Li G"
+                ],
+                "date": "2024-06-03T00:00:00Z",
+                "doi": "10.1186/s12967-024-05354-w",
+                "meta_date_publication": "2024 Jun 3",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "533",
+                "score": 249.65242,
+                "text_hl": "To investigate the impact of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ on @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@ccRCC@@@ cells, we initially established stable cell lines overexpressing and knocking down @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@. ",
+                "citations": {
+                    "NLM": "Lu K, Zhao Y, Li Y, Fu Z, Chen Y, Kong Y, Li G. IFI16 promotes the progression of clear cell renal cell carcinoma through the IL6/PI3K/AKT axis J Transl Med. 2024 Jun 3;22(1):533. PMID: 38831470",
+                    "BibTeX": "@article{38831470, title={IFI16 promotes the progression of clear cell renal cell carcinoma through the IL6/PI3K/AKT axis}, author={Lu K and Zhao Y and Li Y and Fu Z and Chen Y and Kong Y and Li G}, journal={J Transl Med}, volume={22}, number={1}, pages={533}}"
+                }
+            },
+            {
+                "_id": "35887341",
+                "pmid": 35887341,
+                "pmcid": "PMC9323498",
+                "title": "A Computational-Experimental Investigation of the Molecular Mechanism of Interleukin-6-Piperine Interaction",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Povinelli APR",
+                    "Zazeri G",
+                    "Jones AM",
+                    "Corn\u00e9lio ML"
+                ],
+                "date": "2022-07-20T00:00:00Z",
+                "doi": "10.3390/ijms23147994",
+                "meta_date_publication": "2022 Jul 20",
+                "meta_volume": "23",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 249.31657,
+                "text_hl": "The same pattern of CD spectrum of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ in the absence of the ligand was obtained by Kruttgen, A. et al. for @SPECIES_9606 @@@human@@@ @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@, and by Zhang, J. et al. for @SPECIES_10090 @@@murine@@@ @GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@.",
+                "citations": {
+                    "NLM": "Povinelli APR, Zazeri G, Jones AM, Corn\u00e9lio ML. A Computational-Experimental Investigation of the Molecular Mechanism of Interleukin-6-Piperine Interaction Int J Mol Sci. 2022 Jul 20;23(14):. PMID: 35887341",
+                    "BibTeX": "@article{35887341, title={A Computational-Experimental Investigation of the Molecular Mechanism of Interleukin-6-Piperine Interaction}, author={Povinelli APR and Zazeri G and Jones AM and Corn\u00e9lio ML}, journal={Int J Mol Sci}, volume={23}, number={14}}"
+                }
+            },
+            {
+                "_id": "39729489",
+                "pmid": 39729489,
+                "pmcid": "PMC11676515",
+                "title": "Peripheral lncRNA NEAT-1, miR374b-5p, and IL6 panel to guide in COVID-19 patients' diagnosis and prognosis",
+                "journal": "PLoS One",
+                "authors": [
+                    "Ali MA",
+                    "Shaker OG",
+                    "Ezzat EM",
+                    "Ali ESG",
+                    "Aboelor MI",
+                    "Ahmed MI",
+                    "Hassan EA",
+                    "Ali DY",
+                    "Ahmed HM",
+                    "Khalefa AA",
+                    "Hussein RA",
+                    "Elkhateeb AF",
+                    "Mohamed EA"
+                ],
+                "date": "2024-12-27T00:00:00Z",
+                "doi": "10.1371/journal.pone.0313042",
+                "meta_date_publication": "2024",
+                "meta_volume": "19",
+                "meta_issue": "12",
+                "meta_pages": "e0313042",
+                "score": 249.21822,
+                "text_hl": "Enzyme-Linked Immune Sorbent Assay (ELISA) is used to detect @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@.",
+                "citations": {
+                    "NLM": "Ali MA, Shaker OG, Ezzat EM, Ali ESG, Aboelor MI, Ahmed MI, Hassan EA, Ali DY, Ahmed HM, Khalefa AA, Hussein RA, Elkhateeb AF, Mohamed EA. Peripheral lncRNA NEAT-1, miR374b-5p, and IL6 panel to guide in COVID-19 patients' diagnosis and prognosis PLoS One. 2024;19(12):e0313042. PMID: 39729489",
+                    "BibTeX": "@article{39729489, title={Peripheral lncRNA NEAT-1, miR374b-5p, and IL6 panel to guide in COVID-19 patients' diagnosis and prognosis}, author={Ali MA and Shaker OG and Ezzat EM and Ali ESG and Aboelor MI and Ahmed MI and Hassan EA and Ali DY and Ahmed HM and Khalefa AA and Hussein RA and Elkhateeb AF and Mohamed EA}, journal={PLoS One}, volume={19}, number={12}, pages={e0313042}}"
+                }
+            },
+            {
+                "_id": "37119412",
+                "pmid": 37119412,
+                "pmcid": "PMC10148000",
+                "title": "Genetic polymorphism between the Sorani and Hawrami kurdish populations and COVID-19 outcome",
+                "journal": "Mol Biol Rep",
+                "authors": [
+                    "Rashid PMA",
+                    "Salih GF"
+                ],
+                "date": "2023-06-01T00:00:00Z",
+                "doi": "10.1007/s11033-023-08448-8",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "50",
+                "meta_issue": "6",
+                "meta_pages": "5177-5183",
+                "score": 248.92867,
+                "text_hl": "The rs2069857 c.-48 variant is also found in the intron of the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-AS1 overlap sequence and the prime untranslated region of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@. ",
+                "citations": {
+                    "NLM": "Rashid PMA, Salih GF. Genetic polymorphism between the Sorani and Hawrami kurdish populations and COVID-19 outcome Mol Biol Rep. 2023 Jun;50(6):5177-5183. PMID: 37119412",
+                    "BibTeX": "@article{37119412, title={Genetic polymorphism between the Sorani and Hawrami kurdish populations and COVID-19 outcome}, author={Rashid PMA and Salih GF}, journal={Mol Biol Rep}, volume={50}, number={6}, pages={5177-5183}}"
+                }
+            },
+            {
+                "_id": "35621838",
+                "pmid": 35621838,
+                "pmcid": "PMC9146305",
+                "title": "The Influence of Treatment with PCSK9 Inhibitors and Variants in the CRP (rs1800947), TNFA (rs1800629), and IL6 (rs1800795) Genes on the Corresponding Inflammatory Markers in Patients with Very High Lipoprotein(a) Levels",
+                "journal": "J Cardiovasc Dev Dis",
+                "authors": [
+                    "Levstek T",
+                    "Podkraj\u0161ek N",
+                    "Rehberger Likozar A",
+                    "\u0160ebe\u0161tjen M",
+                    "Trebu\u0161ak Podkraj\u0161ek K"
+                ],
+                "date": "2022-04-22T00:00:00Z",
+                "doi": "10.3390/jcdd9050127",
+                "meta_date_publication": "2022 Apr 22",
+                "meta_volume": "9",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 248.82472,
+                "text_hl": "The same is true for @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@, as reported in the CANTOS trial. Namely, antagonism of @GENE_IL1B @GENE_3553 @@@IL1@@@-reduced circulating @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ levels; however, the residual risk of @DISEASE_Cardiovascular_Diseases @DISEASE_MESH:D002318 @@@CVD@@@ was proportional to @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ levels in a subgroup of the CANTOS trial. ",
+                "citations": {
+                    "NLM": "Levstek T, Podkraj\u0161ek N, Rehberger Likozar A, \u0160ebe\u0161tjen M, Trebu\u0161ak Podkraj\u0161ek K. The Influence of Treatment with PCSK9 Inhibitors and Variants in the CRP (rs1800947), TNFA (rs1800629), and IL6 (rs1800795) Genes on the Corresponding Inflammatory Markers in Patients with Very High Lipoprotein(a) Levels J Cardiovasc Dev Dis. 2022 Apr 22;9(5):. PMID: 35621838",
+                    "BibTeX": "@article{35621838, title={The Influence of Treatment with PCSK9 Inhibitors and Variants in the CRP (rs1800947), TNFA (rs1800629), and IL6 (rs1800795) Genes on the Corresponding Inflammatory Markers in Patients with Very High Lipoprotein(a) Levels}, author={Levstek T and Podkraj\u0161ek N and Rehberger Likozar A and \u0160ebe\u0161tjen M and Trebu\u0161ak Podkraj\u0161ek K}, journal={J Cardiovasc Dev Dis}, volume={9}, number={5}}"
+                }
+            },
+            {
+                "_id": "39766336",
+                "pmid": 39766336,
+                "pmcid": "PMC11727588",
+                "title": "IL6 and IL6R as Prognostic Biomarkers in Colorectal Cancer",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Pennel KAF",
+                    "Kurniawan A",
+                    "Samir Foad Al-Badran S",
+                    "Schubert Santana L",
+                    "Quinn J",
+                    "Nixon C",
+                    "Hatthakarnkul P",
+                    "Maka N",
+                    "Roxburgh C",
+                    "McMillan D",
+                    "Edwards J"
+                ],
+                "date": "2024-12-19T00:00:00Z",
+                "doi": "10.3390/biom14121629",
+                "meta_date_publication": "2024 Dec 19",
+                "meta_volume": "14",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 248.70428,
+                "text_hl": "Stromal @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ showed a moderate correlation with epithelial @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ expression (Rho = 0.487, p < 0.001) (Figure 3E).",
+                "citations": {
+                    "NLM": "Pennel KAF, Kurniawan A, Samir Foad Al-Badran S, Schubert Santana L, Quinn J, Nixon C, Hatthakarnkul P, Maka N, Roxburgh C, McMillan D, Edwards J. IL6 and IL6R as Prognostic Biomarkers in Colorectal Cancer Biomolecules. 2024 Dec 19;14(12):. PMID: 39766336",
+                    "BibTeX": "@article{39766336, title={IL6 and IL6R as Prognostic Biomarkers in Colorectal Cancer}, author={Pennel KAF and Kurniawan A and Samir Foad Al-Badran S and Schubert Santana L and Quinn J and Nixon C and Hatthakarnkul P and Maka N and Roxburgh C and McMillan D and Edwards J}, journal={Biomolecules}, volume={14}, number={12}}"
+                }
+            },
+            {
+                "_id": "35748594",
+                "pmid": 35748594,
+                "title": "IL6 Signaling Enables Survival of Chromosomally Instable Cancer Cells.",
+                "journal": "Cancer Discov",
+                "date": "2022-08-05T00:00:00Z",
+                "doi": "10.1158/2159-8290.CD-RW2022-116",
+                "meta_date_publication": "2022 Aug 5",
+                "meta_volume": "12",
+                "meta_issue": "8",
+                "meta_pages": "1836",
+                "score": 248.6552,
+                "text_hl": "@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Signaling Enables Survival of Chromosomally Instable @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@Cancer@@@ Cells.",
+                "citations": {
+                    "NLM": "IL6 Signaling Enables Survival of Chromosomally Instable Cancer Cells. Cancer Discov. 2022 Aug 5;12(8):1836. PMID: 35748594",
+                    "BibTeX": "@article{35748594, title={IL6 Signaling Enables Survival of Chromosomally Instable Cancer Cells.}, journal={Cancer Discov}, volume={12}, number={8}, pages={1836}}"
+                }
+            },
+            {
+                "_id": "36470598",
+                "pmid": 36470598,
+                "title": "rs1800795 single nucleotide polymorphism in the IL6 gene and Glaucoma: Correspondence.",
+                "journal": "Arch Soc Esp Oftalmol (Engl Ed)",
+                "authors": [
+                    "Mungmunpuntipantip R",
+                    "Wiwanitkit V"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.1016/j.oftale.2022.06.019",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "97",
+                "meta_issue": "12",
+                "meta_pages": "719",
+                "score": 248.6552,
+                "text_hl": "rs1800795 single nucleotide polymorphism in the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ gene and @DISEASE_Glaucoma @DISEASE_MESH:D005901 @@@Glaucoma@@@: Correspondence.",
+                "citations": {
+                    "NLM": "Mungmunpuntipantip R, Wiwanitkit V. rs1800795 single nucleotide polymorphism in the IL6 gene and Glaucoma: Correspondence. Arch Soc Esp Oftalmol (Engl Ed). 2022 Dec;97(12):719. PMID: 36470598",
+                    "BibTeX": "@article{36470598, title={rs1800795 single nucleotide polymorphism in the IL6 gene and Glaucoma: Correspondence.}, author={Mungmunpuntipantip R and Wiwanitkit V}, journal={Arch Soc Esp Oftalmol (Engl Ed)}, volume={97}, number={12}, pages={719}}"
+                }
+            },
+            {
+                "_id": "37596310",
+                "pmid": 37596310,
+                "pmcid": "PMC10439118",
+                "title": "Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Peralta S",
+                    "Grenier JK",
+                    "Webb SM",
+                    "Miller AD",
+                    "Miranda IC",
+                    "Parker JSL"
+                ],
+                "date": "2023-08-18T00:00:00Z",
+                "doi": "10.1038/s41598-023-40679-4",
+                "meta_date_publication": "2023 Aug 18",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "13437",
+                "score": 248.6552,
+                "text_hl": "Transcriptomic signatures of feline chronic @DISEASE_Stomatitis_Herpetic @DISEASE_MESH:D013283 @@@gingivostomatitis@@@ are influenced by upregulated @GENE_IL6 @GENE_493687 @@@<m>IL6</m>@@@",
+                "citations": {
+                    "NLM": "Peralta S, Grenier JK, Webb SM, Miller AD, Miranda IC, Parker JSL. Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6 Sci Rep. 2023 Aug 18;13(1):13437. PMID: 37596310",
+                    "BibTeX": "@article{37596310, title={Transcriptomic signatures of feline chronic gingivostomatitis are influenced by upregulated IL6}, author={Peralta S and Grenier JK and Webb SM and Miller AD and Miranda IC and Parker JSL}, journal={Sci Rep}, volume={13}, number={1}, pages={13437}}"
+                }
+            },
+            {
+                "_id": "40074853",
+                "pmid": 40074853,
+                "title": "KDM4B modulates autocrine IL6 in erythroblasts to prevent ineffective erythropoiesis.",
+                "journal": "Leukemia",
+                "authors": [
+                    "Peng Z",
+                    "Su D",
+                    "Xu JJ",
+                    "Zhou LH",
+                    "Fu ZQ",
+                    "Yang L",
+                    "Wang WX",
+                    "Gu AH",
+                    "Zhou Y"
+                ],
+                "date": "2025-03-12T00:00:00Z",
+                "doi": "10.1038/s41375-025-02559-w",
+                "meta_date_publication": "2025 Mar 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.6552,
+                "text_hl": "@GENE_KDM4B @GENE_556504 @@@KDM4B@@@ modulates autocrine @GENE_IL6 @GENE_100885851 @@@<m>IL6</m>@@@ in erythroblasts to prevent ineffective erythropoiesis.",
+                "citations": {
+                    "NLM": "Peng Z, Su D, Xu JJ, Zhou LH, Fu ZQ, Yang L, Wang WX, Gu AH, Zhou Y. KDM4B modulates autocrine IL6 in erythroblasts to prevent ineffective erythropoiesis. Leukemia. 2025 Mar 12;():. PMID: 40074853",
+                    "BibTeX": "@article{40074853, title={KDM4B modulates autocrine IL6 in erythroblasts to prevent ineffective erythropoiesis.}, author={Peng Z and Su D and Xu JJ and Zhou LH and Fu ZQ and Yang L and Wang WX and Gu AH and Zhou Y}, journal={Leukemia}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2927
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2866
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2795
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2717
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1257
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 67583
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 12354
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 632
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 369
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 9640
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 9129
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 8202
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6457
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5838
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3722
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3026
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2646
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2224
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2111
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1877
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1621
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1395
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 575
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 368
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 263
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 4
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 4,
+        "count": 68891,
+        "total_pages": 6890
+    }
+}

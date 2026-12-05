@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "JAK1",
+    "query": "Which chemicals negatively correlate with JAK1, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 39,
+    "total_chunks": 145,
+    "retrieved_passages": [
+        {
+            "pmid": "40746612",
+            "title": "A bibliometric and visual analysis of Jak1 to explore trends and frontiers.",
+            "text": "Current research focuses on skin inflammation, rheumatoid arthritis, and tumor-related diseases, while new signaling pathways are constantly being discovered. JAK1 inhibitors are gradually being used in clinical practice and have good development prospects, which will become the main trend of future research.",
+            "score": 0.6866881847381592
+        },
+        {
+            "pmid": "36069111",
+            "title": "Calculation of binding affinity of JAK1 inhibitors via accurately computational estimation.",
+            "text": "Janus kinase 1 (JAK1) is a tyrosine kinase that is involved in the initiation of responses to a number of different cytokine receptor families. The JAK1-dependent pathway is a therapeutic target, and several JAK inhibitors have been developed thanks to intensive research. However, since the ATP binding sites of JAK family members are quite alike, JAK1 inhibitors can thus be less selective, resulting in unanticipated adverse effects. Despite this, minor variations in the ATP-binding site have been extensively used to",
+            "score": 0.6783320903778076
+        },
+        {
+            "pmid": "37624925",
+            "title": "Differential properties of Janus kinase inhibitors in the treatment of immune-mediated inflammatory diseases.",
+            "text": "Janus kinases (JAKs) are a family of cytosolic tyrosine kinases that regulate cytokine signal transduction, including cytokines involved in a range of inflammatory diseases, such as rheumatoid arthritis, psoriasis, atopic dermatitis, and inflammatory bowel disease. Several small-molecule JAK inhibitors (JAKis) are now approved for the treatment of various immune-mediated inflammatory diseases. There are, however, key differences between these agents that could potentially translate into unique clinical profiles. Each JAKi has a unique chemical structure, resulting in a distinctive mode of",
+            "score": 0.6622631549835205
+        },
+        {
+            "pmid": "40746612",
+            "title": "A bibliometric and visual analysis of Jak1 to explore trends and frontiers.",
+            "text": "publication volume, with the University of Texas holding the most prominent central position. The keyword distribution indicates that the literature on JAK1 from 2003 to 2009 primarily concentrated on mechanistic studies, encompassing gene expression, activation, pathways, and cell apoptosis. From 2008 to 2018, research hotspots predominantly examined the association between JAK1 and various disease atlases. Beginning in 2012 and extending to 2024, the focus shifted towards the research and development of clinical pharmaceuticals, along with their safety and efficacy. Gene",
+            "score": 0.6552834510803223
+        },
+        {
+            "pmid": "39716925",
+            "title": "Selective JAK1 inhibitors and the therapeutic applications thereof: a patent review (2016-2023).",
+            "text": "cytokine dysregulated disorders; nevertheless, nonselective JAK1 inhibitors have more severe side effects, which restricts the therapy's safety and use. Therefore, developing highly selective JAK1 inhibitors can mitigate potential risks and lead to next-generation therapies with improved efficacy and safety profiles.",
+            "score": 0.6501668691635132
+        },
+        {
+            "pmid": "37925078",
+            "title": "JAK1 promotes HDV replication and is a potential target for antiviral therapy.",
+            "text": "several FDA-approved JAK1 inhibitors, our results could pave the way to the development of innovative therapeutic strategies to tackle this global health threat.",
+            "score": 0.6469836235046387
+        },
+        {
+            "pmid": "37624925",
+            "title": "Differential properties of Janus kinase inhibitors in the treatment of immune-mediated inflammatory diseases.",
+            "text": "could potentially translate into unique clinical profiles. Each JAKi has a unique chemical structure, resulting in a distinctive mode of binding within the catalytic cleft of the target JAK, and giving rise to distinct pharmacological characteristics. In addition, the available agents have differing selectivity for JAK isoforms, as well as off-target effects against non-JAKs. Other differences include effects on haematological parameters, DNA damage repair, reproductive toxicity, and metabolism/elimination. Here we review the pharmacological profiles of the JAK inhibitors abrocitinib, baricitinib,",
+            "score": 0.6434061527252197
+        },
+        {
+            "pmid": "38304729",
+            "title": "Multispecies-targeting siRNAs for the modulation of JAK1 in the skin.",
+            "text": "tissues of multiple species. JAK1 is one of the four members of the JAK family of tyrosine kinases that mediate the signaling transduction of many inflammatory cytokine pathways. Dysregulation of these pathways is often involved in the pathogenesis of various immune disorders, and modulation of JAK family enzymes is an effective strategy in the clinic. Thus, this work may open up unprecedented opportunities for evaluating the modulation of JAK1 in many animal models of human inflammatory skin diseases. Further chemical",
+            "score": 0.6429399251937866
+        },
+        {
+            "pmid": "40746612",
+            "title": "A bibliometric and visual analysis of Jak1 to explore trends and frontiers.",
+            "text": "to 2024, the focus shifted towards the research and development of clinical pharmaceuticals, along with their safety and efficacy. Gene expression, signal transduction, atopic dermatitis, and JAK1-selective inhibitors have emerged as prominent research areas in recent years, exhibiting significant potential for development. Conclusion: This study presents the contemporary status and prospective trends of JAK1 research over the last two decades. Current research focuses on skin inflammation, rheumatoid arthritis, and tumor-related diseases, while new signaling pathways are constantly being discovered. JAK1",
+            "score": 0.6385869979858398
+        },
+        {
+            "pmid": "37004800",
+            "title": "Selective JAK1 inhibitors for the treatment of inflammatory bowel disease.",
+            "text": "and has been shown to efficiently modulate complex cytokine-driven inflammation in both preclinical models and human studies. Herein, we review the clinical opportunities for targeting JAK1 signaling in the pathophysiology of IBD, the biology and chemistry underpinning these target-selective compounds, and their mechanisms of actions. We also discuss the potential for these inhibitors in efforts to balance their benefits and harms.",
+            "score": 0.6363976001739502
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with JAK1.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 40746612\nTitle: A bibliometric and visual analysis of Jak1 to explore trends and frontiers.\nText: Current research focuses on skin inflammation, rheumatoid arthritis, and tumor-related diseases, while new signaling pathways are constantly being discovered. JAK1 inhibitors are gradually being used in clinical practice and have good development prospects, which will become the main trend of future research.\n\nPMID: 36069111\nTitle: Calculation of binding affinity of JAK1 inhibitors via accurately computational estimation.\nText: Janus kinase 1 (JAK1) is a tyrosine kinase that is involved in the initiation of responses to a number of different cytokine receptor families. The JAK1-dependent pathway is a therapeutic target, and several JAK inhibitors have been developed thanks to intensive research. However, since the ATP binding sites of JAK family members are quite alike, JAK1 inhibitors can thus be less selective, resulting in unanticipated adverse effects. Despite this, minor variations in the ATP-binding site have been extensively used to\n\nPMID: 37624925\nTitle: Differential properties of Janus kinase inhibitors in the treatment of immune-mediated inflammatory diseases.\nText: Janus kinases (JAKs) are a family of cytosolic tyrosine kinases that regulate cytokine signal transduction, including cytokines involved in a range of inflammatory diseases, such as rheumatoid arthritis, psoriasis, atopic dermatitis, and inflammatory bowel disease. Several small-molecule JAK inhibitors (JAKis) are now approved for the treatment of various immune-mediated inflammatory diseases. There are, however, key differences between these agents that could potentially translate into unique clinical profiles. Each JAKi has a unique chemical structure, resulting in a distinctive mode of\n\nPMID: 40746612\nTitle: A bibliometric and visual analysis of Jak1 to explore trends and frontiers.\nText: publication volume, with the University of Texas holding the most prominent central position. The keyword distribution indicates that the literature on JAK1 from 2003 to 2009 primarily concentrated on mechanistic studies, encompassing gene expression, activation, pathways, and cell apoptosis. From 2008 to 2018, research hotspots predominantly examined the association between JAK1 and various disease atlases. Beginning in 2012 and extending to 2024, the focus shifted towards the research and development of clinical pharmaceuticals, along with their safety and efficacy. Gene\n\nPMID: 39716925\nTitle: Selective JAK1 inhibitors and the therapeutic applications thereof: a patent review (2016-2023).\nText: cytokine dysregulated disorders; nevertheless, nonselective JAK1 inhibitors have more severe side effects, which restricts the therapy's safety and use. Therefore, developing highly selective JAK1 inhibitors can mitigate potential risks and lead to next-generation therapies with improved efficacy and safety profiles.\n\nPMID: 37925078\nTitle: JAK1 promotes HDV replication and is a potential target for antiviral therapy.\nText: several FDA-approved JAK1 inhibitors, our results could pave the way to the development of innovative therapeutic strategies to tackle this global health threat.\n\nPMID: 37624925\nTitle: Differential properties of Janus kinase inhibitors in the treatment of immune-mediated inflammatory diseases.\nText: could potentially translate into unique clinical profiles. Each JAKi has a unique chemical structure, resulting in a distinctive mode of binding within the catalytic cleft of the target JAK, and giving rise to distinct pharmacological characteristics. In addition, the available agents have differing selectivity for JAK isoforms, as well as off-target effects against non-JAKs. Other differences include effects on haematological parameters, DNA damage repair, reproductive toxicity, and metabolism/elimination. Here we review the pharmacological profiles of the JAK inhibitors abrocitinib, baricitinib,\n\nPMID: 38304729\nTitle: Multispecies-targeting siRNAs for the modulation of JAK1 in the skin.\nText: tissues of multiple species. JAK1 is one of the four members of the JAK family of tyrosine kinases that mediate the signaling transduction of many inflammatory cytokine pathways. Dysregulation of these pathways is often involved in the pathogenesis of various immune disorders, and modulation of JAK family enzymes is an effective strategy in the clinic. Thus, this work may open up unprecedented opportunities for evaluating the modulation of JAK1 in many animal models of human inflammatory skin diseases. Further chemical\n\nPMID: 40746612\nTitle: A bibliometric and visual analysis of Jak1 to explore trends and frontiers.\nText: to 2024, the focus shifted towards the research and development of clinical pharmaceuticals, along with their safety and efficacy. Gene expression, signal transduction, atopic dermatitis, and JAK1-selective inhibitors have emerged as prominent research areas in recent years, exhibiting significant potential for development. Conclusion: This study presents the contemporary status and prospective trends of JAK1 research over the last two decades. Current research focuses on skin inflammation, rheumatoid arthritis, and tumor-related diseases, while new signaling pathways are constantly being discovered. JAK1\n\nPMID: 37004800\nTitle: Selective JAK1 inhibitors for the treatment of inflammatory bowel disease.\nText: and has been shown to efficiently modulate complex cytokine-driven inflammation in both preclinical models and human studies. Herein, we review the clinical opportunities for targeting JAK1 signaling in the pathophysiology of IBD, the biology and chemistry underpinning these target-selective compounds, and their mechanisms of actions. We also discuss the potential for these inhibitors in efforts to balance their benefits and harms.\n    ",
+    "answer": "Based on the provided article passages, there is insufficient evidence to identify any specific chemicals that have a negative relationship with JAK1. The passages primarily discuss general research trends, therapeutic applications, and the development of JAK1 inhibitors but do not provide detailed information about individual chemicals and their interactions with JAK1.\n\nIf more specific data or examples were included in the passages, we could potentially identify chemicals based on reduced gene expression, reduced protein levels, or inhibition of protein activity. However, given the current content, no such evidence can be extracted to meet the criteria specified in the request."
+}

@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "IL6",
+    "query": "Which chemicals negatively correlate with IL6, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 49,
+    "total_chunks": 203,
+    "retrieved_passages": [
+        {
+            "pmid": "34526349",
+            "title": "IL6 Signaling in Cancer: Not Always Bad News.",
+            "text": "and its ensuing tumor development, thereby challenging the prevailing paradigm that IL6 always acts as a tumor-promoting cytokine. These observations contribute to an emerging view of dichotomous and complex activities of IL6 in solid malignancies and will help understand which patients under which circumstances receive the most benefit from therapies that interfere with IL6 signaling.See related article by Shriki et al., p. 4766.",
+            "score": 0.6583179831504822
+        },
+        {
+            "pmid": "39729489",
+            "title": "Peripheral lncRNA NEAT-1, miR374b-5p, and IL6 panel to guide in COVID-19 patients' diagnosis and prognosis.",
+            "text": "(FC) in the participants' sera. Enzyme-Linked Immune Sorbent Assay (ELISA) is used to detect IL6. RESULTS: Our results showed statistical significance with lower levels of (NEAT-1) [ median (range) = 0.08 (0.001-0.602)], and (miR374b-5p) [ median (range) = 0.14 (.01-7.16)] while higher IL-6 levels [ median (range) = 41.3 (7.2-654) pg/ml] when compared to controls with p-value <0.001. Serum level of NEAT-1 correlates negatively with IL-6 level (r = -.317, P = .008). ROC curve analysis revealed that sensitivity and",
+            "score": 0.6344406008720398
+        },
+        {
+            "pmid": "37258924",
+            "title": "A Web-Based Method for the Identification of IL6-Based Immunotoxicity in Vaccine Candidates.",
+            "text": "Interleukin 6 (IL6) is a major pro-inflammatory cytokine that plays a pivotal role in both innate and adaptive immune responses. In the past, a number of studies reported that high level of IL6 promotes the proliferation of cancer, autoimmune disorders, and cytokine storm in COVID-19 patients. Thus, it is extremely important to identify and remove the antigenic regions from a therapeutic protein or vaccine candidate that may induce IL6-associated immunotoxicity. In order to overcome this challenge, our group has developed",
+            "score": 0.6024693250656128
+        },
+        {
+            "pmid": "34526349",
+            "title": "IL6 Signaling in Cancer: Not Always Bad News.",
+            "text": "Understanding the molecular mechanisms that underpin the pleiotropic effects of IL6 in disease are critical to better inform when this cytokine should be therapeutically targeted to provide the most benefit to patients. This is particularly important for cancer and other pathologic conditions strongly linked to chronic inflammation. Shriki and colleagues provide mechanistic evidence that IL6 protects against chronic liver injury and its ensuing tumor development, thereby challenging the prevailing paradigm that IL6 always acts as a tumor-promoting cytokine. These observations",
+            "score": 0.5941950678825378
+        },
+        {
+            "pmid": "35621838",
+            "title": "The Influence of Treatment with PCSK9 Inhibitors and Variants in the CRP (rs1800947), TNFA (rs1800629), and IL6 (rs1800795) Genes on the Corresponding Inflammatory Markers in Patients with Very High Lipoprotein(a) Levels.",
+            "text": "6 (IL6), respectively, at enrollment. However, the difference in IL6 levels after treatment with PCSK9 inhibitors was statistically significant (p = 0.050) in patients with IL6-74CC genotype, indicating the possible role of the IL6 rs1800795 polymorphism in modulating inflammation.",
+            "score": 0.5779762864112854
+        },
+        {
+            "pmid": "33347836",
+            "title": "The critical function of miR-1323/Il6 axis in children with Mycoplasma pneumoniae pneumonia.",
+            "text": "of Il6 and inhibits the expression of Il6. The pathogenesis of MPP inhibits the expression of miR-1323 in macrophages, triggers the overexpression of Il6, and enhances inflammation response.",
+            "score": 0.5638656616210938
+        },
+        {
+            "pmid": "35402874",
+            "title": "Regulation of Il6 expression by single CpG methylation in downstream of Il6 transcription initiation site.",
+            "text": "Il6 expression in response to LPS compared with young mice. Thus, DNA methylation at specific CpG dinucleotides plays an important regulatory role in Il6 expression.",
+            "score": 0.5632383227348328
+        },
+        {
+            "pmid": "38338642",
+            "title": "Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130.",
+            "text": "and CT1 cis-signalling. The IC50 values of sgp130Fc for IL6 and OSM cis-signalling were markedly (20- to 200-fold) lower than the concentrations of sgp130Fc used in mouse studies and clinical trials. sgp130 inhibited IL6 and OSM signalling in the presence of an ADAM10/17 inhibitor and the absence of soluble IL6R or OSMR, with effects that were indistinguishable from those of a gp130 neutralising antibody. These data show that sgp130Fc does not exclusively block IL6 trans-signalling and reveal instead that broad",
+            "score": 0.5597497820854187
+        },
+        {
+            "pmid": "36151360",
+            "title": "In vivo immunomodulation of IL6 signaling in a murine multiple trauma model.",
+            "text": "and might be a target for in vivo immunomodulation to reduce mortality in severely injured patients, but further evaluation regarding classic IL6 signaling and IL6 trans-signaling is needed.",
+            "score": 0.5566883683204651
+        },
+        {
+            "pmid": "34572592",
+            "title": "Molecular Biology Networks and Key Gene Regulators for Inflammatory Biomarkers Shared by Breast Cancer Development: Multi-Omics Systems Analysis.",
+            "text": "for mechanisms shared in regulating CRP/IL6 and BC risk. Our study may provide robust, comprehensive insights into the mechanisms of CRP/IL6 regulation and highlight potential novel genetic targets as preventive and therapeutic strategies for associated disorders, such as BC.",
+            "score": 0.5519158840179443
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with IL6.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 34526349\nTitle: IL6 Signaling in Cancer: Not Always Bad News.\nText: and its ensuing tumor development, thereby challenging the prevailing paradigm that IL6 always acts as a tumor-promoting cytokine. These observations contribute to an emerging view of dichotomous and complex activities of IL6 in solid malignancies and will help understand which patients under which circumstances receive the most benefit from therapies that interfere with IL6 signaling.See related article by Shriki et al., p. 4766.\n\nPMID: 39729489\nTitle: Peripheral lncRNA NEAT-1, miR374b-5p, and IL6 panel to guide in COVID-19 patients' diagnosis and prognosis.\nText: (FC) in the participants' sera. Enzyme-Linked Immune Sorbent Assay (ELISA) is used to detect IL6. RESULTS: Our results showed statistical significance with lower levels of (NEAT-1) [ median (range) = 0.08 (0.001-0.602)], and (miR374b-5p) [ median (range) = 0.14 (.01-7.16)] while higher IL-6 levels [ median (range) = 41.3 (7.2-654) pg/ml] when compared to controls with p-value <0.001. Serum level of NEAT-1 correlates negatively with IL-6 level (r = -.317, P = .008). ROC curve analysis revealed that sensitivity and\n\nPMID: 37258924\nTitle: A Web-Based Method for the Identification of IL6-Based Immunotoxicity in Vaccine Candidates.\nText: Interleukin 6 (IL6) is a major pro-inflammatory cytokine that plays a pivotal role in both innate and adaptive immune responses. In the past, a number of studies reported that high level of IL6 promotes the proliferation of cancer, autoimmune disorders, and cytokine storm in COVID-19 patients. Thus, it is extremely important to identify and remove the antigenic regions from a therapeutic protein or vaccine candidate that may induce IL6-associated immunotoxicity. In order to overcome this challenge, our group has developed\n\nPMID: 34526349\nTitle: IL6 Signaling in Cancer: Not Always Bad News.\nText: Understanding the molecular mechanisms that underpin the pleiotropic effects of IL6 in disease are critical to better inform when this cytokine should be therapeutically targeted to provide the most benefit to patients. This is particularly important for cancer and other pathologic conditions strongly linked to chronic inflammation. Shriki and colleagues provide mechanistic evidence that IL6 protects against chronic liver injury and its ensuing tumor development, thereby challenging the prevailing paradigm that IL6 always acts as a tumor-promoting cytokine. These observations\n\nPMID: 35621838\nTitle: The Influence of Treatment with PCSK9 Inhibitors and Variants in the CRP (rs1800947), TNFA (rs1800629), and IL6 (rs1800795) Genes on the Corresponding Inflammatory Markers in Patients with Very High Lipoprotein(a) Levels.\nText: 6 (IL6), respectively, at enrollment. However, the difference in IL6 levels after treatment with PCSK9 inhibitors was statistically significant (p = 0.050) in patients with IL6-74CC genotype, indicating the possible role of the IL6 rs1800795 polymorphism in modulating inflammation.\n\nPMID: 33347836\nTitle: The critical function of miR-1323/Il6 axis in children with Mycoplasma pneumoniae pneumonia.\nText: of Il6 and inhibits the expression of Il6. The pathogenesis of MPP inhibits the expression of miR-1323 in macrophages, triggers the overexpression of Il6, and enhances inflammation response.\n\nPMID: 35402874\nTitle: Regulation of Il6 expression by single CpG methylation in downstream of Il6 transcription initiation site.\nText: Il6 expression in response to LPS compared with young mice. Thus, DNA methylation at specific CpG dinucleotides plays an important regulatory role in Il6 expression.\n\nPMID: 38338642\nTitle: Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130.\nText: and CT1 cis-signalling. The IC50 values of sgp130Fc for IL6 and OSM cis-signalling were markedly (20- to 200-fold) lower than the concentrations of sgp130Fc used in mouse studies and clinical trials. sgp130 inhibited IL6 and OSM signalling in the presence of an ADAM10/17 inhibitor and the absence of soluble IL6R or OSMR, with effects that were indistinguishable from those of a gp130 neutralising antibody. These data show that sgp130Fc does not exclusively block IL6 trans-signalling and reveal instead that broad\n\nPMID: 36151360\nTitle: In vivo immunomodulation of IL6 signaling in a murine multiple trauma model.\nText: and might be a target for in vivo immunomodulation to reduce mortality in severely injured patients, but further evaluation regarding classic IL6 signaling and IL6 trans-signaling is needed.\n\nPMID: 34572592\nTitle: Molecular Biology Networks and Key Gene Regulators for Inflammatory Biomarkers Shared by Breast Cancer Development: Multi-Omics Systems Analysis.\nText: for mechanisms shared in regulating CRP/IL6 and BC risk. Our study may provide robust, comprehensive insights into the mechanisms of CRP/IL6 regulation and highlight potential novel genetic targets as preventive and therapeutic strategies for associated disorders, such as BC.\n    ",
+    "answer": "Based on the provided article passages, there is insufficient evidence to identify any chemicals that have a clear negative relationship with IL6. The articles discuss various aspects related to IL6 but do not provide specific chemical names or direct evidence of chemicals reducing gene expression, protein levels, or inhibiting protein activity of IL6.\n\nHere are some relevant excerpts from the passages:\n\n1. **PMID: 35402874**\n   - Excerpt: \"Nonspecific Inhibition of IL6 Family Cytokine Signalling by Soluble gp130.\"\n   - Explanation: This passage discusses soluble gp130 inhibiting signaling for IL6 and other cytokines, but it does not provide evidence that this inhibition is due to a negative relationship with IL6 itself.\n\n2. **PMID: 39729489**\n   - Excerpt: \"Our results showed statistical significance with lower levels of (NEAT-1) [ median (range) = 0.08 (0.001-0.602)], and (miR374b-5p) [ median (range) = 0.14 (.01-7.16)] while higher IL-6 levels [ median (range) = 41.3 (7.2-654) pg/ml] when compared to controls with p-value <0.001.\"\n   - Explanation: This passage indicates a negative correlation between NEAT-1 and miR374b-5p levels and IL-6, but it does not provide evidence of chemicals that reduce IL6 expression or activity.\n\nGiven the lack of specific chemical names and direct evidence from the provided passages, no chemicals can be confidently identified as having a negative relationship with IL6 based on the given information."
+}

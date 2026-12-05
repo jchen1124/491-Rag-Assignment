@@ -1,0 +1,560 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BRCA1&page=4",
+    "retrieved_at": "2026-12-05T23:07:02.728141+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "40009381",
+                "pmid": 40009381,
+                "pmcid": "PMC11866031",
+                "title": "Genetic Alterations, Therapy Response, and Survival Among Patients With Triple-Negative Breast Cancer",
+                "journal": "JAMA Netw Open",
+                "authors": [
+                    "Richters L",
+                    "Gluz O",
+                    "Weber-Lassalle N",
+                    "Christgen M",
+                    "Haverkamp H",
+                    "Kuemmel S",
+                    "Kayali M",
+                    "Kates RE",
+                    "Grischke EM",
+                    "Altm\u00fcller J",
+                    "Forstbauer H",
+                    "Thiele H",
+                    "Braun M",
+                    "Warm M",
+                    "Ossowski A",
+                    "Wuerstlein R",
+                    "Ernst C",
+                    "Graeser M",
+                    "Linn SC",
+                    "Nitz U",
+                    "Hauke J",
+                    "Kreipe HH",
+                    "Schmutzler RK",
+                    "Hahnen E",
+                    "Harbeck N"
+                ],
+                "date": "2025-02-03T00:00:00Z",
+                "doi": "10.1001/jamanetworkopen.2024.61639",
+                "meta_date_publication": "2025 Feb 3",
+                "meta_volume": "8",
+                "meta_issue": "2",
+                "meta_pages": "e2461639",
+                "score": 249.24805,
+                "text_hl": "...pCR Rate According to Non-<m>BRCA1</m>/2 tPVs",
+                "citations": {
+                    "NLM": "Richters L, Gluz O, Weber-Lassalle N, Christgen M, Haverkamp H, Kuemmel S, Kayali M, Kates RE, Grischke EM, Altm\u00fcller J, Forstbauer H, Thiele H, Braun M, Warm M, Ossowski A, Wuerstlein R, Ernst C, Graeser M, Linn SC, Nitz U, Hauke J, Kreipe HH, Schmutzler RK, Hahnen E, Harbeck N. Genetic Alterations, Therapy Response, and Survival Among Patients With Triple-Negative Breast Cancer JAMA Netw Open. 2025 Feb 3;8(2):e2461639. PMID: 40009381",
+                    "BibTeX": "@article{40009381, title={Genetic Alterations, Therapy Response, and Survival Among Patients With Triple-Negative Breast Cancer}, author={Richters L and Gluz O and Weber-Lassalle N and Christgen M and Haverkamp H and Kuemmel S and Kayali M and Kates RE and Grischke EM and Altm\u00fcller J and Forstbauer H and Thiele H and Braun M and Warm M and Ossowski A and Wuerstlein R and Ernst C and Graeser M and Linn SC and Nitz U and Hauke J and Kreipe HH and Schmutzler RK and Hahnen E and Harbeck N}, journal={JAMA Netw Open}, volume={8}, number={2}, pages={e2461639}}"
+                }
+            },
+            {
+                "_id": "34733851",
+                "pmid": 34733851,
+                "pmcid": "PMC8558486",
+                "title": "Comprehensive Analysis of Regulatory Factors and Immune-Associated Patterns to Decipher Common and BRCA1/2 Mutation-Type-Specific Critical Regulation in Breast Cancer",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Li Y",
+                    "Dong W",
+                    "Zhang P",
+                    "Zhang T",
+                    "Ma L",
+                    "Qu M",
+                    "Ma X",
+                    "Zhou X",
+                    "He Q"
+                ],
+                "date": "2021-10-18T00:00:00Z",
+                "doi": "10.3389/fcell.2021.750897",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "750897",
+                "score": 249.21399,
+                "text_hl": "All data were downloaded from TCGA1. <m>BRCA1</m>-MUT and BRCA2-MUT @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@BC@@@ samples were selected using cBioPortal2 based on the presence of <m>BRCA1</m>/2 mutations and deep deletion copy number variation (CNV). ",
+                "citations": {
+                    "NLM": "Li Y, Dong W, Zhang P, Zhang T, Ma L, Qu M, Ma X, Zhou X, He Q. Comprehensive Analysis of Regulatory Factors and Immune-Associated Patterns to Decipher Common and BRCA1/2 Mutation-Type-Specific Critical Regulation in Breast Cancer Front Cell Dev Biol. 2021;9():750897. PMID: 34733851",
+                    "BibTeX": "@article{34733851, title={Comprehensive Analysis of Regulatory Factors and Immune-Associated Patterns to Decipher Common and BRCA1/2 Mutation-Type-Specific Critical Regulation in Breast Cancer}, author={Li Y and Dong W and Zhang P and Zhang T and Ma L and Qu M and Ma X and Zhou X and He Q}, journal={Front Cell Dev Biol}, volume={9}, pages={750897}}"
+                }
+            },
+            {
+                "_id": "39696052",
+                "pmid": 39696052,
+                "pmcid": "PMC11657824",
+                "title": "Significant association of miRNA 34a with BRCA1 expression in pancreatic ductal adenocarcinoma: an insight on miRNA regulatory pathways in the Pakistani population",
+                "journal": "BMC Cancer",
+                "authors": [
+                    "Ali SM",
+                    "Adnan Y",
+                    "Ahmad Z",
+                    "Chawla T",
+                    "Farooqui HA",
+                    "Adnan Ali SM"
+                ],
+                "date": "2024-12-18T00:00:00Z",
+                "doi": "10.1186/s12885-024-13259-6",
+                "meta_date_publication": "2024 Dec 18",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "1543",
+                "score": 249.16132,
+                "text_hl": "However, it is plausible that @GENE_MIR34A @GENE_407040 @@@miRNA 34a@@@ might also impact @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ expression or activity. This bi-directional regulation could imply a complex regulatory interplay where @GENE_MIR34A @GENE_407040 @@@miRNA 34a@@@ not only responds to @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ but also potentially influences @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@'s function within the cellular signaling environment. ",
+                "citations": {
+                    "NLM": "Ali SM, Adnan Y, Ahmad Z, Chawla T, Farooqui HA, Adnan Ali SM. Significant association of miRNA 34a with BRCA1 expression in pancreatic ductal adenocarcinoma: an insight on miRNA regulatory pathways in the Pakistani population BMC Cancer. 2024 Dec 18;24(1):1543. PMID: 39696052",
+                    "BibTeX": "@article{39696052, title={Significant association of miRNA 34a with BRCA1 expression in pancreatic ductal adenocarcinoma: an insight on miRNA regulatory pathways in the Pakistani population}, author={Ali SM and Adnan Y and Ahmad Z and Chawla T and Farooqui HA and Adnan Ali SM}, journal={BMC Cancer}, volume={24}, number={1}, pages={1543}}"
+                }
+            },
+            {
+                "_id": "33808555",
+                "pmid": 33808555,
+                "pmcid": "PMC8003261",
+                "title": "The Clinical and Pathological Profile of BRCA1 Gene Methylated Breast Cancer Women: A Meta-Analysis",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Ruscito I",
+                    "Gasparri ML",
+                    "De Marco MP",
+                    "Costanzi F",
+                    "Besharat AR",
+                    "Papadia A",
+                    "Kuehn T",
+                    "Gentilini OD",
+                    "Bellati F",
+                    "Caserta D"
+                ],
+                "date": "2021-03-19T00:00:00Z",
+                "doi": "10.3390/cancers13061391",
+                "meta_date_publication": "2021 Mar 19",
+                "meta_volume": "13",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 249.09123,
+                "text_hl": "Correlation of @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ Gene Methylation Status with Clinico-Pathological Variables",
+                "citations": {
+                    "NLM": "Ruscito I, Gasparri ML, De Marco MP, Costanzi F, Besharat AR, Papadia A, Kuehn T, Gentilini OD, Bellati F, Caserta D. The Clinical and Pathological Profile of BRCA1 Gene Methylated Breast Cancer Women: A Meta-Analysis Cancers (Basel). 2021 Mar 19;13(6):. PMID: 33808555",
+                    "BibTeX": "@article{33808555, title={The Clinical and Pathological Profile of BRCA1 Gene Methylated Breast Cancer Women: A Meta-Analysis}, author={Ruscito I and Gasparri ML and De Marco MP and Costanzi F and Besharat AR and Papadia A and Kuehn T and Gentilini OD and Bellati F and Caserta D}, journal={Cancers (Basel)}, volume={13}, number={6}}"
+                }
+            },
+            {
+                "_id": "38327755",
+                "pmid": 38327755,
+                "pmcid": "PMC10846638",
+                "title": "Limited Independent Follow-Up with Germline Testing of Variants Detected in BRCA1 and BRCA2 by Tumor-Only Sequencing",
+                "journal": "J Immunother Precis Oncol",
+                "authors": [
+                    "Nowlen CJ",
+                    "Daniels M",
+                    "Uzunparmak B",
+                    "Ileana Dumbrava EE",
+                    "Yuan Y",
+                    "Patel KP",
+                    "Rayes N",
+                    "Harkenrider J",
+                    "Wathoo C",
+                    "Veazie J",
+                    "Luna KA",
+                    "Wang W",
+                    "Horombe C",
+                    "Javle M",
+                    "Ahnert JR",
+                    "Yap TA",
+                    "Arun B",
+                    "Lu KH",
+                    "Meric-Bernstam F"
+                ],
+                "date": "2024-02-05T00:00:00Z",
+                "doi": "10.36401/JIPO-23-2",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "7",
+                "meta_issue": "1",
+                "meta_pages": "7-17",
+                "score": 248.99162,
+                "text_hl": "In our study, only 21.5% of @GENE_BRCA2 @GENE_675 @@@<m>BRCA1</m>/2@@@ variants identified were a P/LPV @GENE_BRCA2 @GENE_675 @@@<m>BRCA1</m>/2@@@ variant. ",
+                "citations": {
+                    "NLM": "Nowlen CJ, Daniels M, Uzunparmak B, Ileana Dumbrava EE, Yuan Y, Patel KP, Rayes N, Harkenrider J, Wathoo C, Veazie J, Luna KA, Wang W, Horombe C, Javle M, Ahnert JR, Yap TA, Arun B, Lu KH, Meric-Bernstam F. Limited Independent Follow-Up with Germline Testing of Variants Detected in BRCA1 and BRCA2 by Tumor-Only Sequencing J Immunother Precis Oncol. 2024 Feb;7(1):7-17. PMID: 38327755",
+                    "BibTeX": "@article{38327755, title={Limited Independent Follow-Up with Germline Testing of Variants Detected in BRCA1 and BRCA2 by Tumor-Only Sequencing}, author={Nowlen CJ and Daniels M and Uzunparmak B and Ileana Dumbrava EE and Yuan Y and Patel KP and Rayes N and Harkenrider J and Wathoo C and Veazie J and Luna KA and Wang W and Horombe C and Javle M and Ahnert JR and Yap TA and Arun B and Lu KH and Meric-Bernstam F}, journal={J Immunother Precis Oncol}, volume={7}, number={1}, pages={7-17}}"
+                }
+            },
+            {
+                "_id": "40355587",
+                "pmid": 40355587,
+                "pmcid": "PMC12069179",
+                "title": "Genetic insights into BRCA1/2 associated breast cancer in Turkiye: focus on early-onset and aggressive subtypes",
+                "journal": "Discov Oncol",
+                "authors": [
+                    "Celik Demirbas B",
+                    "Kilic Erciyas S",
+                    "Sukruoglu Erdogan O",
+                    "Pasin O",
+                    "Yalniz Kayim Z",
+                    "\u00d6zgel M\u00c7",
+                    "Tuncer SB"
+                ],
+                "date": "2025-05-13T00:00:00Z",
+                "doi": "10.1007/s12672-025-02192-0",
+                "meta_date_publication": "2025 May 13",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "746",
+                "score": 248.96466,
+                "text_hl": "...Mutational screening of <m>BRCA1</m>/2",
+                "citations": {
+                    "NLM": "Celik Demirbas B, Kilic Erciyas S, Sukruoglu Erdogan O, Pasin O, Yalniz Kayim Z, \u00d6zgel M\u00c7, Tuncer SB. Genetic insights into BRCA1/2 associated breast cancer in Turkiye: focus on early-onset and aggressive subtypes Discov Oncol. 2025 May 13;16(1):746. PMID: 40355587",
+                    "BibTeX": "@article{40355587, title={Genetic insights into BRCA1/2 associated breast cancer in Turkiye: focus on early-onset and aggressive subtypes}, author={Celik Demirbas B and Kilic Erciyas S and Sukruoglu Erdogan O and Pasin O and Yalniz Kayim Z and \u00d6zgel M\u00c7 and Tuncer SB}, journal={Discov Oncol}, volume={16}, number={1}, pages={746}}"
+                }
+            },
+            {
+                "_id": "34497808",
+                "pmid": 34497808,
+                "pmcid": "PMC8419238",
+                "title": "PARP1 Inhibitor Combined With Oxaliplatin Efficiently Suppresses Oxaliplatin Resistance in Gastric Cancer-Derived Organoids via Homologous Recombination and the Base Excision Repair Pathway",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Li H",
+                    "Wang C",
+                    "Lan L",
+                    "Wu W",
+                    "Evans I",
+                    "Ruiz EJ",
+                    "Yan L",
+                    "Zhou Z",
+                    "Oliveira JM",
+                    "Reis RL",
+                    "Hu Z",
+                    "Chen W",
+                    "Behrens A",
+                    "He Y",
+                    "Zhang C"
+                ],
+                "date": "2021-08-23T00:00:00Z",
+                "doi": "10.3389/fcell.2021.719192",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "719192",
+                "score": 248.91843,
+                "text_hl": "But whether OXA indirectly inhibited @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ function by inhibiting @GENE_CDK1 @GENE_983 @@@CDK1@@@ or directly inhibiting @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ function remains unclear. ",
+                "citations": {
+                    "NLM": "Li H, Wang C, Lan L, Wu W, Evans I, Ruiz EJ, Yan L, Zhou Z, Oliveira JM, Reis RL, Hu Z, Chen W, Behrens A, He Y, Zhang C. PARP1 Inhibitor Combined With Oxaliplatin Efficiently Suppresses Oxaliplatin Resistance in Gastric Cancer-Derived Organoids via Homologous Recombination and the Base Excision Repair Pathway Front Cell Dev Biol. 2021;9():719192. PMID: 34497808",
+                    "BibTeX": "@article{34497808, title={PARP1 Inhibitor Combined With Oxaliplatin Efficiently Suppresses Oxaliplatin Resistance in Gastric Cancer-Derived Organoids via Homologous Recombination and the Base Excision Repair Pathway}, author={Li H and Wang C and Lan L and Wu W and Evans I and Ruiz EJ and Yan L and Zhou Z and Oliveira JM and Reis RL and Hu Z and Chen W and Behrens A and He Y and Zhang C}, journal={Front Cell Dev Biol}, volume={9}, pages={719192}}"
+                }
+            },
+            {
+                "_id": "41677640",
+                "pmid": 41677640,
+                "pmcid": "PMC12897218",
+                "title": "The Effects of BRCA1 and BRCA2 Promoter Methylation on Clinicopathological Characteristics and Clinical Outcomes in HGSOC",
+                "journal": "Cells",
+                "authors": [
+                    "\u017divi\u0107 K",
+                    "Boljevi\u0107 I",
+                    "Nedeljkovi\u0107 M",
+                    "Matovi\u0107 M",
+                    "Jankovi\u0107 R",
+                    "Tani\u0107 M"
+                ],
+                "date": "2026-02-01T00:00:00Z",
+                "doi": "10.3390/cells15030277",
+                "meta_date_publication": "2026 Feb 1",
+                "meta_volume": "15",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 248.69124,
+                "text_hl": "That group consisted of four <m>BRCA1</m>/2-mutated, nine <m>BRCA1</m>/2-methylated cases, one with both aberrations, and four <m>BRCA1</m>/2 mutation- and methylation-free cases (Figure 7a,b). ",
+                "citations": {
+                    "NLM": "\u017divi\u0107 K, Boljevi\u0107 I, Nedeljkovi\u0107 M, Matovi\u0107 M, Jankovi\u0107 R, Tani\u0107 M. The Effects of BRCA1 and BRCA2 Promoter Methylation on Clinicopathological Characteristics and Clinical Outcomes in HGSOC Cells. 2026 Feb 1;15(3):. PMID: 41677640",
+                    "BibTeX": "@article{41677640, title={The Effects of BRCA1 and BRCA2 Promoter Methylation on Clinicopathological Characteristics and Clinical Outcomes in HGSOC}, author={\u017divi\u0107 K and Boljevi\u0107 I and Nedeljkovi\u0107 M and Matovi\u0107 M and Jankovi\u0107 R and Tani\u0107 M}, journal={Cells}, volume={15}, number={3}}"
+                }
+            },
+            {
+                "_id": "33811064",
+                "pmid": 33811064,
+                "pmcid": "PMC8046418",
+                "title": "Replicated chromatin curtails 53BP1 recruitment in BRCA1-proficient and BRCA1-deficient cells",
+                "journal": "Life Sci Alliance",
+                "authors": [
+                    "Michelena J",
+                    "Pellegrino S",
+                    "Spegg V",
+                    "Altmeyer M"
+                ],
+                "date": "2021-04-02T00:00:00Z",
+                "doi": "10.26508/lsa.202101023",
+                "meta_date_publication": "2021 Jun",
+                "meta_volume": "4",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 248.6421,
+                "text_hl": "Replicated chromatin curtails @GENE_TP53BP1 @GENE_7158 @@@53BP1@@@ recruitment in @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-proficient and @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-deficient cells",
+                "citations": {
+                    "NLM": "Michelena J, Pellegrino S, Spegg V, Altmeyer M. Replicated chromatin curtails 53BP1 recruitment in BRCA1-proficient and BRCA1-deficient cells Life Sci Alliance. 2021 Jun;4(6):. PMID: 33811064",
+                    "BibTeX": "@article{33811064, title={Replicated chromatin curtails 53BP1 recruitment in BRCA1-proficient and BRCA1-deficient cells}, author={Michelena J and Pellegrino S and Spegg V and Altmeyer M}, journal={Life Sci Alliance}, volume={4}, number={6}}"
+                }
+            },
+            {
+                "_id": "42826492",
+                "pmid": 42826492,
+                "title": "The BRCA1-A complex: At the edge of resection and the beauty of restraint.",
+                "journal": "DNA Repair (Amst)",
+                "authors": [
+                    "Antonova SV",
+                    "Mangkusaputra V",
+                    "Schreuder A",
+                    "Noordermeer SM"
+                ],
+                "date": "2026-09-29T00:00:00Z",
+                "doi": "10.1016/j.dnarep.2026.103964",
+                "meta_date_publication": "2026 Sep 29",
+                "meta_volume": "167",
+                "meta_issue": "",
+                "meta_pages": "103964",
+                "score": 248.63387,
+                "text_hl": "The <m>BRCA1</m>-A complex: At the edge of resection and the beauty of restraint.",
+                "citations": {
+                    "NLM": "Antonova SV, Mangkusaputra V, Schreuder A, Noordermeer SM. The BRCA1-A complex: At the edge of resection and the beauty of restraint. DNA Repair (Amst). 2026 Sep 29;167():103964. PMID: 42826492",
+                    "BibTeX": "@article{42826492, title={The BRCA1-A complex: At the edge of resection and the beauty of restraint.}, author={Antonova SV and Mangkusaputra V and Schreuder A and Noordermeer SM}, journal={DNA Repair (Amst)}, volume={167}, pages={103964}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 2416
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1862
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1653
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1532
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1363
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 59755
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15167
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 808
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 550
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 533
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6393
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6120
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5915
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4632
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4505
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4424
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3497
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2892
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2758
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2475
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2251
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1865
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1692
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1534
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1237
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1078
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 927
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 794
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 680
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 573
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 538
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 467
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 450
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 396
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 369
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 317
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 304
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 176
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 29
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 4,
+        "count": 62262,
+        "total_pages": 6227
+    }
+}

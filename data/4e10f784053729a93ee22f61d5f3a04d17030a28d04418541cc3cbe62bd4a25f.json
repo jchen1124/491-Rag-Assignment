@@ -1,0 +1,516 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BRCA1&page=5",
+    "retrieved_at": "2026-12-05T23:07:03.015814+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35159019",
+                "pmid": 35159019,
+                "pmcid": "PMC8833645",
+                "title": "Identifying Transcripts with Tandem Duplications from RNA-Sequencing Data to Predict BRCA1-Type Primary Breast Cancer",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Qu S",
+                    "Martens JWM",
+                    "Hollestelle A",
+                    "Smid M"
+                ],
+                "date": "2022-01-31T00:00:00Z",
+                "doi": "10.3390/cancers14030753",
+                "meta_date_publication": "2022 Jan 31",
+                "meta_volume": "14",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 248.55019,
+                "text_hl": "Moreover, one of these three samples did not harbor a @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ mutation despite being designated as @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-type. ",
+                "citations": {
+                    "NLM": "Qu S, Martens JWM, Hollestelle A, Smid M. Identifying Transcripts with Tandem Duplications from RNA-Sequencing Data to Predict BRCA1-Type Primary Breast Cancer Cancers (Basel). 2022 Jan 31;14(3):. PMID: 35159019",
+                    "BibTeX": "@article{35159019, title={Identifying Transcripts with Tandem Duplications from RNA-Sequencing Data to Predict BRCA1-Type Primary Breast Cancer}, author={Qu S and Martens JWM and Hollestelle A and Smid M}, journal={Cancers (Basel)}, volume={14}, number={3}}"
+                }
+            },
+            {
+                "_id": "40123843",
+                "pmid": 40123843,
+                "title": "Health Care Equity and BRCA1/2 Testing.",
+                "journal": "Health Equity",
+                "authors": [
+                    "Sorscher S"
+                ],
+                "date": "2025-02-21T00:00:00Z",
+                "doi": "10.1089/heq.2024.0167",
+                "meta_date_publication": "2025",
+                "meta_volume": "9",
+                "meta_issue": "1",
+                "meta_pages": "127-130",
+                "score": 248.54843,
+                "text_hl": "Health Care Equity and <m>BRCA1</m>/2 Testing.",
+                "citations": {
+                    "NLM": "Sorscher S. Health Care Equity and BRCA1/2 Testing. Health Equity. 2025;9(1):127-130. PMID: 40123843",
+                    "BibTeX": "@article{40123843, title={Health Care Equity and BRCA1/2 Testing.}, author={Sorscher S}, journal={Health Equity}, volume={9}, number={1}, pages={127-130}}"
+                }
+            },
+            {
+                "_id": "36107942",
+                "pmid": 36107942,
+                "pmcid": "PMC9477347",
+                "title": "Pan-cancer analysis of co-occurring mutations in RAD52 and the BRCA1-BRCA2-PALB2 axis in human cancers",
+                "journal": "PLoS One",
+                "authors": [
+                    "Hamid AB",
+                    "Frank LE",
+                    "Bouley RA",
+                    "Petreaca RC"
+                ],
+                "date": "2022-09-15T00:00:00Z",
+                "doi": "10.1371/journal.pone.0273736",
+                "meta_date_publication": "2022",
+                "meta_volume": "17",
+                "meta_issue": "9",
+                "meta_pages": "e0273736",
+                "score": 248.5203,
+                "text_hl": "Mutations in @GENE_BRCA2 @GENE_675 @@@BRCA2@@@, @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ or @GENE_PALB2 @GENE_79728 @@@PALB2@@@ significantly impairs error free HR as @GENE_RAD51 @GENE_5888 @@@RAD51@@@ loading relies on @GENE_RAD52 @GENE_5893 @@@RAD52@@@ which is not as proficient as @GENE_BRCA2 @GENE_675 @@@BRCA2@@@-@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-@GENE_PALB2 @GENE_79728 @@@PALB2@@@. ",
+                "citations": {
+                    "NLM": "Hamid AB, Frank LE, Bouley RA, Petreaca RC. Pan-cancer analysis of co-occurring mutations in RAD52 and the BRCA1-BRCA2-PALB2 axis in human cancers PLoS One. 2022;17(9):e0273736. PMID: 36107942",
+                    "BibTeX": "@article{36107942, title={Pan-cancer analysis of co-occurring mutations in RAD52 and the BRCA1-BRCA2-PALB2 axis in human cancers}, author={Hamid AB and Frank LE and Bouley RA and Petreaca RC}, journal={PLoS One}, volume={17}, number={9}, pages={e0273736}}"
+                }
+            },
+            {
+                "_id": "38226182",
+                "pmid": 38226182,
+                "pmcid": "PMC10789571",
+                "title": "Association Between Germline BRCA1/2 Gene Variants and Clinicopathological Features of Ovarian Cancer",
+                "journal": "Int J Gen Med",
+                "authors": [
+                    "Luo Y",
+                    "Pan R",
+                    "Rao H",
+                    "Chen X",
+                    "Yang H"
+                ],
+                "date": "2024-01-11T00:00:00Z",
+                "doi": "10.2147/IJGM.S445660",
+                "meta_date_publication": "2024",
+                "meta_volume": "17",
+                "meta_issue": "",
+                "meta_pages": "75-84",
+                "score": 248.48961,
+                "text_hl": "...<m>BRCA1</m>/2 Testing",
+                "citations": {
+                    "NLM": "Luo Y, Pan R, Rao H, Chen X, Yang H. Association Between Germline BRCA1/2 Gene Variants and Clinicopathological Features of Ovarian Cancer Int J Gen Med. 2024;17():75-84. PMID: 38226182",
+                    "BibTeX": "@article{38226182, title={Association Between Germline BRCA1/2 Gene Variants and Clinicopathological Features of Ovarian Cancer}, author={Luo Y and Pan R and Rao H and Chen X and Yang H}, journal={Int J Gen Med}, volume={17}, pages={75-84}}"
+                }
+            },
+            {
+                "_id": "35908255",
+                "pmid": 35908255,
+                "pmcid": "PMC9939169",
+                "title": "Breast cancer in East Africa: Prevalence and spectrum of germline SNV/indel and CNVs in  BRCA1  and  BRCA2  genes among breast cancer patients in Tanzania",
+                "journal": "Cancer Med",
+                "authors": [
+                    "Rweyemamu LP",
+                    "G\u00fclta\u015flar BK",
+                    "Akan G",
+                    "Dharsee N",
+                    "Namkinga LA",
+                    "Lyantagaye SL",
+                    "Yaz\u0131c\u0131 H",
+                    "Atalar F"
+                ],
+                "date": "2022-07-31T00:00:00Z",
+                "doi": "10.1002/cam4.5091",
+                "meta_date_publication": "2022 Jul 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.46918,
+                "text_hl": "Germline pathogenic variants in @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ and @GENE_BRCA2 @GENE_675 @@@BRCA2@@@ (@GENE_BRCA2 @GENE_675 @@@<m>BRCA1</m>/2@@@) are known to increase the lifetime risk of @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@BC@@@. ",
+                "citations": {
+                    "NLM": "Rweyemamu LP, G\u00fclta\u015flar BK, Akan G, Dharsee N, Namkinga LA, Lyantagaye SL, Yaz\u0131c\u0131 H, Atalar F. Breast cancer in East Africa: Prevalence and spectrum of germline SNV/indel and CNVs in  BRCA1  and  BRCA2  genes among breast cancer patients in Tanzania Cancer Med. 2022 Jul 31;():. PMID: 35908255",
+                    "BibTeX": "@article{35908255, title={Breast cancer in East Africa: Prevalence and spectrum of germline SNV/indel and CNVs in  BRCA1  and  BRCA2  genes among breast cancer patients in Tanzania}, author={Rweyemamu LP and G\u00fclta\u015flar BK and Akan G and Dharsee N and Namkinga LA and Lyantagaye SL and Yaz\u0131c\u0131 H and Atalar F}, journal={Cancer Med}}"
+                }
+            },
+            {
+                "_id": "38886216",
+                "pmid": 38886216,
+                "title": "BRCA1 and friends 30 years on.",
+                "journal": "Nat Rev Genet",
+                "authors": [
+                    "Foulkes WD"
+                ],
+                "date": "2024-06-17T00:00:00Z",
+                "doi": "10.1038/s41576-024-00754-6",
+                "meta_date_publication": "2024 Jun 17",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.44386,
+                "text_hl": "@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ and friends 30 years on.",
+                "citations": {
+                    "NLM": "Foulkes WD. BRCA1 and friends 30 years on. Nat Rev Genet. 2024 Jun 17;():. PMID: 38886216",
+                    "BibTeX": "@article{38886216, title={BRCA1 and friends 30 years on.}, author={Foulkes WD}, journal={Nat Rev Genet}}"
+                }
+            },
+            {
+                "_id": "33540843",
+                "pmid": 33540843,
+                "pmcid": "PMC7867315",
+                "title": "The Role of BRCA1/2-Mutated Tumor Microenvironment in Breast Cancer",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Miklikova S",
+                    "Trnkova L",
+                    "Plava J",
+                    "Bohac M",
+                    "Kuniakova M",
+                    "Cihova M"
+                ],
+                "date": "2021-02-02T00:00:00Z",
+                "doi": "10.3390/cancers13030575",
+                "meta_date_publication": "2021 Feb 2",
+                "meta_volume": "13",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 248.37634,
+                "text_hl": "<m>BRCA1</m>-IRIS, also known as @DISEASE_Iridogoniodysgenesis_type1 @DISEASE_MESH:C535535 @@@IRIS@@@ (In-frame Reading of @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ Intron 11 Splice variant), is an oncogene produced by the alternative splicing of the @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ mRNA. ",
+                "citations": {
+                    "NLM": "Miklikova S, Trnkova L, Plava J, Bohac M, Kuniakova M, Cihova M. The Role of BRCA1/2-Mutated Tumor Microenvironment in Breast Cancer Cancers (Basel). 2021 Feb 2;13(3):. PMID: 33540843",
+                    "BibTeX": "@article{33540843, title={The Role of BRCA1/2-Mutated Tumor Microenvironment in Breast Cancer}, author={Miklikova S and Trnkova L and Plava J and Bohac M and Kuniakova M and Cihova M}, journal={Cancers (Basel)}, volume={13}, number={3}}"
+                }
+            },
+            {
+                "_id": "33477375",
+                "pmid": 33477375,
+                "pmcid": "PMC7830606",
+                "title": "A Case Report of Germline Compound Heterozygous Mutations in the BRCA1 Gene of an Ovarian and Breast Cancer Patient",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Kwong A",
+                    "Ho CYS",
+                    "Shin VY",
+                    "Au CH",
+                    "Chan TL",
+                    "Ma ESK"
+                ],
+                "date": "2021-01-17T00:00:00Z",
+                "doi": "10.3390/ijms22020889",
+                "meta_date_publication": "2021 Jan 17",
+                "meta_volume": "22",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 248.25848,
+                "text_hl": "The mutation falls in one of the C-terminal BRCT domains of @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@, which was predicted to encode a dysfunctional @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ protein.",
+                "citations": {
+                    "NLM": "Kwong A, Ho CYS, Shin VY, Au CH, Chan TL, Ma ESK. A Case Report of Germline Compound Heterozygous Mutations in the BRCA1 Gene of an Ovarian and Breast Cancer Patient Int J Mol Sci. 2021 Jan 17;22(2):. PMID: 33477375",
+                    "BibTeX": "@article{33477375, title={A Case Report of Germline Compound Heterozygous Mutations in the BRCA1 Gene of an Ovarian and Breast Cancer Patient}, author={Kwong A and Ho CYS and Shin VY and Au CH and Chan TL and Ma ESK}, journal={Int J Mol Sci}, volume={22}, number={2}}"
+                }
+            },
+            {
+                "_id": "36042935",
+                "pmid": 36042935,
+                "pmcid": "PMC9420444",
+                "title": "Prevalence and Factors Associated with BRCA1/2 Gene Mutation in Chinese Populations with Breast Cancer",
+                "journal": "Int J Gen Med",
+                "authors": [
+                    "Huang G",
+                    "Lu H",
+                    "Chen Q",
+                    "Huang X"
+                ],
+                "date": "2022-08-24T00:00:00Z",
+                "doi": "10.2147/IJGM.S378706",
+                "meta_date_publication": "2022",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "6783-6789",
+                "score": 248.20529,
+                "text_hl": "...<m>BRCA1</m>/2 Germline Mutation Assessment",
+                "citations": {
+                    "NLM": "Huang G, Lu H, Chen Q, Huang X. Prevalence and Factors Associated with BRCA1/2 Gene Mutation in Chinese Populations with Breast Cancer Int J Gen Med. 2022;15():6783-6789. PMID: 36042935",
+                    "BibTeX": "@article{36042935, title={Prevalence and Factors Associated with BRCA1/2 Gene Mutation in Chinese Populations with Breast Cancer}, author={Huang G and Lu H and Chen Q and Huang X}, journal={Int J Gen Med}, volume={15}, pages={6783-6789}}"
+                }
+            },
+            {
+                "_id": "37025481",
+                "pmid": 37025481,
+                "pmcid": "PMC10071088",
+                "title": "Serum testosterone and prostate cancer in men with germline BRCA1/2 pathogenic variants",
+                "journal": "BJUI Compass",
+                "authors": [
+                    "Dias A",
+                    "Brook MN",
+                    "Bancroft EK",
+                    "Page EC",
+                    "Chamberlain A",
+                    "Saya S",
+                    "Amin J",
+                    "Mikropoulos C",
+                    "Taylor N",
+                    "Myhill K",
+                    "Thomas S",
+                    "Saunders E",
+                    "Dadaev T",
+                    "Leongamornlert D",
+                    "Dyrs\u00f8 Jensen T",
+                    "Evans DG",
+                    "Cybulski C",
+                    "Liljegren A",
+                    "Teo SH",
+                    "Side L",
+                    "IMPACT study collaborators and Steering Committee",
+                    "Kote-Jarai Z",
+                    "Eeles RA"
+                ],
+                "date": "2023-01-09T00:00:00Z",
+                "doi": "10.1002/bco2.156",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "4",
+                "meta_issue": "3",
+                "meta_pages": "361-373",
+                "score": 248.20529,
+                "text_hl": "...Male <m>BRCA1</m>/2 PVs carriers have a similar androgen profile to non-carriers. ",
+                "citations": {
+                    "NLM": "Dias A, Brook MN, Bancroft EK, Page EC, Chamberlain A, Saya S, Amin J, Mikropoulos C, Taylor N, Myhill K, Thomas S, Saunders E, Dadaev T, Leongamornlert D, Dyrs\u00f8 Jensen T, Evans DG, Cybulski C, Liljegren A, Teo SH, Side L, IMPACT study collaborators and Steering Committee, Kote-Jarai Z, Eeles RA. Serum testosterone and prostate cancer in men with germline BRCA1/2 pathogenic variants BJUI Compass. 2023 May;4(3):361-373. PMID: 37025481",
+                    "BibTeX": "@article{37025481, title={Serum testosterone and prostate cancer in men with germline BRCA1/2 pathogenic variants}, author={Dias A and Brook MN and Bancroft EK and Page EC and Chamberlain A and Saya S and Amin J and Mikropoulos C and Taylor N and Myhill K and Thomas S and Saunders E and Dadaev T and Leongamornlert D and Dyrs\u00f8 Jensen T and Evans DG and Cybulski C and Liljegren A and Teo SH and Side L and IMPACT study collaborators and Steering Committee and Kote-Jarai Z and Eeles RA}, journal={BJUI Compass}, volume={4}, number={3}, pages={361-373}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 2416
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1862
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1653
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1532
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1363
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 59755
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15167
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 808
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 550
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 533
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6393
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6120
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5915
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4632
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4505
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4424
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3497
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2892
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2758
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2475
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2251
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1865
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1692
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1534
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1237
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1078
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 927
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 794
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 680
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 573
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 538
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 467
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 450
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 396
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 369
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 317
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 304
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 176
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 29
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 5,
+        "count": 62262,
+        "total_pages": 6227
+    }
+}

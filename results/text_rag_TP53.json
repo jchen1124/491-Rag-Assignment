@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "TP53",
+    "query": "Which chemicals negatively correlate with TP53, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 42,
+    "total_chunks": 151,
+    "retrieved_passages": [
+        {
+            "pmid": "36766853",
+            "title": "The Role of TP53 in Adaptation and Evolution.",
+            "text": "The TP53 gene is a major player in cancer formation, and it is considered the most important tumor suppressor gene. The p53 protein acts as a transcription factor, and it is involved in DNA repair, senescence, cell-cycle control, autophagy, and apoptosis. Beyond cancer, there is evidence that TP53 is associated with fertility, aging, and longevity. Additionally, more evidence exists that genetic variants in TP53 are associated with environmental adaptation. Special TP53 amino-acid residues or pathogenic TP53 mutations seem to be",
+            "score": 0.645409882068634
+        },
+        {
+            "pmid": "34639121",
+            "title": "TP53 in Acute Myeloid Leukemia: Molecular Aspects and Patterns of Mutation.",
+            "text": "of p53 targeted therapeutic interventions is lacking and to date there is no approved drug that mitigates the effects of TP53 mutation. There is a mounting body of evidence indicating that p53 mutants differ in functionality and form from typical AML cases and subsequently display inconsistent responses to therapy at the cellular level. Understanding this pathobiological activity is imperative to the development of effective therapeutic strategies. This review aims to provide a comprehensive understanding of the effects of TP53 on",
+            "score": 0.641863226890564
+        },
+        {
+            "pmid": "39443700",
+            "title": "TP53: the unluckiest of genes?",
+            "text": "increased structural fragility of its DNA-binding domain. TP53 loss of function - with associated dominant-negative effects - is the main mechanism that will impair TP53 tumor suppressive function, regardless of whether a neomorphic phenotype is associated with some of these variants.",
+            "score": 0.6413618922233582
+        },
+        {
+            "pmid": "39443700",
+            "title": "TP53: the unluckiest of genes?",
+            "text": "selection of TP53 mutations in cancer. We highlight that several factors conspire to make the p53 protein particularly vulnerable to inactivation by the mutations that constantly plague our genome. It appears that the TP53 gene has emerged as a victim of its own evolutionary past that shaped its structure and function towards a pluripotent tumor suppressor, but came with an increased structural fragility of its DNA-binding domain. TP53 loss of function - with associated dominant-negative effects - is the main",
+            "score": 0.638911247253418
+        },
+        {
+            "pmid": "34769213",
+            "title": "The Role of TP53 in Cisplatin Resistance in Mediastinal and Testicular Germ Cell Tumors.",
+            "text": "a potential candidate for targeted treatment. This knowledge provides a novel model system to elucidate the underlying mechanism of clinical behavior and possible alternative treatment of the TP53 mutant and mediastinal GCTs.",
+            "score": 0.6211873292922974
+        },
+        {
+            "pmid": "35805147",
+            "title": "Differences in Antioxidant and Lipid Handling Protein Expression Influence How Cells Expressing Distinct Mutant TP53 Subtypes Maintain Iron Homeostasis.",
+            "text": "measure changes in global protein expression, both in response to induction of mutant TP53 expression, and in response to iron chelation. Our findings indicate that mutant TP53-dependent sensitivities to iron restriction are not driven by differences in responsiveness to iron chelation, but more so by mutant TP53-dependent differences in cellular antioxidant and lipid handling protein expression. These findings reinforce the importance of distinguishing between TP53 mutation subtypes when investigating approaches to target mutant TP53. We also identify unique TP53-dependent perturbances",
+            "score": 0.597571611404419
+        },
+        {
+            "pmid": "34639121",
+            "title": "TP53 in Acute Myeloid Leukemia: Molecular Aspects and Patterns of Mutation.",
+            "text": "the development of effective therapeutic strategies. This review aims to provide a comprehensive understanding of the effects of TP53 on the hematopoietic system, to describe its varying degree of functionality in tumor suppression, and to illustrate the need for the adoption of personalized therapeutic strategies to target distinct classes of the p53 mutation in AML management.",
+            "score": 0.5973010063171387
+        },
+        {
+            "pmid": "36766853",
+            "title": "The Role of TP53 in Adaptation and Evolution.",
+            "text": "genetic variants in TP53 are associated with environmental adaptation. Special TP53 amino-acid residues or pathogenic TP53 mutations seem to be adaptive for animals living in hypoxic and cold environments or having been exposed to starvation, respectively. At the somatic level, it has recently been proven that multiple cancer genes, including TP53, are under positive selection in healthy human tissues. It is not clear why these driver mutations do not transform these tissues into cancerous ones. Other studies have shown that",
+            "score": 0.5886313319206238
+        },
+        {
+            "pmid": "34917611",
+            "title": "TP53 Mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer.",
+            "text": "0.001). Compared to that in the wild type group, the TP53-mutant group showed a higher TMB value (P< 0.001), MSI value (p = 0.077), and TIDE value (p < 0.001) with respect to BC patient immunotherapy. In addition, the ImmuneScore and StromalScore were both significantly increased in the TP53-mutant group (ImmuneScore: p < 0.001; StromalScore: p = 0.003). The results of CIBERSORT suggested that the TP53 mutation significantly promoted the infiltration of Tregs, T helper cells, and M0-type macrophages. KEGG",
+            "score": 0.5868794918060303
+        },
+        {
+            "pmid": "39443700",
+            "title": "TP53: the unluckiest of genes?",
+            "text": "The transcription factor p53 plays a key role in the cellular defense against cancer development. It is inactivated in virtually every tumor, and in every second tumor this inactivation is due to a mutation in the TP53 gene. In this perspective, we show that this diverse mutational spectrum is unique among all other cancer-associated proteins and discuss what drives the selection of TP53 mutations in cancer. We highlight that several factors conspire to make the p53 protein particularly vulnerable to",
+            "score": 0.5835468769073486
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with TP53.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 36766853\nTitle: The Role of TP53 in Adaptation and Evolution.\nText: The TP53 gene is a major player in cancer formation, and it is considered the most important tumor suppressor gene. The p53 protein acts as a transcription factor, and it is involved in DNA repair, senescence, cell-cycle control, autophagy, and apoptosis. Beyond cancer, there is evidence that TP53 is associated with fertility, aging, and longevity. Additionally, more evidence exists that genetic variants in TP53 are associated with environmental adaptation. Special TP53 amino-acid residues or pathogenic TP53 mutations seem to be\n\nPMID: 34639121\nTitle: TP53 in Acute Myeloid Leukemia: Molecular Aspects and Patterns of Mutation.\nText: of p53 targeted therapeutic interventions is lacking and to date there is no approved drug that mitigates the effects of TP53 mutation. There is a mounting body of evidence indicating that p53 mutants differ in functionality and form from typical AML cases and subsequently display inconsistent responses to therapy at the cellular level. Understanding this pathobiological activity is imperative to the development of effective therapeutic strategies. This review aims to provide a comprehensive understanding of the effects of TP53 on\n\nPMID: 39443700\nTitle: TP53: the unluckiest of genes?\nText: increased structural fragility of its DNA-binding domain. TP53 loss of function - with associated dominant-negative effects - is the main mechanism that will impair TP53 tumor suppressive function, regardless of whether a neomorphic phenotype is associated with some of these variants.\n\nPMID: 39443700\nTitle: TP53: the unluckiest of genes?\nText: selection of TP53 mutations in cancer. We highlight that several factors conspire to make the p53 protein particularly vulnerable to inactivation by the mutations that constantly plague our genome. It appears that the TP53 gene has emerged as a victim of its own evolutionary past that shaped its structure and function towards a pluripotent tumor suppressor, but came with an increased structural fragility of its DNA-binding domain. TP53 loss of function - with associated dominant-negative effects - is the main\n\nPMID: 34769213\nTitle: The Role of TP53 in Cisplatin Resistance in Mediastinal and Testicular Germ Cell Tumors.\nText: a potential candidate for targeted treatment. This knowledge provides a novel model system to elucidate the underlying mechanism of clinical behavior and possible alternative treatment of the TP53 mutant and mediastinal GCTs.\n\nPMID: 35805147\nTitle: Differences in Antioxidant and Lipid Handling Protein Expression Influence How Cells Expressing Distinct Mutant TP53 Subtypes Maintain Iron Homeostasis.\nText: measure changes in global protein expression, both in response to induction of mutant TP53 expression, and in response to iron chelation. Our findings indicate that mutant TP53-dependent sensitivities to iron restriction are not driven by differences in responsiveness to iron chelation, but more so by mutant TP53-dependent differences in cellular antioxidant and lipid handling protein expression. These findings reinforce the importance of distinguishing between TP53 mutation subtypes when investigating approaches to target mutant TP53. We also identify unique TP53-dependent perturbances\n\nPMID: 34639121\nTitle: TP53 in Acute Myeloid Leukemia: Molecular Aspects and Patterns of Mutation.\nText: the development of effective therapeutic strategies. This review aims to provide a comprehensive understanding of the effects of TP53 on the hematopoietic system, to describe its varying degree of functionality in tumor suppression, and to illustrate the need for the adoption of personalized therapeutic strategies to target distinct classes of the p53 mutation in AML management.\n\nPMID: 36766853\nTitle: The Role of TP53 in Adaptation and Evolution.\nText: genetic variants in TP53 are associated with environmental adaptation. Special TP53 amino-acid residues or pathogenic TP53 mutations seem to be adaptive for animals living in hypoxic and cold environments or having been exposed to starvation, respectively. At the somatic level, it has recently been proven that multiple cancer genes, including TP53, are under positive selection in healthy human tissues. It is not clear why these driver mutations do not transform these tissues into cancerous ones. Other studies have shown that\n\nPMID: 34917611\nTitle: TP53 Mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer.\nText: 0.001). Compared to that in the wild type group, the TP53-mutant group showed a higher TMB value (P< 0.001), MSI value (p = 0.077), and TIDE value (p < 0.001) with respect to BC patient immunotherapy. In addition, the ImmuneScore and StromalScore were both significantly increased in the TP53-mutant group (ImmuneScore: p < 0.001; StromalScore: p = 0.003). The results of CIBERSORT suggested that the TP53 mutation significantly promoted the infiltration of Tregs, T helper cells, and M0-type macrophages. KEGG\n\nPMID: 39443700\nTitle: TP53: the unluckiest of genes?\nText: The transcription factor p53 plays a key role in the cellular defense against cancer development. It is inactivated in virtually every tumor, and in every second tumor this inactivation is due to a mutation in the TP53 gene. In this perspective, we show that this diverse mutational spectrum is unique among all other cancer-associated proteins and discuss what drives the selection of TP53 mutations in cancer. We highlight that several factors conspire to make the p53 protein particularly vulnerable to\n    ",
+    "answer": "Based on the provided article passages, there is insufficient evidence to identify any chemicals with a negative relationship with TP53. The passages do not mention any specific chemicals or their interactions with TP53 in a way that would allow us to draw such conclusions.\n\nHere are some relevant excerpts from the passages:\n\n1. **PMID: 36766853**\n   - Excerpt: \"genetic variants in TP53 are associated with environmental adaptation.\"\n   - Explanation: This passage discusses genetic associations but does not mention any chemicals or their interactions with TP53.\n\n2. **PMID: 34917611**\n   - Excerpt: \"TP53 mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer.\"\n   - Explanation: This passage discusses the correlation between TP53 mutations and prognosis but does not mention any chemicals.\n\nGiven the lack of specific chemical interactions, we cannot provide the requested information. If you have additional passages or articles that include such details, please share them so I can assist further."
+}

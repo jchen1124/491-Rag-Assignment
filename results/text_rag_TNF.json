@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "TNF",
+    "query": "Which chemicals negatively correlate with TNF, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 39,
+    "total_chunks": 142,
+    "retrieved_passages": [
+        {
+            "pmid": "33495441",
+            "title": "Structural insights into the disruption of TNF-TNFR1 signalling by small molecules stabilising a distorted TNF.",
+            "text": "assay, leads us to suggest a model for TNF signalling based on TNF-TNFR1 clusters, which are disrupted by small molecule inhibitors.",
+            "score": 0.6665171980857849
+        },
+        {
+            "pmid": "37542139",
+            "title": "TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.",
+            "text": "net effect of TNF in vivo is a result of cytotoxic TNFR1 signalling and the stimulation of pro-inflammatory processes mediated by TNFR1 and TNFR2 and also TNFR2-mediated anti-inflammatory and tissue-protective activities. Inhibition of the beneficial activities of TNFR2 might explain why TNF-neutralizing drugs, although highly effective in some diseases, have limited benefit in the treatment of other TNF-associated pathological conditions (such as graft-versus-host disease) or even worsen the pathological condition (such as multiple sclerosis). Receptor-specific biologic drugs have the potential",
+            "score": 0.6644915342330933
+        },
+        {
+            "pmid": "32720033",
+            "title": "Fish TNF and TNF receptors.",
+            "text": "advances in the study offish TNF biology and focuses on the molecular properties and immunological functions of the TNF and TNFR superfamily.",
+            "score": 0.654737651348114
+        },
+        {
+            "pmid": "32991680",
+            "title": "A systems-biology model of the tumor necrosis factor (TNF) interactions with TNF receptor 1 and 2.",
+            "text": "clusters explain the observed differences in the TNF receptor stimulating activities of soluble TNF. AVAILABILITY AND IMPLEMENTATION: All scripts and data are in manuscript and supplement at Bioinformatics online. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+            "score": 0.6284356713294983
+        },
+        {
+            "pmid": "37542139",
+            "title": "TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.",
+            "text": "(such as graft-versus-host disease) or even worsen the pathological condition (such as multiple sclerosis). Receptor-specific biologic drugs have the potential to tip the balance from TNFR1-mediated activities to TNFR2-mediated activities and enable the treatment of diseases that do not respond to current TNF inhibitors. Accordingly, a variety of reagents have been developed that either selectively inhibit TNFR1 or selectively activate TNFR2. Several of these reagents have shown promise in preclinical studies and are now in, or approaching, clinical trials.",
+            "score": 0.6130304336547852
+        },
+        {
+            "pmid": "36690134",
+            "title": "TNFR1 links TNF exocytosis to TNF production in allergen-activated RBL-2H3 cells.",
+            "text": "RBL-2H3 cells. RT-qPCR shows that TNFR1 (TNF receptor 1) is the sole TNFR expressed in these cells, and that its transcription is upregulated upon allergen-mediated activation. Importantly, the addition of soluble TNFR1 inhibits antigen-elicited TNF production in a dosage-dependent fashion. Likewise, TNF production is diminished in the presence of TACE (TNFalpha Converting Enzyme) inhibitor KP-457, which prevents the generation of soluble TNF (sTNF). Together, these findings indicate that sTNF and TNFR1 function as autocrine agent and receptor respectively at the",
+            "score": 0.6088175177574158
+        },
+        {
+            "pmid": "34054827",
+            "title": "Current Perspectives on the Role of TNF in Hematopoiesis Using Mice With Humanization of TNF/LT System.",
+            "text": "TNF is a multifunctional cytokine with its key functions attributed to inflammation, secondary lymphoid tissue organogenesis and immune regulation. However, it is also a physiological regulator of hematopoiesis and is involved in development and homeostatic maintenance of various organs and tissues. Somewhat unexpectedly, the most important practical application of TNF biology in medicine is anti-TNF therapy in several autoimmune diseases. With increased number of patients undergoing treatment with TNF inhibitors and concerns regarding possible adverse effects of systemic cytokine blockade,",
+            "score": 0.6062968969345093
+        },
+        {
+            "pmid": "37542139",
+            "title": "TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.",
+            "text": "The cytokine TNF signals via two distinct receptors, TNF receptor 1 (TNFR1) and TNFR2, and is a central mediator of various immune-mediated diseases. Indeed, TNF-neutralizing biologic drugs have been in clinical use for the treatment of many inflammatory pathological conditions, including various rheumatic diseases, for decades. TNF has pleiotropic effects and can both promote and inhibit pro-inflammatory processes. The integrated net effect of TNF in vivo is a result of cytotoxic TNFR1 signalling and the stimulation of pro-inflammatory processes mediated",
+            "score": 0.596143364906311
+        },
+        {
+            "pmid": "41592033",
+            "title": "Tunicates have a complex, highly dynamic TNF superfamily.",
+            "text": "during development and in adults. Gene expression data are compatible with TNFSF genes having multiple roles, some of them in the innate immune system. Their involvement in immune defense may explain the rapid changes in TNFSF gene number observed in both tunicates and vertebrates.",
+            "score": 0.5941929817199707
+        },
+        {
+            "pmid": "37859583",
+            "title": "Formation and clearance of TNF-TNF inhibitor complexes during TNF inhibitor treatment.",
+            "text": "antibody TNFi (three Fc tails), but little or no uptake for etanercept and certolizumab (one and zero Fc tail, respectively). TNF production was not affected by TNFi. These findings also allowed estimation of total TNF load, which appears insufficient to significantly impact clearance rate of total TNFi. CONCLUSIONS AND IMPLICATIONS: Differences in TNFi structure profoundly impact the clearance of TNF, while it is unlikely that TNF itself significantly contributes to target-mediated drug disposition of TNFi.",
+            "score": 0.5895406603813171
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with TNF.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 33495441\nTitle: Structural insights into the disruption of TNF-TNFR1 signalling by small molecules stabilising a distorted TNF.\nText: assay, leads us to suggest a model for TNF signalling based on TNF-TNFR1 clusters, which are disrupted by small molecule inhibitors.\n\nPMID: 37542139\nTitle: TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.\nText: net effect of TNF in vivo is a result of cytotoxic TNFR1 signalling and the stimulation of pro-inflammatory processes mediated by TNFR1 and TNFR2 and also TNFR2-mediated anti-inflammatory and tissue-protective activities. Inhibition of the beneficial activities of TNFR2 might explain why TNF-neutralizing drugs, although highly effective in some diseases, have limited benefit in the treatment of other TNF-associated pathological conditions (such as graft-versus-host disease) or even worsen the pathological condition (such as multiple sclerosis). Receptor-specific biologic drugs have the potential\n\nPMID: 32720033\nTitle: Fish TNF and TNF receptors.\nText: advances in the study offish TNF biology and focuses on the molecular properties and immunological functions of the TNF and TNFR superfamily.\n\nPMID: 32991680\nTitle: A systems-biology model of the tumor necrosis factor (TNF) interactions with TNF receptor 1 and 2.\nText: clusters explain the observed differences in the TNF receptor stimulating activities of soluble TNF. AVAILABILITY AND IMPLEMENTATION: All scripts and data are in manuscript and supplement at Bioinformatics online. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.\n\nPMID: 37542139\nTitle: TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.\nText: (such as graft-versus-host disease) or even worsen the pathological condition (such as multiple sclerosis). Receptor-specific biologic drugs have the potential to tip the balance from TNFR1-mediated activities to TNFR2-mediated activities and enable the treatment of diseases that do not respond to current TNF inhibitors. Accordingly, a variety of reagents have been developed that either selectively inhibit TNFR1 or selectively activate TNFR2. Several of these reagents have shown promise in preclinical studies and are now in, or approaching, clinical trials.\n\nPMID: 36690134\nTitle: TNFR1 links TNF exocytosis to TNF production in allergen-activated RBL-2H3 cells.\nText: RBL-2H3 cells. RT-qPCR shows that TNFR1 (TNF receptor 1) is the sole TNFR expressed in these cells, and that its transcription is upregulated upon allergen-mediated activation. Importantly, the addition of soluble TNFR1 inhibits antigen-elicited TNF production in a dosage-dependent fashion. Likewise, TNF production is diminished in the presence of TACE (TNFalpha Converting Enzyme) inhibitor KP-457, which prevents the generation of soluble TNF (sTNF). Together, these findings indicate that sTNF and TNFR1 function as autocrine agent and receptor respectively at the\n\nPMID: 34054827\nTitle: Current Perspectives on the Role of TNF in Hematopoiesis Using Mice With Humanization of TNF/LT System.\nText: TNF is a multifunctional cytokine with its key functions attributed to inflammation, secondary lymphoid tissue organogenesis and immune regulation. However, it is also a physiological regulator of hematopoiesis and is involved in development and homeostatic maintenance of various organs and tissues. Somewhat unexpectedly, the most important practical application of TNF biology in medicine is anti-TNF therapy in several autoimmune diseases. With increased number of patients undergoing treatment with TNF inhibitors and concerns regarding possible adverse effects of systemic cytokine blockade,\n\nPMID: 37542139\nTitle: TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.\nText: The cytokine TNF signals via two distinct receptors, TNF receptor 1 (TNFR1) and TNFR2, and is a central mediator of various immune-mediated diseases. Indeed, TNF-neutralizing biologic drugs have been in clinical use for the treatment of many inflammatory pathological conditions, including various rheumatic diseases, for decades. TNF has pleiotropic effects and can both promote and inhibit pro-inflammatory processes. The integrated net effect of TNF in vivo is a result of cytotoxic TNFR1 signalling and the stimulation of pro-inflammatory processes mediated\n\nPMID: 41592033\nTitle: Tunicates have a complex, highly dynamic TNF superfamily.\nText: during development and in adults. Gene expression data are compatible with TNFSF genes having multiple roles, some of them in the innate immune system. Their involvement in immune defense may explain the rapid changes in TNFSF gene number observed in both tunicates and vertebrates.\n\nPMID: 37859583\nTitle: Formation and clearance of TNF-TNF inhibitor complexes during TNF inhibitor treatment.\nText: antibody TNFi (three Fc tails), but little or no uptake for etanercept and certolizumab (one and zero Fc tail, respectively). TNF production was not affected by TNFi. These findings also allowed estimation of total TNF load, which appears insufficient to significantly impact clearance rate of total TNFi. CONCLUSIONS AND IMPLICATIONS: Differences in TNFi structure profoundly impact the clearance of TNF, while it is unlikely that TNF itself significantly contributes to target-mediated drug disposition of TNFi.\n    ",
+    "answer": "Based on the provided article passages, there is insufficient evidence to identify any chemicals with a clear negative relationship with TNF. The articles discuss various aspects of TNF and its receptors but do not provide specific chemical names or direct evidence supporting a negative relationship between any particular chemical and TNF.\n\nHowever, I can summarize some relevant information from the passages that might be useful:\n\n1. **PMID: 37542139**\n   - **Title:** TNF and TNF receptors as therapeutic targets for rheumatic diseases and beyond.\n   - **Relevant Excerpt:** \"Receptor-specific biologic drugs have the potential to tip the balance from TNFR1-mediated activities to TNFR2-mediated activities and enable the treatment of diseases that do not respond to current TNF inhibitors. Accordingly, a variety of reagents have been developed that either selectively inhibit TNFR1 or selectively activate TNFR2.\"\n   - **Explanation:** This passage suggests that certain biologic drugs can modulate the balance between TNFR1 and TNFR2 activities, but it does not specify any chemicals with a negative relationship to TNF.\n\n2. **PMID: 36690134**\n   - **Title:** TNFR1 links TNF exocytosis to TNF production in allergen-activated RBL-2H3 cells.\n   - **Relevant Excerpt:** \"Importantly, the addition of soluble TNFR1 inhibits antigen-elicited TNF production in a dosage-dependent fashion.\"\n   - **Explanation:** This passage indicates that soluble TNFR1 can inhibit TNF production. However, it does not explicitly state that this is due to a negative relationship with TNF itself but rather as part of the regulatory mechanism involving TNFR1.\n\nGiven the information provided, there are no clear chemicals identified in the passages that have evidence of a direct negative relationship with TNF."
+}

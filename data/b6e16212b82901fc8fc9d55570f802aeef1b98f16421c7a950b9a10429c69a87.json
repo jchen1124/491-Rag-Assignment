@@ -1,0 +1,556 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TP53&page=1",
+    "retrieved_at": "2026-12-05T23:06:50.455615+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36197410",
+                "pmid": 36197410,
+                "title": "TP53 or Not TP53: That Is the Question.",
+                "journal": "Clin Cancer Res",
+                "authors": [
+                    "Green SD",
+                    "Zeidner JF"
+                ],
+                "date": "2022-12-15T00:00:00Z",
+                "doi": "10.1158/1078-0432.CCR-22-2664",
+                "meta_date_publication": "2022 Dec 15",
+                "meta_volume": "28",
+                "meta_issue": "24",
+                "meta_pages": "5235-5237",
+                "score": 263.01697,
+                "text_hl": "@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ or Not @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@: That Is the Question.",
+                "citations": {
+                    "NLM": "Green SD, Zeidner JF. TP53 or Not TP53: That Is the Question. Clin Cancer Res. 2022 Dec 15;28(24):5235-5237. PMID: 36197410",
+                    "BibTeX": "@article{36197410, title={TP53 or Not TP53: That Is the Question.}, author={Green SD and Zeidner JF}, journal={Clin Cancer Res}, volume={28}, number={24}, pages={5235-5237}}"
+                }
+            },
+            {
+                "_id": "41407463",
+                "pmid": 41407463,
+                "pmcid": "PMC12708943",
+                "title": "             TP53                ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Yan X",
+                    "Guo CH",
+                    "Yang C",
+                    "Lin CQ",
+                    "Song DD",
+                    "Cai ZM",
+                    "Wang Y",
+                    "Wang L",
+                    "Ge Z"
+                ],
+                "date": "2025-11-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20250930-00454",
+                "meta_date_publication": "2025 Nov 14",
+                "meta_volume": "46",
+                "meta_issue": "11",
+                "meta_pages": "1044-1051",
+                "score": 257.86987,
+                "text_hl": "             @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@                ",
+                "citations": {
+                    "NLM": "Yan X, Guo CH, Yang C, Lin CQ, Song DD, Cai ZM, Wang Y, Wang L, Ge Z.              TP53                 Zhonghua Xue Ye Xue Za Zhi. 2025 Nov 14;46(11):1044-1051. PMID: 41407463",
+                    "BibTeX": "@article{41407463, title={             TP53                }, author={Yan X and Guo CH and Yang C and Lin CQ and Song DD and Cai ZM and Wang Y and Wang L and Ge Z}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={46}, number={11}, pages={1044-1051}}"
+                }
+            },
+            {
+                "_id": "34218582",
+                "pmid": 34218582,
+                "pmcid": "PMC8292997",
+                "title": " TP53      B                 ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Du YY",
+                    "Lyu KK",
+                    "Xu MM",
+                    "Yao WQ",
+                    "Kang HZ",
+                    "Han Y",
+                    "Tang XW",
+                    "Ma X",
+                    "Wu XJ",
+                    "He XF",
+                    "Wu DP",
+                    "Liu YJ"
+                ],
+                "date": "2021-05-14T00:00:00Z",
+                "doi": "10.3760/cma.j.issn.0253-2727.2021.05.008",
+                "meta_date_publication": "2021 May 14",
+                "meta_volume": "42",
+                "meta_issue": "5",
+                "meta_pages": "396-401",
+                "score": 255.79243,
+                "text_hl": " @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@      B                 ",
+                "citations": {
+                    "NLM": "Du YY, Lyu KK, Xu MM, Yao WQ, Kang HZ, Han Y, Tang XW, Ma X, Wu XJ, He XF, Wu DP, Liu YJ.  TP53      B                  Zhonghua Xue Ye Xue Za Zhi. 2021 May 14;42(5):396-401. PMID: 34218582",
+                    "BibTeX": "@article{34218582, title={ TP53      B                 }, author={Du YY and Lyu KK and Xu MM and Yao WQ and Kang HZ and Han Y and Tang XW and Ma X and Wu XJ and He XF and Wu DP and Liu YJ}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={42}, number={5}, pages={396-401}}"
+                }
+            },
+            {
+                "_id": "37356984",
+                "pmid": 37356984,
+                "pmcid": "PMC10119729",
+                "title": "             TP53             /       42     ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Feng D",
+                    "Wang MY",
+                    "Liu J",
+                    "Zhang HX",
+                    "Chen X",
+                    "Zhang RL",
+                    "Zhai WH",
+                    "Ma QL",
+                    "Pang AM",
+                    "Yang DL",
+                    "Wei JL",
+                    "He Y",
+                    "Feng SZ",
+                    "Han MZ",
+                    "Jiang EL"
+                ],
+                "date": "2023-03-14T00:00:00Z",
+                "doi": "10.3760/cma.j.issn.0253-2727.2023.03.008",
+                "meta_date_publication": "2023 Mar 14",
+                "meta_volume": "44",
+                "meta_issue": "3",
+                "meta_pages": "222-229",
+                "score": 255.79243,
+                "text_hl": "             @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@             /       42     ",
+                "citations": {
+                    "NLM": "Feng D, Wang MY, Liu J, Zhang HX, Chen X, Zhang RL, Zhai WH, Ma QL, Pang AM, Yang DL, Wei JL, He Y, Feng SZ, Han MZ, Jiang EL.              TP53             /       42      Zhonghua Xue Ye Xue Za Zhi. 2023 Mar 14;44(3):222-229. PMID: 37356984",
+                    "BibTeX": "@article{37356984, title={             TP53             /       42     }, author={Feng D and Wang MY and Liu J and Zhang HX and Chen X and Zhang RL and Zhai WH and Ma QL and Pang AM and Yang DL and Wei JL and He Y and Feng SZ and Han MZ and Jiang EL}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={44}, number={3}, pages={222-229}}"
+                }
+            },
+            {
+                "_id": "35043155",
+                "pmid": 35043155,
+                "pmcid": "PMC8921628",
+                "title": "TP53_PROF: a machine learning model to predict impact of missense mutations in TP53",
+                "journal": "Brief Bioinform",
+                "authors": [
+                    "Ben-Cohen G",
+                    "Doffe F",
+                    "Devir M",
+                    "Leroy B",
+                    "Soussi T",
+                    "Rosenberg S"
+                ],
+                "date": "2022-03-10T00:00:00Z",
+                "doi": "10.1093/bib/bbab524",
+                "meta_date_publication": "2022 Mar 10",
+                "meta_volume": "23",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 255.4677,
+                "text_hl": "@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@_PROF: a machine learning model to predict impact of missense mutations in <m>TP53</m>",
+                "citations": {
+                    "NLM": "Ben-Cohen G, Doffe F, Devir M, Leroy B, Soussi T, Rosenberg S. TP53_PROF: a machine learning model to predict impact of missense mutations in TP53 Brief Bioinform. 2022 Mar 10;23(2):. PMID: 35043155",
+                    "BibTeX": "@article{35043155, title={TP53_PROF: a machine learning model to predict impact of missense mutations in TP53}, author={Ben-Cohen G and Doffe F and Devir M and Leroy B and Soussi T and Rosenberg S}, journal={Brief Bioinform}, volume={23}, number={2}}"
+                }
+            },
+            {
+                "_id": "40134201",
+                "pmid": 40134201,
+                "pmcid": "PMC11951215",
+                "title": "              TP53                      1        ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Qiu TL",
+                    "Zhang YP",
+                    "Wang Y",
+                    "Wu YJ",
+                    "Shi WY",
+                    "Xia Y"
+                ],
+                "date": "2025-02-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20241205-00538",
+                "meta_date_publication": "2025 Feb 14",
+                "meta_volume": "46",
+                "meta_issue": "2",
+                "meta_pages": "174-178",
+                "score": 255.26651,
+                "text_hl": "              @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@                      1        ",
+                "citations": {
+                    "NLM": "Qiu TL, Zhang YP, Wang Y, Wu YJ, Shi WY, Xia Y.               TP53                      1         Zhonghua Xue Ye Xue Za Zhi. 2025 Feb 14;46(2):174-178. PMID: 40134201",
+                    "BibTeX": "@article{40134201, title={              TP53                      1        }, author={Qiu TL and Zhang YP and Wang Y and Wu YJ and Shi WY and Xia Y}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={46}, number={2}, pages={174-178}}"
+                }
+            },
+            {
+                "_id": "38010733",
+                "pmid": 38010733,
+                "title": "Disruption of the TP53 locus in osteosarcoma leads to TP53 promoter gene fusions and restoration of parts of the TP53 signalling pathway.",
+                "journal": "J Pathol",
+                "authors": [
+                    "Saba KH",
+                    "Difilippo V",
+                    "Kovac M",
+                    "Cornmark L",
+                    "Magnusson L",
+                    "Nilsson J",
+                    "van den Bos H",
+                    "Spierings DC",
+                    "Bidgoli M",
+                    "Jonson T",
+                    "Sumathi VP",
+                    "Brosj\u00f6 O",
+                    "Staaf J",
+                    "Foijer F",
+                    "Styring E",
+                    "Nathrath M",
+                    "Baumhoer D",
+                    "Nord KH"
+                ],
+                "date": "2023-11-27T00:00:00Z",
+                "doi": "10.1002/path.6219",
+                "meta_date_publication": "2023 Nov 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.51709,
+                "text_hl": "Disruption of the @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ locus in @DISEASE_Osteosarcoma @DISEASE_MESH:D012516 @@@osteosarcoma@@@ leads to @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ promoter gene fusions and restoration of parts of the @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ signalling pathway.",
+                "citations": {
+                    "NLM": "Saba KH, Difilippo V, Kovac M, Cornmark L, Magnusson L, Nilsson J, van den Bos H, Spierings DC, Bidgoli M, Jonson T, Sumathi VP, Brosj\u00f6 O, Staaf J, Foijer F, Styring E, Nathrath M, Baumhoer D, Nord KH. Disruption of the TP53 locus in osteosarcoma leads to TP53 promoter gene fusions and restoration of parts of the TP53 signalling pathway. J Pathol. 2023 Nov 27;():. PMID: 38010733",
+                    "BibTeX": "@article{38010733, title={Disruption of the TP53 locus in osteosarcoma leads to TP53 promoter gene fusions and restoration of parts of the TP53 signalling pathway.}, author={Saba KH and Difilippo V and Kovac M and Cornmark L and Magnusson L and Nilsson J and van den Bos H and Spierings DC and Bidgoli M and Jonson T and Sumathi VP and Brosj\u00f6 O and Staaf J and Foijer F and Styring E and Nathrath M and Baumhoer D and Nord KH}, journal={J Pathol}}"
+                }
+            },
+            {
+                "_id": "38482738",
+                "pmid": 38482738,
+                "title": "Patterns of structural variants within TP53 introns and relocation of the TP53 promoter: a commentary .",
+                "journal": "J Pathol",
+                "authors": [
+                    "Beird HC",
+                    "Lin D",
+                    "Lazar AJ",
+                    "Futreal PA"
+                ],
+                "date": "2024-03-14T00:00:00Z",
+                "doi": "10.1002/path.6270",
+                "meta_date_publication": "2024 Mar 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.36115,
+                "text_hl": "Patterns of structural variants within @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ introns and relocation of the @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ promoter: a commentary .",
+                "citations": {
+                    "NLM": "Beird HC, Lin D, Lazar AJ, Futreal PA. Patterns of structural variants within TP53 introns and relocation of the TP53 promoter: a commentary . J Pathol. 2024 Mar 14;():. PMID: 38482738",
+                    "BibTeX": "@article{38482738, title={Patterns of structural variants within TP53 introns and relocation of the TP53 promoter: a commentary .}, author={Beird HC and Lin D and Lazar AJ and Futreal PA}, journal={J Pathol}}"
+                }
+            },
+            {
+                "_id": "36699863",
+                "pmid": 36699863,
+                "pmcid": "PMC9872968",
+                "title": "Mitigating the Risk of t-MNs Development: TP53 or Not TP53?",
+                "journal": "Hemasphere",
+                "authors": [
+                    "Tesio M"
+                ],
+                "date": "2023-01-23T00:00:00Z",
+                "doi": "10.1097/HS9.0000000000000827",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "7",
+                "meta_issue": "2",
+                "meta_pages": "e827",
+                "score": 254.34267,
+                "text_hl": "Mitigating the Risk of @DISEASE_Neoplasms_Second_Primary @DISEASE_MESH:D016609 @@@t-MNs@@@ Development: @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ or Not @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@?",
+                "citations": {
+                    "NLM": "Tesio M. Mitigating the Risk of t-MNs Development: TP53 or Not TP53? Hemasphere. 2023 Feb;7(2):e827. PMID: 36699863",
+                    "BibTeX": "@article{36699863, title={Mitigating the Risk of t-MNs Development: TP53 or Not TP53?}, author={Tesio M}, journal={Hemasphere}, volume={7}, number={2}, pages={e827}}"
+                }
+            },
+            {
+                "_id": "37650627",
+                "pmid": 37650627,
+                "pmcid": "PMC10570033",
+                "title": "Optimisation of TP53 reporters by systematic dissection of synthetic TP53 response elements",
+                "journal": "Nucleic Acids Res",
+                "authors": [
+                    "Trauernicht M",
+                    "Rastogi C",
+                    "Manzo SG",
+                    "Bussemaker HJ",
+                    "van Steensel B"
+                ],
+                "date": "2023-08-31T00:00:00Z",
+                "doi": "10.1093/nar/gkad718",
+                "meta_date_publication": "2023 Aug 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.33197,
+                "text_hl": "Optimisation of @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ reporters by systematic dissection of synthetic @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ response elements",
+                "citations": {
+                    "NLM": "Trauernicht M, Rastogi C, Manzo SG, Bussemaker HJ, van Steensel B. Optimisation of TP53 reporters by systematic dissection of synthetic TP53 response elements Nucleic Acids Res. 2023 Aug 31;():. PMID: 37650627",
+                    "BibTeX": "@article{37650627, title={Optimisation of TP53 reporters by systematic dissection of synthetic TP53 response elements}, author={Trauernicht M and Rastogi C and Manzo SG and Bussemaker HJ and van Steensel B}, journal={Nucleic Acids Res}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 4784
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 3716
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 3397
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 3009
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2459
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 100279
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 22643
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1020
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 921
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 693
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 13918
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 13426
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11694
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 10609
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 10089
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 8441
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 5953
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4612
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4529
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 4287
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 3432
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2857
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2365
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1793
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1378
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1017
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 751
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 512
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 353
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 327
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 267
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 260
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 251
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 204
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 104951,
+        "total_pages": 10496
+    }
+}

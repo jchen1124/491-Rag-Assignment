@@ -1,0 +1,611 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TNF&page=2",
+    "retrieved_at": "2026-12-05T23:07:36.655692+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33805757",
+                "pmid": 33805757,
+                "pmcid": "PMC7998738",
+                "title": "The Role of TNF-alpha and Anti-TNF-alpha Agents during Preconception, Pregnancy, and Breastfeeding",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Romanowska-Pr\u00f3chnicka K",
+                    "Felis-Giemza A",
+                    "Olesi\u0144ska M",
+                    "Wojdasiewicz P",
+                    "Paradowska-Gorycka A",
+                    "Szukiewicz D"
+                ],
+                "date": "2021-03-13T00:00:00Z",
+                "doi": "10.3390/ijms22062922",
+                "meta_date_publication": "2021 Mar 13",
+                "meta_volume": "22",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 244.22789,
+                "text_hl": "The Role of @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ and Anti-@GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ Agents during Preconception, Pregnancy, and Breastfeeding",
+                "citations": {
+                    "NLM": "Romanowska-Pr\u00f3chnicka K, Felis-Giemza A, Olesi\u0144ska M, Wojdasiewicz P, Paradowska-Gorycka A, Szukiewicz D. The Role of TNF-alpha and Anti-TNF-alpha Agents during Preconception, Pregnancy, and Breastfeeding Int J Mol Sci. 2021 Mar 13;22(6):. PMID: 33805757",
+                    "BibTeX": "@article{33805757, title={The Role of TNF-alpha and Anti-TNF-alpha Agents during Preconception, Pregnancy, and Breastfeeding}, author={Romanowska-Pr\u00f3chnicka K and Felis-Giemza A and Olesi\u0144ska M and Wojdasiewicz P and Paradowska-Gorycka A and Szukiewicz D}, journal={Int J Mol Sci}, volume={22}, number={6}}"
+                }
+            },
+            {
+                "_id": "34451529",
+                "pmid": 34451529,
+                "pmcid": "PMC8401223",
+                "title": "TNF Decoy Receptors Encoded by Poxviruses",
+                "journal": "Pathogens",
+                "authors": [
+                    "Alvarez-de Miranda FJ",
+                    "Alonso-S\u00e1nchez I",
+                    "Alcam\u00ed A",
+                    "Hernaez B"
+                ],
+                "date": "2021-08-22T00:00:00Z",
+                "doi": "10.3390/pathogens10081065",
+                "meta_date_publication": "2021 Aug 22",
+                "meta_volume": "10",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 244.02017,
+                "text_hl": "<m>TNF</m> Decoy Receptors Encoded by Poxviruses",
+                "citations": {
+                    "NLM": "Alvarez-de Miranda FJ, Alonso-S\u00e1nchez I, Alcam\u00ed A, Hernaez B. TNF Decoy Receptors Encoded by Poxviruses Pathogens. 2021 Aug 22;10(8):. PMID: 34451529",
+                    "BibTeX": "@article{34451529, title={TNF Decoy Receptors Encoded by Poxviruses}, author={Alvarez-de Miranda FJ and Alonso-S\u00e1nchez I and Alcam\u00ed A and Hernaez B}, journal={Pathogens}, volume={10}, number={8}}"
+                }
+            },
+            {
+                "_id": "40469293",
+                "pmid": 40469293,
+                "pmcid": "PMC12133927",
+                "title": "Pharmacogenomics of TNF inhibitors",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Jan Z",
+                    "El Assadi F",
+                    "Velayutham D",
+                    "Mifsud B",
+                    "Jithesh PV"
+                ],
+                "date": "2025-05-21T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1521794",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1521794",
+                "score": 244.02017,
+                "text_hl": "Pharmacogenomics of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitors",
+                "citations": {
+                    "NLM": "Jan Z, El Assadi F, Velayutham D, Mifsud B, Jithesh PV. Pharmacogenomics of TNF inhibitors Front Immunol. 2025;16():1521794. PMID: 40469293",
+                    "BibTeX": "@article{40469293, title={Pharmacogenomics of TNF inhibitors}, author={Jan Z and El Assadi F and Velayutham D and Mifsud B and Jithesh PV}, journal={Front Immunol}, volume={16}, pages={1521794}}"
+                }
+            },
+            {
+                "_id": "34489011",
+                "pmid": 34489011,
+                "title": "Safety of anti-TNF agents in pregnancy.",
+                "journal": "J Allergy Clin Immunol",
+                "authors": [
+                    "De Felice KM",
+                    "Kane S"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1016/j.jaci.2021.07.005",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "148",
+                "meta_issue": "3",
+                "meta_pages": "661-667",
+                "score": 243.89062,
+                "text_hl": "Safety of anti-<m>TNF</m> agents in pregnancy.",
+                "citations": {
+                    "NLM": "De Felice KM, Kane S. Safety of anti-TNF agents in pregnancy. J Allergy Clin Immunol. 2021 Sep;148(3):661-667. PMID: 34489011",
+                    "BibTeX": "@article{34489011, title={Safety of anti-TNF agents in pregnancy.}, author={De Felice KM and Kane S}, journal={J Allergy Clin Immunol}, volume={148}, number={3}, pages={661-667}}"
+                }
+            },
+            {
+                "_id": "40914619",
+                "pmid": 40914619,
+                "title": "[A radical change of life due to TNFs].",
+                "journal": "Rev Infirm",
+                "authors": [
+                    "Agaty W"
+                ],
+                "date": "2025-08-01T00:00:00Z",
+                "doi": "10.1016/j.revinf.2025.07.013",
+                "meta_date_publication": "2025 Aug-Sep",
+                "meta_volume": "74",
+                "meta_issue": "313",
+                "meta_pages": "30",
+                "score": 243.89062,
+                "text_hl": "[A radical change of life due to <m>TNFs</m>].",
+                "citations": {
+                    "NLM": "Agaty W. [A radical change of life due to TNFs]. Rev Infirm. 2025 Aug-Sep;74(313):30. PMID: 40914619",
+                    "BibTeX": "@article{40914619, title={[A radical change of life due to TNFs].}, author={Agaty W}, journal={Rev Infirm}, volume={74}, number={313}, pages={30}}"
+                }
+            },
+            {
+                "_id": "34274886",
+                "pmid": 34274886,
+                "title": "NF-kappaB-mediated TET2-dependent TNF promoter demethylation drives Mtb-upregulation TNF expression in macrophages.",
+                "journal": "Tuberculosis (Edinb)",
+                "authors": [
+                    "Zhu C",
+                    "Cai Y",
+                    "Mo S",
+                    "Zhu J",
+                    "Wang W",
+                    "Peng B",
+                    "Guo J",
+                    "Zhang Z",
+                    "Chen X"
+                ],
+                "date": "2021-07-01T00:00:00Z",
+                "doi": "10.1016/j.tube.2021.102108",
+                "meta_date_publication": "2021 Jul",
+                "meta_volume": "129",
+                "meta_issue": "",
+                "meta_pages": "102108",
+                "score": 243.33563,
+                "text_hl": "NF-kappaB-mediated TET2-dependent <m>TNF</m> promoter demethylation drives @SPECIES_1773 @@@Mtb@@@-upregulation <m>TNF</m> expression in macrophages.",
+                "citations": {
+                    "NLM": "Zhu C, Cai Y, Mo S, Zhu J, Wang W, Peng B, Guo J, Zhang Z, Chen X. NF-kappaB-mediated TET2-dependent TNF promoter demethylation drives Mtb-upregulation TNF expression in macrophages. Tuberculosis (Edinb). 2021 Jul;129():102108. PMID: 34274886",
+                    "BibTeX": "@article{34274886, title={NF-kappaB-mediated TET2-dependent TNF promoter demethylation drives Mtb-upregulation TNF expression in macrophages.}, author={Zhu C and Cai Y and Mo S and Zhu J and Wang W and Peng B and Guo J and Zhang Z and Chen X}, journal={Tuberculosis (Edinb)}, volume={129}, pages={102108}}"
+                }
+            },
+            {
+                "_id": "34054827",
+                "pmid": 34054827,
+                "pmcid": "PMC8155636",
+                "title": "Current Perspectives on the Role of TNF in Hematopoiesis Using Mice With Humanization of TNF/LT System",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Gogoleva VS",
+                    "Atretkhany KN",
+                    "Dygay AP",
+                    "Yurakova TR",
+                    "Drutskaya MS",
+                    "Nedospasov SA"
+                ],
+                "date": "2021-05-13T00:00:00Z",
+                "doi": "10.3389/fimmu.2021.661900",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "661900",
+                "score": 243.297,
+                "text_hl": "Current Perspectives on the Role of @GENE_TNF @GENE_21926 @@@<m>TNF</m>@@@ in Hematopoiesis Using @SPECIES_10090 @@@Mice@@@ With Humanization of @GENE_TNF @GENE_21926 @@@<m>TNF</m>@@@/LT System",
+                "citations": {
+                    "NLM": "Gogoleva VS, Atretkhany KN, Dygay AP, Yurakova TR, Drutskaya MS, Nedospasov SA. Current Perspectives on the Role of TNF in Hematopoiesis Using Mice With Humanization of TNF/LT System Front Immunol. 2021;12():661900. PMID: 34054827",
+                    "BibTeX": "@article{34054827, title={Current Perspectives on the Role of TNF in Hematopoiesis Using Mice With Humanization of TNF/LT System}, author={Gogoleva VS and Atretkhany KN and Dygay AP and Yurakova TR and Drutskaya MS and Nedospasov SA}, journal={Front Immunol}, volume={12}, pages={661900}}"
+                }
+            },
+            {
+                "_id": "35268699",
+                "pmid": 35268699,
+                "pmcid": "PMC8911969",
+                "title": "The Antiviral Effects of Jasminin via Endogenous TNF-alpha and the Underlying TNF-alpha-Inducing Action",
+                "journal": "Molecules",
+                "authors": [
+                    "Zhu X",
+                    "Hu Z",
+                    "Yu T",
+                    "Hu H",
+                    "Zhao Y",
+                    "Li C",
+                    "Zhu Q",
+                    "Wang M",
+                    "Zhai P",
+                    "He L",
+                    "Riaz Rajoka MS",
+                    "Song X",
+                    "He Z"
+                ],
+                "date": "2022-02-28T00:00:00Z",
+                "doi": "10.3390/molecules27051598",
+                "meta_date_publication": "2022 Feb 28",
+                "meta_volume": "27",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 243.2642,
+                "text_hl": "The Antiviral Effects of Jasminin via Endogenous @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ and the Underlying @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@-Inducing Action",
+                "citations": {
+                    "NLM": "Zhu X, Hu Z, Yu T, Hu H, Zhao Y, Li C, Zhu Q, Wang M, Zhai P, He L, Riaz Rajoka MS, Song X, He Z. The Antiviral Effects of Jasminin via Endogenous TNF-alpha and the Underlying TNF-alpha-Inducing Action Molecules. 2022 Feb 28;27(5):. PMID: 35268699",
+                    "BibTeX": "@article{35268699, title={The Antiviral Effects of Jasminin via Endogenous TNF-alpha and the Underlying TNF-alpha-Inducing Action}, author={Zhu X and Hu Z and Yu T and Hu H and Zhao Y and Li C and Zhu Q and Wang M and Zhai P and He L and Riaz Rajoka MS and Song X and He Z}, journal={Molecules}, volume={27}, number={5}}"
+                }
+            },
+            {
+                "_id": "33495441",
+                "pmid": 33495441,
+                "pmcid": "PMC7835368",
+                "title": "Structural insights into the disruption of TNF-TNFR1 signalling by small molecules stabilising a distorted TNF",
+                "journal": "Nat Commun",
+                "authors": [
+                    "McMillan D",
+                    "Martinez-Fleites C",
+                    "Porter J",
+                    "Fox D 3rd",
+                    "Davis R",
+                    "Mori P",
+                    "Ceska T",
+                    "Carrington B",
+                    "Lawson A",
+                    "Bourne T",
+                    "O'Connell J"
+                ],
+                "date": "2021-01-25T00:00:00Z",
+                "doi": "10.1038/s41467-020-20828-3",
+                "meta_date_publication": "2021 Jan 25",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "582",
+                "score": 243.2642,
+                "text_hl": "Structural insights into the disruption of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@-@GENE_TNFRSF1A @GENE_7132 @@@TNFR1@@@ signalling by small molecules stabilising a distorted <m>TNF</m>",
+                "citations": {
+                    "NLM": "McMillan D, Martinez-Fleites C, Porter J, Fox D 3rd, Davis R, Mori P, Ceska T, Carrington B, Lawson A, Bourne T, O'Connell J. Structural insights into the disruption of TNF-TNFR1 signalling by small molecules stabilising a distorted TNF Nat Commun. 2021 Jan 25;12(1):582. PMID: 33495441",
+                    "BibTeX": "@article{33495441, title={Structural insights into the disruption of TNF-TNFR1 signalling by small molecules stabilising a distorted TNF}, author={McMillan D and Martinez-Fleites C and Porter J and Fox D 3rd and Davis R and Mori P and Ceska T and Carrington B and Lawson A and Bourne T and O'Connell J}, journal={Nat Commun}, volume={12}, number={1}, pages={582}}"
+                }
+            },
+            {
+                "_id": "37396087",
+                "pmid": 37396087,
+                "pmcid": "PMC10310416",
+                "title": "Comparative Analysis of TNF-alpha, TNF-R1, and TNF-R2 in Patients with Low-impact Fractures Due to Osteoporosis",
+                "journal": "Rev Bras Ortop (Sao Paulo)",
+                "authors": [
+                    "Teixeira AOM",
+                    "Rodrigues-Junior V",
+                    "Rodrigues BR",
+                    "Souza DM",
+                    "Gaia LFP",
+                    "Rodrigues DBR"
+                ],
+                "date": "2023-06-29T00:00:00Z",
+                "doi": "10.1055/s-0042-1757963",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "58",
+                "meta_issue": "3",
+                "meta_pages": "495-499",
+                "score": 243.06754,
+                "text_hl": "Comparative Analysis of @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@, @GENE_TNFRSF1A @GENE_7132 @@@<m>TNF</m>-R1@@@, and @GENE_TNFRSF1B @GENE_7133 @@@<m>TNF</m>-R2@@@ in @SPECIES_9606 @@@Patients@@@ with Low-impact @DISEASE_Fractures_Bone @DISEASE_MESH:D050723 @@@Fractures@@@ Due to @DISEASE_Osteoporosis @DISEASE_MESH:D010024 @@@Osteoporosis@@@",
+                "citations": {
+                    "NLM": "Teixeira AOM, Rodrigues-Junior V, Rodrigues BR, Souza DM, Gaia LFP, Rodrigues DBR. Comparative Analysis of TNF-alpha, TNF-R1, and TNF-R2 in Patients with Low-impact Fractures Due to Osteoporosis Rev Bras Ortop (Sao Paulo). 2023 Jun;58(3):495-499. PMID: 37396087",
+                    "BibTeX": "@article{37396087, title={Comparative Analysis of TNF-alpha, TNF-R1, and TNF-R2 in Patients with Low-impact Fractures Due to Osteoporosis}, author={Teixeira AOM and Rodrigues-Junior V and Rodrigues BR and Souza DM and Gaia LFP and Rodrigues DBR}, journal={Rev Bras Ortop (Sao Paulo)}, volume={58}, number={3}, pages={495-499}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 19352
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 18602
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 17619
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 13999
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 7730
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 598355
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 128162
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 8079
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 4445
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 4126
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 64585
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 59108
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 57102
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 47799
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45680
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 42804
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 30174
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 26418
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 23872
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 21674
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 20959
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 19245
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 17423
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 15912
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 14258
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 11303
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 9486
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 8059
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7265
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6284
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5825
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5470
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4960
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4570
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 4268
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4020
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3924
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 3686
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3434
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3391
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3048
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2916
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2552
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2200
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1945
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1537
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1288
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 891
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 576
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 318
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 610468,
+        "total_pages": 61047
+    }
+}

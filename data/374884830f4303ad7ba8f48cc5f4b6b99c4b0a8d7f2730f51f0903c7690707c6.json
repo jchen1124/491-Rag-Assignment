@@ -1,0 +1,578 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=EGFR&page=2",
+    "retrieved_at": "2026-12-05T23:07:12.160923+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34034456",
+                "pmid": 34034456,
+                "pmcid": "PMC8174110",
+                "title": "              EGFR           ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Li Y",
+                    "Gu Y",
+                    "Jiang J"
+                ],
+                "date": "2021-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.102.16",
+                "meta_date_publication": "2021 May 20",
+                "meta_volume": "24",
+                "meta_issue": "5",
+                "meta_pages": "331-337",
+                "score": 248.44478,
+                "text_hl": "              @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@           ",
+                "citations": {
+                    "NLM": "Li Y, Gu Y, Jiang J.               EGFR            Zhongguo Fei Ai Za Zhi. 2021 May 20;24(5):331-337. PMID: 34034456",
+                    "BibTeX": "@article{34034456, title={              EGFR           }, author={Li Y and Gu Y and Jiang J}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={5}, pages={331-337}}"
+                }
+            },
+            {
+                "_id": "39988437",
+                "pmid": 39988437,
+                "pmcid": "PMC11848650",
+                "title": "EGFR                              ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Han S",
+                    "Mi L",
+                    "Fang J",
+                    "Ma X"
+                ],
+                "date": "2025-01-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.102.02",
+                "meta_date_publication": "2025 Jan 20",
+                "meta_volume": "28",
+                "meta_issue": "1",
+                "meta_pages": "33-39",
+                "score": 248.44478,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                              ",
+                "citations": {
+                    "NLM": "Han S, Mi L, Fang J, Ma X. EGFR                               Zhongguo Fei Ai Za Zhi. 2025 Jan 20;28(1):33-39. PMID: 39988437",
+                    "BibTeX": "@article{39988437, title={EGFR                              }, author={Han S and Mi L and Fang J and Ma X}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={1}, pages={33-39}}"
+                }
+            },
+            {
+                "_id": "42765280",
+                "pmid": 42765280,
+                "title": "Percentile charts for eGFR.",
+                "journal": "Scand J Clin Lab Invest",
+                "authors": [
+                    "\u00c5sberg A",
+                    "Skadberg \u00d8"
+                ],
+                "date": "2026-01-01T00:00:00Z",
+                "doi": "10.1080/00365513.2026.2727994",
+                "meta_date_publication": "2026",
+                "meta_volume": "86",
+                "meta_issue": "6",
+                "meta_pages": "621-626",
+                "score": 248.31657,
+                "text_hl": "Percentile charts for <m>eGFR</m>.",
+                "citations": {
+                    "NLM": "\u00c5sberg A, Skadberg \u00d8. Percentile charts for eGFR. Scand J Clin Lab Invest. 2026;86(6):621-626. PMID: 42765280",
+                    "BibTeX": "@article{42765280, title={Percentile charts for eGFR.}, author={\u00c5sberg A and Skadberg \u00d8}, journal={Scand J Clin Lab Invest}, volume={86}, number={6}, pages={621-626}}"
+                }
+            },
+            {
+                "_id": "34034457",
+                "pmid": 34034457,
+                "pmcid": "PMC8174113",
+                "title": "EGFR                         ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Ma L",
+                    "Qin N",
+                    "Zhang X",
+                    "Wu Y",
+                    "Li H",
+                    "Yu M",
+                    "Liu Z",
+                    "Wang J"
+                ],
+                "date": "2021-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.104.06",
+                "meta_date_publication": "2021 May 20",
+                "meta_volume": "24",
+                "meta_issue": "5",
+                "meta_pages": "338-344",
+                "score": 248.30005,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                         ",
+                "citations": {
+                    "NLM": "Ma L, Qin N, Zhang X, Wu Y, Li H, Yu M, Liu Z, Wang J. EGFR                          Zhongguo Fei Ai Za Zhi. 2021 May 20;24(5):338-344. PMID: 34034457",
+                    "BibTeX": "@article{34034457, title={EGFR                         }, author={Ma L and Qin N and Zhang X and Wu Y and Li H and Yu M and Liu Z and Wang J}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={5}, pages={338-344}}"
+                }
+            },
+            {
+                "_id": "40114487",
+                "pmid": 40114487,
+                "pmcid": "PMC11931235",
+                "title": "                      EGFR            ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Fu S",
+                    "Wen S",
+                    "Zhang J",
+                    "Du X",
+                    "Li R",
+                    "Shen B"
+                ],
+                "date": "2025-02-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.102.05",
+                "meta_date_publication": "2025 Feb 20",
+                "meta_volume": "28",
+                "meta_issue": "2",
+                "meta_pages": "105-113",
+                "score": 248.30005,
+                "text_hl": "                      @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@            ",
+                "citations": {
+                    "NLM": "Fu S, Wen S, Zhang J, Du X, Li R, Shen B.                       EGFR             Zhongguo Fei Ai Za Zhi. 2025 Feb 20;28(2):105-113. PMID: 40114487",
+                    "BibTeX": "@article{40114487, title={                      EGFR            }, author={Fu S and Wen S and Zhang J and Du X and Li R and Shen B}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={2}, pages={105-113}}"
+                }
+            },
+            {
+                "_id": "40935638",
+                "pmid": 40935638,
+                "pmcid": "PMC12438655",
+                "title": "        EGFR                  ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Huang S",
+                    "Fan M",
+                    "Peng K",
+                    "Yan W",
+                    "Chen B",
+                    "Wang W",
+                    "Yang T",
+                    "Chen K",
+                    "Kang M",
+                    "Xie J"
+                ],
+                "date": "2025-07-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.106.18",
+                "meta_date_publication": "2025 Jul 20",
+                "meta_volume": "28",
+                "meta_issue": "7",
+                "meta_pages": "487-496",
+                "score": 248.2961,
+                "text_hl": "        @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                  ",
+                "citations": {
+                    "NLM": "Huang S, Fan M, Peng K, Yan W, Chen B, Wang W, Yang T, Chen K, Kang M, Xie J.         EGFR                   Zhongguo Fei Ai Za Zhi. 2025 Jul 20;28(7):487-496. PMID: 40935638",
+                    "BibTeX": "@article{40935638, title={        EGFR                  }, author={Huang S and Fan M and Peng K and Yan W and Chen B and Wang W and Yang T and Chen K and Kang M and Xie J}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={7}, pages={487-496}}"
+                }
+            },
+            {
+                "_id": "34802213",
+                "pmid": 34802213,
+                "pmcid": "PMC8607285",
+                "title": "EGFR                              :    ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Gu J",
+                    "Bai F",
+                    "Song L",
+                    "Wang Y"
+                ],
+                "date": "2021-11-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.102.39",
+                "meta_date_publication": "2021 Nov 20",
+                "meta_volume": "24",
+                "meta_issue": "11",
+                "meta_pages": "804-807",
+                "score": 248.13019,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                              :    ",
+                "citations": {
+                    "NLM": "Gu J, Bai F, Song L, Wang Y. EGFR                              :     Zhongguo Fei Ai Za Zhi. 2021 Nov 20;24(11):804-807. PMID: 34802213",
+                    "BibTeX": "@article{34802213, title={EGFR                              :    }, author={Gu J and Bai F and Song L and Wang Y}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={11}, pages={804-807}}"
+                }
+            },
+            {
+                "_id": "37035883",
+                "pmid": 37035883,
+                "pmcid": "PMC10106792",
+                "title": "            EGFR          ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Zhu H",
+                    "Chen P",
+                    "Dong G",
+                    "Meng F",
+                    "Xia Z",
+                    "You J",
+                    "Kong X",
+                    "Wu J",
+                    "Yuan F",
+                    "Yu X",
+                    "Sun Q",
+                    "Ji J",
+                    "Wang S",
+                    "Liu T",
+                    "Xu L"
+                ],
+                "date": "2023-03-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2023.101.07",
+                "meta_date_publication": "2023 Mar 20",
+                "meta_volume": "26",
+                "meta_issue": "3",
+                "meta_pages": "204-216",
+                "score": 248.13019,
+                "text_hl": "            @GENE_EGFR @GENE_397070 @@@<m>EGFR</m>@@@          ",
+                "citations": {
+                    "NLM": "Zhu H, Chen P, Dong G, Meng F, Xia Z, You J, Kong X, Wu J, Yuan F, Yu X, Sun Q, Ji J, Wang S, Liu T, Xu L.             EGFR           Zhongguo Fei Ai Za Zhi. 2023 Mar 20;26(3):204-216. PMID: 37035883",
+                    "BibTeX": "@article{37035883, title={            EGFR          }, author={Zhu H and Chen P and Dong G and Meng F and Xia Z and You J and Kong X and Wu J and Yuan F and Yu X and Sun Q and Ji J and Wang S and Liu T and Xu L}, journal={Zhongguo Fei Ai Za Zhi}, volume={26}, number={3}, pages={204-216}}"
+                }
+            },
+            {
+                "_id": "38595815",
+                "pmid": 38595815,
+                "pmcid": "PMC11003264",
+                "title": "Case report: EGFR fusion mutation combined with EGFR amplification responds to EGFR-TKI therapy",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Wang Z",
+                    "Huang C",
+                    "Fan W",
+                    "Sun S",
+                    "Li K",
+                    "Liu X",
+                    "Pu J",
+                    "Zhang G",
+                    "Li X"
+                ],
+                "date": "2024-03-25T00:00:00Z",
+                "doi": "10.3389/fonc.2024.1347282",
+                "meta_date_publication": "2024",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1347282",
+                "score": 248.05408,
+                "text_hl": "Case report: @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ fusion mutation combined with @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ amplification responds to @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKI therapy",
+                "citations": {
+                    "NLM": "Wang Z, Huang C, Fan W, Sun S, Li K, Liu X, Pu J, Zhang G, Li X. Case report: EGFR fusion mutation combined with EGFR amplification responds to EGFR-TKI therapy Front Oncol. 2024;14():1347282. PMID: 38595815",
+                    "BibTeX": "@article{38595815, title={Case report: EGFR fusion mutation combined with EGFR amplification responds to EGFR-TKI therapy}, author={Wang Z and Huang C and Fan W and Sun S and Li K and Liu X and Pu J and Zhang G and Li X}, journal={Front Oncol}, volume={14}, pages={1347282}}"
+                }
+            },
+            {
+                "_id": "33478190",
+                "pmid": 33478190,
+                "pmcid": "PMC7849034",
+                "title": "EGFR                     ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Zhu Y",
+                    "Zhang Y"
+                ],
+                "date": "2021-01-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2020.102.48",
+                "meta_date_publication": "2021 Jan 20",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "43-48",
+                "score": 247.99113,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                     ",
+                "citations": {
+                    "NLM": "Zhu Y, Zhang Y. EGFR                      Zhongguo Fei Ai Za Zhi. 2021 Jan 20;24(1):43-48. PMID: 33478190",
+                    "BibTeX": "@article{33478190, title={EGFR                     }, author={Zhu Y and Zhang Y}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={1}, pages={43-48}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8341
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7399
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 6625
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 6249
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5238
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 270529
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 55246
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 6555
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5008
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2883
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 32815
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 30629
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 28575
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 24397
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 23803
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 21879
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 16098
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 13754
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 12688
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11079
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10834
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 9634
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 8319
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 7163
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6007
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4572
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3628
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2868
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2314
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1488
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1233
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 954
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 817
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 388
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 287
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 269
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 246
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 281129,
+        "total_pages": 28113
+    }
+}

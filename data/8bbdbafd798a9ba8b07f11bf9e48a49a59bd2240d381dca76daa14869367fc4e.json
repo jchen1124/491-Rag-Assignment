@@ -1,0 +1,535 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BRCA1&page=2",
+    "retrieved_at": "2026-12-05T23:07:02.197058+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34421362",
+                "pmid": 34421362,
+                "pmcid": "PMC8375228",
+                "title": "BRCA1 Antibodies Matter",
+                "journal": "Int J Biol Sci",
+                "authors": [
+                    "Yang J",
+                    "Qi L",
+                    "Chiang HC",
+                    "Yuan B",
+                    "Li R",
+                    "Hu Y"
+                ],
+                "date": "2021-07-25T00:00:00Z",
+                "doi": "10.7150/ijbs.63115",
+                "meta_date_publication": "2021",
+                "meta_volume": "17",
+                "meta_issue": "12",
+                "meta_pages": "3239-3254",
+                "score": 250.82408,
+                "text_hl": "@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ Antibodies Matter",
+                "citations": {
+                    "NLM": "Yang J, Qi L, Chiang HC, Yuan B, Li R, Hu Y. BRCA1 Antibodies Matter Int J Biol Sci. 2021;17(12):3239-3254. PMID: 34421362",
+                    "BibTeX": "@article{34421362, title={BRCA1 Antibodies Matter}, author={Yang J and Qi L and Chiang HC and Yuan B and Li R and Hu Y}, journal={Int J Biol Sci}, volume={17}, number={12}, pages={3239-3254}}"
+                }
+            },
+            {
+                "_id": "38191387",
+                "pmid": 38191387,
+                "pmcid": "PMC10775514",
+                "title": "Long-term outcomes of young, node-negative, chemotherapy-naive, triple-negative breast cancer patients according to BRCA1 status",
+                "journal": "BMC Med",
+                "authors": [
+                    "Wang Y",
+                    "Dackus GMHE",
+                    "Rosenberg EH",
+                    "Cornelissen S",
+                    "de Boo LW",
+                    "Broeks A",
+                    "Brugman W",
+                    "Chan TWS",
+                    "van Diest PJ",
+                    "Hauptmann M",
+                    "Ter Hoeve ND",
+                    "Isaeva OI",
+                    "de Jong VMT",
+                    "J\u00f3\u017awiak K",
+                    "Kluin RJC",
+                    "Kok M",
+                    "Koop E",
+                    "Nederlof PM",
+                    "Opdam M",
+                    "Schouten PC",
+                    "Siesling S",
+                    "van Steenis C",
+                    "Voogd AC",
+                    "Vreuls W",
+                    "Salgado RF",
+                    "Linn SC",
+                    "Schmidt MK"
+                ],
+                "date": "2024-01-09T00:00:00Z",
+                "doi": "10.1186/s12916-023-03233-7",
+                "meta_date_publication": "2024 Jan 9",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "9",
+                "score": 250.5466,
+                "text_hl": "Besides gBRCA1m, somatic @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ mutations (sBRCA1m) and @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ promoter methylation (@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@-PM) also alter the transcription of the @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ gene. ",
+                "citations": {
+                    "NLM": "Wang Y, Dackus GMHE, Rosenberg EH, Cornelissen S, de Boo LW, Broeks A, Brugman W, Chan TWS, van Diest PJ, Hauptmann M, Ter Hoeve ND, Isaeva OI, de Jong VMT, J\u00f3\u017awiak K, Kluin RJC, Kok M, Koop E, Nederlof PM, Opdam M, Schouten PC, Siesling S, van Steenis C, Voogd AC, Vreuls W, Salgado RF, Linn SC, Schmidt MK. Long-term outcomes of young, node-negative, chemotherapy-naive, triple-negative breast cancer patients according to BRCA1 status BMC Med. 2024 Jan 9;22(1):9. PMID: 38191387",
+                    "BibTeX": "@article{38191387, title={Long-term outcomes of young, node-negative, chemotherapy-naive, triple-negative breast cancer patients according to BRCA1 status}, author={Wang Y and Dackus GMHE and Rosenberg EH and Cornelissen S and de Boo LW and Broeks A and Brugman W and Chan TWS and van Diest PJ and Hauptmann M and Ter Hoeve ND and Isaeva OI and de Jong VMT and J\u00f3\u017awiak K and Kluin RJC and Kok M and Koop E and Nederlof PM and Opdam M and Schouten PC and Siesling S and van Steenis C and Voogd AC and Vreuls W and Salgado RF and Linn SC and Schmidt MK}, journal={BMC Med}, volume={22}, number={1}, pages={9}}"
+                }
+            },
+            {
+                "_id": "38641403",
+                "pmid": 38641403,
+                "pmcid": "PMC12038520",
+                "title": "Prevalence of H. pylori and Gastric Intestinal Metaplasia in BRCA1 and BRCA2 Carriers",
+                "journal": "Cancer Prev Res (Phila)",
+                "authors": [
+                    "Niccum BA",
+                    "Coughlin S",
+                    "Clay D",
+                    "Heiman J",
+                    "Buckley KH",
+                    "Dungan M",
+                    "Daniel MG",
+                    "Ruiz J",
+                    "Maxwell KN",
+                    "Domchek SM",
+                    "Leung G",
+                    "Ahmad NA",
+                    "Ginsberg GG",
+                    "Kochman ML",
+                    "Katona BW"
+                ],
+                "date": "2024-04-20T00:00:00Z",
+                "doi": "10.1158/1940-6207.CAPR-24-0039",
+                "meta_date_publication": "2024 Apr 20",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 250.5466,
+                "text_hl": "Baseline characteristics of the <m>BRCA1</m>/2 study cohort.",
+                "citations": {
+                    "NLM": "Niccum BA, Coughlin S, Clay D, Heiman J, Buckley KH, Dungan M, Daniel MG, Ruiz J, Maxwell KN, Domchek SM, Leung G, Ahmad NA, Ginsberg GG, Kochman ML, Katona BW. Prevalence of H. pylori and Gastric Intestinal Metaplasia in BRCA1 and BRCA2 Carriers Cancer Prev Res (Phila). 2024 Apr 20;():. PMID: 38641403",
+                    "BibTeX": "@article{38641403, title={Prevalence of H. pylori and Gastric Intestinal Metaplasia in BRCA1 and BRCA2 Carriers}, author={Niccum BA and Coughlin S and Clay D and Heiman J and Buckley KH and Dungan M and Daniel MG and Ruiz J and Maxwell KN and Domchek SM and Leung G and Ahmad NA and Ginsberg GG and Kochman ML and Katona BW}, journal={Cancer Prev Res (Phila)}}"
+                }
+            },
+            {
+                "_id": "39575313",
+                "pmid": 39575313,
+                "pmcid": "PMC11580090",
+                "title": "The impact of pathogenic BRCA1/2 tumor mutation status on high grade serous epithelial ovarian cancer survival outcome: A multicenter study from Indonesia",
+                "journal": "SAGE Open Med",
+                "authors": [
+                    "Sutrisno S",
+                    "Marlina D",
+                    "Tjandraprawira KD",
+                    "Adinda Adriansyah PN"
+                ],
+                "date": "2024-11-20T00:00:00Z",
+                "doi": "10.1177/20503121241299849",
+                "meta_date_publication": "2024",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "20503121241299849",
+                "score": 250.48866,
+                "text_hl": "The incidence of the wild-type <m>BRCA1</m>/2 gene in this study was 50% (34/68).",
+                "citations": {
+                    "NLM": "Sutrisno S, Marlina D, Tjandraprawira KD, Adinda Adriansyah PN. The impact of pathogenic BRCA1/2 tumor mutation status on high grade serous epithelial ovarian cancer survival outcome: A multicenter study from Indonesia SAGE Open Med. 2024;12():20503121241299849. PMID: 39575313",
+                    "BibTeX": "@article{39575313, title={The impact of pathogenic BRCA1/2 tumor mutation status on high grade serous epithelial ovarian cancer survival outcome: A multicenter study from Indonesia}, author={Sutrisno S and Marlina D and Tjandraprawira KD and Adinda Adriansyah PN}, journal={SAGE Open Med}, volume={12}, pages={20503121241299849}}"
+                }
+            },
+            {
+                "_id": "42581048",
+                "pmid": 42581048,
+                "title": "A ubiquitin chain-feeding mechanism for BRCA1-A.",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Murachelli AG",
+                    "El Oualid F",
+                    "Sixma TK"
+                ],
+                "date": "2026-08-11T00:00:00Z",
+                "doi": "10.1038/s41467-026-75797-w",
+                "meta_date_publication": "2026 Aug 11",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 250.46016,
+                "text_hl": "A ubiquitin chain-feeding mechanism for <m>BRCA1</m>-A.",
+                "citations": {
+                    "NLM": "Murachelli AG, El Oualid F, Sixma TK. A ubiquitin chain-feeding mechanism for BRCA1-A. Nat Commun. 2026 Aug 11;17(1):. PMID: 42581048",
+                    "BibTeX": "@article{42581048, title={A ubiquitin chain-feeding mechanism for BRCA1-A.}, author={Murachelli AG and El Oualid F and Sixma TK}, journal={Nat Commun}, volume={17}, number={1}}"
+                }
+            },
+            {
+                "_id": "36270245",
+                "pmid": 36270245,
+                "pmcid": "PMC10035668",
+                "title": "BRCA1 protects against its own fragility",
+                "journal": "Mol Cell",
+                "authors": [
+                    "Martin SK",
+                    "McVey M"
+                ],
+                "date": "2022-10-20T00:00:00Z",
+                "doi": "10.1016/j.molcel.2022.09.023",
+                "meta_date_publication": "2022 Oct 20",
+                "meta_volume": "82",
+                "meta_issue": "20",
+                "meta_pages": "3757-3759",
+                "score": 250.4233,
+                "text_hl": "@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ protects against its own fragility",
+                "citations": {
+                    "NLM": "Martin SK, McVey M. BRCA1 protects against its own fragility Mol Cell. 2022 Oct 20;82(20):3757-3759. PMID: 36270245",
+                    "BibTeX": "@article{36270245, title={BRCA1 protects against its own fragility}, author={Martin SK and McVey M}, journal={Mol Cell}, volume={82}, number={20}, pages={3757-3759}}"
+                }
+            },
+            {
+                "_id": "36333567",
+                "pmid": 36333567,
+                "pmcid": "PMC9859923",
+                "title": "Real-World Study of Regional Differences in Patient Demographics, Clinical Characteristics, and BRCA1/2 Mutation Testing in Patients with Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer in the United States, Europe, and Israel",
+                "journal": "Adv Ther",
+                "authors": [
+                    "Mahtani R",
+                    "Niyazov A",
+                    "Lewis K",
+                    "Rider A",
+                    "Massey L",
+                    "Arondekar B",
+                    "Lux MP"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1007/s12325-022-02302-2",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "40",
+                "meta_issue": "1",
+                "meta_pages": "331-348",
+                "score": 250.40643,
+                "text_hl": "...<m>BRCA1</m>/2 Testing",
+                "citations": {
+                    "NLM": "Mahtani R, Niyazov A, Lewis K, Rider A, Massey L, Arondekar B, Lux MP. Real-World Study of Regional Differences in Patient Demographics, Clinical Characteristics, and BRCA1/2 Mutation Testing in Patients with Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer in the United States, Europe, and Israel Adv Ther. 2023 Jan;40(1):331-348. PMID: 36333567",
+                    "BibTeX": "@article{36333567, title={Real-World Study of Regional Differences in Patient Demographics, Clinical Characteristics, and BRCA1/2 Mutation Testing in Patients with Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer in the United States, Europe, and Israel}, author={Mahtani R and Niyazov A and Lewis K and Rider A and Massey L and Arondekar B and Lux MP}, journal={Adv Ther}, volume={40}, number={1}, pages={331-348}}"
+                }
+            },
+            {
+                "_id": "41335251",
+                "pmid": 41335251,
+                "pmcid": "PMC12779691",
+                "title": "BRCA1: An Unrecognized Modulator of Lineage Plasticity in Basal-like Breast Cancer",
+                "journal": "J Mammary Gland Biol Neoplasia",
+                "authors": [
+                    "Sanawar R",
+                    "Sengodan SK"
+                ],
+                "date": "2025-12-03T00:00:00Z",
+                "doi": "10.1007/s10911-025-09592-6",
+                "meta_date_publication": "2025 Dec 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 250.31302,
+                "text_hl": "Plasticity Induced by @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ loss-of-function",
+                "citations": {
+                    "NLM": "Sanawar R, Sengodan SK. BRCA1: An Unrecognized Modulator of Lineage Plasticity in Basal-like Breast Cancer J Mammary Gland Biol Neoplasia. 2025 Dec 3;():. PMID: 41335251",
+                    "BibTeX": "@article{41335251, title={BRCA1: An Unrecognized Modulator of Lineage Plasticity in Basal-like Breast Cancer}, author={Sanawar R and Sengodan SK}, journal={J Mammary Gland Biol Neoplasia}}"
+                }
+            },
+            {
+                "_id": "33478572",
+                "pmid": 33478572,
+                "pmcid": "PMC7819225",
+                "title": "PDGFRbeta is an essential therapeutic target for BRCA1-deficient mammary tumors",
+                "journal": "Breast Cancer Res",
+                "authors": [
+                    "Bai F",
+                    "Liu S",
+                    "Liu X",
+                    "Hollern DP",
+                    "Scott A",
+                    "Wang C",
+                    "Zhang L",
+                    "Fan C",
+                    "Fu L",
+                    "Perou CM",
+                    "Zhu WG",
+                    "Pei XH"
+                ],
+                "date": "2021-01-21T00:00:00Z",
+                "doi": "10.1186/s13058-021-01387-x",
+                "meta_date_publication": "2021 Jan 21",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "10",
+                "score": 250.30423,
+                "text_hl": "For ectopic expression of @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@, cells were transfected with pBabe-empty, pBabe-HA-@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@, or pBabe-@GENE_MYC @GENE_17869 @@@Myc@@@-@GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ as previously described. ",
+                "citations": {
+                    "NLM": "Bai F, Liu S, Liu X, Hollern DP, Scott A, Wang C, Zhang L, Fan C, Fu L, Perou CM, Zhu WG, Pei XH. PDGFRbeta is an essential therapeutic target for BRCA1-deficient mammary tumors Breast Cancer Res. 2021 Jan 21;23(1):10. PMID: 33478572",
+                    "BibTeX": "@article{33478572, title={PDGFRbeta is an essential therapeutic target for BRCA1-deficient mammary tumors}, author={Bai F and Liu S and Liu X and Hollern DP and Scott A and Wang C and Zhang L and Fan C and Fu L and Perou CM and Zhu WG and Pei XH}, journal={Breast Cancer Res}, volume={23}, number={1}, pages={10}}"
+                }
+            },
+            {
+                "_id": "33996823",
+                "pmid": 33996823,
+                "pmcid": "PMC8121103",
+                "title": "BRCA1 and BRCA2 Tumor Suppressor Function in Meiosis",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Li Q",
+                    "Engebrecht J"
+                ],
+                "date": "2021-04-23T00:00:00Z",
+                "doi": "10.3389/fcell.2021.668309",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "668309",
+                "score": 250.15138,
+                "text_hl": "Potential @GENE_BRCA1 @GENE_672 @@@<m>BRCA1</m>@@@ Role in Meiotic Recombination",
+                "citations": {
+                    "NLM": "Li Q, Engebrecht J. BRCA1 and BRCA2 Tumor Suppressor Function in Meiosis Front Cell Dev Biol. 2021;9():668309. PMID: 33996823",
+                    "BibTeX": "@article{33996823, title={BRCA1 and BRCA2 Tumor Suppressor Function in Meiosis}, author={Li Q and Engebrecht J}, journal={Front Cell Dev Biol}, volume={9}, pages={668309}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 2416
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1862
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1653
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1532
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1363
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 59755
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15167
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 808
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 550
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 533
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6393
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6120
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5915
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4632
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4505
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4424
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3497
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2892
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2758
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2475
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2251
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1865
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1692
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1534
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1237
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1078
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 927
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 794
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 680
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 573
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 538
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 467
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 450
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 396
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 369
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 317
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 304
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 176
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 29
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 62262,
+        "total_pages": 6227
+    }
+}

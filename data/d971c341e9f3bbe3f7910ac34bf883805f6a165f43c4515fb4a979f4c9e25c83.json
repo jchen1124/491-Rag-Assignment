@@ -1,0 +1,560 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL6&page=1",
+    "retrieved_at": "2026-12-05T23:07:21.307596+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35402874",
+                "pmid": 35402874,
+                "pmcid": "PMC8983349",
+                "title": "Regulation of Il6 expression by single CpG methylation in downstream of Il6 transcription initiation site",
+                "journal": "iScience",
+                "authors": [
+                    "Lian BSX",
+                    "Kawasaki T",
+                    "Kano N",
+                    "Ori D",
+                    "Ikegawa M",
+                    "Isotani A",
+                    "Kawai T"
+                ],
+                "date": "2022-03-18T00:00:00Z",
+                "doi": "10.1016/j.isci.2022.104118",
+                "meta_date_publication": "2022 Apr 15",
+                "meta_volume": "25",
+                "meta_issue": "4",
+                "meta_pages": "104118",
+                "score": 261.70947,
+                "text_hl": "Regulation of @GENE_IL6 @GENE_16193 @@@<m>Il6</m>@@@ expression by single CpG methylation in downstream of @GENE_IL6 @GENE_16193 @@@<m>Il6</m>@@@ transcription initiation site",
+                "citations": {
+                    "NLM": "Lian BSX, Kawasaki T, Kano N, Ori D, Ikegawa M, Isotani A, Kawai T. Regulation of Il6 expression by single CpG methylation in downstream of Il6 transcription initiation site iScience. 2022 Apr 15;25(4):104118. PMID: 35402874",
+                    "BibTeX": "@article{35402874, title={Regulation of Il6 expression by single CpG methylation in downstream of Il6 transcription initiation site}, author={Lian BSX and Kawasaki T and Kano N and Ori D and Ikegawa M and Isotani A and Kawai T}, journal={iScience}, volume={25}, number={4}, pages={104118}}"
+                }
+            },
+            {
+                "_id": "41209739",
+                "pmid": 41209739,
+                "title": "Postbiotics derived from recombinant lactic acid bacteria exhibit high IL6-binding capacity and suppress IL6-induced STAT3 signaling.",
+                "journal": "Front Microbiol",
+                "authors": [
+                    "Zahirovi\u0107 A",
+                    "Zupan\u010di\u010d \u0160",
+                    "Verdir A",
+                    "Nemec S",
+                    "Kralj S",
+                    "Snoj L",
+                    "Berlec A"
+                ],
+                "date": "2025-10-24T00:00:00Z",
+                "doi": "10.3389/fmicb.2025.1657810",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1657810",
+                "score": 257.47815,
+                "text_hl": "Postbiotics derived from recombinant @CHEMICAL_Lactic_Acid @CHEMICAL_MESH:D019344 @@@lactic acid@@@ @SPECIES_629395 @@@bacteria@@@ exhibit high <m>IL6</m>-binding capacity and suppress <m>IL6</m>-induced STAT3 signaling.",
+                "citations": {
+                    "NLM": "Zahirovi\u0107 A, Zupan\u010di\u010d \u0160, Verdir A, Nemec S, Kralj S, Snoj L, Berlec A. Postbiotics derived from recombinant lactic acid bacteria exhibit high IL6-binding capacity and suppress IL6-induced STAT3 signaling. Front Microbiol. 2025;16():1657810. PMID: 41209739",
+                    "BibTeX": "@article{41209739, title={Postbiotics derived from recombinant lactic acid bacteria exhibit high IL6-binding capacity and suppress IL6-induced STAT3 signaling.}, author={Zahirovi\u0107 A and Zupan\u010di\u010d \u0160 and Verdir A and Nemec S and Kralj S and Snoj L and Berlec A}, journal={Front Microbiol}, volume={16}, pages={1657810}}"
+                }
+            },
+            {
+                "_id": "33936205",
+                "pmid": 33936205,
+                "pmcid": "PMC8055433",
+                "title": "The Impact of DNA Methylation on IL6 mRNA Levels in Hematinic Deficiency and Atopy-Associated Recurrent Aphthous Stomatitis Patients",
+                "journal": "Int J Dent",
+                "authors": [
+                    "Nur'aeny N",
+                    "Gurnida DA",
+                    "Suwarsa O",
+                    "Sufiawati I"
+                ],
+                "date": "2021-04-12T00:00:00Z",
+                "doi": "10.1155/2021/5560695",
+                "meta_date_publication": "2021",
+                "meta_volume": "2021",
+                "meta_issue": "",
+                "meta_pages": "5560695",
+                "score": 256.24335,
+                "text_hl": "Reverse Transcriptase PCR for @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Gene",
+                "citations": {
+                    "NLM": "Nur'aeny N, Gurnida DA, Suwarsa O, Sufiawati I. The Impact of DNA Methylation on IL6 mRNA Levels in Hematinic Deficiency and Atopy-Associated Recurrent Aphthous Stomatitis Patients Int J Dent. 2021;2021():5560695. PMID: 33936205",
+                    "BibTeX": "@article{33936205, title={The Impact of DNA Methylation on IL6 mRNA Levels in Hematinic Deficiency and Atopy-Associated Recurrent Aphthous Stomatitis Patients}, author={Nur'aeny N and Gurnida DA and Suwarsa O and Sufiawati I}, journal={Int J Dent}, volume={2021}, pages={5560695}}"
+                }
+            },
+            {
+                "_id": "34465367",
+                "pmid": 34465367,
+                "pmcid": "PMC8408946",
+                "title": "Interleukin-6 actions in the hypothalamus protects against obesity and is involved in the regulation of neurogenesis",
+                "journal": "J Neuroinflammation",
+                "authors": [
+                    "Bobbo VC",
+                    "Engel DF",
+                    "Jara CP",
+                    "Mendes NF",
+                    "Haddad-Tovolli R",
+                    "Prado TP",
+                    "Sidarta-Oliveira D",
+                    "Morari J",
+                    "Velloso LA",
+                    "Araujo EP"
+                ],
+                "date": "2021-08-31T00:00:00Z",
+                "doi": "10.1186/s12974-021-02242-8",
+                "meta_date_publication": "2021 Aug 31",
+                "meta_volume": "18",
+                "meta_issue": "1",
+                "meta_pages": "192",
+                "score": 256.04123,
+                "text_hl": "Wild-type (WT) and @GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@ knockout (KO) @SPECIES_10090 @@@mice@@@ were employed to study the capacity of @GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@ to induce neurogenesis. ",
+                "citations": {
+                    "NLM": "Bobbo VC, Engel DF, Jara CP, Mendes NF, Haddad-Tovolli R, Prado TP, Sidarta-Oliveira D, Morari J, Velloso LA, Araujo EP. Interleukin-6 actions in the hypothalamus protects against obesity and is involved in the regulation of neurogenesis J Neuroinflammation. 2021 Aug 31;18(1):192. PMID: 34465367",
+                    "BibTeX": "@article{34465367, title={Interleukin-6 actions in the hypothalamus protects against obesity and is involved in the regulation of neurogenesis}, author={Bobbo VC and Engel DF and Jara CP and Mendes NF and Haddad-Tovolli R and Prado TP and Sidarta-Oliveira D and Morari J and Velloso LA and Araujo EP}, journal={J Neuroinflammation}, volume={18}, number={1}, pages={192}}"
+                }
+            },
+            {
+                "_id": "33410579",
+                "pmid": 33410579,
+                "title": "The role of polymorphism of the IL6 gene in tooth replantation.",
+                "journal": "Aust Endod J",
+                "authors": [
+                    "Roskamp L",
+                    "Trevilatto PC",
+                    "Souza CM",
+                    "Ign\u00e1cio SA",
+                    "de Lima GD",
+                    "Pereira TM",
+                    "Westphalen VPD"
+                ],
+                "date": "2021-08-01T00:00:00Z",
+                "doi": "10.1111/aej.12483",
+                "meta_date_publication": "2021 Aug",
+                "meta_volume": "47",
+                "meta_issue": "2",
+                "meta_pages": "314-319",
+                "score": 255.58144,
+                "text_hl": "The role of polymorphism of the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ gene in tooth replantation.",
+                "citations": {
+                    "NLM": "Roskamp L, Trevilatto PC, Souza CM, Ign\u00e1cio SA, de Lima GD, Pereira TM, Westphalen VPD. The role of polymorphism of the IL6 gene in tooth replantation. Aust Endod J. 2021 Aug;47(2):314-319. PMID: 33410579",
+                    "BibTeX": "@article{33410579, title={The role of polymorphism of the IL6 gene in tooth replantation.}, author={Roskamp L and Trevilatto PC and Souza CM and Ign\u00e1cio SA and de Lima GD and Pereira TM and Westphalen VPD}, journal={Aust Endod J}, volume={47}, number={2}, pages={314-319}}"
+                }
+            },
+            {
+                "_id": "34214571",
+                "pmid": 34214571,
+                "pmcid": "PMC8240448",
+                "title": "Performance of the Roche IL-6 chemiluminescent immunoassay in patients with COVID-like respiratory symptoms",
+                "journal": "J Virol Methods",
+                "authors": [
+                    "Lau CS",
+                    "Hoo SP",
+                    "Koh JMJ",
+                    "Phua SK",
+                    "Aw TC"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.1016/j.jviromet.2021.114224",
+                "meta_date_publication": "2021 Oct",
+                "meta_volume": "296",
+                "meta_issue": "",
+                "meta_pages": "114224",
+                "score": 254.26654,
+                "text_hl": "We evaluated the Roche Elecsys @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ assay on the Cobas immunoassay analyser.",
+                "citations": {
+                    "NLM": "Lau CS, Hoo SP, Koh JMJ, Phua SK, Aw TC. Performance of the Roche IL-6 chemiluminescent immunoassay in patients with COVID-like respiratory symptoms J Virol Methods. 2021 Oct;296():114224. PMID: 34214571",
+                    "BibTeX": "@article{34214571, title={Performance of the Roche IL-6 chemiluminescent immunoassay in patients with COVID-like respiratory symptoms}, author={Lau CS and Hoo SP and Koh JMJ and Phua SK and Aw TC}, journal={J Virol Methods}, volume={296}, pages={114224}}"
+                }
+            },
+            {
+                "_id": "36446858",
+                "pmid": 36446858,
+                "pmcid": "PMC9708838",
+                "title": "IL6 supports long-term expansion of hepatocytes in vitro",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Guo R",
+                    "Jiang M",
+                    "Wang G",
+                    "Li B",
+                    "Jia X",
+                    "Ai Y",
+                    "Chen S",
+                    "Tang P",
+                    "Liu A",
+                    "Yuan Q",
+                    "Xie X"
+                ],
+                "date": "2022-11-29T00:00:00Z",
+                "doi": "10.1038/s41467-022-35167-8",
+                "meta_date_publication": "2022 Nov 29",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "7345",
+                "score": 253.97993,
+                "text_hl": "@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ supports long-term expansion of hepatocytes in vitro",
+                "citations": {
+                    "NLM": "Guo R, Jiang M, Wang G, Li B, Jia X, Ai Y, Chen S, Tang P, Liu A, Yuan Q, Xie X. IL6 supports long-term expansion of hepatocytes in vitro Nat Commun. 2022 Nov 29;13(1):7345. PMID: 36446858",
+                    "BibTeX": "@article{36446858, title={IL6 supports long-term expansion of hepatocytes in vitro}, author={Guo R and Jiang M and Wang G and Li B and Jia X and Ai Y and Chen S and Tang P and Liu A and Yuan Q and Xie X}, journal={Nat Commun}, volume={13}, number={1}, pages={7345}}"
+                }
+            },
+            {
+                "_id": "34526349",
+                "pmid": 34526349,
+                "title": "IL6 Signaling in Cancer: Not Always Bad News.",
+                "journal": "Cancer Res",
+                "authors": [
+                    "Huynh J",
+                    "Ernst M"
+                ],
+                "date": "2021-09-15T00:00:00Z",
+                "doi": "10.1158/0008-5472.CAN-21-2137",
+                "meta_date_publication": "2021 Sep 15",
+                "meta_volume": "81",
+                "meta_issue": "18",
+                "meta_pages": "4671-4672",
+                "score": 253.96548,
+                "text_hl": "@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Signaling in @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@Cancer@@@: Not Always Bad News.",
+                "citations": {
+                    "NLM": "Huynh J, Ernst M. IL6 Signaling in Cancer: Not Always Bad News. Cancer Res. 2021 Sep 15;81(18):4671-4672. PMID: 34526349",
+                    "BibTeX": "@article{34526349, title={IL6 Signaling in Cancer: Not Always Bad News.}, author={Huynh J and Ernst M}, journal={Cancer Res}, volume={81}, number={18}, pages={4671-4672}}"
+                }
+            },
+            {
+                "_id": "38424624",
+                "pmid": 38424624,
+                "pmcid": "PMC10903044",
+                "title": "IL6-STAT3-C/EBPbeta-IL6 positive feedback loop in tumor-associated macrophages promotes the EMT and metastasis of lung adenocarcinoma",
+                "journal": "J Exp Clin Cancer Res",
+                "authors": [
+                    "Hu Z",
+                    "Sui Q",
+                    "Jin X",
+                    "Shan G",
+                    "Huang Y",
+                    "Yi Y",
+                    "Zeng D",
+                    "Zhao M",
+                    "Zhan C",
+                    "Wang Q",
+                    "Lin Z",
+                    "Lu T",
+                    "Chen Z"
+                ],
+                "date": "2024-02-29T00:00:00Z",
+                "doi": "10.1186/s13046-024-02989-x",
+                "meta_date_publication": "2024 Feb 29",
+                "meta_volume": "43",
+                "meta_issue": "1",
+                "meta_pages": "63",
+                "score": 253.26924,
+                "text_hl": "Our data suggest that TAMs promote @GENE_IL6 @GENE_3569 @@@IL-6@@@ expression by forming an @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-@GENE_STAT3 @GENE_6774 @@@STAT3@@@-@GENE_CEBPB @GENE_1051 @@@C/EBPbeta@@@-@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ positive feedback loop. ",
+                "citations": {
+                    "NLM": "Hu Z, Sui Q, Jin X, Shan G, Huang Y, Yi Y, Zeng D, Zhao M, Zhan C, Wang Q, Lin Z, Lu T, Chen Z. IL6-STAT3-C/EBPbeta-IL6 positive feedback loop in tumor-associated macrophages promotes the EMT and metastasis of lung adenocarcinoma J Exp Clin Cancer Res. 2024 Feb 29;43(1):63. PMID: 38424624",
+                    "BibTeX": "@article{38424624, title={IL6-STAT3-C/EBPbeta-IL6 positive feedback loop in tumor-associated macrophages promotes the EMT and metastasis of lung adenocarcinoma}, author={Hu Z and Sui Q and Jin X and Shan G and Huang Y and Yi Y and Zeng D and Zhao M and Zhan C and Wang Q and Lin Z and Lu T and Chen Z}, journal={J Exp Clin Cancer Res}, volume={43}, number={1}, pages={63}}"
+                }
+            },
+            {
+                "_id": "34080071",
+                "pmid": 34080071,
+                "pmcid": "PMC8172845",
+                "title": "Prognostic value of baseline interleukin 6 levels in liver decompensation and survival in HCC patients undergoing radioembolization",
+                "journal": "EJNMMI Res",
+                "authors": [
+                    "\u00d6cal O",
+                    "Kup\u010dinskas J",
+                    "Morkunas E",
+                    "Amthauer H",
+                    "Sch\u00fctte K",
+                    "Malfertheiner P",
+                    "Kl\u00fcmpen HJ",
+                    "Sengel C",
+                    "Benckert J",
+                    "Seidensticker R",
+                    "Sangro B",
+                    "Wildgruber M",
+                    "Pech M",
+                    "Bartenstein P",
+                    "Ricke J",
+                    "Seidensticker M"
+                ],
+                "date": "2021-06-02T00:00:00Z",
+                "doi": "10.1186/s13550-021-00791-w",
+                "meta_date_publication": "2021 Jun 2",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "51",
+                "score": 252.86319,
+                "text_hl": "Since @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ plays an essential role in immunity, cell proliferation, and differentiation, several therapeutics have been evaluated to suppress @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ production or signaling pathways. ",
+                "citations": {
+                    "NLM": "\u00d6cal O, Kup\u010dinskas J, Morkunas E, Amthauer H, Sch\u00fctte K, Malfertheiner P, Kl\u00fcmpen HJ, Sengel C, Benckert J, Seidensticker R, Sangro B, Wildgruber M, Pech M, Bartenstein P, Ricke J, Seidensticker M. Prognostic value of baseline interleukin 6 levels in liver decompensation and survival in HCC patients undergoing radioembolization EJNMMI Res. 2021 Jun 2;11(1):51. PMID: 34080071",
+                    "BibTeX": "@article{34080071, title={Prognostic value of baseline interleukin 6 levels in liver decompensation and survival in HCC patients undergoing radioembolization}, author={\u00d6cal O and Kup\u010dinskas J and Morkunas E and Amthauer H and Sch\u00fctte K and Malfertheiner P and Kl\u00fcmpen HJ and Sengel C and Benckert J and Seidensticker R and Sangro B and Wildgruber M and Pech M and Bartenstein P and Ricke J and Seidensticker M}, journal={EJNMMI Res}, volume={11}, number={1}, pages={51}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2927
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2866
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2795
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2717
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1257
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 67583
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 12354
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 632
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 369
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 9640
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 9129
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 8202
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6457
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5838
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3722
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3026
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2646
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2224
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2111
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1877
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1621
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1395
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 575
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 368
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 263
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 4
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 68891,
+        "total_pages": 6890
+    }
+}

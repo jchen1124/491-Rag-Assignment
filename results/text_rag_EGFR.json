@@ -1,0 +1,78 @@
+{
+    "system": "Text RAG",
+    "gene": "EGFR",
+    "query": "Which chemicals negatively correlate with EGFR, inhibit its protein activity, or reduce its expression?",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "qwen2.5:7b",
+    "context_size": 4096,
+    "num_pages": 5,
+    "chunk_size": 80,
+    "overlap": 20,
+    "top_k": 10,
+    "total_articles": 47,
+    "total_chunks": 193,
+    "retrieved_passages": [
+        {
+            "pmid": "37873645",
+            "title": "The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.",
+            "text": "as novel therapeutics for human diseases by triggering protein degradation. To date, various potent and specific EGFR PROTACs have been discovered and some of them have entered clinical trials. AREAS COVERED: This review provides an overview of EGFR degraders in patents from 2016 to 2022. It provides an update of the discovery strategies, chemical structures, and molecular profiling of all available EGFR PROTACs. SciFinder, PubMed, Web of Science, EPO, and CNIPA databases were used for searching the literature and patents",
+            "score": 0.6303871870040894
+        },
+        {
+            "pmid": "33210573",
+            "title": "EGFR and anti-EGFR nanobodies: review and update.",
+            "text": "targeting, and recent developments in anti-EGFR Nbs. To gain sound insight into the issue at hand, we focused on the most powerful anti-EGFR Nbs.",
+            "score": 0.6077775955200195
+        },
+        {
+            "pmid": "37873645",
+            "title": "The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.",
+            "text": "available EGFR PROTACs. SciFinder, PubMed, Web of Science, EPO, and CNIPA databases were used for searching the literature and patents for EGFR PROTACs. EXPERT OPINION: By employing the PROTAC technology, highly potent and selective EGFR degraders based on four generation EGFR inhibitors have been developed, which offer a new strategy to target EGFR mutations and overcome the drug resistance. Despite the satisfactory result in vitro and in vivo studies, their therapeutic value awaits more rigorous preclinical testing and clinical investigation.",
+            "score": 0.5626815557479858
+        },
+        {
+            "pmid": "36555466",
+            "title": "Expanding the Therapeutic Window of EGFR-Targeted PE24 Immunotoxin for EGFR-Overexpressing Cancers by Tailoring the EGFR Binding Affinity.",
+            "text": "Immunotoxins (ITs), which are toxin-fused tumor antigen-specific antibody chimeric proteins, have been developed to selectively kill targeted cancer cells. The epidermal growth factor receptor (EGFR) is an attractive target for the development of anti-EGFR ITs against solid tumors due to its overexpression on the cell surface of various solid tumors. However, the low basal level expression of EGFR in normal tissue cells can cause undesirable on-target/off-tumor toxicity and reduce the therapeutic window of anti-EGFR ITs. Here, based on an anti-EGFR",
+            "score": 0.5623916387557983
+        },
+        {
+            "pmid": "34557754",
+            "title": "Acquired resistance to third-generation EGFR-TKIs and emerging next-generation EGFR inhibitors.",
+            "text": "summarize the molecular mechanisms underlying resistance to third-generation EGFR inhibitors and the ongoing efforts to address and overcome this chemoresistance. We also discuss the current status of fourth-generation EGFR inhibitors, which are of great value in overcoming resistance to EGFR inhibitors that appear to have greater therapeutic benefits in the clinic.",
+            "score": 0.5610590577125549
+        },
+        {
+            "pmid": "36872052",
+            "title": "[Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].",
+            "text": "How to detect it comprehensively and accurately in clinical practice, so as to enable more patients to benefit from targeted therapy, is a very important and urgent problem to be solved. This review introduces the molecular typing of EGFR ex20ins, then discusses the importance of EGFR ex20ins detection and the differences of various detection methods, and summarizes the research and development of new drugs progress of EGFR ex20ins, in order to optimize the diagnosis and treatment path of EGFR ex20ins",
+            "score": 0.5501525402069092
+        },
+        {
+            "pmid": "36872052",
+            "title": "[Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].",
+            "text": "approval of new specific targeted drugs for EGFR ex20ins in Food and Drug Administration (FDA) and other national regulatory agencies, the development and clinical research of targeted drugs for EGFR ex20ins in China have also developed rapidly and Mobocertinib has been approved recently in China. It is worth noting that EGFR ex20ins is a variant type with strong molecular heterogeneity. How to detect it comprehensively and accurately in clinical practice, so as to enable more patients to benefit from targeted",
+            "score": 0.534687876701355
+        },
+        {
+            "pmid": "39988437",
+            "title": "[Real-world Study of Icotinib in EGFR Mutant Non-small Cell Lung Cancer  : Based on the Therapeutic Drug Monitoring].",
+            "text": "ng/mL, respectively (P=0.017). The median value of drug concentrations for patients who did not experience adverse reactions during treatment and those who experienced adverse reactions were 997.0 and 828.6 ng/mL, respectively (P=0.538). CONCLUSIONS: Icotinib demonstrates good therapeutic effect and tolerable toxicity on the EGFR gene mutant NSCLC. There is a certain negative correlation between the plasma drug concentration of Icotinib and its efficacy, while there seems no significant correlation with safety.",
+            "score": 0.5334683060646057
+        },
+        {
+            "pmid": "39275996",
+            "title": "Analysis of EGFR binding hotspots for design of new EGFR inhibitory biologics.",
+            "text": "observed binding motifs serve as the basis for rational design of new EGFR targeted biologics, such as peptides, antibodies, and nanobodies.",
+            "score": 0.528860330581665
+        },
+        {
+            "pmid": "36872052",
+            "title": "[Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].",
+            "text": "development of new drugs progress of EGFR ex20ins, in order to optimize the diagnosis and treatment path of EGFR ex20ins patients by selecting accurate, rapid and appropriate detection methods, so as to improve the clinical benefits of the patients. : .",
+            "score": 0.5236243009567261
+        }
+    ],
+    "prompt": "\n    Using only the provided article passages, identify up to\n    three chemicals that have evidence of a negative\n    relationship with EGFR.\n\n    For each chemical, provide:\n    1. Chemical name\n    2. Supporting PMID\n    3. A short exact excerpt from the passage\n    4. An explanation of what the evidence supports\n\n    Distinguish between reduced gene expression, reduced\n    protein levels, and inhibition of protein activity.\n\n    Do not invent chemicals, citations, publication counts,\n    or evidence. Return fewer than three candidates if\n    there is insufficient evidence.\n\n    Article passages:\n    PMID: 37873645\nTitle: The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.\nText: as novel therapeutics for human diseases by triggering protein degradation. To date, various potent and specific EGFR PROTACs have been discovered and some of them have entered clinical trials. AREAS COVERED: This review provides an overview of EGFR degraders in patents from 2016 to 2022. It provides an update of the discovery strategies, chemical structures, and molecular profiling of all available EGFR PROTACs. SciFinder, PubMed, Web of Science, EPO, and CNIPA databases were used for searching the literature and patents\n\nPMID: 33210573\nTitle: EGFR and anti-EGFR nanobodies: review and update.\nText: targeting, and recent developments in anti-EGFR Nbs. To gain sound insight into the issue at hand, we focused on the most powerful anti-EGFR Nbs.\n\nPMID: 37873645\nTitle: The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.\nText: available EGFR PROTACs. SciFinder, PubMed, Web of Science, EPO, and CNIPA databases were used for searching the literature and patents for EGFR PROTACs. EXPERT OPINION: By employing the PROTAC technology, highly potent and selective EGFR degraders based on four generation EGFR inhibitors have been developed, which offer a new strategy to target EGFR mutations and overcome the drug resistance. Despite the satisfactory result in vitro and in vivo studies, their therapeutic value awaits more rigorous preclinical testing and clinical investigation.\n\nPMID: 36555466\nTitle: Expanding the Therapeutic Window of EGFR-Targeted PE24 Immunotoxin for EGFR-Overexpressing Cancers by Tailoring the EGFR Binding Affinity.\nText: Immunotoxins (ITs), which are toxin-fused tumor antigen-specific antibody chimeric proteins, have been developed to selectively kill targeted cancer cells. The epidermal growth factor receptor (EGFR) is an attractive target for the development of anti-EGFR ITs against solid tumors due to its overexpression on the cell surface of various solid tumors. However, the low basal level expression of EGFR in normal tissue cells can cause undesirable on-target/off-tumor toxicity and reduce the therapeutic window of anti-EGFR ITs. Here, based on an anti-EGFR\n\nPMID: 34557754\nTitle: Acquired resistance to third-generation EGFR-TKIs and emerging next-generation EGFR inhibitors.\nText: summarize the molecular mechanisms underlying resistance to third-generation EGFR inhibitors and the ongoing efforts to address and overcome this chemoresistance. We also discuss the current status of fourth-generation EGFR inhibitors, which are of great value in overcoming resistance to EGFR inhibitors that appear to have greater therapeutic benefits in the clinic.\n\nPMID: 36872052\nTitle: [Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].\nText: How to detect it comprehensively and accurately in clinical practice, so as to enable more patients to benefit from targeted therapy, is a very important and urgent problem to be solved. This review introduces the molecular typing of EGFR ex20ins, then discusses the importance of EGFR ex20ins detection and the differences of various detection methods, and summarizes the research and development of new drugs progress of EGFR ex20ins, in order to optimize the diagnosis and treatment path of EGFR ex20ins\n\nPMID: 36872052\nTitle: [Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].\nText: approval of new specific targeted drugs for EGFR ex20ins in Food and Drug Administration (FDA) and other national regulatory agencies, the development and clinical research of targeted drugs for EGFR ex20ins in China have also developed rapidly and Mobocertinib has been approved recently in China. It is worth noting that EGFR ex20ins is a variant type with strong molecular heterogeneity. How to detect it comprehensively and accurately in clinical practice, so as to enable more patients to benefit from targeted\n\nPMID: 39988437\nTitle: [Real-world Study of Icotinib in EGFR Mutant Non-small Cell Lung Cancer  : Based on the Therapeutic Drug Monitoring].\nText: ng/mL, respectively (P=0.017). The median value of drug concentrations for patients who did not experience adverse reactions during treatment and those who experienced adverse reactions were 997.0 and 828.6 ng/mL, respectively (P=0.538). CONCLUSIONS: Icotinib demonstrates good therapeutic effect and tolerable toxicity on the EGFR gene mutant NSCLC. There is a certain negative correlation between the plasma drug concentration of Icotinib and its efficacy, while there seems no significant correlation with safety.\n\nPMID: 39275996\nTitle: Analysis of EGFR binding hotspots for design of new EGFR inhibitory biologics.\nText: observed binding motifs serve as the basis for rational design of new EGFR targeted biologics, such as peptides, antibodies, and nanobodies.\n\nPMID: 36872052\nTitle: [Progress in Detection of EGFR Exon 20 Insertion Mutation and Targeted Therapies  : in Non-small Cell Lung Cancer].\nText: development of new drugs progress of EGFR ex20ins, in order to optimize the diagnosis and treatment path of EGFR ex20ins patients by selecting accurate, rapid and appropriate detection methods, so as to improve the clinical benefits of the patients. : .\n    ",
+    "answer": "Based on the provided article passages, there is insufficient evidence to identify any chemicals that have a negative relationship with EGFR through reduced gene expression, reduced protein levels, or inhibition of protein activity. The articles primarily discuss various strategies and technologies for targeting EGFR but do not provide specific information about chemicals that negatively interact with EGFR in the ways requested.\n\nTherefore, I cannot provide three chemicals as per your request due to the lack of relevant evidence in the given passages."
+}

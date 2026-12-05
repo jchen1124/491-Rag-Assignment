@@ -1,0 +1,3058 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/publications/export/biocjson?pmids=33045273%2C38154421%2C33573047%2C39286616%2C41230865%2C32735158%2C38794923%2C36682326%2C34728073%2C35777843",
+    "retrieved_at": "2026-12-05T23:07:38.158543+00:00",
+    "response": {
+        "PubTator3": [
+            {
+                "_id": "32735158|None",
+                "id": "32735158",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Expert Opin Biol Ther. 2021 Jan;21(1):29-36. doi: 10.1080/14712598.2020.1802421. ",
+                            "year": "2021",
+                            "type": "title",
+                            "authors": "Dey M, Zhao SS, Moots RJ"
+                        },
+                        "offset": 0,
+                        "text": "Anti-TNF biosimilars in rheumatology: the end of an era?",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 57,
+                        "text": "INTRODUCTION: Tumor necrosis factor inhibitors (TNFi) have revolutionized the treatment of rheumatic diseases. Whilst extremely efficacious, the original TNFi also carried a high acquisition cost that limited their use. 'Biosimilar' TNFi's, developed on expiry of the patents for the biooriginators, have comparable efficacy and safety, are less expensive and provide the potential to improve access to these effective therapies in a more cost-effective manner. AREAS COVERED: The background and development of TNFis, their biosimilars and follow on 'copycat' drugs are discussed, together with their use in both developed and developing countries, focusing on the potential to enhance access to effective targeted therapies. EXPERT OPINION: Bridging the economic gap to facilitate universal access to anti-TNF biosimilars has been largely unsuccessful, driving the development of copycat mimics in developing countries. Meanwhile, the more recent introduction of targeted synthetic disease-modifying drugs has provided cheaper, equally effective treatments for rheumatic diseases that are conveniently delivered by mouth. We review the TNF biosimilars in rheumatic diseases, their role in a rapidly evolving treatment landscape, and speculate about the future for this iconic therapeutic class.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "5",
+                                "infons": {
+                                    "identifier": "MESH:D012216",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D012216"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D012216",
+                                    "biotype": "disease",
+                                    "name": "Rheumatic Diseases",
+                                    "accession": "@DISEASE_Rheumatic_Diseases"
+                                },
+                                "text": "rheumatic diseases",
+                                "locations": [
+                                    {
+                                        "offset": 148,
+                                        "length": 18
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "6",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "TNFis",
+                                "locations": [
+                                    {
+                                        "offset": 568,
+                                        "length": 5
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "7",
+                                "infons": {
+                                    "identifier": "MESH:D012216",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D012216"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D012216",
+                                    "biotype": "disease",
+                                    "name": "Rheumatic Diseases",
+                                    "accession": "@DISEASE_Rheumatic_Diseases"
+                                },
+                                "text": "rheumatic diseases",
+                                "locations": [
+                                    {
+                                        "offset": 1119,
+                                        "length": 18
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "8",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1194,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "9",
+                                "infons": {
+                                    "identifier": "MESH:D012216",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D012216"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D012216",
+                                    "biotype": "disease",
+                                    "name": "Rheumatic Diseases",
+                                    "accession": "@DISEASE_Rheumatic_Diseases"
+                                },
+                                "text": "rheumatic diseases",
+                                "locations": [
+                                    {
+                                        "offset": 1213,
+                                        "length": 18
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [
+                    {
+                        "id": "R1",
+                        "infons": {
+                            "score": "0.987",
+                            "role1": {
+                                "identifier": "MESH:D012216",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D012216"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D012216",
+                                "biotype": "disease",
+                                "name": "Rheumatic Diseases",
+                                "accession": "@DISEASE_Rheumatic_Diseases"
+                            },
+                            "role2": {
+                                "identifier": "7124",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    7124
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 7124,
+                                "biotype": "gene",
+                                "name": "TNF",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "0",
+                                "role": "4,3"
+                            }
+                        ]
+                    }
+                ],
+                "pmid": 32735158,
+                "pmcid": null,
+                "meta": {},
+                "date": "2021-01-01T00:00:00Z",
+                "journal": "Expert Opin Biol Ther",
+                "authors": [
+                    "Dey M",
+                    "Zhao SS",
+                    "Moots RJ"
+                ],
+                "relations_display": [
+                    {
+                        "name": "associate|@DISEASE_Rheumatic_Diseases|@GENE_TNF"
+                    }
+                ]
+            },
+            {
+                "_id": "33045273|None",
+                "id": "33045273",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Dev Comp Immunol. 2021 Feb;115:103884. doi: 10.1016/j.dci.2020.103884. Epub 2020 ",
+                            "year": "2021",
+                            "type": "title",
+                            "authors": "Li K, Qiu H, Yan J, Shen X, Wei X, Duan M, Yang J"
+                        },
+                        "offset": 0,
+                        "text": "The involvement of TNF-alpha and TNF-beta as proinflammatory cytokines in lymphocyte-mediated adaptive immunity of Nile tilapia by initiating apoptosis.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "1",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Nile tilapia",
+                                "locations": [
+                                    {
+                                        "offset": 115,
+                                        "length": 12
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 153,
+                        "text": "Tumor necrosis factors (TNFs) are pleiotropic cytokines with important functions in homeostasis and disease pathogenesis. Recent advances have shown that TNFs are also involved in the regulation of adaptive immune responses. However, the knowledge about how TNF participates in and regulates adaptive immune response in early vertebrates is still limited. In present study, we identified two isoforms of TNF, TNF-alpha and TNF-beta, from Nile tilapia Oreochromis niloticus (On-TNF-alpha and beta). After analyzing the sequence characteristics, we investigated their regulatory roles in adaptive immune response of this fish species. On-TNF-alpha and beta are evolutionarily conserved compare with their homologs from other vertebrates. Both TNFs were distributed in a wide range of tissues in O. niloticus, and with relative higher expression level in gill. After the animals were infected by Streptococcus agalactiae, mRNA levels of On-TNF-alpha and TNF-beta in spleen lymphocytes were significantly upregulated during the primary response stage of adaptive immunity. Meanwhile, both TNF proteins in spleen lymphocytes were also dramatically elevated during the adaptive immune stage after bacterial infection. These results indicate the potential participation of On-TNF-alpha and TNF-beta in adaptive immune response of Nile tilapia. Furthermore, On-TNF-alpha and beta transcripts were obviously augmented, once spleen lymphocytes were activated by T cell-specific mitogen PHA. More importantly, both recombinant On-TNF-alpha and beta could induce the apoptosis of head-kidney leukocytes of Nile tilapia. And On-TNF-beta but not On-TNF-alpha promoted the apoptosis by activating caspase-8 in the target cells. Altogether, our study revealed that TNF-alpha and TNF-beta participated in the lymphocyte-mediated adaptive immune response of Nile tilapia by initiating the apoptosis, and thus shed novel perspective for the regulatory mechanism of adaptive immunity in teleost.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "10",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Nile tilapia",
+                                "locations": [
+                                    {
+                                        "offset": 591,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "11",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Oreochromis niloticus",
+                                "locations": [
+                                    {
+                                        "offset": 604,
+                                        "length": 21
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "12",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "O. niloticus",
+                                "locations": [
+                                    {
+                                        "offset": 946,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "13",
+                                "infons": {
+                                    "identifier": "1311",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        1311
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 1311,
+                                    "biotype": "species",
+                                    "name": "1311",
+                                    "accession": null
+                                },
+                                "text": "Streptococcus agalactiae",
+                                "locations": [
+                                    {
+                                        "offset": 1046,
+                                        "length": 24
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "14",
+                                "infons": {
+                                    "identifier": "MESH:D001424",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001424"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001424",
+                                    "biotype": "disease",
+                                    "name": "Bacterial Infections",
+                                    "accession": "@DISEASE_Bacterial_Infections"
+                                },
+                                "text": "bacterial infection",
+                                "locations": [
+                                    {
+                                        "offset": 1344,
+                                        "length": 19
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "15",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Nile tilapia",
+                                "locations": [
+                                    {
+                                        "offset": 1476,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "16",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Nile tilapia",
+                                "locations": [
+                                    {
+                                        "offset": 1747,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "17",
+                                "infons": {
+                                    "identifier": "8128",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        8128
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 8128,
+                                    "biotype": "species",
+                                    "name": "8128",
+                                    "accession": null
+                                },
+                                "text": "Nile tilapia",
+                                "locations": [
+                                    {
+                                        "offset": 1993,
+                                        "length": 12
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 33045273,
+                "pmcid": null,
+                "meta": {},
+                "date": "2021-02-01T00:00:00Z",
+                "journal": "Dev Comp Immunol",
+                "authors": [
+                    "Li K",
+                    "Qiu H",
+                    "Yan J",
+                    "Shen X",
+                    "Wei X",
+                    "Duan M",
+                    "Yang J"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "33573047|None",
+                "id": "33573047",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "J Clin Med. 2021 Jan 29;10(3):487. doi: 10.3390/jcm10030487.",
+                            "year": "2021",
+                            "article-id_pmc": "PMC7866419",
+                            "type": "title",
+                            "authors": "Vial G, Lambert C, Pereira B, Couderc M, Malochet-Guinamand S, Mathieu S, Pickering ME, Soubrier M, Tournadre A"
+                        },
+                        "offset": 0,
+                        "text": "The Effect of TNF and Non-TNF-Targeted Biologics on Body Composition in Rheumatoid Arthritis.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "3",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 14,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "4",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 26,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "5",
+                                "infons": {
+                                    "identifier": "MESH:D001172",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001172"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001172",
+                                    "biotype": "disease",
+                                    "name": "Arthritis Rheumatoid",
+                                    "accession": "@DISEASE_Arthritis_Rheumatoid"
+                                },
+                                "text": "Rheumatoid Arthritis",
+                                "locations": [
+                                    {
+                                        "offset": 72,
+                                        "length": 20
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 94,
+                        "text": "Rheumatoid arthritis (RA) is associated with a decrease in lean mass and stability or even an increase in fat and ectopic adipose tissue. A few data are available on body composition changes under treatment, and data are still controversial. Body composition was assessed before initiation of biologic disease-modifying antirheumatic drug (bDMARD) and after 6 and 12 months of stable treatment. Eighty-three RA patients were included (75% of women, mean age 58.5 +- 10.8 years) of whom 47 patients treated with TNF inhibitor (TNFi), 18 with non-TNF-targeted biologic (Non-TNFi), and 18 with conventional DMARD (cDMARD) alone. In the TNFi group, total lean mass, fat-free mass index, and skeletal muscle mass index significantly increased at 1 year. An increase in subcutaneous adipose tissue (SAT) without change for the visceral or body fat composition was associated. These changes were associated with an improvement in strength and walking test. In non-TNFi or cDMARD groups, no significant changes for body composition or muscle function were observed at 1 year. However, no significant differences for treatment x time interaction were noted between group treatments. In active RA patients starting first bDMARD, treatment with TNFi over 1 year was associated with favorable changes of the body composition and muscle function.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "20",
+                                "infons": {
+                                    "identifier": "MESH:D001172",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001172"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001172",
+                                    "biotype": "disease",
+                                    "name": "Arthritis Rheumatoid",
+                                    "accession": "@DISEASE_Arthritis_Rheumatoid"
+                                },
+                                "text": "Rheumatoid arthritis",
+                                "locations": [
+                                    {
+                                        "offset": 94,
+                                        "length": 20
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "21",
+                                "infons": {
+                                    "identifier": "MESH:D001172",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001172"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001172",
+                                    "biotype": "disease",
+                                    "name": "Arthritis Rheumatoid",
+                                    "accession": "@DISEASE_Arthritis_Rheumatoid"
+                                },
+                                "text": "RA",
+                                "locations": [
+                                    {
+                                        "offset": 116,
+                                        "length": 2
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "22",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "bDMARD",
+                                "locations": [
+                                    {
+                                        "offset": 434,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "23",
+                                "infons": {
+                                    "identifier": "MESH:D001172",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001172"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001172",
+                                    "biotype": "disease",
+                                    "name": "Arthritis Rheumatoid",
+                                    "accession": "@DISEASE_Arthritis_Rheumatoid"
+                                },
+                                "text": "RA",
+                                "locations": [
+                                    {
+                                        "offset": 502,
+                                        "length": 2
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "24",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 505,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "25",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "women",
+                                "locations": [
+                                    {
+                                        "offset": 536,
+                                        "length": 5
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "26",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 583,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "27",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 605,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "28",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 639,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "29",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "cDMARD",
+                                "locations": [
+                                    {
+                                        "offset": 705,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "30",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "cDMARD",
+                                "locations": [
+                                    {
+                                        "offset": 1059,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "31",
+                                "infons": {
+                                    "identifier": "MESH:D001172",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D001172"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D001172",
+                                    "biotype": "disease",
+                                    "name": "Arthritis Rheumatoid",
+                                    "accession": "@DISEASE_Arthritis_Rheumatoid"
+                                },
+                                "text": "RA",
+                                "locations": [
+                                    {
+                                        "offset": 1278,
+                                        "length": 2
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "32",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 1281,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "33",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "bDMARD",
+                                "locations": [
+                                    {
+                                        "offset": 1305,
+                                        "length": 6
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 33573047,
+                "pmcid": null,
+                "meta": {},
+                "date": "2021-01-29T00:00:00Z",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Vial G",
+                    "Lambert C",
+                    "Pereira B",
+                    "Couderc M",
+                    "Malochet-Guinamand S",
+                    "Mathieu S",
+                    "Pickering ME",
+                    "Soubrier M",
+                    "Tournadre A"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "34728073|None",
+                "id": "34728073",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "J Neurol Sci. 2022 Jan 15;432:120044. doi: 10.1016/j.jns.2021.120044. Epub 2021 ",
+                            "year": "2022",
+                            "type": "title",
+                            "authors": "Redenbaugh V, Flanagan EP, Floris V, Zara P, Bhatti MT, Sanchez F, Koster M, Mariotto S, Pittock SJ, Chen JJ, Cauli A, Solla P, Sechi E"
+                        },
+                        "offset": 0,
+                        "text": "Exposure to TNF inhibitors is rare at MOGAD presentation.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "1",
+                                "infons": {
+                                    "type": "Disease",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "disease"
+                                },
+                                "text": "MOGAD",
+                                "locations": [
+                                    {
+                                        "offset": 38,
+                                        "length": 5
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 58,
+                        "text": "",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 34728073,
+                "pmcid": null,
+                "meta": {},
+                "date": "2022-01-15T00:00:00Z",
+                "journal": "J Neurol Sci",
+                "authors": [
+                    "Redenbaugh V",
+                    "Flanagan EP",
+                    "Floris V",
+                    "Zara P",
+                    "Bhatti MT",
+                    "Sanchez F",
+                    "Koster M",
+                    "Mariotto S",
+                    "Pittock SJ",
+                    "Chen JJ",
+                    "Cauli A",
+                    "Solla P",
+                    "Sechi E"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "35777843|None",
+                "id": "35777843",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Cleve Clin J Med. 2022 Jul 1;89(7):368-370. doi: 10.3949/ccjm.89a.21128.",
+                            "year": "2022",
+                            "type": "title",
+                            "authors": "Chatterjee S"
+                        },
+                        "offset": 0,
+                        "text": "Unraveling a challenging diagnosis: Role of a TNF inhibitor.",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 61,
+                        "text": "",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 35777843,
+                "pmcid": null,
+                "meta": {},
+                "date": "2022-07-01T00:00:00Z",
+                "journal": "Cleve Clin J Med",
+                "authors": [
+                    "Chatterjee S"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "36682326|None",
+                "id": "36682326",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Comput Biol Chem. 2023 Apr;103:107823. doi: 10.1016/j.compbiolchem.2023.107823. ",
+                            "year": "2023",
+                            "type": "title",
+                            "authors": "Dhusia K, Su Z, Wu Y"
+                        },
+                        "offset": 0,
+                        "text": "Computational analyses of the interactome between TNF and TNFR superfamilies.",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 78,
+                        "text": "Proteins in the tumor necrosis factor (TNF) superfamily (TNFSF) regulate diverse cellular processes by interacting with their receptors in the TNF receptor (TNFR) superfamily (TNFRSF). Ligands and receptors in these two superfamilies form a complicated network of interactions, in which the same ligand can bind to different receptors and the same receptor can be shared by different ligands. In order to study these interactions on a systematic level, a TNFSF-TNFRSF interactome was constructed in this study by searching the database which consists of both experimentally measured and computationally predicted protein-protein interactions (PPIs). The interactome contains a total number of 194 interactions between 18 TNFSF ligands and 29 TNFRSF receptors in human. We modeled the structure for each ligand-receptor interaction in the network. Their binding affinities were further computationally estimated based on modeled structures. Our computational outputs, which are all publicly accessible, serve as a valuable addition to the currently limited experimental resources to study TNF-mediated cell signaling.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "4",
+                                "infons": {
+                                    "identifier": "8744",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "55782",
+                                    "valid": true,
+                                    "normalized": [
+                                        8744
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 8744,
+                                    "biotype": "gene",
+                                    "name": "TNFSF9",
+                                    "accession": "@GENE_TNFSF9"
+                                },
+                                "text": "TNFSF",
+                                "locations": [
+                                    {
+                                        "offset": 135,
+                                        "length": 5
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "5",
+                                "infons": {
+                                    "identifier": "8744",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "55782",
+                                    "valid": true,
+                                    "normalized": [
+                                        8744
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 8744,
+                                    "biotype": "gene",
+                                    "name": "TNFSF9",
+                                    "accession": "@GENE_TNFSF9"
+                                },
+                                "text": "TNFSF",
+                                "locations": [
+                                    {
+                                        "offset": 533,
+                                        "length": 5
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "6",
+                                "infons": {
+                                    "identifier": "8744",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "55782",
+                                    "valid": true,
+                                    "normalized": [
+                                        8744
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 8744,
+                                    "biotype": "gene",
+                                    "name": "TNFSF9",
+                                    "accession": "@GENE_TNFSF9"
+                                },
+                                "text": "TNFSF",
+                                "locations": [
+                                    {
+                                        "offset": 799,
+                                        "length": 5
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "7",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "human",
+                                "locations": [
+                                    {
+                                        "offset": 840,
+                                        "length": 5
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 36682326,
+                "pmcid": null,
+                "meta": {},
+                "date": "2023-04-01T00:00:00Z",
+                "journal": "Comput Biol Chem",
+                "authors": [
+                    "Dhusia K",
+                    "Su Z",
+                    "Wu Y"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "38154421|None",
+                "id": "38154421",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Curr Opin Immunol;2023Dec27; 86 102409. doi:10.1016/j.coi.2023.102409",
+                            "year": "2023",
+                            "type": "title",
+                            "authors": "Alim LF, Keane C, Souza-Fonseca-Guimaraes F, "
+                        },
+                        "offset": 0,
+                        "text": "Molecular mechanisms of tumour necrosis factor signalling via TNF receptor 1 and TNF receptor 2 in the tumour microenvironment.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "1",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "tumour",
+                                "locations": [
+                                    {
+                                        "offset": 103,
+                                        "length": 6
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 128,
+                        "text": "Tumour necrosis factor (TNF) is a primary mediator of inflammatory processes by facilitating cell death, immune cell activation and triggering of inflammation. In the cancer context, research has revealed TNF as a multifaceted cytokine that can be both pro- or anti-tumorigenic depending on what context is observed. We explore the plethora of ways that TNF and its receptors manipulate the functional and phenotypic characteristics in the tumour microenvironment (TME) on both tumour cells and immune cells, promoting either tumour elimination or progression. Here, we discuss the latest cutting-edge TNF-focused biologics currently in clinical translation that modifies the TME to derive greater immune responses and therapeutic outcomes, and further give perspectives on the future of targeting TNF in the context of cancer by emerging technological approaches.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "14",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 152,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "15",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 182,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "16",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammation",
+                                "locations": [
+                                    {
+                                        "offset": 274,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "17",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "cancer",
+                                "locations": [
+                                    {
+                                        "offset": 295,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "18",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 333,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "19",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 482,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "20",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "tumour",
+                                "locations": [
+                                    {
+                                        "offset": 568,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "21",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "tumour",
+                                "locations": [
+                                    {
+                                        "offset": 606,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "22",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "tumour",
+                                "locations": [
+                                    {
+                                        "offset": 654,
+                                        "length": 6
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "23",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 730,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "24",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 926,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "25",
+                                "infons": {
+                                    "identifier": "MESH:D009369",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D009369"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D009369",
+                                    "biotype": "disease",
+                                    "name": "Neoplasms",
+                                    "accession": "@DISEASE_Neoplasms"
+                                },
+                                "text": "cancer",
+                                "locations": [
+                                    {
+                                        "offset": 948,
+                                        "length": 6
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [
+                    {
+                        "id": "R1",
+                        "infons": {
+                            "score": "0.9994",
+                            "role1": {
+                                "identifier": "MESH:D009369",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D009369"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D009369",
+                                "biotype": "disease",
+                                "name": "Neoplasms",
+                                "accession": "@DISEASE_Neoplasms"
+                            },
+                            "role2": {
+                                "identifier": "7124",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    7124
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 7124,
+                                "biotype": "gene",
+                                "name": "TNF",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "0",
+                                "role": "4,5"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R2",
+                        "infons": {
+                            "score": "0.9988",
+                            "role1": {
+                                "identifier": "MESH:D007249",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D007249"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D007249",
+                                "biotype": "disease",
+                                "name": "Inflammation",
+                                "accession": "@DISEASE_Inflammation"
+                            },
+                            "role2": {
+                                "identifier": "7124",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    7124
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 7124,
+                                "biotype": "gene",
+                                "name": "TNF",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "1",
+                                "role": "2,1"
+                            }
+                        ]
+                    }
+                ],
+                "pmid": 38154421,
+                "pmcid": null,
+                "meta": {},
+                "date": "2023-12-27T00:00:00Z",
+                "journal": "Curr Opin Immunol",
+                "authors": [
+                    "Alim LF",
+                    "Keane C",
+                    "Souza-Fonseca-Guimaraes F"
+                ],
+                "relations_display": [
+                    {
+                        "name": "associate|@DISEASE_Neoplasms|@GENE_TNF"
+                    },
+                    {
+                        "name": "associate|@DISEASE_Inflammation|@GENE_TNF"
+                    }
+                ]
+            },
+            {
+                "_id": "38794923|None",
+                "id": "38794923",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "J Eur Acad Dermatol Venereol;2024Jun; 38 (6) 995. doi:10.1111/jdv.20017",
+                            "year": "2024",
+                            "type": "title",
+                            "authors": "Gelfand JM, Garshick M, "
+                        },
+                        "offset": 0,
+                        "text": "TNF inhibitors and cardiovascular risk: Friend or foe?",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 55,
+                        "text": "",
+                        "sentences": [],
+                        "annotations": [],
+                        "relations": []
+                    }
+                ],
+                "relations": [],
+                "pmid": 38794923,
+                "pmcid": null,
+                "meta": {},
+                "date": "2024-06-01T00:00:00Z",
+                "journal": "J Eur Acad Dermatol Venereol",
+                "authors": [
+                    "Gelfand JM",
+                    "Garshick M"
+                ],
+                "relations_display": []
+            },
+            {
+                "_id": "39286616|None",
+                "id": "39286616",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "type": "title",
+                            "article-id_pmc": "PMC11402298"
+                        },
+                        "offset": 0,
+                        "text": "TNF Promoter Hypomethylation Is Associated With Mucosal Inflammation in IBD and Anti-TNF Response.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "3",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 0,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "4",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "Mucosal Inflammation",
+                                "locations": [
+                                    {
+                                        "offset": 48,
+                                        "length": 20
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "5",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 72,
+                                        "length": 3
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 99,
+                        "text": "Background and Aims: Inflammatory bowel diseases (IBDs) are chronic inflammatory conditions influenced heavily by environmental factors. DNA methylation is a form of epigenetic regulation linking environmental stimuli to gene expression changes and inflammation. Here, we investigated how DNA methylation of the tumor necrosis factor (TNF) promoter differs between inflamed and uninflamed mucosa of IBD patients, including anti-TNF responders and nonresponders. Methods: We obtained mucosal biopsies from 200 participants (133 IBDs and 67 controls) and analyzed TNF promoter methylation using bisulfite sequencing, comparing inflamed with uninflamed segments, in addition to paired inflamed/uninflamed samples from individual patients. We conducted similar analyses on purified intestinal epithelial cells from bowel resections. We also compared TNF methylation levels of inflamed and uninflamed mucosa from a separate cohort of 15 anti-TNF responders and 17 nonresponders. Finally, we sequenced DNA methyltransferase genes to identify rare variants in IBD patients and functionally tested them using rescue experiments in a zebrafish genetic model of DNA methylation deficiency. Results: TNF promoter methylation levels were decreased in inflamed mucosa of IBD patients and correlated with disease severity. Isolated intestinal epithelial cells from inflamed tissue showed proportional decreases in TNF methylation. Anti-TNF nonresponders showed lower levels of TNF methylation than responders in uninflamed mucosa. Our sequencing analysis revealed 2 missense variants in DNA methyltransferase 1, 1 of which had reduced function in vivo. Conclusion: Our study reveals an association of TNF promoter hypomethylation with mucosal inflammation, suggesting that IBD patients may be particularly sensitive to inflammatory environmental insults affecting DNA methylation. Together, our analyses indicate that TNF promoter methylation analysis may aid in the characterization of IBD status and evaluation of anti-TNF therapy response.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "35",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "Inflammatory bowel diseases",
+                                "locations": [
+                                    {
+                                        "offset": 120,
+                                        "length": 27
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "36",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBDs",
+                                "locations": [
+                                    {
+                                        "offset": 149,
+                                        "length": 4
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "37",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 167,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "38",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammation",
+                                "locations": [
+                                    {
+                                        "offset": 348,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "39",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "tumor necrosis factor",
+                                "locations": [
+                                    {
+                                        "offset": 411,
+                                        "length": 21
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "40",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 434,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "41",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 498,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "42",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 502,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "43",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBDs",
+                                "locations": [
+                                    {
+                                        "offset": 626,
+                                        "length": 4
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "44",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 661,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "45",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 825,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "46",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 945,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "47",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 1152,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "48",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 1156,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "49",
+                                "infons": {
+                                    "identifier": "7955",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        7955
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 7955,
+                                    "biotype": "species",
+                                    "name": "7955",
+                                    "accession": null
+                                },
+                                "text": "zebrafish",
+                                "locations": [
+                                    {
+                                        "offset": 1224,
+                                        "length": 9
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "50",
+                                "infons": {
+                                    "identifier": "MESH:D049914",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D049914"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D049914",
+                                    "biotype": "disease",
+                                    "name": "DNA Repair-Deficiency Disorders",
+                                    "accession": "@DISEASE_DNA_Repair_Deficiency_Disorders"
+                                },
+                                "text": "DNA methylation deficiency",
+                                "locations": [
+                                    {
+                                        "offset": 1251,
+                                        "length": 26
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "51",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1288,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "52",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 1357,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "53",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 1361,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "54",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1499,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "55",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1562,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "56",
+                                "infons": {
+                                    "identifier": "1786",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "124071",
+                                    "valid": true,
+                                    "normalized": [
+                                        1786
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 1786,
+                                    "biotype": "gene",
+                                    "name": "DNMT1",
+                                    "accession": "@GENE_DNMT1"
+                                },
+                                "text": "DNA methyltransferase 1",
+                                "locations": [
+                                    {
+                                        "offset": 1672,
+                                        "length": 23
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "57",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1786,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "58",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "mucosal inflammation",
+                                "locations": [
+                                    {
+                                        "offset": 1820,
+                                        "length": 20
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "59",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 1858,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "60",
+                                "infons": {
+                                    "identifier": "9606",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        9606
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 9606,
+                                    "biotype": "species",
+                                    "name": "9606",
+                                    "accession": null
+                                },
+                                "text": "patients",
+                                "locations": [
+                                    {
+                                        "offset": 1862,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "61",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 1904,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "62",
+                                "infons": {
+                                    "identifier": "7124",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        7124
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 7124,
+                                    "biotype": "gene",
+                                    "name": "TNF",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 2003,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "63",
+                                "infons": {
+                                    "identifier": "MESH:D015212",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D015212"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D015212",
+                                    "biotype": "disease",
+                                    "name": "Inflammatory Bowel Diseases",
+                                    "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                                },
+                                "text": "IBD",
+                                "locations": [
+                                    {
+                                        "offset": 2072,
+                                        "length": 3
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [
+                    {
+                        "id": "R1",
+                        "infons": {
+                            "score": "0.9649",
+                            "role1": {
+                                "identifier": "MESH:D007249",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D007249"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D007249",
+                                "biotype": "disease",
+                                "name": "Inflammation",
+                                "accession": "@DISEASE_Inflammation"
+                            },
+                            "role2": {
+                                "identifier": "7124",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    7124
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 7124,
+                                "biotype": "gene",
+                                "name": "TNF",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "0",
+                                "role": "1,0"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R2",
+                        "infons": {
+                            "score": "0.9597",
+                            "role1": {
+                                "identifier": "MESH:D015212",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D015212"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D015212",
+                                "biotype": "disease",
+                                "name": "Inflammatory Bowel Diseases",
+                                "accession": "@DISEASE_Inflammatory_Bowel_Diseases"
+                            },
+                            "role2": {
+                                "identifier": "7124",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    7124
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 7124,
+                                "biotype": "gene",
+                                "name": "TNF",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "1",
+                                "role": "2,0"
+                            }
+                        ]
+                    }
+                ],
+                "pmid": 39286616,
+                "pmcid": null,
+                "meta": {},
+                "date": "2024-06-27T00:00:00Z",
+                "journal": "Gastro Hep Adv",
+                "authors": [
+                    "Levic DS",
+                    "Niedzwiecki D",
+                    "Kandakatla A",
+                    "Karlovich NS",
+                    "Juneja A",
+                    "Park J",
+                    "Stolarchuk C",
+                    "Adams S",
+                    "Willer JR",
+                    "Schaner MR",
+                    "Lian G",
+                    "Beasley C",
+                    "Marjoram L",
+                    "Flynn AD",
+                    "Valentine JF",
+                    "Onken JE",
+                    "Sheikh SZ",
+                    "Davis EE",
+                    "Evason KJ",
+                    "Garman KS",
+                    "Bagnat M"
+                ],
+                "relations_display": [
+                    {
+                        "name": "associate|@DISEASE_Inflammation|@GENE_TNF"
+                    },
+                    {
+                        "name": "associate|@DISEASE_Inflammatory_Bowel_Diseases|@GENE_TNF"
+                    }
+                ]
+            },
+            {
+                "_id": "41230865|None",
+                "id": "41230865",
+                "infons": {},
+                "passages": [
+                    {
+                        "infons": {
+                            "journal": "Biosci Rep;2025Nov05. doi:10.1042/BSR20253559",
+                            "year": "2025",
+                            "type": "title",
+                            "authors": "Aboo C, Lambertsen KL, Nasseri S, Ding M, Jensen PT, Ta TML, Ditzel N, Schr&#xf8;der HD, Stensballe A, Hejb&#xf8;l EK, Frich LH, "
+                        },
+                        "offset": 0,
+                        "text": "The effect of the nonselective TNF inhibitor etanercept, and of the selective TNF inhibitor XPro1595 on lesioned supraspinatus muscle.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "2",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 31,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "3",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 78,
+                                        "length": 3
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    },
+                    {
+                        "infons": {
+                            "type": "abstract"
+                        },
+                        "offset": 135,
+                        "text": "The cytokine tumor necrosis factor (TNF), a major regulator of inflammatory responses, exists in both a membrane bound form and a soluble form. We used  the nonselective TNF inhibitor etanercept, and the selective inhibitor XPro1595 and compared supraspinatus muscle cytokine levels, histology and proteomic signatures in mice after supraspinatus tendon tear. The aim was to investigate the effect of anti-TNF treatment in the early inflammatory response in the muscle after tendon tear. In addition, the effect on body composition and bone mineral content were compared in naive mice after two of treatment with either etanercept or XPro1595 using DEXA and micro-CT. Inhibition of TNF did not significantly affect DEXA indexes of body composition nor bone microarchitecture, apart from increased structure model index and decreased bone surface density at 14 days, and bone surface to volume ratio at two months.  Supraspinatus tendon tear caused extensive inflammatory changes in the supraspinatus muscle and initiated a regenerative response. However, TNF-inhibition did not significantly impact these processes recorded as  density in the lesioned supraspinatus muscle of macrophages and myogenin positive nuclei. Though  both inhibitors had an effect on mitochondrial proteins, particularly etanercept tended to modulate mitochondrial function, and eternacept also influezed  NF-kappaB signaling. Modulation of mitochondrial proteome, and the  influence on  NF-kappaB signaling seen after etanercept treatment could correspond with its known effect on apoptosis.",
+                        "sentences": [],
+                        "annotations": [
+                            {
+                                "id": "22",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "tumor necrosis factor",
+                                "locations": [
+                                    {
+                                        "offset": 148,
+                                        "length": 21
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "23",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 171,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "24",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 198,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "25",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 305,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "26",
+                                "infons": {
+                                    "identifier": "10090",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        10090
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 10090,
+                                    "biotype": "species",
+                                    "name": "10090",
+                                    "accession": null
+                                },
+                                "text": "mice",
+                                "locations": [
+                                    {
+                                        "offset": 457,
+                                        "length": 4
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "27",
+                                "infons": {
+                                    "identifier": "MESH:D052256",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D052256"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D052256",
+                                    "biotype": "disease",
+                                    "name": "Tendinopathy",
+                                    "accession": "@DISEASE_Tendinopathy"
+                                },
+                                "text": "supraspinatus tendon tear",
+                                "locations": [
+                                    {
+                                        "offset": 468,
+                                        "length": 25
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "28",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 541,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "29",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 568,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "30",
+                                "infons": {
+                                    "identifier": "MESH:D052256",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D052256"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D052256",
+                                    "biotype": "disease",
+                                    "name": "Tendinopathy",
+                                    "accession": "@DISEASE_Tendinopathy"
+                                },
+                                "text": "tendon tear",
+                                "locations": [
+                                    {
+                                        "offset": 610,
+                                        "length": 11
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "31",
+                                "infons": {
+                                    "identifier": "10090",
+                                    "type": "Species",
+                                    "valid": true,
+                                    "normalized": [
+                                        10090
+                                    ],
+                                    "database": "ncbi_taxonomy",
+                                    "normalized_id": 10090,
+                                    "biotype": "species",
+                                    "name": "10090",
+                                    "accession": null
+                                },
+                                "text": "mice",
+                                "locations": [
+                                    {
+                                        "offset": 715,
+                                        "length": 4
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "32",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 817,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "33",
+                                "infons": {
+                                    "identifier": "MESH:D052256",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D052256"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D052256",
+                                    "biotype": "disease",
+                                    "name": "Tendinopathy",
+                                    "accession": "@DISEASE_Tendinopathy"
+                                },
+                                "text": "Supraspinatus tendon tear",
+                                "locations": [
+                                    {
+                                        "offset": 1050,
+                                        "length": 25
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "34",
+                                "infons": {
+                                    "identifier": "MESH:D007249",
+                                    "type": "Disease",
+                                    "valid": true,
+                                    "normalized": [
+                                        "D007249"
+                                    ],
+                                    "database": "ncbi_mesh",
+                                    "normalized_id": "D007249",
+                                    "biotype": "disease",
+                                    "name": "Inflammation",
+                                    "accession": "@DISEASE_Inflammation"
+                                },
+                                "text": "inflammatory",
+                                "locations": [
+                                    {
+                                        "offset": 1093,
+                                        "length": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "35",
+                                "infons": {
+                                    "identifier": "21926",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "496",
+                                    "valid": true,
+                                    "normalized": [
+                                        21926
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 21926,
+                                    "biotype": "gene",
+                                    "name": "Tnf",
+                                    "accession": "@GENE_TNF"
+                                },
+                                "text": "TNF",
+                                "locations": [
+                                    {
+                                        "offset": 1190,
+                                        "length": 3
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "36",
+                                "infons": {
+                                    "identifier": "17928",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "1854",
+                                    "valid": true,
+                                    "normalized": [
+                                        17928
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 17928,
+                                    "biotype": "gene",
+                                    "name": "Myog",
+                                    "accession": "@GENE_MYOG"
+                                },
+                                "text": "myogenin",
+                                "locations": [
+                                    {
+                                        "offset": 1327,
+                                        "length": 8
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "37",
+                                "infons": {
+                                    "identifier": "-",
+                                    "type": "Chemical",
+                                    "valid": false,
+                                    "normalized_id": null,
+                                    "biotype": "chemical"
+                                },
+                                "text": "eternacept",
+                                "locations": [
+                                    {
+                                        "offset": 1489,
+                                        "length": 10
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "38",
+                                "infons": {
+                                    "identifier": "18033",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "2971",
+                                    "valid": true,
+                                    "normalized": [
+                                        18033
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 18033,
+                                    "biotype": "gene",
+                                    "name": "Nfkb1",
+                                    "accession": "@GENE_NFKB1"
+                                },
+                                "text": "NF-kappaB",
+                                "locations": [
+                                    {
+                                        "offset": 1516,
+                                        "length": 9
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "39",
+                                "infons": {
+                                    "identifier": "18033",
+                                    "type": "Gene",
+                                    "ncbi_homologene": "2971",
+                                    "valid": true,
+                                    "normalized": [
+                                        18033
+                                    ],
+                                    "database": "ncbi_gene",
+                                    "normalized_id": 18033,
+                                    "biotype": "gene",
+                                    "name": "Nfkb1",
+                                    "accession": "@GENE_NFKB1"
+                                },
+                                "text": "NF-kappaB",
+                                "locations": [
+                                    {
+                                        "offset": 1598,
+                                        "length": 9
+                                    }
+                                ]
+                            }
+                        ],
+                        "relations": []
+                    }
+                ],
+                "relations": [
+                    {
+                        "id": "R1",
+                        "infons": {
+                            "score": "0.9996",
+                            "role1": {
+                                "identifier": "MESH:D007249",
+                                "type": "Disease",
+                                "valid": true,
+                                "normalized": [
+                                    "D007249"
+                                ],
+                                "database": "ncbi_mesh",
+                                "normalized_id": "D007249",
+                                "biotype": "disease",
+                                "name": "Inflammation",
+                                "accession": "@DISEASE_Inflammation"
+                            },
+                            "role2": {
+                                "identifier": "21926",
+                                "type": "Gene",
+                                "valid": true,
+                                "normalized": [
+                                    21926
+                                ],
+                                "database": "ncbi_gene",
+                                "normalized_id": 21926,
+                                "biotype": "gene",
+                                "name": "Tnf",
+                                "accession": "@GENE_TNF"
+                            },
+                            "type": "Association"
+                        },
+                        "nodes": [
+                            {
+                                "refid": "0",
+                                "role": "14,15"
+                            }
+                        ]
+                    }
+                ],
+                "pmid": 41230865,
+                "pmcid": null,
+                "meta": {},
+                "date": "2025-11-05T00:00:00Z",
+                "journal": "Biosci Rep",
+                "authors": [
+                    "Aboo C PhD",
+                    "Lambertsen KL PhD",
+                    "Nasseri S",
+                    "Ding M PhD",
+                    "Jensen PT PhD",
+                    "Ta TML",
+                    "Ditzel N PhD",
+                    "Schr\u00f8der HD PhD",
+                    "Stensballe A PhD",
+                    "Hejb\u00f8l EK PhD",
+                    "Frich LH PhD"
+                ],
+                "relations_display": [
+                    {
+                        "name": "associate|@DISEASE_Inflammation|@GENE_TNF"
+                    }
+                ]
+            }
+        ]
+    }
+}

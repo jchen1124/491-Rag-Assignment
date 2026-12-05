@@ -1,0 +1,583 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=EGFR&page=1",
+    "retrieved_at": "2026-12-05T23:07:11.957759+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36002195",
+                "pmid": 36002195,
+                "pmcid": "PMC9411955",
+                "title": "         EGFR-TKI  EGFR               ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Li B",
+                    "Xue J",
+                    "Wang Y",
+                    "Huang Z",
+                    "Liang N",
+                    "Li S"
+                ],
+                "date": "2022-08-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.101.41",
+                "meta_date_publication": "2022 Aug 20",
+                "meta_volume": "25",
+                "meta_issue": "8",
+                "meta_pages": "583-592",
+                "score": 252.4175,
+                "text_hl": "         @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKI  @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@               ",
+                "citations": {
+                    "NLM": "Li B, Xue J, Wang Y, Huang Z, Liang N, Li S.          EGFR-TKI  EGFR                Zhongguo Fei Ai Za Zhi. 2022 Aug 20;25(8):583-592. PMID: 36002195",
+                    "BibTeX": "@article{36002195, title={         EGFR-TKI  EGFR               }, author={Li B and Xue J and Wang Y and Huang Z and Liang N and Li S}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={8}, pages={583-592}}"
+                }
+            },
+            {
+                "_id": "38061889",
+                "pmid": 38061889,
+                "pmcid": "PMC10714045",
+                "title": "EGFR-TKIs                EGFR-TKIs           ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang J",
+                    "Liu P",
+                    "Ying L",
+                    "Zhu R",
+                    "Yang C",
+                    "Yang Y",
+                    "Su D"
+                ],
+                "date": "2023-11-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2023.106.22",
+                "meta_date_publication": "2023 Nov 20",
+                "meta_volume": "26",
+                "meta_issue": "11",
+                "meta_pages": "874-880",
+                "score": 251.25836,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKIs                @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKIs           ",
+                "citations": {
+                    "NLM": "Wang J, Liu P, Ying L, Zhu R, Yang C, Yang Y, Su D. EGFR-TKIs                EGFR-TKIs            Zhongguo Fei Ai Za Zhi. 2023 Nov 20;26(11):874-880. PMID: 38061889",
+                    "BibTeX": "@article{38061889, title={EGFR-TKIs                EGFR-TKIs           }, author={Wang J and Liu P and Ying L and Zhu R and Yang C and Yang Y and Su D}, journal={Zhongguo Fei Ai Za Zhi}, volume={26}, number={11}, pages={874-880}}"
+                }
+            },
+            {
+                "_id": "40506487",
+                "pmid": 40506487,
+                "pmcid": "PMC12171581",
+                "title": "   EGFR-TKIs                  ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Chen X",
+                    "Sun Y",
+                    "Zhang L",
+                    "Jiang B"
+                ],
+                "date": "2025-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.101.09",
+                "meta_date_publication": "2025 May 20",
+                "meta_volume": "28",
+                "meta_issue": "5",
+                "meta_pages": "334-342",
+                "score": 250.67834,
+                "text_hl": "   <m>EGFR</m>-TKIs                  ",
+                "citations": {
+                    "NLM": "Chen X, Sun Y, Zhang L, Jiang B.    EGFR-TKIs                   Zhongguo Fei Ai Za Zhi. 2025 May 20;28(5):334-342. PMID: 40506487",
+                    "BibTeX": "@article{40506487, title={   EGFR-TKIs                  }, author={Chen X and Sun Y and Zhang L and Jiang B}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={5}, pages={334-342}}"
+                }
+            },
+            {
+                "_id": "38418440",
+                "pmid": 38418440,
+                "title": "The eGFR Equation.",
+                "journal": "Am J Health Promot",
+                "authors": [
+                    "Bervell J"
+                ],
+                "date": "2024-03-01T00:00:00Z",
+                "doi": "10.1177/08901171241232057c",
+                "meta_date_publication": "2024 Mar",
+                "meta_volume": "38",
+                "meta_issue": "3",
+                "meta_pages": "435-436",
+                "score": 250.66214,
+                "text_hl": "The <m>eGFR</m> Equation.",
+                "citations": {
+                    "NLM": "Bervell J. The eGFR Equation. Am J Health Promot. 2024 Mar;38(3):435-436. PMID: 38418440",
+                    "BibTeX": "@article{38418440, title={The eGFR Equation.}, author={Bervell J}, journal={Am J Health Promot}, volume={38}, number={3}, pages={435-436}}"
+                }
+            },
+            {
+                "_id": "39533233",
+                "pmid": 39533233,
+                "title": "EGFR-TKIs or EGFR-TKIs combination treatments for untreated advanced EGFR-mutated NSCLC: a network meta-analysis.",
+                "journal": "BMC Cancer",
+                "authors": [
+                    "Liu A",
+                    "Wang X",
+                    "Wang L",
+                    "Zhuang H",
+                    "Xiong L",
+                    "Gan X",
+                    "Wang Q",
+                    "Tao G"
+                ],
+                "date": "2024-11-12T00:00:00Z",
+                "doi": "10.1186/s12885-024-13168-8",
+                "meta_date_publication": "2024 Nov 12",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "1390",
+                "score": 249.58852,
+                "text_hl": "<m>EGFR</m>-TKIs or <m>EGFR</m>-TKIs combination treatments for untreated advanced <m>EGFR</m>-mutated @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@: a network meta-analysis.",
+                "citations": {
+                    "NLM": "Liu A, Wang X, Wang L, Zhuang H, Xiong L, Gan X, Wang Q, Tao G. EGFR-TKIs or EGFR-TKIs combination treatments for untreated advanced EGFR-mutated NSCLC: a network meta-analysis. BMC Cancer. 2024 Nov 12;24(1):1390. PMID: 39533233",
+                    "BibTeX": "@article{39533233, title={EGFR-TKIs or EGFR-TKIs combination treatments for untreated advanced EGFR-mutated NSCLC: a network meta-analysis.}, author={Liu A and Wang X and Wang L and Zhuang H and Xiong L and Gan X and Wang Q and Tao G}, journal={BMC Cancer}, volume={24}, number={1}, pages={1390}}"
+                }
+            },
+            {
+                "_id": "39967270",
+                "pmid": 39967270,
+                "pmcid": "PMC11868954",
+                "title": "pSTAT3 transactivates EGFR in maintaining EGFR protein homeostasis and EGFR-TKI resistance",
+                "journal": "Acta Biochim Biophys Sin (Shanghai)",
+                "authors": [
+                    "Ao J",
+                    "Fei J",
+                    "Wang G",
+                    "Zhang W",
+                    "Yu S",
+                    "Guo R",
+                    "Niu M",
+                    "Chen H",
+                    "Cao Y",
+                    "Xiao ZJ",
+                    "Yi Y"
+                ],
+                "date": "2024-09-29T00:00:00Z",
+                "doi": "10.3724/abbs.2024166",
+                "meta_date_publication": "2024 Sep 29",
+                "meta_volume": "57",
+                "meta_issue": "2",
+                "meta_pages": "310-316",
+                "score": 249.42221,
+                "text_hl": "pSTAT3 transactivates @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ in maintaining @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ protein homeostasis and @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKI resistance",
+                "citations": {
+                    "NLM": "Ao J, Fei J, Wang G, Zhang W, Yu S, Guo R, Niu M, Chen H, Cao Y, Xiao ZJ, Yi Y. pSTAT3 transactivates EGFR in maintaining EGFR protein homeostasis and EGFR-TKI resistance Acta Biochim Biophys Sin (Shanghai). 2024 Sep 29;57(2):310-316. PMID: 39967270",
+                    "BibTeX": "@article{39967270, title={pSTAT3 transactivates EGFR in maintaining EGFR protein homeostasis and EGFR-TKI resistance}, author={Ao J and Fei J and Wang G and Zhang W and Yu S and Guo R and Niu M and Chen H and Cao Y and Xiao ZJ and Yi Y}, journal={Acta Biochim Biophys Sin (Shanghai)}, volume={57}, number={2}, pages={310-316}}"
+                }
+            },
+            {
+                "_id": "40674065",
+                "pmid": 40674065,
+                "pmcid": "PMC12648058",
+                "title": "Prevalence of reduced eGFR in European adults using KDIGO and age-adapted eGFR thresholds",
+                "journal": "Nephrol Dial Transplant",
+                "authors": [
+                    "Astley ME",
+                    "Chesnaye NC",
+                    "Gambaro G",
+                    "Ortiz A",
+                    "Hallan S",
+                    "Carrero JJ",
+                    "Ebert N",
+                    "Eriksen BO",
+                    "Faucon AL",
+                    "Ferraro PM",
+                    "Ittermann T",
+                    "Jonsson AJ",
+                    "Langlo KAR",
+                    "Melsom T",
+                    "Schaeffner E",
+                    "Stracke S",
+                    "Palsson R",
+                    "Jager KJ",
+                    "Stel VS"
+                ],
+                "date": "2025-07-17T00:00:00Z",
+                "doi": "10.1093/ndt/gfaf112",
+                "meta_date_publication": "2025 Jul 17",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.83707,
+                "text_hl": "Prevalence of reduced <m>eGFR</m> in European adults using KDIGO and age-adapted <m>eGFR</m> thresholds",
+                "citations": {
+                    "NLM": "Astley ME, Chesnaye NC, Gambaro G, Ortiz A, Hallan S, Carrero JJ, Ebert N, Eriksen BO, Faucon AL, Ferraro PM, Ittermann T, Jonsson AJ, Langlo KAR, Melsom T, Schaeffner E, Stracke S, Palsson R, Jager KJ, Stel VS. Prevalence of reduced eGFR in European adults using KDIGO and age-adapted eGFR thresholds Nephrol Dial Transplant. 2025 Jul 17;():. PMID: 40674065",
+                    "BibTeX": "@article{40674065, title={Prevalence of reduced eGFR in European adults using KDIGO and age-adapted eGFR thresholds}, author={Astley ME and Chesnaye NC and Gambaro G and Ortiz A and Hallan S and Carrero JJ and Ebert N and Eriksen BO and Faucon AL and Ferraro PM and Ittermann T and Jonsson AJ and Langlo KAR and Melsom T and Schaeffner E and Stracke S and Palsson R and Jager KJ and Stel VS}, journal={Nephrol Dial Transplant}}"
+                }
+            },
+            {
+                "_id": "33210573",
+                "pmid": 33210573,
+                "title": "EGFR and anti-EGFR nanobodies: review and update.",
+                "journal": "J Drug Target",
+                "authors": [
+                    "Sharifi J",
+                    "Khirehgesh MR",
+                    "Safari F",
+                    "Akbari B"
+                ],
+                "date": "2021-04-01T00:00:00Z",
+                "doi": "10.1080/1061186X.2020.1853756",
+                "meta_date_publication": "2021 Apr",
+                "meta_volume": "29",
+                "meta_issue": "4",
+                "meta_pages": "387-402",
+                "score": 248.83707,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ and anti-@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ nanobodies: review and update.",
+                "citations": {
+                    "NLM": "Sharifi J, Khirehgesh MR, Safari F, Akbari B. EGFR and anti-EGFR nanobodies: review and update. J Drug Target. 2021 Apr;29(4):387-402. PMID: 33210573",
+                    "BibTeX": "@article{33210573, title={EGFR and anti-EGFR nanobodies: review and update.}, author={Sharifi J and Khirehgesh MR and Safari F and Akbari B}, journal={J Drug Target}, volume={29}, number={4}, pages={387-402}}"
+                }
+            },
+            {
+                "_id": "38163979",
+                "pmid": 38163979,
+                "pmcid": "PMC10767652",
+                "title": "     EGFR                ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Liu Y",
+                    "Miao J"
+                ],
+                "date": "2024-01-02T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2023.106.26",
+                "meta_date_publication": "2024 Jan 2",
+                "meta_volume": "26",
+                "meta_issue": "12",
+                "meta_pages": "934-942",
+                "score": 248.50638,
+                "text_hl": "     @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@                ",
+                "citations": {
+                    "NLM": "Liu Y, Miao J.      EGFR                 Zhongguo Fei Ai Za Zhi. 2024 Jan 2;26(12):934-942. PMID: 38163979",
+                    "BibTeX": "@article{38163979, title={     EGFR                }, author={Liu Y and Miao J}, journal={Zhongguo Fei Ai Za Zhi}, volume={26}, number={12}, pages={934-942}}"
+                }
+            },
+            {
+                "_id": "36172732",
+                "pmid": 36172732,
+                "pmcid": "PMC9549429",
+                "title": "         EGFR               ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Zheng Y",
+                    "Jiang W",
+                    "Li J",
+                    "Dai L",
+                    "Chen D",
+                    "Li Y",
+                    "Huang L",
+                    "Wang M"
+                ],
+                "date": "2022-09-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.102.32",
+                "meta_date_publication": "2022 Sep 20",
+                "meta_volume": "25",
+                "meta_issue": "9",
+                "meta_pages": "671-677",
+                "score": 248.50638,
+                "text_hl": "         @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@               ",
+                "citations": {
+                    "NLM": "Zheng Y, Jiang W, Li J, Dai L, Chen D, Li Y, Huang L, Wang M.          EGFR                Zhongguo Fei Ai Za Zhi. 2022 Sep 20;25(9):671-677. PMID: 36172732",
+                    "BibTeX": "@article{36172732, title={         EGFR               }, author={Zheng Y and Jiang W and Li J and Dai L and Chen D and Li Y and Huang L and Wang M}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={9}, pages={671-677}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8341
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7399
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 6625
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 6249
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5238
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 270529
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 55246
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 6555
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5008
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2883
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 32815
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 30629
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 28575
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 24397
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 23803
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 21879
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 16098
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 13754
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 12688
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11079
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10834
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 9634
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 8319
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 7163
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6007
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4572
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3628
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2868
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2314
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1488
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1233
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 954
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 817
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 388
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 287
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 269
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 246
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 281129,
+        "total_pages": 28113
+    }
+}

@@ -1,0 +1,618 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TNF&page=4",
+    "retrieved_at": "2026-12-05T23:07:37.298679+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "32991680",
+                "pmid": 32991680,
+                "title": "A systems-biology model of the tumor necrosis factor (TNF) interactions with TNF receptor 1 and 2.",
+                "journal": "Bioinformatics",
+                "authors": [
+                    "Prada JP",
+                    "Wangorsch G",
+                    "Kucka K",
+                    "Lang I",
+                    "Dandekar T",
+                    "Wajant H"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/bioinformatics/btaa844",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "37",
+                "meta_issue": "5",
+                "meta_pages": "669-676",
+                "score": 242.1691,
+                "text_hl": "A systems-biology model of the @GENE_TNF @GENE_7124 @@@tumor necrosis factor@@@ (@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@) interactions with <m>TNF</m> receptor 1 and 2.",
+                "citations": {
+                    "NLM": "Prada JP, Wangorsch G, Kucka K, Lang I, Dandekar T, Wajant H. A systems-biology model of the tumor necrosis factor (TNF) interactions with TNF receptor 1 and 2. Bioinformatics. 2021 May 5;37(5):669-676. PMID: 32991680",
+                    "BibTeX": "@article{32991680, title={A systems-biology model of the tumor necrosis factor (TNF) interactions with TNF receptor 1 and 2.}, author={Prada JP and Wangorsch G and Kucka K and Lang I and Dandekar T and Wajant H}, journal={Bioinformatics}, volume={37}, number={5}, pages={669-676}}"
+                }
+            },
+            {
+                "_id": "41002134",
+                "pmid": 41002134,
+                "pmcid": "PMC12466104",
+                "title": "When TNF-alpha becomes a matter of the heart",
+                "journal": "J Eur Acad Dermatol Venereol",
+                "authors": [
+                    "Boehncke WH"
+                ],
+                "date": "2025-10-01T00:00:00Z",
+                "doi": "10.1111/jdv.20866",
+                "meta_date_publication": "2025 Oct",
+                "meta_volume": "39",
+                "meta_issue": "10",
+                "meta_pages": "1707-1708",
+                "score": 241.9734,
+                "text_hl": "When @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ becomes a matter of the heart",
+                "citations": {
+                    "NLM": "Boehncke WH. When TNF-alpha becomes a matter of the heart J Eur Acad Dermatol Venereol. 2025 Oct;39(10):1707-1708. PMID: 41002134",
+                    "BibTeX": "@article{41002134, title={When TNF-alpha becomes a matter of the heart}, author={Boehncke WH}, journal={J Eur Acad Dermatol Venereol}, volume={39}, number={10}, pages={1707-1708}}"
+                }
+            },
+            {
+                "_id": "35464808",
+                "pmid": 35464808,
+                "pmcid": "PMC9021479",
+                "title": "Comparison of the efficacy and risk of discontinuation between non-TNF-targeted treatment and a second TNF inhibitor in patients with rheumatoid arthritis after first TNF inhibitor failure",
+                "journal": "Ther Adv Musculoskelet Dis",
+                "authors": [
+                    "Park DJ",
+                    "Choi SE",
+                    "Kang JH",
+                    "Shin K",
+                    "Sung YK",
+                    "Lee SS"
+                ],
+                "date": "2022-04-19T00:00:00Z",
+                "doi": "10.1177/1759720X221091450",
+                "meta_date_publication": "2022",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1759720X221091450",
+                "score": 241.94766,
+                "text_hl": "Comparison of the efficacy and risk of discontinuation between non-@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@-targeted treatment and a second @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitor in @SPECIES_9606 @@@patients@@@ with @DISEASE_Arthritis_Rheumatoid @DISEASE_MESH:D001172 @@@rheumatoid arthritis@@@ after first @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitor failure",
+                "citations": {
+                    "NLM": "Park DJ, Choi SE, Kang JH, Shin K, Sung YK, Lee SS. Comparison of the efficacy and risk of discontinuation between non-TNF-targeted treatment and a second TNF inhibitor in patients with rheumatoid arthritis after first TNF inhibitor failure Ther Adv Musculoskelet Dis. 2022;14():1759720X221091450. PMID: 35464808",
+                    "BibTeX": "@article{35464808, title={Comparison of the efficacy and risk of discontinuation between non-TNF-targeted treatment and a second TNF inhibitor in patients with rheumatoid arthritis after first TNF inhibitor failure}, author={Park DJ and Choi SE and Kang JH and Shin K and Sung YK and Lee SS}, journal={Ther Adv Musculoskelet Dis}, volume={14}, pages={1759720X221091450}}"
+                }
+            },
+            {
+                "_id": "36221961",
+                "pmid": 36221961,
+                "title": "Loss of tumor necrosis factor (TNF)-receptor 1 and TNF-receptor 2 partially replicate effects of TNF deficiency on dendritic spines of granule cells in mouse dentate gyrus.",
+                "journal": "J Comp Neurol",
+                "authors": [
+                    "Smilovic D",
+                    "Rietsche M",
+                    "Fellenz M",
+                    "Drakew A",
+                    "Vuksic M",
+                    "Deller T"
+                ],
+                "date": "2023-02-01T00:00:00Z",
+                "doi": "10.1002/cne.25424",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "531",
+                "meta_issue": "2",
+                "meta_pages": "281-293",
+                "score": 241.89795,
+                "text_hl": "Loss of @GENE_TNFRSF1A @GENE_21937 @@@tumor necrosis factor (<m>TNF</m>)-receptor 1@@@ and <m>TNF</m>-receptor 2 partially replicate effects of @GENE_TNF @GENE_21926 @@@<m>TNF</m>@@@ deficiency on dendritic spines of granule cells in @SPECIES_10090 @@@mouse@@@ dentate gyrus.",
+                "citations": {
+                    "NLM": "Smilovic D, Rietsche M, Fellenz M, Drakew A, Vuksic M, Deller T. Loss of tumor necrosis factor (TNF)-receptor 1 and TNF-receptor 2 partially replicate effects of TNF deficiency on dendritic spines of granule cells in mouse dentate gyrus. J Comp Neurol. 2023 Feb;531(2):281-293. PMID: 36221961",
+                    "BibTeX": "@article{36221961, title={Loss of tumor necrosis factor (TNF)-receptor 1 and TNF-receptor 2 partially replicate effects of TNF deficiency on dendritic spines of granule cells in mouse dentate gyrus.}, author={Smilovic D and Rietsche M and Fellenz M and Drakew A and Vuksic M and Deller T}, journal={J Comp Neurol}, volume={531}, number={2}, pages={281-293}}"
+                }
+            },
+            {
+                "_id": "35432372",
+                "pmid": 35432372,
+                "pmcid": "PMC9005790",
+                "title": "Breast Density and Estradiol Are Major Determinants for Soluble TNF-TNF-R Proteins in vivo in Human Breast Tissue",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Ekstrand J",
+                    "Zemmler M",
+                    "Abrahamsson A",
+                    "Lundberg P",
+                    "Forsgren M",
+                    "Dabrosin C"
+                ],
+                "date": "2022-03-30T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.850240",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "850240",
+                "score": 241.55536,
+                "text_hl": "Breast Density and @CHEMICAL_Estradiol @CHEMICAL_MESH:D004958 @@@Estradiol@@@ Are Major Determinants for Soluble <m>TNF</m>-<m>TNF</m>-R Proteins in vivo in @SPECIES_9606 @@@Human@@@ Breast Tissue",
+                "citations": {
+                    "NLM": "Ekstrand J, Zemmler M, Abrahamsson A, Lundberg P, Forsgren M, Dabrosin C. Breast Density and Estradiol Are Major Determinants for Soluble TNF-TNF-R Proteins in vivo in Human Breast Tissue Front Immunol. 2022;13():850240. PMID: 35432372",
+                    "BibTeX": "@article{35432372, title={Breast Density and Estradiol Are Major Determinants for Soluble TNF-TNF-R Proteins in vivo in Human Breast Tissue}, author={Ekstrand J and Zemmler M and Abrahamsson A and Lundberg P and Forsgren M and Dabrosin C}, journal={Front Immunol}, volume={13}, pages={850240}}"
+                }
+            },
+            {
+                "_id": "40065425",
+                "pmid": 40065425,
+                "title": "Fungal Infections Associated With TNF-Inhibitors: A 20-Year of a Systematic Review Fungal Infections and TNF-Inhibitors.",
+                "journal": "Mycoses",
+                "authors": [
+                    "Barbosa LSP",
+                    "Ely MM",
+                    "Salom\u00e9 TM",
+                    "de Almeida de Souza GH",
+                    "Santos DA",
+                    "Bastos RW",
+                    "Rossato L"
+                ],
+                "date": "2025-03-01T00:00:00Z",
+                "doi": "10.1111/myc.70040",
+                "meta_date_publication": "2025 Mar",
+                "meta_volume": "68",
+                "meta_issue": "3",
+                "meta_pages": "e70040",
+                "score": 241.55536,
+                "text_hl": "@DISEASE_Mycoses @DISEASE_MESH:D009181 @@@Fungal Infections@@@ Associated With <m>TNF</m>-Inhibitors: A 20-Year of a Systematic Review @DISEASE_Mycoses @DISEASE_MESH:D009181 @@@Fungal Infections@@@ and <m>TNF</m>-Inhibitors.",
+                "citations": {
+                    "NLM": "Barbosa LSP, Ely MM, Salom\u00e9 TM, de Almeida de Souza GH, Santos DA, Bastos RW, Rossato L. Fungal Infections Associated With TNF-Inhibitors: A 20-Year of a Systematic Review Fungal Infections and TNF-Inhibitors. Mycoses. 2025 Mar;68(3):e70040. PMID: 40065425",
+                    "BibTeX": "@article{40065425, title={Fungal Infections Associated With TNF-Inhibitors: A 20-Year of a Systematic Review Fungal Infections and TNF-Inhibitors.}, author={Barbosa LSP and Ely MM and Salom\u00e9 TM and de Almeida de Souza GH and Santos DA and Bastos RW and Rossato L}, journal={Mycoses}, volume={68}, number={3}, pages={e70040}}"
+                }
+            },
+            {
+                "_id": "34493490",
+                "pmid": 34493490,
+                "pmcid": "PMC8862049",
+                "title": "Analysing cord blood levels of TNF inhibitors to validate the EULAR points to consider for TNF inhibitor use during pregnancy",
+                "journal": "Ann Rheum Dis",
+                "authors": [
+                    "Ghalandari N",
+                    "Kemper E",
+                    "Crijns IH",
+                    "Wolbink G",
+                    "Rispens T",
+                    "Smeele HT",
+                    "Dolhain RJ"
+                ],
+                "date": "2022-03-01T00:00:00Z",
+                "doi": "10.1136/annrheumdis-2021-221036",
+                "meta_date_publication": "2022 Mar",
+                "meta_volume": "81",
+                "meta_issue": "3",
+                "meta_pages": "402-405",
+                "score": 240.76132,
+                "text_hl": "Analysing cord blood levels of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitors to validate the EULAR points to consider for @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitor use during pregnancy",
+                "citations": {
+                    "NLM": "Ghalandari N, Kemper E, Crijns IH, Wolbink G, Rispens T, Smeele HT, Dolhain RJ. Analysing cord blood levels of TNF inhibitors to validate the EULAR points to consider for TNF inhibitor use during pregnancy Ann Rheum Dis. 2022 Mar;81(3):402-405. PMID: 34493490",
+                    "BibTeX": "@article{34493490, title={Analysing cord blood levels of TNF inhibitors to validate the EULAR points to consider for TNF inhibitor use during pregnancy}, author={Ghalandari N and Kemper E and Crijns IH and Wolbink G and Rispens T and Smeele HT and Dolhain RJ}, journal={Ann Rheum Dis}, volume={81}, number={3}, pages={402-405}}"
+                }
+            },
+            {
+                "_id": "37371066",
+                "pmid": 37371066,
+                "pmcid": "PMC10297085",
+                "title": "Fundamental Characterization of Antibody Fusion-Single-Chain TNF Recombinant Proteins Directed against Costimulatory TNF Receptors Expressed by T-Lymphocytes",
+                "journal": "Cells",
+                "authors": [
+                    "Nagai H",
+                    "Azuma M",
+                    "Sato A",
+                    "Shibui N",
+                    "Ogawara S",
+                    "Tsutsui Y",
+                    "Suzuki A",
+                    "Wakaizumi T",
+                    "Ito A",
+                    "Matsuyama S",
+                    "Morita M",
+                    "Hikosaka Kuniishi M",
+                    "Ishii N",
+                    "So T"
+                ],
+                "date": "2023-06-09T00:00:00Z",
+                "doi": "10.3390/cells12121596",
+                "meta_date_publication": "2023 Jun 9",
+                "meta_volume": "12",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 240.73372,
+                "text_hl": "Fundamental Characterization of Antibody Fusion-Single-Chain @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ Recombinant Proteins Directed against Costimulatory <m>TNF</m> Receptors Expressed by T-Lymphocytes",
+                "citations": {
+                    "NLM": "Nagai H, Azuma M, Sato A, Shibui N, Ogawara S, Tsutsui Y, Suzuki A, Wakaizumi T, Ito A, Matsuyama S, Morita M, Hikosaka Kuniishi M, Ishii N, So T. Fundamental Characterization of Antibody Fusion-Single-Chain TNF Recombinant Proteins Directed against Costimulatory TNF Receptors Expressed by T-Lymphocytes Cells. 2023 Jun 9;12(12):. PMID: 37371066",
+                    "BibTeX": "@article{37371066, title={Fundamental Characterization of Antibody Fusion-Single-Chain TNF Recombinant Proteins Directed against Costimulatory TNF Receptors Expressed by T-Lymphocytes}, author={Nagai H and Azuma M and Sato A and Shibui N and Ogawara S and Tsutsui Y and Suzuki A and Wakaizumi T and Ito A and Matsuyama S and Morita M and Hikosaka Kuniishi M and Ishii N and So T}, journal={Cells}, volume={12}, number={12}}"
+                }
+            },
+            {
+                "_id": "39487320",
+                "pmid": 39487320,
+                "title": "Reduction of tumor necrosis factor (TNF) in milk of women receiving anti-TNF antibody.",
+                "journal": "Pediatr Res",
+                "authors": [
+                    "Sepiashvili L",
+                    "Brydon A",
+                    "Koroshegyi C",
+                    "Gold A",
+                    "Dalvi P",
+                    "Ghayoori S",
+                    "Rahman M",
+                    "Huang V",
+                    "Maxwell C",
+                    "Nguyen GC",
+                    "Ito S"
+                ],
+                "date": "2024-11-01T00:00:00Z",
+                "doi": "10.1038/s41390-024-03672-9",
+                "meta_date_publication": "2024 Nov 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.72546,
+                "text_hl": "Reduction of @GENE_TNF @GENE_7124 @@@tumor necrosis factor@@@ (@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@) in milk of @SPECIES_9606 @@@women@@@ receiving anti-@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ antibody.",
+                "citations": {
+                    "NLM": "Sepiashvili L, Brydon A, Koroshegyi C, Gold A, Dalvi P, Ghayoori S, Rahman M, Huang V, Maxwell C, Nguyen GC, Ito S. Reduction of tumor necrosis factor (TNF) in milk of women receiving anti-TNF antibody. Pediatr Res. 2024 Nov 1;():. PMID: 39487320",
+                    "BibTeX": "@article{39487320, title={Reduction of tumor necrosis factor (TNF) in milk of women receiving anti-TNF antibody.}, author={Sepiashvili L and Brydon A and Koroshegyi C and Gold A and Dalvi P and Ghayoori S and Rahman M and Huang V and Maxwell C and Nguyen GC and Ito S}, journal={Pediatr Res}}"
+                }
+            },
+            {
+                "_id": "34164720",
+                "pmid": 34164720,
+                "pmcid": "PMC8221277",
+                "title": "Contributing role of TNF, IL-10, sTNFR1 and TNF gene polymorphisms in disease severity of leptospirosis",
+                "journal": "Med Microbiol Immunol",
+                "authors": [
+                    "Nisansala T",
+                    "Weerasekera M",
+                    "Ranasinghe N",
+                    "Marasinghe C",
+                    "Gamage C",
+                    "Fernando N",
+                    "Gunasekara C"
+                ],
+                "date": "2021-08-01T00:00:00Z",
+                "doi": "10.1007/s00430-021-00714-5",
+                "meta_date_publication": "2021 Aug",
+                "meta_volume": "210",
+                "meta_issue": "4",
+                "meta_pages": "211-219",
+                "score": 240.68604,
+                "text_hl": "Contributing role of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@, IL-10, sTNFR1 and @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ gene polymorphisms in disease severity of @DISEASE_Leptospirosis @DISEASE_MESH:D007922 @@@leptospirosis@@@",
+                "citations": {
+                    "NLM": "Nisansala T, Weerasekera M, Ranasinghe N, Marasinghe C, Gamage C, Fernando N, Gunasekara C. Contributing role of TNF, IL-10, sTNFR1 and TNF gene polymorphisms in disease severity of leptospirosis Med Microbiol Immunol. 2021 Aug;210(4):211-219. PMID: 34164720",
+                    "BibTeX": "@article{34164720, title={Contributing role of TNF, IL-10, sTNFR1 and TNF gene polymorphisms in disease severity of leptospirosis}, author={Nisansala T and Weerasekera M and Ranasinghe N and Marasinghe C and Gamage C and Fernando N and Gunasekara C}, journal={Med Microbiol Immunol}, volume={210}, number={4}, pages={211-219}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 19352
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 18602
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 17619
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 13999
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 7730
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 598355
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 128162
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 8079
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 4445
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 4126
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 64585
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 59108
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 57102
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 47799
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45680
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 42804
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 30174
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 26418
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 23872
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 21674
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 20959
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 19245
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 17423
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 15912
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 14258
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 11303
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 9486
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 8059
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7265
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6284
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5825
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5470
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4960
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4570
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 4268
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4020
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3924
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 3686
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3434
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3391
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3048
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2916
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2552
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2200
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1945
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1537
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1288
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 891
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 576
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 318
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 4,
+        "count": 610468,
+        "total_pages": 61047
+    }
+}

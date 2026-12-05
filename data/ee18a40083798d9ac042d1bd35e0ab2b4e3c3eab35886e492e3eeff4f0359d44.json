@@ -1,0 +1,532 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TP53&page=2",
+    "retrieved_at": "2026-12-05T23:06:50.756431+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35655142",
+                "pmid": 35655142,
+                "pmcid": "PMC9164562",
+                "title": "TP53 and TP53-associated genes are correlated with the prognosis of paediatric neuroblastoma",
+                "journal": "BMC Genom Data",
+                "authors": [
+                    "Wang H",
+                    "Wang X",
+                    "Xu L",
+                    "Zhang J"
+                ],
+                "date": "2022-06-02T00:00:00Z",
+                "doi": "10.1186/s12863-022-01059-5",
+                "meta_date_publication": "2022 Jun 2",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "41",
+                "score": 253.16293,
+                "text_hl": "@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ and @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-associated genes are correlated with the prognosis of paediatric @DISEASE_Neuroblastoma @DISEASE_MESH:D009447 @@@neuroblastoma@@@",
+                "citations": {
+                    "NLM": "Wang H, Wang X, Xu L, Zhang J. TP53 and TP53-associated genes are correlated with the prognosis of paediatric neuroblastoma BMC Genom Data. 2022 Jun 2;23(1):41. PMID: 35655142",
+                    "BibTeX": "@article{35655142, title={TP53 and TP53-associated genes are correlated with the prognosis of paediatric neuroblastoma}, author={Wang H and Wang X and Xu L and Zhang J}, journal={BMC Genom Data}, volume={23}, number={1}, pages={41}}"
+                }
+            },
+            {
+                "_id": "39443700",
+                "pmid": 39443700,
+                "pmcid": "PMC11803090",
+                "title": "TP53: the unluckiest of genes?",
+                "journal": "Cell Death Differ",
+                "authors": [
+                    "Joerger AC",
+                    "Stiewe T",
+                    "Soussi T"
+                ],
+                "date": "2024-10-23T00:00:00Z",
+                "doi": "10.1038/s41418-024-01391-6",
+                "meta_date_publication": "2024 Oct 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 252.91864,
+                "text_hl": "@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@: the unluckiest of genes?",
+                "citations": {
+                    "NLM": "Joerger AC, Stiewe T, Soussi T. TP53: the unluckiest of genes? Cell Death Differ. 2024 Oct 23;():. PMID: 39443700",
+                    "BibTeX": "@article{39443700, title={TP53: the unluckiest of genes?}, author={Joerger AC and Stiewe T and Soussi T}, journal={Cell Death Differ}}"
+                }
+            },
+            {
+                "_id": "39644062",
+                "pmid": 39644062,
+                "title": "Are TP53 mutations all alike?",
+                "journal": "Hematology Am Soc Hematol Educ Program",
+                "authors": [
+                    "Wong TN",
+                    "Link DC"
+                ],
+                "date": "2024-12-06T00:00:00Z",
+                "doi": "10.1182/hematology.2024000556",
+                "meta_date_publication": "2024 Dec 6",
+                "meta_volume": "2024",
+                "meta_issue": "1",
+                "meta_pages": "321-325",
+                "score": 252.9017,
+                "text_hl": "Are @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ mutations all alike?",
+                "citations": {
+                    "NLM": "Wong TN, Link DC. Are TP53 mutations all alike? Hematology Am Soc Hematol Educ Program. 2024 Dec 6;2024(1):321-325. PMID: 39644062",
+                    "BibTeX": "@article{39644062, title={Are TP53 mutations all alike?}, author={Wong TN and Link DC}, journal={Hematology Am Soc Hematol Educ Program}, volume={2024}, number={1}, pages={321-325}}"
+                }
+            },
+            {
+                "_id": "40715478",
+                "pmid": 40715478,
+                "title": "A systematic analysis of the network of lncRNAs and mRNAs regulated by TP53 and TP53 mutants with hotspot mutations.",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Chen H",
+                    "Guo Z",
+                    "Li P",
+                    "Liao W",
+                    "Li Y",
+                    "Li B",
+                    "Li Y",
+                    "Zhu Q",
+                    "Lu Y",
+                    "Huang L",
+                    "Xu X",
+                    "Xiao Y",
+                    "Zhu C",
+                    "He S",
+                    "Zheng G"
+                ],
+                "date": "2025-07-26T00:00:00Z",
+                "doi": "10.1038/s41598-025-12522-5",
+                "meta_date_publication": "2025 Jul 26",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "27223",
+                "score": 251.89148,
+                "text_hl": "A systematic analysis of the network of lncRNAs and mRNAs regulated by @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ and @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ mutants with hotspot mutations.",
+                "citations": {
+                    "NLM": "Chen H, Guo Z, Li P, Liao W, Li Y, Li B, Li Y, Zhu Q, Lu Y, Huang L, Xu X, Xiao Y, Zhu C, He S, Zheng G. A systematic analysis of the network of lncRNAs and mRNAs regulated by TP53 and TP53 mutants with hotspot mutations. Sci Rep. 2025 Jul 26;15(1):27223. PMID: 40715478",
+                    "BibTeX": "@article{40715478, title={A systematic analysis of the network of lncRNAs and mRNAs regulated by TP53 and TP53 mutants with hotspot mutations.}, author={Chen H and Guo Z and Li P and Liao W and Li Y and Li B and Li Y and Zhu Q and Lu Y and Huang L and Xu X and Xiao Y and Zhu C and He S and Zheng G}, journal={Sci Rep}, volume={15}, number={1}, pages={27223}}"
+                }
+            },
+            {
+                "_id": "41592087",
+                "pmid": 41592087,
+                "pmcid": "PMC13041678",
+                "title": "Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival",
+                "journal": "JCI Insight",
+                "authors": [
+                    "Dubois J",
+                    "Palmer A",
+                    "King D",
+                    "Rizk M",
+                    "Bedi K",
+                    "Shedden KA",
+                    "Malek SN"
+                ],
+                "date": "2026-01-27T00:00:00Z",
+                "doi": "10.1172/jci.insight.197261",
+                "meta_date_publication": "2026 Jan 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 250.99939,
+                "text_hl": "@SPECIES_9606 @@@Patients@@@ with @DISEASE_Leukemia_Myeloid_Acute @DISEASE_MESH:D015470 @@@AML@@@ with WT @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ but defective @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-mediated apoptosis have a dismal survival",
+                "citations": {
+                    "NLM": "Dubois J, Palmer A, King D, Rizk M, Bedi K, Shedden KA, Malek SN. Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival JCI Insight. 2026 Jan 27;():. PMID: 41592087",
+                    "BibTeX": "@article{41592087, title={Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival}, author={Dubois J and Palmer A and King D and Rizk M and Bedi K and Shedden KA and Malek SN}, journal={JCI Insight}}"
+                }
+            },
+            {
+                "_id": "35737407",
+                "pmid": 35737407,
+                "title": "Phagocytosing with TP53 and extracellular vesicles.",
+                "journal": "Blood",
+                "authors": [
+                    "Steele AJ"
+                ],
+                "date": "2022-06-23T00:00:00Z",
+                "doi": "10.1182/blood.2022016100",
+                "meta_date_publication": "2022 Jun 23",
+                "meta_volume": "139",
+                "meta_issue": "25",
+                "meta_pages": "3565-3566",
+                "score": 250.7477,
+                "text_hl": "Phagocytosing with @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ and extracellular vesicles.",
+                "citations": {
+                    "NLM": "Steele AJ. Phagocytosing with TP53 and extracellular vesicles. Blood. 2022 Jun 23;139(25):3565-3566. PMID: 35737407",
+                    "BibTeX": "@article{35737407, title={Phagocytosing with TP53 and extracellular vesicles.}, author={Steele AJ}, journal={Blood}, volume={139}, number={25}, pages={3565-3566}}"
+                }
+            },
+            {
+                "_id": "36766853",
+                "pmid": 36766853,
+                "pmcid": "PMC9914165",
+                "title": "The Role of TP53 in Adaptation and Evolution",
+                "journal": "Cells",
+                "authors": [
+                    "Voskarides K",
+                    "Giannopoulou N"
+                ],
+                "date": "2023-02-03T00:00:00Z",
+                "doi": "10.3390/cells12030512",
+                "meta_date_publication": "2023 Feb 3",
+                "meta_volume": "12",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 250.73099,
+                "text_hl": "The Role of @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ in Adaptation and Evolution",
+                "citations": {
+                    "NLM": "Voskarides K, Giannopoulou N. The Role of TP53 in Adaptation and Evolution Cells. 2023 Feb 3;12(3):. PMID: 36766853",
+                    "BibTeX": "@article{36766853, title={The Role of TP53 in Adaptation and Evolution}, author={Voskarides K and Giannopoulou N}, journal={Cells}, volume={12}, number={3}}"
+                }
+            },
+            {
+                "_id": "33810361",
+                "pmid": 33810361,
+                "pmcid": "PMC8036703",
+                "title": "Breast Cancer Patient Prognosis Is Determined by the Interplay between TP53 Mutation and Alternative Transcript Expression: Insights from TP53 Long Amplicon Digital PCR Assays",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Lasham A",
+                    "Knowlton N",
+                    "Mehta SY",
+                    "Braithwaite AW",
+                    "Print CG"
+                ],
+                "date": "2021-03-26T00:00:00Z",
+                "doi": "10.3390/cancers13071531",
+                "meta_date_publication": "2021 Mar 26",
+                "meta_volume": "13",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 250.69165,
+                "text_hl": "We recommend that a truly comprehensive analysis of @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ needs to incorporate data about both @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ DNA mutations and the expression of the alternative @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ transcripts.",
+                "citations": {
+                    "NLM": "Lasham A, Knowlton N, Mehta SY, Braithwaite AW, Print CG. Breast Cancer Patient Prognosis Is Determined by the Interplay between TP53 Mutation and Alternative Transcript Expression: Insights from TP53 Long Amplicon Digital PCR Assays Cancers (Basel). 2021 Mar 26;13(7):. PMID: 33810361",
+                    "BibTeX": "@article{33810361, title={Breast Cancer Patient Prognosis Is Determined by the Interplay between TP53 Mutation and Alternative Transcript Expression: Insights from TP53 Long Amplicon Digital PCR Assays}, author={Lasham A and Knowlton N and Mehta SY and Braithwaite AW and Print CG}, journal={Cancers (Basel)}, volume={13}, number={7}}"
+                }
+            },
+            {
+                "_id": "35606358",
+                "pmid": 35606358,
+                "pmcid": "PMC9126970",
+                "title": "Synthetic lethality between TP53 and ENDOD1",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Tang Z",
+                    "Zeng M",
+                    "Wang X",
+                    "Guo C",
+                    "Yue P",
+                    "Zhang X",
+                    "Lou H",
+                    "Chen J",
+                    "Mu D",
+                    "Kong D",
+                    "Carr AM",
+                    "Liu C"
+                ],
+                "date": "2022-05-23T00:00:00Z",
+                "doi": "10.1038/s41467-022-30311-w",
+                "meta_date_publication": "2022 May 23",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "2861",
+                "score": 250.67734,
+                "text_hl": "Synthetic lethality between @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ and ENDOD1",
+                "citations": {
+                    "NLM": "Tang Z, Zeng M, Wang X, Guo C, Yue P, Zhang X, Lou H, Chen J, Mu D, Kong D, Carr AM, Liu C. Synthetic lethality between TP53 and ENDOD1 Nat Commun. 2022 May 23;13(1):2861. PMID: 35606358",
+                    "BibTeX": "@article{35606358, title={Synthetic lethality between TP53 and ENDOD1}, author={Tang Z and Zeng M and Wang X and Guo C and Yue P and Zhang X and Lou H and Chen J and Mu D and Kong D and Carr AM and Liu C}, journal={Nat Commun}, volume={13}, number={1}, pages={2861}}"
+                }
+            },
+            {
+                "_id": "35340160",
+                "pmid": 35340160,
+                "pmcid": "PMC8976205",
+                "title": "        EGFR-TP53        ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang R",
+                    "Pan S",
+                    "Song X"
+                ],
+                "date": "2022-03-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.101.06",
+                "meta_date_publication": "2022 Mar 20",
+                "meta_volume": "25",
+                "meta_issue": "3",
+                "meta_pages": "174-182",
+                "score": 250.67734,
+                "text_hl": "        @GENE_EGFR @GENE_1956 @@@EGFR@@@-@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@        ",
+                "citations": {
+                    "NLM": "Wang R, Pan S, Song X.         EGFR-TP53         Zhongguo Fei Ai Za Zhi. 2022 Mar 20;25(3):174-182. PMID: 35340160",
+                    "BibTeX": "@article{35340160, title={        EGFR-TP53        }, author={Wang R and Pan S and Song X}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={3}, pages={174-182}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 4784
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 3716
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 3397
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 3009
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2459
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 100279
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 22643
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1020
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 921
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 693
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 13918
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 13426
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11694
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 10609
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 10089
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 8441
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 5953
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4612
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4529
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 4287
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 3432
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2857
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2365
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1793
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1378
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1017
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 751
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 512
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 353
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 327
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 267
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 260
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 251
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 204
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 104951,
+        "total_pages": 10496
+    }
+}

@@ -1,0 +1,571 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TNF&page=5",
+    "retrieved_at": "2026-12-05T23:07:37.574386+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36717631",
+                "pmid": 36717631,
+                "title": "TNF inhibitors linked to septic arthritis.",
+                "journal": "Nat Rev Rheumatol",
+                "authors": [
+                    "Onuora S"
+                ],
+                "date": "2023-03-01T00:00:00Z",
+                "doi": "10.1038/s41584-023-00914-8",
+                "meta_date_publication": "2023 Mar",
+                "meta_volume": "19",
+                "meta_issue": "3",
+                "meta_pages": "129",
+                "score": 240.53409,
+                "text_hl": "<m>TNF</m> inhibitors linked to @DISEASE_Arthritis_Infectious @DISEASE_MESH:D001170 @@@septic arthritis@@@.",
+                "citations": {
+                    "NLM": "Onuora S. TNF inhibitors linked to septic arthritis. Nat Rev Rheumatol. 2023 Mar;19(3):129. PMID: 36717631",
+                    "BibTeX": "@article{36717631, title={TNF inhibitors linked to septic arthritis.}, author={Onuora S}, journal={Nat Rev Rheumatol}, volume={19}, number={3}, pages={129}}"
+                }
+            },
+            {
+                "_id": "41759525",
+                "pmid": 41759525,
+                "pmcid": "PMC12985356",
+                "title": "What we thought we knew about TNF:And what we now must re-learn",
+                "journal": "Stem Cell Reports",
+                "authors": [
+                    "Rundberg Nilsson A"
+                ],
+                "date": "2026-02-26T00:00:00Z",
+                "doi": "10.1016/j.stemcr.2026.102827",
+                "meta_date_publication": "2026 Feb 26",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "102827",
+                "score": 240.53241,
+                "text_hl": "What we thought we knew about @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@:And what we now must re-learn",
+                "citations": {
+                    "NLM": "Rundberg Nilsson A. What we thought we knew about TNF:And what we now must re-learn Stem Cell Reports. 2026 Feb 26;():102827. PMID: 41759525",
+                    "BibTeX": "@article{41759525, title={What we thought we knew about TNF:And what we now must re-learn}, author={Rundberg Nilsson A}, journal={Stem Cell Reports}, pages={102827}}"
+                }
+            },
+            {
+                "_id": "35011694",
+                "pmid": 35011694,
+                "pmcid": "PMC8750957",
+                "title": "Regulation of TNF-Induced Osteoclast Differentiation",
+                "journal": "Cells",
+                "authors": [
+                    "Yao Z",
+                    "Getting SJ",
+                    "Locke IC"
+                ],
+                "date": "2021-12-31T00:00:00Z",
+                "doi": "10.3390/cells11010132",
+                "meta_date_publication": "2021 Dec 31",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 240.53241,
+                "text_hl": "Regulation of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@-Induced Osteoclast Differentiation",
+                "citations": {
+                    "NLM": "Yao Z, Getting SJ, Locke IC. Regulation of TNF-Induced Osteoclast Differentiation Cells. 2021 Dec 31;11(1):. PMID: 35011694",
+                    "BibTeX": "@article{35011694, title={Regulation of TNF-Induced Osteoclast Differentiation}, author={Yao Z and Getting SJ and Locke IC}, journal={Cells}, volume={11}, number={1}}"
+                }
+            },
+            {
+                "_id": "37828350",
+                "pmid": 37828350,
+                "title": "Are TNF inhibitors still the agent of choice for RA?",
+                "journal": "Nat Rev Rheumatol",
+                "authors": [
+                    "Taylor PC"
+                ],
+                "date": "2023-10-12T00:00:00Z",
+                "doi": "10.1038/s41584-023-01043-y",
+                "meta_date_publication": "2023 Oct 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.52563,
+                "text_hl": "Are <m>TNF</m> inhibitors still the agent of choice for @DISEASE_Arthritis_Rheumatoid @DISEASE_MESH:D001172 @@@RA@@@?",
+                "citations": {
+                    "NLM": "Taylor PC. Are TNF inhibitors still the agent of choice for RA? Nat Rev Rheumatol. 2023 Oct 12;():. PMID: 37828350",
+                    "BibTeX": "@article{37828350, title={Are TNF inhibitors still the agent of choice for RA?}, author={Taylor PC}, journal={Nat Rev Rheumatol}}"
+                }
+            },
+            {
+                "_id": "35648470",
+                "pmid": 35648470,
+                "title": "BCG scar reactivation on TNF inhibitors.",
+                "journal": "J Eur Acad Dermatol Venereol",
+                "authors": [
+                    "Gosse L",
+                    "Dutasta F",
+                    "Antoine C",
+                    "Poisnel E",
+                    "Delarbre D",
+                    "Abed S",
+                    "Boy\u00e9 T",
+                    "Morand JJ",
+                    "Valois A"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1111/jdv.18283",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "36",
+                "meta_issue": "10",
+                "meta_pages": "e801-e802",
+                "score": 240.51042,
+                "text_hl": "@DISEASE_Cicatrix @DISEASE_MESH:D002921 @@@BCG scar@@@ reactivation on <m>TNF</m> inhibitors.",
+                "citations": {
+                    "NLM": "Gosse L, Dutasta F, Antoine C, Poisnel E, Delarbre D, Abed S, Boy\u00e9 T, Morand JJ, Valois A. BCG scar reactivation on TNF inhibitors. J Eur Acad Dermatol Venereol. 2022 Oct;36(10):e801-e802. PMID: 35648470",
+                    "BibTeX": "@article{35648470, title={BCG scar reactivation on TNF inhibitors.}, author={Gosse L and Dutasta F and Antoine C and Poisnel E and Delarbre D and Abed S and Boy\u00e9 T and Morand JJ and Valois A}, journal={J Eur Acad Dermatol Venereol}, volume={36}, number={10}, pages={e801-e802}}"
+                }
+            },
+            {
+                "_id": "37283103",
+                "pmid": 37283103,
+                "pmcid": "PMC10409975",
+                "title": "        TNF-alpha/Mfn2    2    beta         ",
+                "journal": "Zhejiang Da Xue Xue Bao Yi Xue Ban",
+                "authors": [
+                    "Li L",
+                    "Wang W",
+                    "Xu Q",
+                    "Huang M"
+                ],
+                "date": "2023-04-25T00:00:00Z",
+                "doi": "10.3724/zdxbyxb-2022-0647",
+                "meta_date_publication": "2023 Apr 25",
+                "meta_volume": "52",
+                "meta_issue": "2",
+                "meta_pages": "185-194",
+                "score": 240.43423,
+                "text_hl": "        @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@/Mfn2    2    beta         ",
+                "citations": {
+                    "NLM": "Li L, Wang W, Xu Q, Huang M.         TNF-alpha/Mfn2    2    beta          Zhejiang Da Xue Xue Bao Yi Xue Ban. 2023 Apr 25;52(2):185-194. PMID: 37283103",
+                    "BibTeX": "@article{37283103, title={        TNF-alpha/Mfn2    2    beta         }, author={Li L and Wang W and Xu Q and Huang M}, journal={Zhejiang Da Xue Xue Bao Yi Xue Ban}, volume={52}, number={2}, pages={185-194}}"
+                }
+            },
+            {
+                "_id": "41592033",
+                "pmid": 41592033,
+                "title": "Tunicates have a complex, highly dynamic TNF superfamily.",
+                "journal": "PLoS One",
+                "authors": [
+                    "Mar\u00edn I"
+                ],
+                "date": "2026-01-27T00:00:00Z",
+                "doi": "10.1371/journal.pone.0338039",
+                "meta_date_publication": "2026",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "e0338039",
+                "score": 240.43423,
+                "text_hl": "@SPECIES_7712 @@@Tunicates@@@ have a complex, highly dynamic <m>TNF</m> superfamily.",
+                "citations": {
+                    "NLM": "Mar\u00edn I. Tunicates have a complex, highly dynamic TNF superfamily. PLoS One. 2026;21(1):e0338039. PMID: 41592033",
+                    "BibTeX": "@article{41592033, title={Tunicates have a complex, highly dynamic TNF superfamily.}, author={Mar\u00edn I}, journal={PLoS One}, volume={21}, number={1}, pages={e0338039}}"
+                }
+            },
+            {
+                "_id": "40032951",
+                "pmid": 40032951,
+                "title": "Joint location matters for TNF inhibitor treatment in PsA.",
+                "journal": "Nat Rev Rheumatol",
+                "authors": [
+                    "Webster H"
+                ],
+                "date": "2025-03-03T00:00:00Z",
+                "doi": "10.1038/s41584-025-01233-w",
+                "meta_date_publication": "2025 Mar 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.31488,
+                "text_hl": "Joint location matters for <m>TNF</m> inhibitor treatment in PsA.",
+                "citations": {
+                    "NLM": "Webster H. Joint location matters for TNF inhibitor treatment in PsA. Nat Rev Rheumatol. 2025 Mar 3;():. PMID: 40032951",
+                    "BibTeX": "@article{40032951, title={Joint location matters for TNF inhibitor treatment in PsA.}, author={Webster H}, journal={Nat Rev Rheumatol}}"
+                }
+            },
+            {
+                "_id": "42645428",
+                "pmid": 42645428,
+                "title": "Multiple Modes of Action of Anti-TNF-alpha Antibodies for Inflammatory Bowel Diseases Beyond TNF-alpha Neutralization.",
+                "journal": "Antibodies (Basel)",
+                "authors": [
+                    "Watanabe T",
+                    "Kudo M"
+                ],
+                "date": "2026-08-06T00:00:00Z",
+                "doi": "10.3390/antib15040071",
+                "meta_date_publication": "2026 Aug 6",
+                "meta_volume": "15",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 239.92339,
+                "text_hl": "Multiple Modes of Action of Anti-@GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ Antibodies for @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@Inflammatory Bowel Diseases@@@ Beyond @GENE_TNF @GENE_7124 @@@<m>TNF</m>-alpha@@@ Neutralization.",
+                "citations": {
+                    "NLM": "Watanabe T, Kudo M. Multiple Modes of Action of Anti-TNF-alpha Antibodies for Inflammatory Bowel Diseases Beyond TNF-alpha Neutralization. Antibodies (Basel). 2026 Aug 6;15(4):. PMID: 42645428",
+                    "BibTeX": "@article{42645428, title={Multiple Modes of Action of Anti-TNF-alpha Antibodies for Inflammatory Bowel Diseases Beyond TNF-alpha Neutralization.}, author={Watanabe T and Kudo M}, journal={Antibodies (Basel)}, volume={15}, number={4}}"
+                }
+            },
+            {
+                "_id": "36690134",
+                "pmid": 36690134,
+                "pmcid": "PMC10122983",
+                "title": "TNFR1 Links TNF Exocytosis to TNF Production in Allergen-Activated RBL-2H3 Cells",
+                "journal": "Cell Signal",
+                "authors": [
+                    "Ayo TE",
+                    "Adhikari P",
+                    "Xu H"
+                ],
+                "date": "2023-05-01T00:00:00Z",
+                "doi": "10.1016/j.cellsig.2023.110607",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "105",
+                "meta_issue": "",
+                "meta_pages": "110607",
+                "score": 239.89355,
+                "text_hl": "@GENE_TNFRSF1A @GENE_25625 @@@TNFR1@@@ Links @GENE_TNF @GENE_24835 @@@<m>TNF</m>@@@ Exocytosis to @GENE_TNF @GENE_24835 @@@<m>TNF</m>@@@ Production in Allergen-Activated @CELLLINE_CVCL:0591 @@@RBL-2H3@@@ Cells",
+                "citations": {
+                    "NLM": "Ayo TE, Adhikari P, Xu H. TNFR1 Links TNF Exocytosis to TNF Production in Allergen-Activated RBL-2H3 Cells Cell Signal. 2023 May;105():110607. PMID: 36690134",
+                    "BibTeX": "@article{36690134, title={TNFR1 Links TNF Exocytosis to TNF Production in Allergen-Activated RBL-2H3 Cells}, author={Ayo TE and Adhikari P and Xu H}, journal={Cell Signal}, volume={105}, pages={110607}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 19352
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 18602
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 17619
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 13999
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 7730
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 598355
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 128162
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 8079
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 4445
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 4126
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 64585
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 59108
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 57102
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 47799
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45680
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 42804
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 30174
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 26418
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 23872
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 21674
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 20959
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 19245
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 17423
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 15912
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 14258
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 11303
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 9486
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 8059
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7265
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6284
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5825
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5470
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4960
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4570
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 4268
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4020
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3924
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 3686
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3434
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3391
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3048
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2916
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2552
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2200
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1945
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1537
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1288
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 891
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 576
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 318
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 5,
+        "count": 610468,
+        "total_pages": 61047
+    }
+}

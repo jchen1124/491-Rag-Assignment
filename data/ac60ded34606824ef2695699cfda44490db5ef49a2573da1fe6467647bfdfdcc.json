@@ -1,0 +1,546 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL6&page=3",
+    "retrieved_at": "2026-12-05T23:07:21.769380+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39070225",
+                "pmid": 39070225,
+                "pmcid": "PMC11283831",
+                "title": "A Prospective Study of the Association of IL6 with the Critical Unit and Their Effect on in-Hospital Mortality in Critically Ill Patients",
+                "journal": "Int J Gen Med",
+                "authors": [
+                    "Wang G",
+                    "Lian H",
+                    "Guo Q",
+                    "Zhang H",
+                    "Wang X"
+                ],
+                "date": "2024-07-24T00:00:00Z",
+                "doi": "10.2147/IJGM.S474250",
+                "meta_date_publication": "2024",
+                "meta_volume": "17",
+                "meta_issue": "",
+                "meta_pages": "3257-3268",
+                "score": 250.87523,
+                "text_hl": "...@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ and the Critical Unit Markers of the Study Population",
+                "citations": {
+                    "NLM": "Wang G, Lian H, Guo Q, Zhang H, Wang X. A Prospective Study of the Association of IL6 with the Critical Unit and Their Effect on in-Hospital Mortality in Critically Ill Patients Int J Gen Med. 2024;17():3257-3268. PMID: 39070225",
+                    "BibTeX": "@article{39070225, title={A Prospective Study of the Association of IL6 with the Critical Unit and Their Effect on in-Hospital Mortality in Critically Ill Patients}, author={Wang G and Lian H and Guo Q and Zhang H and Wang X}, journal={Int J Gen Med}, volume={17}, pages={3257-3268}}"
+                }
+            },
+            {
+                "_id": "35292057",
+                "pmid": 35292057,
+                "pmcid": "PMC8922936",
+                "title": "CYP1B1-catalyzed 4-OHE2 promotes the castration resistance of prostate cancer stem cells by estrogen receptor alpha-mediated IL6 activation",
+                "journal": "Cell Commun Signal",
+                "authors": [
+                    "Lin Q",
+                    "Cao J",
+                    "Du X",
+                    "Yang K",
+                    "Yang X",
+                    "Liang Z",
+                    "Shi J",
+                    "Zhang J"
+                ],
+                "date": "2022-03-15T00:00:00Z",
+                "doi": "10.1186/s12964-021-00807-x",
+                "meta_date_publication": "2022 Mar 15",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "31",
+                "score": 250.72807,
+                "text_hl": "...@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ is known to play a decisive role in the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-@GENE_STAT3 @GENE_6774 @@@STAT3@@@ pathway. ",
+                "citations": {
+                    "NLM": "Lin Q, Cao J, Du X, Yang K, Yang X, Liang Z, Shi J, Zhang J. CYP1B1-catalyzed 4-OHE2 promotes the castration resistance of prostate cancer stem cells by estrogen receptor alpha-mediated IL6 activation Cell Commun Signal. 2022 Mar 15;20(1):31. PMID: 35292057",
+                    "BibTeX": "@article{35292057, title={CYP1B1-catalyzed 4-OHE2 promotes the castration resistance of prostate cancer stem cells by estrogen receptor alpha-mediated IL6 activation}, author={Lin Q and Cao J and Du X and Yang K and Yang X and Liang Z and Shi J and Zhang J}, journal={Cell Commun Signal}, volume={20}, number={1}, pages={31}}"
+                }
+            },
+            {
+                "_id": "36072552",
+                "pmid": 36072552,
+                "pmcid": "PMC9442365",
+                "title": "The Il6 -39 kb enhancer containing clustered GATA2- and PU.1-binding sites is essential for Il6 expression in murine mast cells",
+                "journal": "iScience",
+                "authors": [
+                    "Ohmori S",
+                    "Takai J",
+                    "Uemura S",
+                    "Otsuki A",
+                    "Mori T",
+                    "Ohneda K",
+                    "Moriguchi T"
+                ],
+                "date": "2022-08-14T00:00:00Z",
+                "doi": "10.1016/j.isci.2022.104942",
+                "meta_date_publication": "2022 Sep 16",
+                "meta_volume": "25",
+                "meta_issue": "9",
+                "meta_pages": "104942",
+                "score": 250.56862,
+                "text_hl": "The @GENE_IL6 @GENE_16193 @@@<m>Il6</m>@@@ -39 kb enhancer containing clustered @GENE_GATA2 @GENE_14461 @@@GATA2@@@- and @GENE_SPI1 @GENE_20375 @@@PU.1@@@-binding sites is essential for @GENE_IL6 @GENE_16193 @@@<m>Il6</m>@@@ expression in @SPECIES_10090 @@@murine@@@ mast cells",
+                "citations": {
+                    "NLM": "Ohmori S, Takai J, Uemura S, Otsuki A, Mori T, Ohneda K, Moriguchi T. The Il6 -39 kb enhancer containing clustered GATA2- and PU.1-binding sites is essential for Il6 expression in murine mast cells iScience. 2022 Sep 16;25(9):104942. PMID: 36072552",
+                    "BibTeX": "@article{36072552, title={The Il6 -39 kb enhancer containing clustered GATA2- and PU.1-binding sites is essential for Il6 expression in murine mast cells}, author={Ohmori S and Takai J and Uemura S and Otsuki A and Mori T and Ohneda K and Moriguchi T}, journal={iScience}, volume={25}, number={9}, pages={104942}}"
+                }
+            },
+            {
+                "_id": "37292329",
+                "pmid": 37292329,
+                "pmcid": "PMC10238278",
+                "title": "IL-10/IL-6 ratio from nasal & oral swab samples, acts as an inflammatory indicator for COVID-19 patients infected with the delta variant",
+                "journal": "Heliyon",
+                "authors": [
+                    "Biswas B",
+                    "Roy S",
+                    "Banerjee I",
+                    "Jana S",
+                    "Bhattacharjee B",
+                    "Chakraborty S",
+                    "Mondal A",
+                    "Goswami R"
+                ],
+                "date": "2023-06-01T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2023.e16985",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "9",
+                "meta_issue": "6",
+                "meta_pages": "e16985",
+                "score": 250.43796,
+                "text_hl": "Expression of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ and @GENE_IL10 @GENE_3586 @@@IL10@@@ from the nasal and oral swab samples. ",
+                "citations": {
+                    "NLM": "Biswas B, Roy S, Banerjee I, Jana S, Bhattacharjee B, Chakraborty S, Mondal A, Goswami R. IL-10/IL-6 ratio from nasal & oral swab samples, acts as an inflammatory indicator for COVID-19 patients infected with the delta variant Heliyon. 2023 Jun;9(6):e16985. PMID: 37292329",
+                    "BibTeX": "@article{37292329, title={IL-10/IL-6 ratio from nasal & oral swab samples, acts as an inflammatory indicator for COVID-19 patients infected with the delta variant}, author={Biswas B and Roy S and Banerjee I and Jana S and Bhattacharjee B and Chakraborty S and Mondal A and Goswami R}, journal={Heliyon}, volume={9}, number={6}, pages={e16985}}"
+                }
+            },
+            {
+                "_id": "34516395",
+                "pmid": 34516395,
+                "title": "Investigation of IL6 expression in patients with colorectal adenocarcinoma",
+                "journal": "Orv Hetil",
+                "authors": [
+                    "J\u00f3sa V",
+                    "F\u00e9derer K",
+                    "Zrubka Z",
+                    "Reiniger L",
+                    "Baranyai Z"
+                ],
+                "date": "2021-09-12T00:00:00Z",
+                "doi": "10.1556/650.2021.32206",
+                "meta_date_publication": "2021 Sep 12",
+                "meta_volume": "162",
+                "meta_issue": "37",
+                "meta_pages": "1502-1507",
+                "score": 250.30942,
+                "text_hl": "Investigation of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ expression in @SPECIES_9606 @@@patients@@@ with @DISEASE_Colonic_Neoplasms @DISEASE_MESH:D003110 @@@colorectal adenocarcinoma@@@",
+                "citations": {
+                    "NLM": "J\u00f3sa V, F\u00e9derer K, Zrubka Z, Reiniger L, Baranyai Z. Investigation of IL6 expression in patients with colorectal adenocarcinoma Orv Hetil. 2021 Sep 12;162(37):1502-1507. PMID: 34516395",
+                    "BibTeX": "@article{34516395, title={Investigation of IL6 expression in patients with colorectal adenocarcinoma}, author={J\u00f3sa V and F\u00e9derer K and Zrubka Z and Reiniger L and Baranyai Z}, journal={Orv Hetil}, volume={162}, number={37}, pages={1502-1507}}"
+                }
+            },
+            {
+                "_id": "33429732",
+                "pmid": 33429732,
+                "pmcid": "PMC7793456",
+                "title": "Anti-IL6 treatment of serious COVID-19 disease",
+                "journal": "Medicine (Baltimore)",
+                "authors": [
+                    "Castelnovo L",
+                    "Tamburello A",
+                    "Lurati A",
+                    "Zaccara E",
+                    "Marrazza MG",
+                    "Olivetti M",
+                    "Mumoli N",
+                    "Mastroiacovo D",
+                    "Colombo D",
+                    "Ricchiuti E",
+                    "Vigano' P",
+                    "Paola F",
+                    "Mazzone A"
+                ],
+                "date": "2021-01-08T00:00:00Z",
+                "doi": "10.1097/MD.0000000000023582",
+                "meta_date_publication": "2021 Jan 8",
+                "meta_volume": "100",
+                "meta_issue": "1",
+                "meta_pages": "e23582",
+                "score": 250.29396,
+                "text_hl": "Anti-@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ treatment of serious @DISEASE_COVID_19 @DISEASE_MESH:D000086382 @@@COVID-19 disease@@@",
+                "citations": {
+                    "NLM": "Castelnovo L, Tamburello A, Lurati A, Zaccara E, Marrazza MG, Olivetti M, Mumoli N, Mastroiacovo D, Colombo D, Ricchiuti E, Vigano' P, Paola F, Mazzone A. Anti-IL6 treatment of serious COVID-19 disease Medicine (Baltimore). 2021 Jan 8;100(1):e23582. PMID: 33429732",
+                    "BibTeX": "@article{33429732, title={Anti-IL6 treatment of serious COVID-19 disease}, author={Castelnovo L and Tamburello A and Lurati A and Zaccara E and Marrazza MG and Olivetti M and Mumoli N and Mastroiacovo D and Colombo D and Ricchiuti E and Vigano' P and Paola F and Mazzone A}, journal={Medicine (Baltimore)}, volume={100}, number={1}, pages={e23582}}"
+                }
+            },
+            {
+                "_id": "35011356",
+                "pmid": 35011356,
+                "pmcid": "PMC8746995",
+                "title": "Synthetic Perturbations in IL6 Biological Circuit Induces Dynamical Cellular Response",
+                "journal": "Molecules",
+                "authors": [
+                    "Soni B",
+                    "Singh S"
+                ],
+                "date": "2021-12-26T00:00:00Z",
+                "doi": "10.3390/molecules27010124",
+                "meta_date_publication": "2021 Dec 26",
+                "meta_volume": "27",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 250.09303,
+                "text_hl": "Synthetic Perturbations in @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Biological Circuit Induces Dynamical Cellular Response",
+                "citations": {
+                    "NLM": "Soni B, Singh S. Synthetic Perturbations in IL6 Biological Circuit Induces Dynamical Cellular Response Molecules. 2021 Dec 26;27(1):. PMID: 35011356",
+                    "BibTeX": "@article{35011356, title={Synthetic Perturbations in IL6 Biological Circuit Induces Dynamical Cellular Response}, author={Soni B and Singh S}, journal={Molecules}, volume={27}, number={1}}"
+                }
+            },
+            {
+                "_id": "33506945",
+                "pmid": 33506945,
+                "title": "High expression of ACE2 in the human lung leads to the release of IL6 by suppressing cellular immunity: IL6 plays a key role in COVID-19.",
+                "journal": "Eur Rev Med Pharmacol Sci",
+                "authors": [
+                    "Bao Z",
+                    "Wang LJ",
+                    "He K",
+                    "Lin X",
+                    "Yu T",
+                    "Li J",
+                    "Gong J",
+                    "Xiang G"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.26355/eurrev_202101_24425",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "527-540",
+                "score": 250.08566,
+                "text_hl": "High expression of @GENE_ACE2 @GENE_59272 @@@ACE2@@@ in the @SPECIES_9606 @@@human@@@ lung leads to the release of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ by suppressing cellular immunity: @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ plays a key role in @DISEASE_COVID_19 @DISEASE_MESH:D000086382 @@@COVID-19@@@.",
+                "citations": {
+                    "NLM": "Bao Z, Wang LJ, He K, Lin X, Yu T, Li J, Gong J, Xiang G. High expression of ACE2 in the human lung leads to the release of IL6 by suppressing cellular immunity: IL6 plays a key role in COVID-19. Eur Rev Med Pharmacol Sci. 2021 Jan;25(1):527-540. PMID: 33506945",
+                    "BibTeX": "@article{33506945, title={High expression of ACE2 in the human lung leads to the release of IL6 by suppressing cellular immunity: IL6 plays a key role in COVID-19.}, author={Bao Z and Wang LJ and He K and Lin X and Yu T and Li J and Gong J and Xiang G}, journal={Eur Rev Med Pharmacol Sci}, volume={25}, number={1}, pages={527-540}}"
+                }
+            },
+            {
+                "_id": "37564653",
+                "pmid": 37564653,
+                "pmcid": "PMC10410153",
+                "title": "High expression of IL6 and decrease in immune cells in COVID-19 patients combined with myocardial injury",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Chen T",
+                    "Chen H",
+                    "Chen P",
+                    "Zhu L",
+                    "Mao W",
+                    "Yao Y"
+                ],
+                "date": "2023-07-26T00:00:00Z",
+                "doi": "10.3389/fimmu.2023.1190644",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1190644",
+                "score": 249.77466,
+                "text_hl": "The hsTnI levels in the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-H group were significantly higher than those in the @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-L group (P<0.05;  Figure 9C ).",
+                "citations": {
+                    "NLM": "Chen T, Chen H, Chen P, Zhu L, Mao W, Yao Y. High expression of IL6 and decrease in immune cells in COVID-19 patients combined with myocardial injury Front Immunol. 2023;14():1190644. PMID: 37564653",
+                    "BibTeX": "@article{37564653, title={High expression of IL6 and decrease in immune cells in COVID-19 patients combined with myocardial injury}, author={Chen T and Chen H and Chen P and Zhu L and Mao W and Yao Y}, journal={Front Immunol}, volume={14}, pages={1190644}}"
+                }
+            },
+            {
+                "_id": "36151360",
+                "pmid": 36151360,
+                "pmcid": "PMC10060329",
+                "title": "In vivo immunomodulation of IL6 signaling in a murine multiple trauma model",
+                "journal": "Immunol Res",
+                "authors": [
+                    "Malysch T",
+                    "Reinhold JM",
+                    "Becker CA",
+                    "Schmidt-Bleek K",
+                    "Kleber C"
+                ],
+                "date": "2022-09-24T00:00:00Z",
+                "doi": "10.1007/s12026-022-09319-3",
+                "meta_date_publication": "2022 Sep 24",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 249.67316,
+                "text_hl": "...@GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ signaling via membrane-bound <m>IL6</m> receptor and trans-signaling via soluble <m>IL6</m> receptor",
+                "citations": {
+                    "NLM": "Malysch T, Reinhold JM, Becker CA, Schmidt-Bleek K, Kleber C. In vivo immunomodulation of IL6 signaling in a murine multiple trauma model Immunol Res. 2022 Sep 24;():. PMID: 36151360",
+                    "BibTeX": "@article{36151360, title={In vivo immunomodulation of IL6 signaling in a murine multiple trauma model}, author={Malysch T and Reinhold JM and Becker CA and Schmidt-Bleek K and Kleber C}, journal={Immunol Res}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2927
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2866
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2795
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2717
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1257
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 67583
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 12354
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 632
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 369
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 9640
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 9129
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 8202
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6457
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5838
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3722
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3026
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2646
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2224
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2111
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1877
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1621
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1395
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 575
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 368
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 263
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 4
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 3,
+        "count": 68891,
+        "total_pages": 6890
+    }
+}

@@ -1,0 +1,616 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TNF&page=3",
+    "retrieved_at": "2026-12-05T23:07:36.992077+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33045273",
+                "pmid": 33045273,
+                "title": "The involvement of TNF-alpha and TNF-beta as proinflammatory cytokines in lymphocyte-mediated adaptive immunity of Nile tilapia by initiating apoptosis.",
+                "journal": "Dev Comp Immunol",
+                "authors": [
+                    "Li K",
+                    "Qiu H",
+                    "Yan J",
+                    "Shen X",
+                    "Wei X",
+                    "Duan M",
+                    "Yang J"
+                ],
+                "date": "2021-02-01T00:00:00Z",
+                "doi": "10.1016/j.dci.2020.103884",
+                "meta_date_publication": "2021 Feb",
+                "meta_volume": "115",
+                "meta_issue": "",
+                "meta_pages": "103884",
+                "score": 242.44724,
+                "text_hl": "In present study, we identified two isoforms of <m>TNF</m>, <m>TNF</m>-alpha and <m>TNF</m>-beta, from @SPECIES_8128 @@@Nile tilapia@@@ @SPECIES_8128 @@@Oreochromis niloticus@@@ (On-<m>TNF</m>-alpha and beta). ",
+                "citations": {
+                    "NLM": "Li K, Qiu H, Yan J, Shen X, Wei X, Duan M, Yang J. The involvement of TNF-alpha and TNF-beta as proinflammatory cytokines in lymphocyte-mediated adaptive immunity of Nile tilapia by initiating apoptosis. Dev Comp Immunol. 2021 Feb;115():103884. PMID: 33045273",
+                    "BibTeX": "@article{33045273, title={The involvement of TNF-alpha and TNF-beta as proinflammatory cytokines in lymphocyte-mediated adaptive immunity of Nile tilapia by initiating apoptosis.}, author={Li K and Qiu H and Yan J and Shen X and Wei X and Duan M and Yang J}, journal={Dev Comp Immunol}, volume={115}, pages={103884}}"
+                }
+            },
+            {
+                "_id": "38154421",
+                "pmid": 38154421,
+                "title": "Molecular mechanisms of tumour necrosis factor signalling via TNF receptor 1 and TNF receptor 2 in the tumour microenvironment.",
+                "journal": "Curr Opin Immunol",
+                "authors": [
+                    "Alim LF",
+                    "Keane C",
+                    "Souza-Fonseca-Guimaraes F"
+                ],
+                "date": "2023-12-27T00:00:00Z",
+                "doi": "10.1016/j.coi.2023.102409",
+                "meta_date_publication": "2023 Dec 27",
+                "meta_volume": "86",
+                "meta_issue": "",
+                "meta_pages": "102409",
+                "score": 242.41083,
+                "text_hl": "Molecular mechanisms of tumour necrosis factor signalling via <m>TNF</m> receptor 1 and <m>TNF</m> receptor 2 in the @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumour@@@ microenvironment.",
+                "citations": {
+                    "NLM": "Alim LF, Keane C, Souza-Fonseca-Guimaraes F. Molecular mechanisms of tumour necrosis factor signalling via TNF receptor 1 and TNF receptor 2 in the tumour microenvironment. Curr Opin Immunol. 2023 Dec 27;86():102409. PMID: 38154421",
+                    "BibTeX": "@article{38154421, title={Molecular mechanisms of tumour necrosis factor signalling via TNF receptor 1 and TNF receptor 2 in the tumour microenvironment.}, author={Alim LF and Keane C and Souza-Fonseca-Guimaraes F}, journal={Curr Opin Immunol}, volume={86}, pages={102409}}"
+                }
+            },
+            {
+                "_id": "33573047",
+                "pmid": 33573047,
+                "pmcid": "PMC7866419",
+                "title": "The Effect of TNF and Non-TNF-Targeted Biologics on Body Composition in Rheumatoid Arthritis",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Vial G",
+                    "Lambert C",
+                    "Pereira B",
+                    "Couderc M",
+                    "Malochet-Guinamand S",
+                    "Mathieu S",
+                    "Pickering ME",
+                    "Soubrier M",
+                    "Tournadre A"
+                ],
+                "date": "2021-01-29T00:00:00Z",
+                "doi": "10.3390/jcm10030487",
+                "meta_date_publication": "2021 Jan 29",
+                "meta_volume": "10",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 242.41083,
+                "text_hl": "The Effect of @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ and Non-@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@-Targeted Biologics on Body Composition in @DISEASE_Arthritis_Rheumatoid @DISEASE_MESH:D001172 @@@Rheumatoid Arthritis@@@",
+                "citations": {
+                    "NLM": "Vial G, Lambert C, Pereira B, Couderc M, Malochet-Guinamand S, Mathieu S, Pickering ME, Soubrier M, Tournadre A. The Effect of TNF and Non-TNF-Targeted Biologics on Body Composition in Rheumatoid Arthritis J Clin Med. 2021 Jan 29;10(3):. PMID: 33573047",
+                    "BibTeX": "@article{33573047, title={The Effect of TNF and Non-TNF-Targeted Biologics on Body Composition in Rheumatoid Arthritis}, author={Vial G and Lambert C and Pereira B and Couderc M and Malochet-Guinamand S and Mathieu S and Pickering ME and Soubrier M and Tournadre A}, journal={J Clin Med}, volume={10}, number={3}}"
+                }
+            },
+            {
+                "_id": "39286616",
+                "pmid": 39286616,
+                "title": "TNF Promoter Hypomethylation Is Associated With Mucosal Inflammation in IBD and Anti-TNF Response.",
+                "journal": "Gastro Hep Adv",
+                "authors": [
+                    "Levic DS",
+                    "Niedzwiecki D",
+                    "Kandakatla A",
+                    "Karlovich NS",
+                    "Juneja A",
+                    "Park J",
+                    "Stolarchuk C",
+                    "Adams S",
+                    "Willer JR",
+                    "Schaner MR",
+                    "Lian G",
+                    "Beasley C",
+                    "Marjoram L",
+                    "Flynn AD",
+                    "Valentine JF",
+                    "Onken JE",
+                    "Sheikh SZ",
+                    "Davis EE",
+                    "Evason KJ",
+                    "Garman KS",
+                    "Bagnat M"
+                ],
+                "date": "2024-06-27T00:00:00Z",
+                "doi": "10.1016/j.gastha.2024.06.010",
+                "meta_date_publication": "2024",
+                "meta_volume": "3",
+                "meta_issue": "7",
+                "meta_pages": "888-898",
+                "score": 242.41083,
+                "text_hl": "@GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ Promoter Hypomethylation Is Associated With @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@Mucosal Inflammation@@@ in @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@IBD@@@ and Anti-<m>TNF</m> Response.",
+                "citations": {
+                    "NLM": "Levic DS, Niedzwiecki D, Kandakatla A, Karlovich NS, Juneja A, Park J, Stolarchuk C, Adams S, Willer JR, Schaner MR, Lian G, Beasley C, Marjoram L, Flynn AD, Valentine JF, Onken JE, Sheikh SZ, Davis EE, Evason KJ, Garman KS, Bagnat M. TNF Promoter Hypomethylation Is Associated With Mucosal Inflammation in IBD and Anti-TNF Response. Gastro Hep Adv. 2024;3(7):888-898. PMID: 39286616",
+                    "BibTeX": "@article{39286616, title={TNF Promoter Hypomethylation Is Associated With Mucosal Inflammation in IBD and Anti-TNF Response.}, author={Levic DS and Niedzwiecki D and Kandakatla A and Karlovich NS and Juneja A and Park J and Stolarchuk C and Adams S and Willer JR and Schaner MR and Lian G and Beasley C and Marjoram L and Flynn AD and Valentine JF and Onken JE and Sheikh SZ and Davis EE and Evason KJ and Garman KS and Bagnat M}, journal={Gastro Hep Adv}, volume={3}, number={7}, pages={888-898}}"
+                }
+            },
+            {
+                "_id": "41230865",
+                "pmid": 41230865,
+                "pmcid": "PMC12780690",
+                "title": "The effect of the nonselective TNF inhibitor etanercept and of the selective TNF inhibitor XPro1595 on lesioned supraspinatus muscle",
+                "journal": "Biosci Rep",
+                "authors": [
+                    "Aboo C PhD",
+                    "Lambertsen KL PhD",
+                    "Nasseri S",
+                    "Ding M PhD",
+                    "Jensen PT PhD",
+                    "Ta TML",
+                    "Ditzel N PhD",
+                    "Schr\u00f8der HD PhD",
+                    "Stensballe A PhD",
+                    "Hejb\u00f8l EK PhD",
+                    "Frich LH PhD"
+                ],
+                "date": "2025-11-05T00:00:00Z",
+                "doi": "10.1042/BSR20253559",
+                "meta_date_publication": "2025 Nov 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 242.41083,
+                "text_hl": "The effect of the nonselective @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitor etanercept and of the selective @GENE_TNF @GENE_7124 @@@<m>TNF</m>@@@ inhibitor XPro1595 on lesioned supraspinatus muscle",
+                "citations": {
+                    "NLM": "Aboo C PhD, Lambertsen KL PhD, Nasseri S, Ding M PhD, Jensen PT PhD, Ta TML, Ditzel N PhD, Schr\u00f8der HD PhD, Stensballe A PhD, Hejb\u00f8l EK PhD, Frich LH PhD. The effect of the nonselective TNF inhibitor etanercept and of the selective TNF inhibitor XPro1595 on lesioned supraspinatus muscle Biosci Rep. 2025 Nov 5;():. PMID: 41230865",
+                    "BibTeX": "@article{41230865, title={The effect of the nonselective TNF inhibitor etanercept and of the selective TNF inhibitor XPro1595 on lesioned supraspinatus muscle}, author={Aboo C PhD and Lambertsen KL PhD and Nasseri S and Ding M PhD and Jensen PT PhD and Ta TML and Ditzel N PhD and Schr\u00f8der HD PhD and Stensballe A PhD and Hejb\u00f8l EK PhD and Frich LH PhD}, journal={Biosci Rep}}"
+                }
+            },
+            {
+                "_id": "32735158",
+                "pmid": 32735158,
+                "title": "Anti-TNF biosimilars in rheumatology: the end of an era?",
+                "journal": "Expert Opin Biol Ther",
+                "authors": [
+                    "Dey M",
+                    "Zhao SS",
+                    "Moots RJ"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1080/14712598.2020.1802421",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "29-36",
+                "score": 242.22067,
+                "text_hl": "Anti-<m>TNF</m> biosimilars in rheumatology: the end of an era?",
+                "citations": {
+                    "NLM": "Dey M, Zhao SS, Moots RJ. Anti-TNF biosimilars in rheumatology: the end of an era? Expert Opin Biol Ther. 2021 Jan;21(1):29-36. PMID: 32735158",
+                    "BibTeX": "@article{32735158, title={Anti-TNF biosimilars in rheumatology: the end of an era?}, author={Dey M and Zhao SS and Moots RJ}, journal={Expert Opin Biol Ther}, volume={21}, number={1}, pages={29-36}}"
+                }
+            },
+            {
+                "_id": "38794923",
+                "pmid": 38794923,
+                "title": "TNF inhibitors and cardiovascular risk: Friend or foe?",
+                "journal": "J Eur Acad Dermatol Venereol",
+                "authors": [
+                    "Gelfand JM",
+                    "Garshick M"
+                ],
+                "date": "2024-06-01T00:00:00Z",
+                "doi": "10.1111/jdv.20017",
+                "meta_date_publication": "2024 Jun",
+                "meta_volume": "38",
+                "meta_issue": "6",
+                "meta_pages": "995-996",
+                "score": 242.22067,
+                "text_hl": "<m>TNF</m> inhibitors and cardiovascular risk: Friend or foe?",
+                "citations": {
+                    "NLM": "Gelfand JM, Garshick M. TNF inhibitors and cardiovascular risk: Friend or foe? J Eur Acad Dermatol Venereol. 2024 Jun;38(6):995-996. PMID: 38794923",
+                    "BibTeX": "@article{38794923, title={TNF inhibitors and cardiovascular risk: Friend or foe?}, author={Gelfand JM and Garshick M}, journal={J Eur Acad Dermatol Venereol}, volume={38}, number={6}, pages={995-996}}"
+                }
+            },
+            {
+                "_id": "36682326",
+                "pmid": 36682326,
+                "title": "Computational analyses of the interactome between TNF and TNFR superfamilies.",
+                "journal": "Comput Biol Chem",
+                "authors": [
+                    "Dhusia K",
+                    "Su Z",
+                    "Wu Y"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.1016/j.compbiolchem.2023.107823",
+                "meta_date_publication": "2023 Apr",
+                "meta_volume": "103",
+                "meta_issue": "",
+                "meta_pages": "107823",
+                "score": 242.1952,
+                "text_hl": "Computational analyses of the interactome between <m>TNF</m> and TNFR superfamilies.",
+                "citations": {
+                    "NLM": "Dhusia K, Su Z, Wu Y. Computational analyses of the interactome between TNF and TNFR superfamilies. Comput Biol Chem. 2023 Apr;103():107823. PMID: 36682326",
+                    "BibTeX": "@article{36682326, title={Computational analyses of the interactome between TNF and TNFR superfamilies.}, author={Dhusia K and Su Z and Wu Y}, journal={Comput Biol Chem}, volume={103}, pages={107823}}"
+                }
+            },
+            {
+                "_id": "34728073",
+                "pmid": 34728073,
+                "title": "Exposure to TNF inhibitors is rare at MOGAD presentation.",
+                "journal": "J Neurol Sci",
+                "authors": [
+                    "Redenbaugh V",
+                    "Flanagan EP",
+                    "Floris V",
+                    "Zara P",
+                    "Bhatti MT",
+                    "Sanchez F",
+                    "Koster M",
+                    "Mariotto S",
+                    "Pittock SJ",
+                    "Chen JJ",
+                    "Cauli A",
+                    "Solla P",
+                    "Sechi E"
+                ],
+                "date": "2022-01-15T00:00:00Z",
+                "doi": "10.1016/j.jns.2021.120044",
+                "meta_date_publication": "2022 Jan 15",
+                "meta_volume": "432",
+                "meta_issue": "",
+                "meta_pages": "120044",
+                "score": 242.19446,
+                "text_hl": "Exposure to <m>TNF</m> inhibitors is rare at MOGAD presentation.",
+                "citations": {
+                    "NLM": "Redenbaugh V, Flanagan EP, Floris V, Zara P, Bhatti MT, Sanchez F, Koster M, Mariotto S, Pittock SJ, Chen JJ, Cauli A, Solla P, Sechi E. Exposure to TNF inhibitors is rare at MOGAD presentation. J Neurol Sci. 2022 Jan 15;432():120044. PMID: 34728073",
+                    "BibTeX": "@article{34728073, title={Exposure to TNF inhibitors is rare at MOGAD presentation.}, author={Redenbaugh V and Flanagan EP and Floris V and Zara P and Bhatti MT and Sanchez F and Koster M and Mariotto S and Pittock SJ and Chen JJ and Cauli A and Solla P and Sechi E}, journal={J Neurol Sci}, volume={432}, pages={120044}}"
+                }
+            },
+            {
+                "_id": "35777843",
+                "pmid": 35777843,
+                "title": "Unraveling a challenging diagnosis: Role of a TNF inhibitor.",
+                "journal": "Cleve Clin J Med",
+                "authors": [
+                    "Chatterjee S"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.3949/ccjm.89a.21128",
+                "meta_date_publication": "2022 Jul 1",
+                "meta_volume": "89",
+                "meta_issue": "7",
+                "meta_pages": "368-370",
+                "score": 242.19446,
+                "text_hl": "Unraveling a challenging diagnosis: Role of a <m>TNF</m> inhibitor.",
+                "citations": {
+                    "NLM": "Chatterjee S. Unraveling a challenging diagnosis: Role of a TNF inhibitor. Cleve Clin J Med. 2022 Jul 1;89(7):368-370. PMID: 35777843",
+                    "BibTeX": "@article{35777843, title={Unraveling a challenging diagnosis: Role of a TNF inhibitor.}, author={Chatterjee S}, journal={Cleve Clin J Med}, volume={89}, number={7}, pages={368-370}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 19352
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 18602
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 17619
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 13999
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 7730
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 598355
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 128162
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 8079
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 4445
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 4126
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 64585
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 59108
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 57102
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 47799
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45680
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 42804
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 30174
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 26418
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 23872
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 21674
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 20959
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 19245
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 17423
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 15912
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 14258
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 11303
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 9486
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 8059
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7265
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6284
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5825
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5470
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4960
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4570
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 4268
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4020
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3924
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 3686
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3434
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3391
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3048
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2916
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2552
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2200
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1945
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1537
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1288
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 891
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 576
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 318
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 3,
+        "count": 610468,
+        "total_pages": 61047
+    }
+}

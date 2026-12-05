@@ -94,6 +94,28 @@ def extract_articles(data):
 
     return articles
 
+# function for kg-rag
+def search_entities(query):
+    url = f"{BASE_URL}/entity/autocomplete/"
+
+    params = {
+        "query": query
+    }
+
+    return get_cached_response(url, params)
+
+def resolve_gene(gene):
+    entities = search_entities(gene)
+
+    for entity in entities:
+        if (
+            entity["biotype"] == "gene"
+            and entity["name"].lower() == gene.lower()
+        ):
+            return entity["_id"]
+
+    raise ValueError(f"Could not resolve gene: {gene}")
+
 if __name__ == "__main__":
     results = search_articles("JAK1")
     pmids = extract_pmids(results)

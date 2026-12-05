@@ -1,0 +1,589 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=EGFR&page=5",
+    "retrieved_at": "2026-12-05T23:07:13.102246+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35060503",
+                "pmid": 35060503,
+                "pmcid": "PMC8772636",
+                "title": "Prognostic value of EGFR and p-EGFR in nasopharyngeal carcinoma",
+                "journal": "Medicine (Baltimore)",
+                "authors": [
+                    "Hong X",
+                    "Wang G",
+                    "Xu G",
+                    "Shi W",
+                    "Wang T",
+                    "Rong Z",
+                    "Mo C"
+                ],
+                "date": "2022-01-21T00:00:00Z",
+                "doi": "10.1097/MD.0000000000028507",
+                "meta_date_publication": "2022 Jan 21",
+                "meta_volume": "101",
+                "meta_issue": "3",
+                "meta_pages": "e28507",
+                "score": 245.34853,
+                "text_hl": "Prognostic value of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ and p-@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ in @DISEASE_Nasopharyngeal_Carcinoma @DISEASE_MESH:D000077274 @@@nasopharyngeal carcinoma@@@",
+                "citations": {
+                    "NLM": "Hong X, Wang G, Xu G, Shi W, Wang T, Rong Z, Mo C. Prognostic value of EGFR and p-EGFR in nasopharyngeal carcinoma Medicine (Baltimore). 2022 Jan 21;101(3):e28507. PMID: 35060503",
+                    "BibTeX": "@article{35060503, title={Prognostic value of EGFR and p-EGFR in nasopharyngeal carcinoma}, author={Hong X and Wang G and Xu G and Shi W and Wang T and Rong Z and Mo C}, journal={Medicine (Baltimore)}, volume={101}, number={3}, pages={e28507}}"
+                }
+            },
+            {
+                "_id": "39275996",
+                "pmid": 39275996,
+                "title": "Analysis of EGFR binding hotspots for design of new EGFR inhibitory biologics.",
+                "journal": "Protein Sci",
+                "authors": [
+                    "Tydings CW",
+                    "Singh B",
+                    "Smith AW",
+                    "Ledwitch KV",
+                    "Brown BP",
+                    "Lovly CM",
+                    "Walker AS",
+                    "Meiler J"
+                ],
+                "date": "2024-10-01T00:00:00Z",
+                "doi": "10.1002/pro.5141",
+                "meta_date_publication": "2024 Oct",
+                "meta_volume": "33",
+                "meta_issue": "10",
+                "meta_pages": "e5141",
+                "score": 245.34853,
+                "text_hl": "Analysis of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ binding hotspots for design of new @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ inhibitory biologics.",
+                "citations": {
+                    "NLM": "Tydings CW, Singh B, Smith AW, Ledwitch KV, Brown BP, Lovly CM, Walker AS, Meiler J. Analysis of EGFR binding hotspots for design of new EGFR inhibitory biologics. Protein Sci. 2024 Oct;33(10):e5141. PMID: 39275996",
+                    "BibTeX": "@article{39275996, title={Analysis of EGFR binding hotspots for design of new EGFR inhibitory biologics.}, author={Tydings CW and Singh B and Smith AW and Ledwitch KV and Brown BP and Lovly CM and Walker AS and Meiler J}, journal={Protein Sci}, volume={33}, number={10}, pages={e5141}}"
+                }
+            },
+            {
+                "_id": "39847459",
+                "pmid": 39847459,
+                "title": "Exploiting YES1-driven EGFR expression improves the efficacy of EGFR inhibitors.",
+                "journal": "Mol Cancer Res",
+                "authors": [
+                    "Cuellar-Vite L",
+                    "Donaubauer EM",
+                    "Weber-Bonk KL",
+                    "Bobbitt JR",
+                    "Ingles NN",
+                    "Brzozowski TL",
+                    "Abdul-Karim FW",
+                    "Booth CN",
+                    "Keri RA"
+                ],
+                "date": "2025-01-23T00:00:00Z",
+                "doi": "10.1158/1541-7786.MCR-24-0309",
+                "meta_date_publication": "2025 Jan 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 245.21947,
+                "text_hl": "Exploiting YES1-driven @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ expression improves the efficacy of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ inhibitors.",
+                "citations": {
+                    "NLM": "Cuellar-Vite L, Donaubauer EM, Weber-Bonk KL, Bobbitt JR, Ingles NN, Brzozowski TL, Abdul-Karim FW, Booth CN, Keri RA. Exploiting YES1-driven EGFR expression improves the efficacy of EGFR inhibitors. Mol Cancer Res. 2025 Jan 23;():. PMID: 39847459",
+                    "BibTeX": "@article{39847459, title={Exploiting YES1-driven EGFR expression improves the efficacy of EGFR inhibitors.}, author={Cuellar-Vite L and Donaubauer EM and Weber-Bonk KL and Bobbitt JR and Ingles NN and Brzozowski TL and Abdul-Karim FW and Booth CN and Keri RA}, journal={Mol Cancer Res}}"
+                }
+            },
+            {
+                "_id": "42085373",
+                "pmid": 42085373,
+                "title": "EGFR-targeted affibody-polyIC polyplex kills EGFR-overexpressing cancer cells without activating the EGFR.",
+                "journal": "PLoS One",
+                "authors": [
+                    "Pettikiriarachchi A",
+                    "Ugolev Y",
+                    "Birkinshaw R",
+                    "Wardak A",
+                    "Faux MC",
+                    "Adams TE",
+                    "Joubran S",
+                    "Shir A",
+                    "Edinger N",
+                    "Zigler M",
+                    "Levitzki A",
+                    "Burgess AW"
+                ],
+                "date": "2026-05-05T00:00:00Z",
+                "doi": "10.1371/journal.pone.0334584",
+                "meta_date_publication": "2026",
+                "meta_volume": "21",
+                "meta_issue": "5",
+                "meta_pages": "e0334584",
+                "score": 245.12552,
+                "text_hl": "@GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-targeted affibody-@CHEMICAL_Poly_I_C @CHEMICAL_MESH:D011070 @@@polyIC@@@ polyplex kills @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-overexpressing @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@ cells without activating the @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@.",
+                "citations": {
+                    "NLM": "Pettikiriarachchi A, Ugolev Y, Birkinshaw R, Wardak A, Faux MC, Adams TE, Joubran S, Shir A, Edinger N, Zigler M, Levitzki A, Burgess AW. EGFR-targeted affibody-polyIC polyplex kills EGFR-overexpressing cancer cells without activating the EGFR. PLoS One. 2026;21(5):e0334584. PMID: 42085373",
+                    "BibTeX": "@article{42085373, title={EGFR-targeted affibody-polyIC polyplex kills EGFR-overexpressing cancer cells without activating the EGFR.}, author={Pettikiriarachchi A and Ugolev Y and Birkinshaw R and Wardak A and Faux MC and Adams TE and Joubran S and Shir A and Edinger N and Zigler M and Levitzki A and Burgess AW}, journal={PLoS One}, volume={21}, number={5}, pages={e0334584}}"
+                }
+            },
+            {
+                "_id": "37873645",
+                "pmid": 37873645,
+                "title": "The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.",
+                "journal": "Expert Opin Ther Pat",
+                "authors": [
+                    "Li P",
+                    "Li B",
+                    "Yang N",
+                    "Xu T",
+                    "Zheng Z"
+                ],
+                "date": "2023-10-24T00:00:00Z",
+                "doi": "10.1080/13543776.2023.2262176",
+                "meta_date_publication": "2023 Oct 24",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-16",
+                "score": 245.11322,
+                "text_hl": "The next generation of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ inhibitors: a patenting perspective of PROTACs based @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ degraders.",
+                "citations": {
+                    "NLM": "Li P, Li B, Yang N, Xu T, Zheng Z. The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders. Expert Opin Ther Pat. 2023 Oct 24;():1-16. PMID: 37873645",
+                    "BibTeX": "@article{37873645, title={The next generation of EGFR inhibitors: a patenting perspective of PROTACs based EGFR degraders.}, author={Li P and Li B and Yang N and Xu T and Zheng Z}, journal={Expert Opin Ther Pat}, pages={1-16}}"
+                }
+            },
+            {
+                "_id": "36555466",
+                "pmid": 36555466,
+                "pmcid": "PMC9779439",
+                "title": "Expanding the Therapeutic Window of EGFR-Targeted PE24 Immunotoxin for EGFR-Overexpressing Cancers by Tailoring the EGFR Binding Affinity",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Jun SY",
+                    "Kim DS",
+                    "Kim YS"
+                ],
+                "date": "2022-12-13T00:00:00Z",
+                "doi": "10.3390/ijms232415820",
+                "meta_date_publication": "2022 Dec 13",
+                "meta_volume": "23",
+                "meta_issue": "24",
+                "meta_pages": "",
+                "score": 245.09213,
+                "text_hl": "Expanding the Therapeutic Window of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-Targeted PE24 Immunotoxin for @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-Overexpressing @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@Cancers@@@ by Tailoring the @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ Binding Affinity",
+                "citations": {
+                    "NLM": "Jun SY, Kim DS, Kim YS. Expanding the Therapeutic Window of EGFR-Targeted PE24 Immunotoxin for EGFR-Overexpressing Cancers by Tailoring the EGFR Binding Affinity Int J Mol Sci. 2022 Dec 13;23(24):. PMID: 36555466",
+                    "BibTeX": "@article{36555466, title={Expanding the Therapeutic Window of EGFR-Targeted PE24 Immunotoxin for EGFR-Overexpressing Cancers by Tailoring the EGFR Binding Affinity}, author={Jun SY and Kim DS and Kim YS}, journal={Int J Mol Sci}, volume={23}, number={24}}"
+                }
+            },
+            {
+                "_id": "41584313",
+                "pmid": 41584313,
+                "title": "Bevacizumab Plus EGFR-TKIs vs EGFR-TKIs Alone for Advanced EGFR-Mutant NSCLC: A Meta-Analysis.",
+                "journal": "Clin Med Insights Oncol",
+                "authors": [
+                    "Wang Z",
+                    "Guo Y",
+                    "Qin X",
+                    "Wan Z",
+                    "Wu X",
+                    "Liu C"
+                ],
+                "date": "2026-01-21T00:00:00Z",
+                "doi": "10.1177/11795549251414657",
+                "meta_date_publication": "2026",
+                "meta_volume": "20",
+                "meta_issue": "",
+                "meta_pages": "11795549251414657",
+                "score": 244.69165,
+                "text_hl": "@CHEMICAL_Bevacizumab @CHEMICAL_MESH:D000068258 @@@Bevacizumab@@@ Plus @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKIs vs @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKIs Alone for Advanced @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-Mutant @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@: A Meta-Analysis.",
+                "citations": {
+                    "NLM": "Wang Z, Guo Y, Qin X, Wan Z, Wu X, Liu C. Bevacizumab Plus EGFR-TKIs vs EGFR-TKIs Alone for Advanced EGFR-Mutant NSCLC: A Meta-Analysis. Clin Med Insights Oncol. 2026;20():11795549251414657. PMID: 41584313",
+                    "BibTeX": "@article{41584313, title={Bevacizumab Plus EGFR-TKIs vs EGFR-TKIs Alone for Advanced EGFR-Mutant NSCLC: A Meta-Analysis.}, author={Wang Z and Guo Y and Qin X and Wan Z and Wu X and Liu C}, journal={Clin Med Insights Oncol}, volume={20}, pages={11795549251414657}}"
+                }
+            },
+            {
+                "_id": "34557754",
+                "pmid": 34557754,
+                "pmcid": "PMC8454558",
+                "title": "Acquired resistance to third-generation EGFR-TKIs and emerging next-generation EGFR inhibitors",
+                "journal": "Innovation (Camb)",
+                "authors": [
+                    "Du X",
+                    "Yang B",
+                    "An Q",
+                    "Assaraf YG",
+                    "Cao X",
+                    "Xia J"
+                ],
+                "date": "2021-04-03T00:00:00Z",
+                "doi": "10.1016/j.xinn.2021.100103",
+                "meta_date_publication": "2021 May 28",
+                "meta_volume": "2",
+                "meta_issue": "2",
+                "meta_pages": "100103",
+                "score": 244.52701,
+                "text_hl": "Acquired resistance to third-generation @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@-TKIs and emerging next-generation @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ inhibitors",
+                "citations": {
+                    "NLM": "Du X, Yang B, An Q, Assaraf YG, Cao X, Xia J. Acquired resistance to third-generation EGFR-TKIs and emerging next-generation EGFR inhibitors Innovation (Camb). 2021 May 28;2(2):100103. PMID: 34557754",
+                    "BibTeX": "@article{34557754, title={Acquired resistance to third-generation EGFR-TKIs and emerging next-generation EGFR inhibitors}, author={Du X and Yang B and An Q and Assaraf YG and Cao X and Xia J}, journal={Innovation (Camb)}, volume={2}, number={2}, pages={100103}}"
+                }
+            },
+            {
+                "_id": "33863983",
+                "pmid": 33863983,
+                "pmcid": "PMC8052404",
+                "title": "Microsecond-timescale MD simulation of EGFR minor mutation predicts the structural flexibility of EGFR kinase core that reflects EGFR inhibitor sensitivity",
+                "journal": "NPJ Precis Oncol",
+                "authors": [
+                    "Yoshizawa T",
+                    "Uchibori K",
+                    "Araki M",
+                    "Matsumoto S",
+                    "Ma B",
+                    "Kanada R",
+                    "Seto Y",
+                    "Oh-Hara T",
+                    "Koike S",
+                    "Ariyasu R",
+                    "Kitazono S",
+                    "Ninomiya H",
+                    "Takeuchi K",
+                    "Yanagitani N",
+                    "Takagi S",
+                    "Kishi K",
+                    "Fujita N",
+                    "Okuno Y",
+                    "Nishio M",
+                    "Katayama R"
+                ],
+                "date": "2021-04-16T00:00:00Z",
+                "doi": "10.1038/s41698-021-00170-7",
+                "meta_date_publication": "2021 Apr 16",
+                "meta_volume": "5",
+                "meta_issue": "1",
+                "meta_pages": "32",
+                "score": 244.47704,
+                "text_hl": "Microsecond-timescale MD simulation of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ minor mutation predicts the structural flexibility of @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ kinase core that reflects @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@ inhibitor sensitivity",
+                "citations": {
+                    "NLM": "Yoshizawa T, Uchibori K, Araki M, Matsumoto S, Ma B, Kanada R, Seto Y, Oh-Hara T, Koike S, Ariyasu R, Kitazono S, Ninomiya H, Takeuchi K, Yanagitani N, Takagi S, Kishi K, Fujita N, Okuno Y, Nishio M, Katayama R. Microsecond-timescale MD simulation of EGFR minor mutation predicts the structural flexibility of EGFR kinase core that reflects EGFR inhibitor sensitivity NPJ Precis Oncol. 2021 Apr 16;5(1):32. PMID: 33863983",
+                    "BibTeX": "@article{33863983, title={Microsecond-timescale MD simulation of EGFR minor mutation predicts the structural flexibility of EGFR kinase core that reflects EGFR inhibitor sensitivity}, author={Yoshizawa T and Uchibori K and Araki M and Matsumoto S and Ma B and Kanada R and Seto Y and Oh-Hara T and Koike S and Ariyasu R and Kitazono S and Ninomiya H and Takeuchi K and Yanagitani N and Takagi S and Kishi K and Fujita N and Okuno Y and Nishio M and Katayama R}, journal={NPJ Precis Oncol}, volume={5}, number={1}, pages={32}}"
+                }
+            },
+            {
+                "_id": "36617471",
+                "pmid": 36617471,
+                "pmcid": "PMC9845089",
+                "title": "Ki67   EGFR   I                   ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Xu L",
+                    "Guo R"
+                ],
+                "date": "2022-12-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.101.55",
+                "meta_date_publication": "2022 Dec 20",
+                "meta_volume": "25",
+                "meta_issue": "12",
+                "meta_pages": "852-861",
+                "score": 244.41235,
+                "text_hl": "Ki67   @GENE_EGFR @GENE_1956 @@@<m>EGFR</m>@@@   I                   ",
+                "citations": {
+                    "NLM": "Xu L, Guo R. Ki67   EGFR   I                    Zhongguo Fei Ai Za Zhi. 2022 Dec 20;25(12):852-861. PMID: 36617471",
+                    "BibTeX": "@article{36617471, title={Ki67   EGFR   I                   }, author={Xu L and Guo R}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={12}, pages={852-861}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8341
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7399
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 6625
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 6249
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5238
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 270529
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 55246
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 6555
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5008
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2883
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 32815
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 30629
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 28575
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 24397
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 23803
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 21879
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 16098
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 13754
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 12688
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11079
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10834
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 9634
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 8319
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 7163
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6007
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4572
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3628
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2868
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2314
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1889
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1488
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1233
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 954
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 817
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 388
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 287
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 269
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 246
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 5,
+        "count": 281129,
+        "total_pages": 28113
+    }
+}

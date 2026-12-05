@@ -1,0 +1,535 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TP53&page=5",
+    "retrieved_at": "2026-12-05T23:06:51.653683+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34917611",
+                "pmid": 34917611,
+                "pmcid": "PMC8669954",
+                "title": "TP53 Mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Zhang Z",
+                    "Hao R",
+                    "Guo Q",
+                    "Zhang S",
+                    "Wang X"
+                ],
+                "date": "2021-11-30T00:00:00Z",
+                "doi": "10.3389/fcell.2021.759154",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "759154",
+                "score": 249.0673,
+                "text_hl": "Subsequently, we subdivided all @SPECIES_9606 @@@patients@@@ into two groups, @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-mutant and @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-wt groups, according to the @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ status. ",
+                "citations": {
+                    "NLM": "Zhang Z, Hao R, Guo Q, Zhang S, Wang X. TP53 Mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer Front Cell Dev Biol. 2021;9():759154. PMID: 34917611",
+                    "BibTeX": "@article{34917611, title={TP53 Mutation Infers a Poor Prognosis and Is Correlated to Immunocytes Infiltration in Breast Cancer}, author={Zhang Z and Hao R and Guo Q and Zhang S and Wang X}, journal={Front Cell Dev Biol}, volume={9}, pages={759154}}"
+                }
+            },
+            {
+                "_id": "37435002",
+                "pmid": 37435002,
+                "pmcid": "PMC10331159",
+                "title": "The Prognostic Value of TP53 Mutations in Adult Acute Myeloid Leukemia: A Meta-Analysis",
+                "journal": "Transfus Med Hemother",
+                "authors": [
+                    "Qin G",
+                    "Han X"
+                ],
+                "date": "2022-11-04T00:00:00Z",
+                "doi": "10.1159/000526174",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "50",
+                "meta_issue": "3",
+                "meta_pages": "234-244",
+                "score": 249.04323,
+                "text_hl": "Prognostic Value of @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ Mutations",
+                "citations": {
+                    "NLM": "Qin G, Han X. The Prognostic Value of TP53 Mutations in Adult Acute Myeloid Leukemia: A Meta-Analysis Transfus Med Hemother. 2023 Jun;50(3):234-244. PMID: 37435002",
+                    "BibTeX": "@article{37435002, title={The Prognostic Value of TP53 Mutations in Adult Acute Myeloid Leukemia: A Meta-Analysis}, author={Qin G and Han X}, journal={Transfus Med Hemother}, volume={50}, number={3}, pages={234-244}}"
+                }
+            },
+            {
+                "_id": "35383291",
+                "pmid": 35383291,
+                "title": "Exploring the future of research in the Tp53 field.",
+                "journal": "Cell Death Differ",
+                "authors": [
+                    "Levine AJ"
+                ],
+                "date": "2022-05-01T00:00:00Z",
+                "doi": "10.1038/s41418-022-00986-1",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "29",
+                "meta_issue": "5",
+                "meta_pages": "893-894",
+                "score": 249.03705,
+                "text_hl": "Exploring the future of research in the @GENE_TP53 @GENE_7157 @@@<m>Tp53</m>@@@ field.",
+                "citations": {
+                    "NLM": "Levine AJ. Exploring the future of research in the Tp53 field. Cell Death Differ. 2022 May;29(5):893-894. PMID: 35383291",
+                    "BibTeX": "@article{35383291, title={Exploring the future of research in the Tp53 field.}, author={Levine AJ}, journal={Cell Death Differ}, volume={29}, number={5}, pages={893-894}}"
+                }
+            },
+            {
+                "_id": "34389799",
+                "pmid": 34389799,
+                "pmcid": "PMC8516647",
+                "title": "Spontaneous and inherited TP53 genetic alterations",
+                "journal": "Oncogene",
+                "authors": [
+                    "Levine AJ"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.1038/s41388-021-01991-3",
+                "meta_date_publication": "2021 Oct",
+                "meta_volume": "40",
+                "meta_issue": "41",
+                "meta_pages": "5975-5983",
+                "score": 249.03705,
+                "text_hl": "Spontaneous and inherited @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ genetic alterations",
+                "citations": {
+                    "NLM": "Levine AJ. Spontaneous and inherited TP53 genetic alterations Oncogene. 2021 Oct;40(41):5975-5983. PMID: 34389799",
+                    "BibTeX": "@article{34389799, title={Spontaneous and inherited TP53 genetic alterations}, author={Levine AJ}, journal={Oncogene}, volume={40}, number={41}, pages={5975-5983}}"
+                }
+            },
+            {
+                "_id": "36843983",
+                "pmid": 36843983,
+                "pmcid": "PMC9947352",
+                "title": "A novel strategy for precise prognosis management and treatment option in colon adenocarcinoma with TP53 mutations",
+                "journal": "Front Surg",
+                "authors": [
+                    "Niu L",
+                    "Liu L",
+                    "Cai J"
+                ],
+                "date": "2023-02-09T00:00:00Z",
+                "doi": "10.3389/fsurg.2023.1079129",
+                "meta_date_publication": "2023",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "1079129",
+                "score": 249.00119,
+                "text_hl": "The efficiency of the prognostic signature was validated in various cohorts, including @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-mutant and @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ wild-type. ",
+                "citations": {
+                    "NLM": "Niu L, Liu L, Cai J. A novel strategy for precise prognosis management and treatment option in colon adenocarcinoma with TP53 mutations Front Surg. 2023;10():1079129. PMID: 36843983",
+                    "BibTeX": "@article{36843983, title={A novel strategy for precise prognosis management and treatment option in colon adenocarcinoma with TP53 mutations}, author={Niu L and Liu L and Cai J}, journal={Front Surg}, volume={10}, pages={1079129}}"
+                }
+            },
+            {
+                "_id": "38744822",
+                "pmid": 38744822,
+                "title": "Machine learning analysis of gene expression reveals TP53 Mutant-like AML with wild type TP53 and poor prognosis.",
+                "journal": "Blood Cancer J",
+                "authors": [
+                    "Lee Y",
+                    "Baughn LB",
+                    "Myers CL",
+                    "Sachs Z"
+                ],
+                "date": "2024-05-14T00:00:00Z",
+                "doi": "10.1038/s41408-024-01061-3",
+                "meta_date_publication": "2024 May 14",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "80",
+                "score": 248.98007,
+                "text_hl": "Machine learning analysis of gene expression reveals @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ Mutant-like AML with wild type @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ and poor prognosis.",
+                "citations": {
+                    "NLM": "Lee Y, Baughn LB, Myers CL, Sachs Z. Machine learning analysis of gene expression reveals TP53 Mutant-like AML with wild type TP53 and poor prognosis. Blood Cancer J. 2024 May 14;14(1):80. PMID: 38744822",
+                    "BibTeX": "@article{38744822, title={Machine learning analysis of gene expression reveals TP53 Mutant-like AML with wild type TP53 and poor prognosis.}, author={Lee Y and Baughn LB and Myers CL and Sachs Z}, journal={Blood Cancer J}, volume={14}, number={1}, pages={80}}"
+                }
+            },
+            {
+                "_id": "40877983",
+                "pmid": 40877983,
+                "pmcid": "PMC12395695",
+                "title": "Comparative outcome and prognostic factor analysis among MDS/AML patients with TP53 mutations, snps, and wild type",
+                "journal": "Hum Genomics",
+                "authors": [
+                    "Yang X",
+                    "Liang Z",
+                    "Ji L",
+                    "Liu W",
+                    "Wang B",
+                    "Li Y",
+                    "Ou J",
+                    "Cen X",
+                    "Ren H",
+                    "Wuchty S",
+                    "Zhang Z",
+                    "Dong Y"
+                ],
+                "date": "2025-08-28T00:00:00Z",
+                "doi": "10.1186/s40246-025-00792-z",
+                "meta_date_publication": "2025 Aug 28",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "98",
+                "score": 248.97513,
+                "text_hl": "...\t@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ mutations (n = 45)\t@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ SNPs (n = 84)\t@GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-wild (n = 204)\tP-values (mutation vs. ",
+                "citations": {
+                    "NLM": "Yang X, Liang Z, Ji L, Liu W, Wang B, Li Y, Ou J, Cen X, Ren H, Wuchty S, Zhang Z, Dong Y. Comparative outcome and prognostic factor analysis among MDS/AML patients with TP53 mutations, snps, and wild type Hum Genomics. 2025 Aug 28;19(1):98. PMID: 40877983",
+                    "BibTeX": "@article{40877983, title={Comparative outcome and prognostic factor analysis among MDS/AML patients with TP53 mutations, snps, and wild type}, author={Yang X and Liang Z and Ji L and Liu W and Wang B and Li Y and Ou J and Cen X and Ren H and Wuchty S and Zhang Z and Dong Y}, journal={Hum Genomics}, volume={19}, number={1}, pages={98}}"
+                }
+            },
+            {
+                "_id": "34768775",
+                "pmid": 34768775,
+                "pmcid": "PMC8583684",
+                "title": "Comprehensive Identification of Deleterious TP53 Missense VUS Variants Based on Their Impact on TP53 Structural Stability",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Tam B",
+                    "Sinha S",
+                    "Qin Z",
+                    "Wang SM"
+                ],
+                "date": "2021-10-20T00:00:00Z",
+                "doi": "10.3390/ijms222111345",
+                "meta_date_publication": "2021 Oct 20",
+                "meta_volume": "22",
+                "meta_issue": "21",
+                "meta_pages": "",
+                "score": 248.9624,
+                "text_hl": "Comprehensive Identification of Deleterious @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ Missense @DISEASE_Neoplasms_Unknown_Primary @DISEASE_MESH:D009382 @@@VUS@@@ Variants Based on Their Impact on @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ Structural Stability",
+                "citations": {
+                    "NLM": "Tam B, Sinha S, Qin Z, Wang SM. Comprehensive Identification of Deleterious TP53 Missense VUS Variants Based on Their Impact on TP53 Structural Stability Int J Mol Sci. 2021 Oct 20;22(21):. PMID: 34768775",
+                    "BibTeX": "@article{34768775, title={Comprehensive Identification of Deleterious TP53 Missense VUS Variants Based on Their Impact on TP53 Structural Stability}, author={Tam B and Sinha S and Qin Z and Wang SM}, journal={Int J Mol Sci}, volume={22}, number={21}}"
+                }
+            },
+            {
+                "_id": "42432818",
+                "pmid": 42432818,
+                "title": "p53 Immunohistochemistry Is a Reliable Method for Assessing TP53 Allelic and Functional Status in TP53-Mutated Cases.",
+                "journal": "Am J Hematol",
+                "authors": [
+                    "Fang H",
+                    "Khoury JD",
+                    "Tang Z",
+                    "Wang SA",
+                    "DiNardo CD",
+                    "Loghavi S",
+                    "Wang WJ",
+                    "Dimopoulos YP",
+                    "Hu S",
+                    "Yin CC",
+                    "El Hussein S",
+                    "Zhang H",
+                    "Senapati J",
+                    "Chien K",
+                    "Andreeff M",
+                    "Medeiros LJ",
+                    "Wang W"
+                ],
+                "date": "2026-07-10T00:00:00Z",
+                "doi": "10.1002/ajh.70426",
+                "meta_date_publication": "2026 Jul 10",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.9493,
+                "text_hl": "@GENE_TP53 @GENE_7157 @@@p53@@@ Immunohistochemistry Is a Reliable Method for Assessing @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ Allelic and Functional Status in @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@-Mutated Cases.",
+                "citations": {
+                    "NLM": "Fang H, Khoury JD, Tang Z, Wang SA, DiNardo CD, Loghavi S, Wang WJ, Dimopoulos YP, Hu S, Yin CC, El Hussein S, Zhang H, Senapati J, Chien K, Andreeff M, Medeiros LJ, Wang W. p53 Immunohistochemistry Is a Reliable Method for Assessing TP53 Allelic and Functional Status in TP53-Mutated Cases. Am J Hematol. 2026 Jul 10;():. PMID: 42432818",
+                    "BibTeX": "@article{42432818, title={p53 Immunohistochemistry Is a Reliable Method for Assessing TP53 Allelic and Functional Status in TP53-Mutated Cases.}, author={Fang H and Khoury JD and Tang Z and Wang SA and DiNardo CD and Loghavi S and Wang WJ and Dimopoulos YP and Hu S and Yin CC and El Hussein S and Zhang H and Senapati J and Chien K and Andreeff M and Medeiros LJ and Wang W}, journal={Am J Hematol}}"
+                }
+            },
+            {
+                "_id": "34769213",
+                "pmid": 34769213,
+                "pmcid": "PMC8583723",
+                "title": "The Role of TP53 in Cisplatin Resistance in Mediastinal and Testicular Germ Cell Tumors",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Timmerman DM",
+                    "Eleveld TF",
+                    "Gillis AJM",
+                    "Friedrichs CC",
+                    "Hillenius S",
+                    "Remmers TL",
+                    "Sriram S",
+                    "Looijenga LHJ"
+                ],
+                "date": "2021-10-29T00:00:00Z",
+                "doi": "10.3390/ijms222111774",
+                "meta_date_publication": "2021 Oct 29",
+                "meta_volume": "22",
+                "meta_issue": "21",
+                "meta_pages": "",
+                "score": 248.86247,
+                "text_hl": "Interestingly, the parental @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ knock-out cell line showed reduced expression of microRNA371a-3p, while the resistant @GENE_TP53 @GENE_7157 @@@<m>TP53</m>@@@ knock-out line showed an increase. ",
+                "citations": {
+                    "NLM": "Timmerman DM, Eleveld TF, Gillis AJM, Friedrichs CC, Hillenius S, Remmers TL, Sriram S, Looijenga LHJ. The Role of TP53 in Cisplatin Resistance in Mediastinal and Testicular Germ Cell Tumors Int J Mol Sci. 2021 Oct 29;22(21):. PMID: 34769213",
+                    "BibTeX": "@article{34769213, title={The Role of TP53 in Cisplatin Resistance in Mediastinal and Testicular Germ Cell Tumors}, author={Timmerman DM and Eleveld TF and Gillis AJM and Friedrichs CC and Hillenius S and Remmers TL and Sriram S and Looijenga LHJ}, journal={Int J Mol Sci}, volume={22}, number={21}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 4784
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 3716
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 3397
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 3009
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2459
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 100279
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 22643
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1020
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 921
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 693
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 13918
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 13426
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11694
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 10609
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 10089
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 8441
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 5953
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4612
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4529
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 4287
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 3432
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2857
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2365
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1793
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1378
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1017
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 751
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 512
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 353
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 327
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 267
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 260
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 251
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 204
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 5,
+        "count": 104951,
+        "total_pages": 10496
+    }
+}

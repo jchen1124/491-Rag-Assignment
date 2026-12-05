@@ -1,0 +1,536 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL6&page=2",
+    "retrieved_at": "2026-12-05T23:07:21.571101+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38075266",
+                "pmid": 38075266,
+                "pmcid": "PMC10704022",
+                "title": "Chronic interleukin-6 mediated neuroinflammation decreases anxiety, and impaires spatial memory in aged female mice",
+                "journal": "Front Neurosci",
+                "authors": [
+                    "Wagnon IM",
+                    "Jabur LJ",
+                    "Niedermayer G",
+                    "M\u00fcnch G",
+                    "Karl T",
+                    "Chesworth R",
+                    "Gyengesi E"
+                ],
+                "date": "2023-11-23T00:00:00Z",
+                "doi": "10.3389/fnins.2023.1267818",
+                "meta_date_publication": "2023",
+                "meta_volume": "17",
+                "meta_issue": "",
+                "meta_pages": "1267818",
+                "score": 252.70386,
+                "text_hl": "Chronic overexpression of @GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@ in the CNS leads to a less anxious-like phenotype in mice",
+                "citations": {
+                    "NLM": "Wagnon IM, Jabur LJ, Niedermayer G, M\u00fcnch G, Karl T, Chesworth R, Gyengesi E. Chronic interleukin-6 mediated neuroinflammation decreases anxiety, and impaires spatial memory in aged female mice Front Neurosci. 2023;17():1267818. PMID: 38075266",
+                    "BibTeX": "@article{38075266, title={Chronic interleukin-6 mediated neuroinflammation decreases anxiety, and impaires spatial memory in aged female mice}, author={Wagnon IM and Jabur LJ and Niedermayer G and M\u00fcnch G and Karl T and Chesworth R and Gyengesi E}, journal={Front Neurosci}, volume={17}, pages={1267818}}"
+                }
+            },
+            {
+                "_id": "34790130",
+                "pmid": 34790130,
+                "pmcid": "PMC8591123",
+                "title": "Beta-Lapachone Attenuates BMSC-Mediated Neuroblastoma Malignant Transformation by Inhibiting Gal-3/Gal-3BP/IL6 Axis",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Zhou Y",
+                    "Yan H",
+                    "Zhou Q",
+                    "Feng R",
+                    "Wang P",
+                    "Yang F",
+                    "Zhang Y",
+                    "Yuan Z",
+                    "Zhai B"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.3389/fphar.2021.766909",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "766909",
+                "score": 251.89362,
+                "text_hl": " In vitro @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ Immuno-Suppression Assay",
+                "citations": {
+                    "NLM": "Zhou Y, Yan H, Zhou Q, Feng R, Wang P, Yang F, Zhang Y, Yuan Z, Zhai B. Beta-Lapachone Attenuates BMSC-Mediated Neuroblastoma Malignant Transformation by Inhibiting Gal-3/Gal-3BP/IL6 Axis Front Pharmacol. 2021;12():766909. PMID: 34790130",
+                    "BibTeX": "@article{34790130, title={Beta-Lapachone Attenuates BMSC-Mediated Neuroblastoma Malignant Transformation by Inhibiting Gal-3/Gal-3BP/IL6 Axis}, author={Zhou Y and Yan H and Zhou Q and Feng R and Wang P and Yang F and Zhang Y and Yuan Z and Zhai B}, journal={Front Pharmacol}, volume={12}, pages={766909}}"
+                }
+            },
+            {
+                "_id": "34497830",
+                "pmid": 34497830,
+                "pmcid": "PMC8419433",
+                "title": "Glucotoxicity Activation of IL6 and IL11 and Subsequent Induction of Fibrosis May Be Involved in the Pathogenesis of Islet Dysfunction",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Lu L",
+                    "Zhuang L",
+                    "Shen X",
+                    "Yang L"
+                ],
+                "date": "2021-08-23T00:00:00Z",
+                "doi": "10.3389/fmolb.2021.708127",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "708127",
+                "score": 251.78871,
+                "text_hl": "Both @GENE_IL6 @GENE_24498 @@@<m>IL6</m>@@@ and @GENE_IL11 @GENE_171040 @@@IL11@@@ belong to the @GENE_IL6 @GENE_24498 @@@<m>IL6</m>@@@ family of cytokines, which plays an important role in inducing @DISEASE_Fibrosis @DISEASE_MESH:D005355 @@@fibrosis@@@. ",
+                "citations": {
+                    "NLM": "Lu L, Zhuang L, Shen X, Yang L. Glucotoxicity Activation of IL6 and IL11 and Subsequent Induction of Fibrosis May Be Involved in the Pathogenesis of Islet Dysfunction Front Mol Biosci. 2021;8():708127. PMID: 34497830",
+                    "BibTeX": "@article{34497830, title={Glucotoxicity Activation of IL6 and IL11 and Subsequent Induction of Fibrosis May Be Involved in the Pathogenesis of Islet Dysfunction}, author={Lu L and Zhuang L and Shen X and Yang L}, journal={Front Mol Biosci}, volume={8}, pages={708127}}"
+                }
+            },
+            {
+                "_id": "36945595",
+                "pmid": 36945595,
+                "title": "KSHV uses viral IL6 to expand infected immunosuppressive macrophages.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Shimoda M",
+                    "Inagaki T",
+                    "Davis RR",
+                    "Merleev A",
+                    "Tepper CG",
+                    "Maverakis E",
+                    "Izumiya Y"
+                ],
+                "date": "2023-03-26T00:00:00Z",
+                "doi": "10.1101/2023.03.05.531224",
+                "meta_date_publication": "2023 Mar 26",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 251.75356,
+                "text_hl": "KSHV uses viral @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ to expand infected immunosuppressive macrophages.",
+                "citations": {
+                    "NLM": "Shimoda M, Inagaki T, Davis RR, Merleev A, Tepper CG, Maverakis E, Izumiya Y. KSHV uses viral IL6 to expand infected immunosuppressive macrophages. bioRxiv. 2023 Mar 26;():. PMID: 36945595",
+                    "BibTeX": "@article{36945595, title={KSHV uses viral IL6 to expand infected immunosuppressive macrophages.}, author={Shimoda M and Inagaki T and Davis RR and Merleev A and Tepper CG and Maverakis E and Izumiya Y}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "34393713",
+                "pmid": 34393713,
+                "pmcid": "PMC8363202",
+                "title": "Spatial Memory and Microglia Activation in a Mouse Model of Chronic Neuroinflammation and the Anti-inflammatory Effects of Apigenin",
+                "journal": "Front Neurosci",
+                "authors": [
+                    "Chesworth R",
+                    "Gamage R",
+                    "Ullah F",
+                    "Sonego S",
+                    "Millington C",
+                    "Fernandez A",
+                    "Liang H",
+                    "Karl T",
+                    "M\u00fcnch G",
+                    "Niedermayer G",
+                    "Gyengesi E"
+                ],
+                "date": "2021-07-30T00:00:00Z",
+                "doi": "10.3389/fnins.2021.699329",
+                "meta_date_publication": "2021",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "699329",
+                "score": 251.52411,
+                "text_hl": "Reduced Escape Hole Entries at Probe in 22 Months Old @GENE_GFAP @GENE_14580 @@@GFAP@@@-@GENE_IL6 @GENE_16193 @@@<m>IL6</m>@@@ Mice",
+                "citations": {
+                    "NLM": "Chesworth R, Gamage R, Ullah F, Sonego S, Millington C, Fernandez A, Liang H, Karl T, M\u00fcnch G, Niedermayer G, Gyengesi E. Spatial Memory and Microglia Activation in a Mouse Model of Chronic Neuroinflammation and the Anti-inflammatory Effects of Apigenin Front Neurosci. 2021;15():699329. PMID: 34393713",
+                    "BibTeX": "@article{34393713, title={Spatial Memory and Microglia Activation in a Mouse Model of Chronic Neuroinflammation and the Anti-inflammatory Effects of Apigenin}, author={Chesworth R and Gamage R and Ullah F and Sonego S and Millington C and Fernandez A and Liang H and Karl T and M\u00fcnch G and Niedermayer G and Gyengesi E}, journal={Front Neurosci}, volume={15}, pages={699329}}"
+                }
+            },
+            {
+                "_id": "33347836",
+                "pmid": 33347836,
+                "pmcid": "PMC9432136",
+                "title": "The critical function of miR-1323/Il6 axis in children with Mycoplasma pneumoniae pneumonia",
+                "journal": "J Pediatr (Rio J)",
+                "authors": [
+                    "Yin L",
+                    "Ma Y",
+                    "Wang W",
+                    "Zhu Y"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1016/j.jped.2020.11.004",
+                "meta_date_publication": "2021 Sep-Oct",
+                "meta_volume": "97",
+                "meta_issue": "5",
+                "meta_pages": "552-558",
+                "score": 251.4331,
+                "text_hl": "...@SPECIES_9606 @@@human@@@ <m>Il6</m> F: AGACAGCCACTCACCTCTTCAG",
+                "citations": {
+                    "NLM": "Yin L, Ma Y, Wang W, Zhu Y. The critical function of miR-1323/Il6 axis in children with Mycoplasma pneumoniae pneumonia J Pediatr (Rio J). 2021 Sep-Oct;97(5):552-558. PMID: 33347836",
+                    "BibTeX": "@article{33347836, title={The critical function of miR-1323/Il6 axis in children with Mycoplasma pneumoniae pneumonia}, author={Yin L and Ma Y and Wang W and Zhu Y}, journal={J Pediatr (Rio J)}, volume={97}, number={5}, pages={552-558}}"
+                }
+            },
+            {
+                "_id": "34572592",
+                "pmid": 34572592,
+                "pmcid": "PMC8469138",
+                "title": "Molecular Biology Networks and Key Gene Regulators for Inflammatory Biomarkers Shared by Breast Cancer Development: Multi-Omics Systems Analysis",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Jung SY",
+                    "Papp JC",
+                    "Pellegrini M",
+                    "Yu H",
+                    "Sobel EM"
+                ],
+                "date": "2021-09-18T00:00:00Z",
+                "doi": "10.3390/biom11091379",
+                "meta_date_publication": "2021 Sep 18",
+                "meta_volume": "11",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 251.41023,
+                "text_hl": "GWAS Data for @GENE_CRP @GENE_1401 @@@CRP@@@ and <m>IL6</m>",
+                "citations": {
+                    "NLM": "Jung SY, Papp JC, Pellegrini M, Yu H, Sobel EM. Molecular Biology Networks and Key Gene Regulators for Inflammatory Biomarkers Shared by Breast Cancer Development: Multi-Omics Systems Analysis Biomolecules. 2021 Sep 18;11(9):. PMID: 34572592",
+                    "BibTeX": "@article{34572592, title={Molecular Biology Networks and Key Gene Regulators for Inflammatory Biomarkers Shared by Breast Cancer Development: Multi-Omics Systems Analysis}, author={Jung SY and Papp JC and Pellegrini M and Yu H and Sobel EM}, journal={Biomolecules}, volume={11}, number={9}}"
+                }
+            },
+            {
+                "_id": "34775962",
+                "pmid": 34775962,
+                "pmcid": "PMC8590626",
+                "title": "Analysis of transcriptomic data sets supports the role of IL-6 in NETosis and immunothrombosis in severe COVID-19",
+                "journal": "BMC Genom Data",
+                "authors": [
+                    "Mukhopadhyay S",
+                    "Sinha S",
+                    "Mohapatra SK"
+                ],
+                "date": "2021-11-14T00:00:00Z",
+                "doi": "10.1186/s12863-021-01001-1",
+                "meta_date_publication": "2021 Nov 14",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "49",
+                "score": 251.38206,
+                "text_hl": "(B) Temporal Line plot @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@ vs NETosis genes in severe @DISEASE_COVID_19 @DISEASE_MESH:D000086382 @@@COVID-19@@@. ",
+                "citations": {
+                    "NLM": "Mukhopadhyay S, Sinha S, Mohapatra SK. Analysis of transcriptomic data sets supports the role of IL-6 in NETosis and immunothrombosis in severe COVID-19 BMC Genom Data. 2021 Nov 14;22(1):49. PMID: 34775962",
+                    "BibTeX": "@article{34775962, title={Analysis of transcriptomic data sets supports the role of IL-6 in NETosis and immunothrombosis in severe COVID-19}, author={Mukhopadhyay S and Sinha S and Mohapatra SK}, journal={BMC Genom Data}, volume={22}, number={1}, pages={49}}"
+                }
+            },
+            {
+                "_id": "37258924",
+                "pmid": 37258924,
+                "title": "A Web-Based Method for the Identification of IL6-Based Immunotoxicity in Vaccine Candidates.",
+                "journal": "Methods Mol Biol",
+                "authors": [
+                    "Dhall A",
+                    "Patiyal S",
+                    "Sharma N",
+                    "Usmani SS",
+                    "Raghava GPS"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1007/978-1-0716-3239-0_22",
+                "meta_date_publication": "2023",
+                "meta_volume": "2673",
+                "meta_issue": "",
+                "meta_pages": "317-327",
+                "score": 251.1957,
+                "text_hl": "A Web-Based Method for the Identification of @GENE_IL6 @GENE_3569 @@@<m>IL6</m>@@@-Based Immunotoxicity in Vaccine Candidates.",
+                "citations": {
+                    "NLM": "Dhall A, Patiyal S, Sharma N, Usmani SS, Raghava GPS. A Web-Based Method for the Identification of IL6-Based Immunotoxicity in Vaccine Candidates. Methods Mol Biol. 2023;2673():317-327. PMID: 37258924",
+                    "BibTeX": "@article{37258924, title={A Web-Based Method for the Identification of IL6-Based Immunotoxicity in Vaccine Candidates.}, author={Dhall A and Patiyal S and Sharma N and Usmani SS and Raghava GPS}, journal={Methods Mol Biol}, volume={2673}, pages={317-327}}"
+                }
+            },
+            {
+                "_id": "33430761",
+                "pmid": 33430761,
+                "pmcid": "PMC7802221",
+                "title": "Interleukin-6 promotes primitive endoderm development in bovine blastocysts",
+                "journal": "BMC Dev Biol",
+                "authors": [
+                    "Wooldridge LK",
+                    "Ealy AD"
+                ],
+                "date": "2021-01-12T00:00:00Z",
+                "doi": "10.1186/s12861-020-00235-z",
+                "meta_date_publication": "2021 Jan 12",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "3",
+                "score": 251.00294,
+                "text_hl": "...<m>IL6</m>",
+                "citations": {
+                    "NLM": "Wooldridge LK, Ealy AD. Interleukin-6 promotes primitive endoderm development in bovine blastocysts BMC Dev Biol. 2021 Jan 12;21(1):3. PMID: 33430761",
+                    "BibTeX": "@article{33430761, title={Interleukin-6 promotes primitive endoderm development in bovine blastocysts}, author={Wooldridge LK and Ealy AD}, journal={BMC Dev Biol}, volume={21}, number={1}, pages={3}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2927
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2866
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2795
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2717
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1257
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 67583
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 12354
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 632
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 369
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 9640
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 9129
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 8202
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6457
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5838
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3722
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3026
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2646
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2224
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2111
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1877
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1621
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1395
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 575
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 368
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 263
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 4
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 68891,
+        "total_pages": 6890
+    }
+}
