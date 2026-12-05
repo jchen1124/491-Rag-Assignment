@@ -1,0 +1,498 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=JAK1&page=1",
+    "retrieved_at": "2026-12-05T22:04:26.355886+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36724173",
+                "pmid": 36724173,
+                "pmcid": "PMC9891410",
+                "title": "JAK1 Selective inhibitors",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Edwards C"
+                ],
+                "date": "2023-02-01T00:00:00Z",
+                "doi": "10.1093/rheumatology/keab341",
+                "meta_date_publication": "2023 Feb 1",
+                "meta_volume": "62",
+                "meta_issue": "2",
+                "meta_pages": "e32-e33",
+                "score": 263.58047,
+                "text_hl": "@GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ Selective inhibitors",
+                "citations": {
+                    "NLM": "Edwards C. JAK1 Selective inhibitors Rheumatology (Oxford). 2023 Feb 1;62(2):e32-e33. PMID: 36724173",
+                    "BibTeX": "@article{36724173, title={JAK1 Selective inhibitors}, author={Edwards C}, journal={Rheumatology (Oxford)}, volume={62}, number={2}, pages={e32-e33}}"
+                }
+            },
+            {
+                "_id": "38263468",
+                "pmid": 38263468,
+                "title": "JAK1 hits a nerve.",
+                "journal": "Nat Immunol",
+                "authors": [
+                    "Houston S"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.1038/s41590-024-01752-w",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "25",
+                "meta_issue": "2",
+                "meta_pages": "190",
+                "score": 263.0534,
+                "text_hl": "@GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ hits a nerve.",
+                "citations": {
+                    "NLM": "Houston S. JAK1 hits a nerve. Nat Immunol. 2024 Feb;25(2):190. PMID: 38263468",
+                    "BibTeX": "@article{38263468, title={JAK1 hits a nerve.}, author={Houston S}, journal={Nat Immunol}, volume={25}, number={2}, pages={190}}"
+                }
+            },
+            {
+                "_id": "33950227",
+                "pmid": 33950227,
+                "pmcid": "PMC8098105",
+                "title": "How important is JAK1 selectivity?",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Edwards CJ"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keaa864",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii1-ii2",
+                "score": 262.95633,
+                "text_hl": "How important is @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ selectivity?",
+                "citations": {
+                    "NLM": "Edwards CJ. How important is JAK1 selectivity? Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii1-ii2. PMID: 33950227",
+                    "BibTeX": "@article{33950227, title={How important is JAK1 selectivity?}, author={Edwards CJ}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii1-ii2}}"
+                }
+            },
+            {
+                "_id": "41652871",
+                "pmid": 41652871,
+                "title": "JAK1 or JAK1/2 inhibitors in Drug Reaction with Eosinophilia and Systemic Symptoms: A case series.",
+                "journal": "Clin Exp Dermatol",
+                "authors": [
+                    "Liu W",
+                    "Wang Y",
+                    "Wang J",
+                    "Xu H",
+                    "Shen X",
+                    "Zheng J",
+                    "Pan M",
+                    "Zhao X",
+                    "Chen L"
+                ],
+                "date": "2026-02-07T00:00:00Z",
+                "doi": "10.1093/ced/llag072",
+                "meta_date_publication": "2026 Feb 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 261.9903,
+                "text_hl": "<m>JAK1</m> or <m>JAK1</m>/2 inhibitors in @DISEASE_Drug_Hypersensitivity @DISEASE_MESH:D004342 @@@Drug Reaction with@@@ @DISEASE_Drug_Hypersensitivity_Syndrome @DISEASE_MESH:D063926 @@@Eosinophilia and Systemic Symptoms@@@: A case series.",
+                "citations": {
+                    "NLM": "Liu W, Wang Y, Wang J, Xu H, Shen X, Zheng J, Pan M, Zhao X, Chen L. JAK1 or JAK1/2 inhibitors in Drug Reaction with Eosinophilia and Systemic Symptoms: A case series. Clin Exp Dermatol. 2026 Feb 7;():. PMID: 41652871",
+                    "BibTeX": "@article{41652871, title={JAK1 or JAK1/2 inhibitors in Drug Reaction with Eosinophilia and Systemic Symptoms: A case series.}, author={Liu W and Wang Y and Wang J and Xu H and Shen X and Zheng J and Pan M and Zhao X and Chen L}, journal={Clin Exp Dermatol}}"
+                }
+            },
+            {
+                "_id": "35941465",
+                "pmid": 35941465,
+                "title": "Jyseleca  - praferenzielle JAK1-Hemmung.",
+                "journal": "MMW Fortschr Med",
+                "authors": [
+                    "Fath R"
+                ],
+                "date": "2022-08-01T00:00:00Z",
+                "doi": "10.1007/s15006-022-1307-z",
+                "meta_date_publication": "2022 Aug",
+                "meta_volume": "164",
+                "meta_issue": "14",
+                "meta_pages": "73",
+                "score": 260.17712,
+                "text_hl": "Jyseleca  - praferenzielle @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@-Hemmung.",
+                "citations": {
+                    "NLM": "Fath R. Jyseleca  - praferenzielle JAK1-Hemmung. MMW Fortschr Med. 2022 Aug;164(14):73. PMID: 35941465",
+                    "BibTeX": "@article{35941465, title={Jyseleca  - praferenzielle JAK1-Hemmung.}, author={Fath R}, journal={MMW Fortschr Med}, volume={164}, number={14}, pages={73}}"
+                }
+            },
+            {
+                "_id": "38990537",
+                "pmid": 38990537,
+                "title": "Chronic eosinophilic leukemia with a novel JAK1 mutation responds well to the JAK1/2 inhibitor ruxolitinib.",
+                "journal": "Blood",
+                "authors": [
+                    "Wei Q",
+                    "Xu J"
+                ],
+                "date": "2024-07-11T00:00:00Z",
+                "doi": "10.1182/blood.2024024626",
+                "meta_date_publication": "2024 Jul 11",
+                "meta_volume": "144",
+                "meta_issue": "2",
+                "meta_pages": "238",
+                "score": 259.83398,
+                "text_hl": "Chronic eosinophilic leukemia with a novel @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ mutation responds well to the <m>JAK1</m>/2 inhibitor @CHEMICAL_ruxolitinib @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@.",
+                "citations": {
+                    "NLM": "Wei Q, Xu J. Chronic eosinophilic leukemia with a novel JAK1 mutation responds well to the JAK1/2 inhibitor ruxolitinib. Blood. 2024 Jul 11;144(2):238. PMID: 38990537",
+                    "BibTeX": "@article{38990537, title={Chronic eosinophilic leukemia with a novel JAK1 mutation responds well to the JAK1/2 inhibitor ruxolitinib.}, author={Wei Q and Xu J}, journal={Blood}, volume={144}, number={2}, pages={238}}"
+                }
+            },
+            {
+                "_id": "36376931",
+                "pmid": 36376931,
+                "pmcid": "PMC9661757",
+                "title": "JAK1 inactivation promotes proliferation and migration of endometrial cancer cells via upregulating the hypoxia-inducible factor signaling pathway",
+                "journal": "Cell Commun Signal",
+                "authors": [
+                    "Lin Q",
+                    "Chen Z",
+                    "Shi W",
+                    "Lv Z",
+                    "Wan X",
+                    "Gao K"
+                ],
+                "date": "2022-11-14T00:00:00Z",
+                "doi": "10.1186/s12964-022-00990-5",
+                "meta_date_publication": "2022 Nov 14",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "177",
+                "score": 259.61786,
+                "text_hl": "...ShRNA against <m>JAK1</m>",
+                "citations": {
+                    "NLM": "Lin Q, Chen Z, Shi W, Lv Z, Wan X, Gao K. JAK1 inactivation promotes proliferation and migration of endometrial cancer cells via upregulating the hypoxia-inducible factor signaling pathway Cell Commun Signal. 2022 Nov 14;20(1):177. PMID: 36376931",
+                    "BibTeX": "@article{36376931, title={JAK1 inactivation promotes proliferation and migration of endometrial cancer cells via upregulating the hypoxia-inducible factor signaling pathway}, author={Lin Q and Chen Z and Shi W and Lv Z and Wan X and Gao K}, journal={Cell Commun Signal}, volume={20}, number={1}, pages={177}}"
+                }
+            },
+            {
+                "_id": "40746612",
+                "pmid": 40746612,
+                "pmcid": "PMC12310729",
+                "title": "A bibliometric and visual analysis of Jak1 to explore trends and frontiers",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Yu C",
+                    "Cao J",
+                    "Xie X",
+                    "Chen W",
+                    "Hong E"
+                ],
+                "date": "2025-07-17T00:00:00Z",
+                "doi": "10.3389/fonc.2025.1537508",
+                "meta_date_publication": "2025",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1537508",
+                "score": 258.15356,
+                "text_hl": "A bibliometric and visual analysis of @GENE_JAK1 @GENE_3716 @@@<m>Jak1</m>@@@ to explore trends and frontiers",
+                "citations": {
+                    "NLM": "Yu C, Cao J, Xie X, Chen W, Hong E. A bibliometric and visual analysis of Jak1 to explore trends and frontiers Front Oncol. 2025;15():1537508. PMID: 40746612",
+                    "BibTeX": "@article{40746612, title={A bibliometric and visual analysis of Jak1 to explore trends and frontiers}, author={Yu C and Cao J and Xie X and Chen W and Hong E}, journal={Front Oncol}, volume={15}, pages={1537508}}"
+                }
+            },
+            {
+                "_id": "35215353",
+                "pmid": 35215353,
+                "pmcid": "PMC8874713",
+                "title": "Tyrphostin AG1024 Suppresses Coronaviral Replication by Downregulating JAK1 via an IR/IGF-1R Independent Proteolysis Mediated by Ndfip1/2_NEDD4-like E3 Ligase Itch",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Yang CW",
+                    "Lee YZ",
+                    "Hsu HY",
+                    "Zhao GH",
+                    "Lee SJ"
+                ],
+                "date": "2022-02-17T00:00:00Z",
+                "doi": "10.3390/ph15020241",
+                "meta_date_publication": "2022 Feb 17",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 258.063,
+                "text_hl": "Thus, the regulation of @GENE_JAK1 @GENE_397202 @@@<m>JAK1</m>@@@ proteolysis by which E3 ligase is suggested to arise from the cognate signaling complex partnered with @GENE_JAK1 @GENE_397202 @@@<m>JAK1</m>@@@.",
+                "citations": {
+                    "NLM": "Yang CW, Lee YZ, Hsu HY, Zhao GH, Lee SJ. Tyrphostin AG1024 Suppresses Coronaviral Replication by Downregulating JAK1 via an IR/IGF-1R Independent Proteolysis Mediated by Ndfip1/2_NEDD4-like E3 Ligase Itch Pharmaceuticals (Basel). 2022 Feb 17;15(2):. PMID: 35215353",
+                    "BibTeX": "@article{35215353, title={Tyrphostin AG1024 Suppresses Coronaviral Replication by Downregulating JAK1 via an IR/IGF-1R Independent Proteolysis Mediated by Ndfip1/2_NEDD4-like E3 Ligase Itch}, author={Yang CW and Lee YZ and Hsu HY and Zhao GH and Lee SJ}, journal={Pharmaceuticals (Basel)}, volume={15}, number={2}}"
+                }
+            },
+            {
+                "_id": "35354957",
+                "pmid": 35354957,
+                "title": "Itaconate modifies JAK1.",
+                "journal": "Nat Immunol",
+                "authors": [
+                    "Bernard NJ"
+                ],
+                "date": "2022-04-01T00:00:00Z",
+                "doi": "10.1038/s41590-022-01181-7",
+                "meta_date_publication": "2022 Apr",
+                "meta_volume": "23",
+                "meta_issue": "4",
+                "meta_pages": "471",
+                "score": 257.33768,
+                "text_hl": "@CHEMICAL_itaconic_acid @CHEMICAL_MESH:C005229 @@@Itaconate@@@ modifies @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@.",
+                "citations": {
+                    "NLM": "Bernard NJ. Itaconate modifies JAK1. Nat Immunol. 2022 Apr;23(4):471. PMID: 35354957",
+                    "BibTeX": "@article{35354957, title={Itaconate modifies JAK1.}, author={Bernard NJ}, journal={Nat Immunol}, volume={23}, number={4}, pages={471}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1329
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 976
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 597
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 491
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 23693
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 8370
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 190
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 183
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 3308
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 3098
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2844
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 2449
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2428
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2183
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1292
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 878
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 661
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 595
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 489
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 469
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 261
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 24564,
+        "total_pages": 2457
+    }
+}

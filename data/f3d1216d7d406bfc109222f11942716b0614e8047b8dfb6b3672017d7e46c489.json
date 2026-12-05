@@ -1,0 +1,561 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=JAK1&page=2",
+    "retrieved_at": "2026-12-05T22:07:07.111725+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39995941",
+                "pmid": 39995941,
+                "pmcid": "PMC11848086",
+                "title": "Efficacy and safety of Janus kinase inhibitors in the treatment of psoriasis and psoriatic arthritis: An analysis of evidence from 2014 to 2022",
+                "journal": "Heliyon",
+                "authors": [
+                    "Wang J",
+                    "Ma T",
+                    "Sun X",
+                    "Liu L",
+                    "Hong S",
+                    "Cha H",
+                    "Zhang M",
+                    "Chen J",
+                    "Lin N",
+                    "Li B",
+                    "Li X"
+                ],
+                "date": "2025-01-28T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2025.e42084",
+                "meta_date_publication": "2025 Feb 15",
+                "meta_volume": "11",
+                "meta_issue": "3",
+                "meta_pages": "e42084",
+                "score": 256.4534,
+                "text_hl": "In @SPECIES_9606 @@@patients@@@ with @DISEASE_Psoriasis @DISEASE_MESH:D011565 @@@PSO@@@, @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ and @GENE_JAK3 @GENE_3718 @@@JAK3@@@ inhibitors were superior to @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>/@@@JAK2 inhibitors, with the least effectiveness demonstrated by <m>JAK1</m> inhibitors. ",
+                "citations": {
+                    "NLM": "Wang J, Ma T, Sun X, Liu L, Hong S, Cha H, Zhang M, Chen J, Lin N, Li B, Li X. Efficacy and safety of Janus kinase inhibitors in the treatment of psoriasis and psoriatic arthritis: An analysis of evidence from 2014 to 2022 Heliyon. 2025 Feb 15;11(3):e42084. PMID: 39995941",
+                    "BibTeX": "@article{39995941, title={Efficacy and safety of Janus kinase inhibitors in the treatment of psoriasis and psoriatic arthritis: An analysis of evidence from 2014 to 2022}, author={Wang J and Ma T and Sun X and Liu L and Hong S and Cha H and Zhang M and Chen J and Lin N and Li B and Li X}, journal={Heliyon}, volume={11}, number={3}, pages={e42084}}"
+                }
+            },
+            {
+                "_id": "35224383",
+                "pmid": 35224383,
+                "pmcid": "PMC8867477",
+                "title": "Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sk MF",
+                    "Jonniya NA",
+                    "Roy R",
+                    "Kar P"
+                ],
+                "date": "2022-02-09T00:00:00Z",
+                "doi": "10.1021/acsomega.1c06715",
+                "meta_date_publication": "2022 Feb 22",
+                "meta_volume": "7",
+                "meta_issue": "7",
+                "meta_pages": "6195-6209",
+                "score": 256.1513,
+                "text_hl": "Energetics of Inhibitor Binding to <m>JAK1</m>",
+                "citations": {
+                    "NLM": "Sk MF, Jonniya NA, Roy R, Kar P. Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1 ACS Omega. 2022 Feb 22;7(7):6195-6209. PMID: 35224383",
+                    "BibTeX": "@article{35224383, title={Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1}, author={Sk MF and Jonniya NA and Roy R and Kar P}, journal={ACS Omega}, volume={7}, number={7}, pages={6195-6209}}"
+                }
+            },
+            {
+                "_id": "38304729",
+                "pmid": 38304729,
+                "pmcid": "PMC10831156",
+                "title": "Multispecies-targeting siRNAs for the modulation of JAK1 in the skin",
+                "journal": "Mol Ther Nucleic Acids",
+                "authors": [
+                    "Tang Q",
+                    "Gross KY",
+                    "Fakih HH",
+                    "Jackson SO",
+                    "Zain U I Abideen M",
+                    "Monopoli KR",
+                    "Blanchard C",
+                    "Bouix-Peter C",
+                    "Portal T",
+                    "Harris JE",
+                    "Khvorova A",
+                    "Alterman JF"
+                ],
+                "date": "2024-01-09T00:00:00Z",
+                "doi": "10.1016/j.omtn.2024.102117",
+                "meta_date_publication": "2024 Mar 12",
+                "meta_volume": "35",
+                "meta_issue": "1",
+                "meta_pages": "102117",
+                "score": 255.80136,
+                "text_hl": "Multispecies-targeting siRNAs for the modulation of @GENE_JAK1 @GENE_397202 @@@<m>JAK1</m>@@@ in the skin",
+                "citations": {
+                    "NLM": "Tang Q, Gross KY, Fakih HH, Jackson SO, Zain U I Abideen M, Monopoli KR, Blanchard C, Bouix-Peter C, Portal T, Harris JE, Khvorova A, Alterman JF. Multispecies-targeting siRNAs for the modulation of JAK1 in the skin Mol Ther Nucleic Acids. 2024 Mar 12;35(1):102117. PMID: 38304729",
+                    "BibTeX": "@article{38304729, title={Multispecies-targeting siRNAs for the modulation of JAK1 in the skin}, author={Tang Q and Gross KY and Fakih HH and Jackson SO and Zain U I Abideen M and Monopoli KR and Blanchard C and Bouix-Peter C and Portal T and Harris JE and Khvorova A and Alterman JF}, journal={Mol Ther Nucleic Acids}, volume={35}, number={1}, pages={102117}}"
+                }
+            },
+            {
+                "_id": "35056087",
+                "pmid": 35056087,
+                "pmcid": "PMC8778839",
+                "title": "Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Taldaev A",
+                    "Rudnev VR",
+                    "Nikolsky KS",
+                    "Kulikova LI",
+                    "Kaysheva AL"
+                ],
+                "date": "2021-12-25T00:00:00Z",
+                "doi": "10.3390/ph15010030",
+                "meta_date_publication": "2021 Dec 25",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 255.5353,
+                "text_hl": "This indicates the presence of some characteristics specific to @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@.",
+                "citations": {
+                    "NLM": "Taldaev A, Rudnev VR, Nikolsky KS, Kulikova LI, Kaysheva AL. Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family Pharmaceuticals (Basel). 2021 Dec 25;15(1):. PMID: 35056087",
+                    "BibTeX": "@article{35056087, title={Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family}, author={Taldaev A and Rudnev VR and Nikolsky KS and Kulikova LI and Kaysheva AL}, journal={Pharmaceuticals (Basel)}, volume={15}, number={1}}"
+                }
+            },
+            {
+                "_id": "39494835",
+                "pmid": 39494835,
+                "title": "A High-grade PML::JAK1 Fusion Sarcoma.",
+                "journal": "Am J Surg Pathol",
+                "authors": [
+                    "Smith SC",
+                    "Diaz-Perez JA",
+                    "Mochel MC",
+                    "Billings SD",
+                    "Fernandez L",
+                    "Poklepovic AS"
+                ],
+                "date": "2024-11-04T00:00:00Z",
+                "doi": "10.1097/PAS.0000000000002326",
+                "meta_date_publication": "2024 Nov 4",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 255.15846,
+                "text_hl": "A High-grade PML::<m>JAK1</m> Fusion @DISEASE_Sarcoma @DISEASE_MESH:D012509 @@@Sarcoma@@@.",
+                "citations": {
+                    "NLM": "Smith SC, Diaz-Perez JA, Mochel MC, Billings SD, Fernandez L, Poklepovic AS. A High-grade PML::JAK1 Fusion Sarcoma. Am J Surg Pathol. 2024 Nov 4;():. PMID: 39494835",
+                    "BibTeX": "@article{39494835, title={A High-grade PML::JAK1 Fusion Sarcoma.}, author={Smith SC and Diaz-Perez JA and Mochel MC and Billings SD and Fernandez L and Poklepovic AS}, journal={Am J Surg Pathol}}"
+                }
+            },
+            {
+                "_id": "35317858",
+                "pmid": 35317858,
+                "pmcid": "PMC8939493",
+                "title": "SARS-CoV-2 NSP13 helicase suppresses interferon signaling by perturbing JAK1 phosphorylation of STAT1",
+                "journal": "Cell Biosci",
+                "authors": [
+                    "Fung SY",
+                    "Siu KL",
+                    "Lin H",
+                    "Chan CP",
+                    "Yeung ML",
+                    "Jin DY"
+                ],
+                "date": "2022-03-22T00:00:00Z",
+                "doi": "10.1186/s13578-022-00770-1",
+                "meta_date_publication": "2022 Mar 22",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "36",
+                "score": 255.0152,
+                "text_hl": "NSP13 did not interact with @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ nor prevent @GENE_STAT1 @GENE_6772 @@@STAT1@@@-@GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ complex formation. ",
+                "citations": {
+                    "NLM": "Fung SY, Siu KL, Lin H, Chan CP, Yeung ML, Jin DY. SARS-CoV-2 NSP13 helicase suppresses interferon signaling by perturbing JAK1 phosphorylation of STAT1 Cell Biosci. 2022 Mar 22;12(1):36. PMID: 35317858",
+                    "BibTeX": "@article{35317858, title={SARS-CoV-2 NSP13 helicase suppresses interferon signaling by perturbing JAK1 phosphorylation of STAT1}, author={Fung SY and Siu KL and Lin H and Chan CP and Yeung ML and Jin DY}, journal={Cell Biosci}, volume={12}, number={1}, pages={36}}"
+                }
+            },
+            {
+                "_id": "36068788",
+                "pmid": 36068788,
+                "pmcid": "PMC9441147",
+                "title": "Characterization of Selective and Potent JAK1 Inhibitors Intended for the Inhaled Treatment of Asthma",
+                "journal": "Drug Des Devel Ther",
+                "authors": [
+                    "Nilsson M",
+                    "Rhedin M",
+                    "Hendrickx R",
+                    "Berglund S",
+                    "Piras A",
+                    "Blomgran P",
+                    "Cavallin A",
+                    "Collins M",
+                    "Dahl G",
+                    "Dekkak B",
+                    "Ericsson T",
+                    "Hagberg N",
+                    "Holmberg AA",
+                    "Leffler A",
+                    "Lundqvist AJ",
+                    "Markou T",
+                    "Pinkerton J",
+                    "R\u00f6nnblom L",
+                    "Siu S",
+                    "Taylor V",
+                    "Wennberg T",
+                    "Zervas D",
+                    "Laurence ADJ",
+                    "Mitra S",
+                    "Belvisi MG",
+                    "Birrell M",
+                    "Borde A"
+                ],
+                "date": "2022-08-31T00:00:00Z",
+                "doi": "10.2147/DDDT.S354291",
+                "meta_date_publication": "2022",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "2901-2917",
+                "score": 254.41568,
+                "text_hl": "Confirming their selectivity for @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@, the IC50s for AZD0449 and AZD4604 were 23.47- and 81.7-fold higher, respectively, for the non-@GENE_JAK1 @GENE_16451 @@@<m>JAK1</m>@@@-dependent cytokine signaling pathway than for @GENE_JAK1 @GENE_16451 @@@<m>JAK1</m>@@@-dependent pathways. ",
+                "citations": {
+                    "NLM": "Nilsson M, Rhedin M, Hendrickx R, Berglund S, Piras A, Blomgran P, Cavallin A, Collins M, Dahl G, Dekkak B, Ericsson T, Hagberg N, Holmberg AA, Leffler A, Lundqvist AJ, Markou T, Pinkerton J, R\u00f6nnblom L, Siu S, Taylor V, Wennberg T, Zervas D, Laurence ADJ, Mitra S, Belvisi MG, Birrell M, Borde A. Characterization of Selective and Potent JAK1 Inhibitors Intended for the Inhaled Treatment of Asthma Drug Des Devel Ther. 2022;16():2901-2917. PMID: 36068788",
+                    "BibTeX": "@article{36068788, title={Characterization of Selective and Potent JAK1 Inhibitors Intended for the Inhaled Treatment of Asthma}, author={Nilsson M and Rhedin M and Hendrickx R and Berglund S and Piras A and Blomgran P and Cavallin A and Collins M and Dahl G and Dekkak B and Ericsson T and Hagberg N and Holmberg AA and Leffler A and Lundqvist AJ and Markou T and Pinkerton J and R\u00f6nnblom L and Siu S and Taylor V and Wennberg T and Zervas D and Laurence ADJ and Mitra S and Belvisi MG and Birrell M and Borde A}, journal={Drug Des Devel Ther}, volume={16}, pages={2901-2917}}"
+                }
+            },
+            {
+                "_id": "36142375",
+                "pmid": 36142375,
+                "pmcid": "PMC9504736",
+                "title": "Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Kondratyev M",
+                    "Rudnev VR",
+                    "Nikolsky KS",
+                    "Stepanov AA",
+                    "Petrovsky DV",
+                    "Kulikova LI",
+                    "Kopylov AT",
+                    "Malsagova KA",
+                    "Kaysheva AL"
+                ],
+                "date": "2022-09-09T00:00:00Z",
+                "doi": "10.3390/ijms231810466",
+                "meta_date_publication": "2022 Sep 9",
+                "meta_volume": "23",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 254.41397,
+                "text_hl": "Atomic Simulation of the Binding of @GENE_JAK1 @GENE_395681 @@@<m>JAK1</m>@@@ and @GENE_JAK2 @GENE_16452 @@@JAK2@@@ with the Selective Inhibitor @CHEMICAL_ruxolitinib @CHEMICAL_MESH:C540383 @@@Ruxolitinib@@@",
+                "citations": {
+                    "NLM": "Kondratyev M, Rudnev VR, Nikolsky KS, Stepanov AA, Petrovsky DV, Kulikova LI, Kopylov AT, Malsagova KA, Kaysheva AL. Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib Int J Mol Sci. 2022 Sep 9;23(18):. PMID: 36142375",
+                    "BibTeX": "@article{36142375, title={Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib}, author={Kondratyev M and Rudnev VR and Nikolsky KS and Stepanov AA and Petrovsky DV and Kulikova LI and Kopylov AT and Malsagova KA and Kaysheva AL}, journal={Int J Mol Sci}, volume={23}, number={18}}"
+                }
+            },
+            {
+                "_id": "38115742",
+                "pmid": 38115742,
+                "title": "Efficacy of oral JAK1 or JAK1/2 inhibitor for treating refractory pruritus in dystrophic epidermolysis bullosa: A retrospective case series.",
+                "journal": "J Dermatol",
+                "authors": [
+                    "Kwon IJ",
+                    "Kim SE",
+                    "Kim SC",
+                    "Lee SE"
+                ],
+                "date": "2023-12-20T00:00:00Z",
+                "doi": "10.1111/1346-8138.17079",
+                "meta_date_publication": "2023 Dec 20",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.35855,
+                "text_hl": "Efficacy of oral @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ or <m>JAK1</m>/2 inhibitor for treating refractory @DISEASE_Pruritus @DISEASE_MESH:D011537 @@@pruritus@@@ in @DISEASE_Epidermolysis_Bullosa_Dystrophica @DISEASE_MESH:D016108 @@@dystrophic epidermolysis bullosa@@@: A retrospective case series.",
+                "citations": {
+                    "NLM": "Kwon IJ, Kim SE, Kim SC, Lee SE. Efficacy of oral JAK1 or JAK1/2 inhibitor for treating refractory pruritus in dystrophic epidermolysis bullosa: A retrospective case series. J Dermatol. 2023 Dec 20;():. PMID: 38115742",
+                    "BibTeX": "@article{38115742, title={Efficacy of oral JAK1 or JAK1/2 inhibitor for treating refractory pruritus in dystrophic epidermolysis bullosa: A retrospective case series.}, author={Kwon IJ and Kim SE and Kim SC and Lee SE}, journal={J Dermatol}}"
+                }
+            },
+            {
+                "_id": "35148670",
+                "pmid": 35148670,
+                "pmcid": "PMC8973768",
+                "title": "Magnetic resonance imaging features of hippocampus and mechanism of neurocognitive dysfunction for antiepileptic drugs in treatment of depression rats",
+                "journal": "Bioengineered",
+                "authors": [
+                    "Xie T",
+                    "Li R",
+                    "Long X",
+                    "Chen J",
+                    "Ye L",
+                    "Wang J",
+                    "Jiang G",
+                    "Lv J"
+                ],
+                "date": "2022-03-01T00:00:00Z",
+                "doi": "10.1080/21655979.2021.2018537",
+                "meta_date_publication": "2022 Mar",
+                "meta_volume": "13",
+                "meta_issue": "3",
+                "meta_pages": "4646-4657",
+                "score": 254.33345,
+                "text_hl": "Analysis results on gray value of @GENE_JAK1 @GENE_84598 @@@<m>JAK1</m>@@@ and @GENE_STAT3 @GENE_25125 @@@STAT3@@@ protein expression are given in Figure 7(b,c). ",
+                "citations": {
+                    "NLM": "Xie T, Li R, Long X, Chen J, Ye L, Wang J, Jiang G, Lv J. Magnetic resonance imaging features of hippocampus and mechanism of neurocognitive dysfunction for antiepileptic drugs in treatment of depression rats Bioengineered. 2022 Mar;13(3):4646-4657. PMID: 35148670",
+                    "BibTeX": "@article{35148670, title={Magnetic resonance imaging features of hippocampus and mechanism of neurocognitive dysfunction for antiepileptic drugs in treatment of depression rats}, author={Xie T and Li R and Long X and Chen J and Ye L and Wang J and Jiang G and Lv J}, journal={Bioengineered}, volume={13}, number={3}, pages={4646-4657}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1329
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 976
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 597
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 491
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 23693
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 8370
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 190
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 183
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 3308
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 3098
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2844
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 2449
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2428
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2183
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1292
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 878
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 661
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 595
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 489
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 469
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 261
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 2,
+        "count": 24564,
+        "total_pages": 2457
+    }
+}

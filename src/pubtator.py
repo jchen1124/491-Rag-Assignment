@@ -1,8 +1,42 @@
 import requests
 import json
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib
 
 BASE_URL = "https://www.ncbi.nlm.nih.gov/research/pubtator3-api"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(exist_ok=True)
 
+
+def get_cached_response(url, params):
+    # Generate a unique filename based on the request
+    request_key = json.dumps([url, params], sort_keys=True)
+    cache_key = hashlib.sha256(request_key.encode()).hexdigest()
+    cache_file = DATA_DIR / f"{cache_key}.json"
+
+    # Return saved data if it already exists
+    if cache_file.exists():
+        with open(cache_file, "r") as file:
+            cached = json.load(file)
+            return cached["response"]
+
+    # Otherwise, make an API request
+    response = requests.get(url, params=params, timeout=60)
+    response.raise_for_status()
+    data = response.json()
+
+    # Save the response and retrieval information
+    cached = {
+        "url": response.url,
+        "retrieved_at": datetime.now(timezone.utc).isoformat(),
+        "response": data
+    }
+
+    with open(cache_file, "w") as file:
+        json.dump(cached, file, indent=4)
+
+    return data
 
 def search_articles(query, page=1):
     url = f"{BASE_URL}/search/"
@@ -12,10 +46,7 @@ def search_articles(query, page=1):
         "page": page
     }
 
-    response = requests.get(url, params=params, timeout=60)
-    response.raise_for_status()
-
-    return response.json()
+    return get_cached_response(url, params)
 
 def extract_pmids(search_results):
     pmids = []
@@ -32,10 +63,7 @@ def fetch_abstracts(pmids):
         "pmids": ",".join(pmids)
     }
 
-    response = requests.get(url, params=params, timeout=60)
-    response.raise_for_status()
-
-    return response.json()
+    return get_cached_response(url, params)
 
 def extract_articles(data):
     articles = []

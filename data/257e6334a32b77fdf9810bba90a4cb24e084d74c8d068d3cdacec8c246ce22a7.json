@@ -1,0 +1,521 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=JAK1&page=3",
+    "retrieved_at": "2026-12-05T22:07:07.316698+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "37038911",
+                "pmid": 37038911,
+                "title": "Advances in pharmacotherapy for ulcerative colitis: a focus on JAK1 inhibitors.",
+                "journal": "Expert Opin Pharmacother",
+                "authors": [
+                    "Goetsch A",
+                    "D'Amico F",
+                    "Allocca M",
+                    "Fiorino G",
+                    "Furfaro F",
+                    "Zilli A",
+                    "Parigi TL",
+                    "Radice S",
+                    "Peyrin-Biroulet L",
+                    "Danese S"
+                ],
+                "date": "2023-05-01T00:00:00Z",
+                "doi": "10.1080/14656566.2023.2200931",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "24",
+                "meta_issue": "7",
+                "meta_pages": "849-861",
+                "score": 254.30296,
+                "text_hl": "Advances in pharmacotherapy for @DISEASE_Colitis_Ulcerative @DISEASE_MESH:D003093 @@@ulcerative colitis@@@: a focus on <m>JAK1</m> inhibitors.",
+                "citations": {
+                    "NLM": "Goetsch A, D'Amico F, Allocca M, Fiorino G, Furfaro F, Zilli A, Parigi TL, Radice S, Peyrin-Biroulet L, Danese S. Advances in pharmacotherapy for ulcerative colitis: a focus on JAK1 inhibitors. Expert Opin Pharmacother. 2023 May;24(7):849-861. PMID: 37038911",
+                    "BibTeX": "@article{37038911, title={Advances in pharmacotherapy for ulcerative colitis: a focus on JAK1 inhibitors.}, author={Goetsch A and D'Amico F and Allocca M and Fiorino G and Furfaro F and Zilli A and Parigi TL and Radice S and Peyrin-Biroulet L and Danese S}, journal={Expert Opin Pharmacother}, volume={24}, number={7}, pages={849-861}}"
+                }
+            },
+            {
+                "_id": "37004800",
+                "pmid": 37004800,
+                "title": "Selective JAK1 inhibitors for the treatment of inflammatory bowel disease.",
+                "journal": "Pharmacol Ther",
+                "authors": [
+                    "Nielsen OH",
+                    "Boye TL",
+                    "Gubatan J",
+                    "Chakravarti D",
+                    "Jaquith JB",
+                    "LaCasse EC"
+                ],
+                "date": "2023-05-01T00:00:00Z",
+                "doi": "10.1016/j.pharmthera.2023.108402",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "245",
+                "meta_issue": "",
+                "meta_pages": "108402",
+                "score": 254.30296,
+                "text_hl": "Selective <m>JAK1</m> inhibitors for the treatment of @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@inflammatory bowel disease@@@.",
+                "citations": {
+                    "NLM": "Nielsen OH, Boye TL, Gubatan J, Chakravarti D, Jaquith JB, LaCasse EC. Selective JAK1 inhibitors for the treatment of inflammatory bowel disease. Pharmacol Ther. 2023 May;245():108402. PMID: 37004800",
+                    "BibTeX": "@article{37004800, title={Selective JAK1 inhibitors for the treatment of inflammatory bowel disease.}, author={Nielsen OH and Boye TL and Gubatan J and Chakravarti D and Jaquith JB and LaCasse EC}, journal={Pharmacol Ther}, volume={245}, pages={108402}}"
+                }
+            },
+            {
+                "_id": "38201452",
+                "pmid": 38201452,
+                "pmcid": "PMC10778350",
+                "title": "JAK1 Is a Novel Target of Tumor- and Invasion-Suppressive microRNA 494-5p in Colorectal Cancer",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Patil N",
+                    "Abdelrahim OG",
+                    "Leupold JH",
+                    "Allgayer H"
+                ],
+                "date": "2023-12-20T00:00:00Z",
+                "doi": "10.3390/cancers16010024",
+                "meta_date_publication": "2023 Dec 20",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 254.0988,
+                "text_hl": "3.3. miR-494-5p Represses @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ Expression In Vitro",
+                "citations": {
+                    "NLM": "Patil N, Abdelrahim OG, Leupold JH, Allgayer H. JAK1 Is a Novel Target of Tumor- and Invasion-Suppressive microRNA 494-5p in Colorectal Cancer Cancers (Basel). 2023 Dec 20;16(1):. PMID: 38201452",
+                    "BibTeX": "@article{38201452, title={JAK1 Is a Novel Target of Tumor- and Invasion-Suppressive microRNA 494-5p in Colorectal Cancer}, author={Patil N and Abdelrahim OG and Leupold JH and Allgayer H}, journal={Cancers (Basel)}, volume={16}, number={1}}"
+                }
+            },
+            {
+                "_id": "34356895",
+                "pmid": 34356895,
+                "pmcid": "PMC8301352",
+                "title": "IL-17A Damages the Blood-Retinal Barrier through Activating the Janus Kinase 1 Pathway",
+                "journal": "Biomedicines",
+                "authors": [
+                    "Byrne EM",
+                    "Llori\u00e1n-Salvador M",
+                    "Tang M",
+                    "Margariti A",
+                    "Chen M",
+                    "Xu H"
+                ],
+                "date": "2021-07-16T00:00:00Z",
+                "doi": "10.3390/biomedicines9070831",
+                "meta_date_publication": "2021 Jul 16",
+                "meta_volume": "9",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 253.9115,
+                "text_hl": "Both cell types were stained with Rabbit Phospho-@GENE_JAK1 @GENE_16451 @@@<m>JAK1</m>@@@ (Tyr1034, Tyr1035) antibody to examine @GENE_JAK1 @GENE_16451 @@@<m>JAK1</m>@@@ phosphorylation, following @GENE_IL17A @GENE_16171 @@@IL-17A@@@ treatment. ",
+                "citations": {
+                    "NLM": "Byrne EM, Llori\u00e1n-Salvador M, Tang M, Margariti A, Chen M, Xu H. IL-17A Damages the Blood-Retinal Barrier through Activating the Janus Kinase 1 Pathway Biomedicines. 2021 Jul 16;9(7):. PMID: 34356895",
+                    "BibTeX": "@article{34356895, title={IL-17A Damages the Blood-Retinal Barrier through Activating the Janus Kinase 1 Pathway}, author={Byrne EM and Llori\u00e1n-Salvador M and Tang M and Margariti A and Chen M and Xu H}, journal={Biomedicines}, volume={9}, number={7}}"
+                }
+            },
+            {
+                "_id": "34322995",
+                "pmid": 34322995,
+                "pmcid": "PMC8419172",
+                "title": "Inhibition of Janus Kinase 1 synergizes docetaxel sensitivity in prostate cancer cells",
+                "journal": "J Cell Mol Med",
+                "authors": [
+                    "Nalairndran G",
+                    "Chung I",
+                    "Abdul Razack AH",
+                    "Chung FF",
+                    "Hii LW",
+                    "Lim WM",
+                    "Looi CK",
+                    "Mai CW",
+                    "Leong CO"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1111/jcmm.16684",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "25",
+                "meta_issue": "17",
+                "meta_pages": "8187-8200",
+                "score": 253.90916,
+                "text_hl": "Efficient knock-down of endogenous @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ by two independent shRNAs were demonstrated at the protein level for both shRNA constructs (@GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@-si1 and @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@-si2) (Figure 2A). ",
+                "citations": {
+                    "NLM": "Nalairndran G, Chung I, Abdul Razack AH, Chung FF, Hii LW, Lim WM, Looi CK, Mai CW, Leong CO. Inhibition of Janus Kinase 1 synergizes docetaxel sensitivity in prostate cancer cells J Cell Mol Med. 2021 Sep;25(17):8187-8200. PMID: 34322995",
+                    "BibTeX": "@article{34322995, title={Inhibition of Janus Kinase 1 synergizes docetaxel sensitivity in prostate cancer cells}, author={Nalairndran G and Chung I and Abdul Razack AH and Chung FF and Hii LW and Lim WM and Looi CK and Mai CW and Leong CO}, journal={J Cell Mol Med}, volume={25}, number={17}, pages={8187-8200}}"
+                }
+            },
+            {
+                "_id": "33950224",
+                "pmid": 33950224,
+                "pmcid": "PMC8098108",
+                "title": "JAK1 selective inhibitors for the treatment of spondyloarthropathies",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "White JPE",
+                    "Coates LC"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keaa815",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii39-ii44",
+                "score": 253.88435,
+                "text_hl": "Selective @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ inhibitors",
+                "citations": {
+                    "NLM": "White JPE, Coates LC. JAK1 selective inhibitors for the treatment of spondyloarthropathies Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii39-ii44. PMID: 33950224",
+                    "BibTeX": "@article{33950224, title={JAK1 selective inhibitors for the treatment of spondyloarthropathies}, author={White JPE and Coates LC}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii39-ii44}}"
+                }
+            },
+            {
+                "_id": "37224204",
+                "pmid": 37224204,
+                "title": "JAK1 Inhibition to Treat Crohn's Disease.",
+                "journal": "N Engl J Med",
+                "authors": [
+                    "Abreu MT"
+                ],
+                "date": "2023-05-25T00:00:00Z",
+                "doi": "10.1056/NEJMe2301147",
+                "meta_date_publication": "2023 May 25",
+                "meta_volume": "388",
+                "meta_issue": "21",
+                "meta_pages": "2005-2009",
+                "score": 253.83229,
+                "text_hl": "@GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ Inhibition to Treat @DISEASE_Crohn_Disease @DISEASE_MESH:D003424 @@@Crohn's Disease@@@.",
+                "citations": {
+                    "NLM": "Abreu MT. JAK1 Inhibition to Treat Crohn's Disease. N Engl J Med. 2023 May 25;388(21):2005-2009. PMID: 37224204",
+                    "BibTeX": "@article{37224204, title={JAK1 Inhibition to Treat Crohn's Disease.}, author={Abreu MT}, journal={N Engl J Med}, volume={388}, number={21}, pages={2005-2009}}"
+                }
+            },
+            {
+                "_id": "39704101",
+                "pmid": 39704101,
+                "pmcid": "PMC11659751",
+                "title": "Heart Failure Is Closely Associated With the Expression Characteristics of Type I Interferon-Related Genes",
+                "journal": "Clin Cardiol",
+                "authors": [
+                    "Zhuo J",
+                    "Zhong Y",
+                    "Luo X",
+                    "Qiu S",
+                    "Li X",
+                    "Liang Y",
+                    "Wu Y",
+                    "Zhang X"
+                ],
+                "date": "2025-01-01T00:00:00Z",
+                "doi": "10.1002/clc.70063",
+                "meta_date_publication": "2025 Jan",
+                "meta_volume": "48",
+                "meta_issue": "1",
+                "meta_pages": "e70063",
+                "score": 253.6682,
+                "text_hl": "Differentiation of @DISEASE_Heart_Failure @DISEASE_MESH:D006333 @@@HF@@@ by @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ and @GENE_EIF2AK2 @GENE_5610 @@@EIF2AK2@@@",
+                "citations": {
+                    "NLM": "Zhuo J, Zhong Y, Luo X, Qiu S, Li X, Liang Y, Wu Y, Zhang X. Heart Failure Is Closely Associated With the Expression Characteristics of Type I Interferon-Related Genes Clin Cardiol. 2025 Jan;48(1):e70063. PMID: 39704101",
+                    "BibTeX": "@article{39704101, title={Heart Failure Is Closely Associated With the Expression Characteristics of Type I Interferon-Related Genes}, author={Zhuo J and Zhong Y and Luo X and Qiu S and Li X and Liang Y and Wu Y and Zhang X}, journal={Clin Cardiol}, volume={48}, number={1}, pages={e70063}}"
+                }
+            },
+            {
+                "_id": "38308057",
+                "pmid": 38308057,
+                "title": "JAK1 role in murine lung immune responses.",
+                "journal": "Lab Anim (NY)",
+                "authors": [
+                    "Ferreira J"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.1038/s41684-024-01329-y",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "53",
+                "meta_issue": "2",
+                "meta_pages": "27",
+                "score": 253.63052,
+                "text_hl": "@GENE_JAK1 @GENE_16451 @@@<m>JAK1</m>@@@ role in @SPECIES_10090 @@@murine@@@ lung immune responses.",
+                "citations": {
+                    "NLM": "Ferreira J. JAK1 role in murine lung immune responses. Lab Anim (NY). 2024 Feb;53(2):27. PMID: 38308057",
+                    "BibTeX": "@article{38308057, title={JAK1 role in murine lung immune responses.}, author={Ferreira J}, journal={Lab Anim (NY)}, volume={53}, number={2}, pages={27}}"
+                }
+            },
+            {
+                "_id": "41984590",
+                "pmid": 41984590,
+                "title": "RNA dicing promotes the expression of an oncogenic JAK1 isoform.",
+                "journal": "Cell Rep",
+                "authors": [
+                    "van der Kammen R",
+                    "Yakov O",
+                    "Ju S",
+                    "Alkan F",
+                    "Bleijerveld OB",
+                    "Lee C",
+                    "Faller WJ",
+                    "Malka Y"
+                ],
+                "date": "2026-04-13T00:00:00Z",
+                "doi": "10.1016/j.celrep.2026.117258",
+                "meta_date_publication": "2026 Apr 13",
+                "meta_volume": "45",
+                "meta_issue": "4",
+                "meta_pages": "117258",
+                "score": 253.63052,
+                "text_hl": "RNA dicing promotes the expression of an oncogenic @GENE_JAK1 @GENE_3716 @@@<m>JAK1</m>@@@ isoform.",
+                "citations": {
+                    "NLM": "van der Kammen R, Yakov O, Ju S, Alkan F, Bleijerveld OB, Lee C, Faller WJ, Malka Y. RNA dicing promotes the expression of an oncogenic JAK1 isoform. Cell Rep. 2026 Apr 13;45(4):117258. PMID: 41984590",
+                    "BibTeX": "@article{41984590, title={RNA dicing promotes the expression of an oncogenic JAK1 isoform.}, author={van der Kammen R and Yakov O and Ju S and Alkan F and Bleijerveld OB and Lee C and Faller WJ and Malka Y}, journal={Cell Rep}, volume={45}, number={4}, pages={117258}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1329
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 976
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 597
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 491
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 23693
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 8370
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 190
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 183
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 3308
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 3098
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2844
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 2449
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2428
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2183
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1292
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 999
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 878
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 661
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 595
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 489
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 469
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 340
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 261
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 3,
+        "count": 24564,
+        "total_pages": 2457
+    }
+}
