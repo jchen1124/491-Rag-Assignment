@@ -1,0 +1,501 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Infliximab%7C%40GENE_TNF&page=1",
+    "retrieved_at": "2026-12-05T23:47:30.933453+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33889281",
+                "pmid": 33889281,
+                "pmcid": "PMC8040059",
+                "title": "Crohn's disease with infliximab treatment complicated by rapidly progressing colorectal cancer: A case report",
+                "journal": "World J Gastrointest Oncol",
+                "authors": [
+                    "Xiao L",
+                    "Sun L",
+                    "Zhao K",
+                    "Pan YS"
+                ],
+                "date": "2021-04-15T00:00:00Z",
+                "doi": "10.4251/wjgo.v13.i4.305",
+                "meta_date_publication": "2021 Apr 15",
+                "meta_volume": "13",
+                "meta_issue": "4",
+                "meta_pages": "305-311",
+                "score": 50283.18,
+                "text_hl": "...@<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@Infliximab@@@ is an efficacious anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNF@@@ medication that is widely used for the treatment of @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@IBD@@@. ",
+                "citations": {
+                    "NLM": "Xiao L, Sun L, Zhao K, Pan YS. Crohn's disease with infliximab treatment complicated by rapidly progressing colorectal cancer: A case report World J Gastrointest Oncol. 2021 Apr 15;13(4):305-311. PMID: 33889281",
+                    "BibTeX": "@article{33889281, title={Crohn's disease with infliximab treatment complicated by rapidly progressing colorectal cancer: A case report}, author={Xiao L and Sun L and Zhao K and Pan YS}, journal={World J Gastrointest Oncol}, volume={13}, number={4}, pages={305-311}}"
+                }
+            },
+            {
+                "_id": "35519434",
+                "pmid": 35519434,
+                "pmcid": "PMC9066628",
+                "title": "Comparative risk of herpes zoster in patients with psoriatic disease on systemic treatments: a systematic review and network meta-analysis",
+                "journal": "Ther Adv Chronic Dis",
+                "authors": [
+                    "Chiu HY",
+                    "Hung YT",
+                    "Huang SW",
+                    "Huang YH"
+                ],
+                "date": "2022-05-02T00:00:00Z",
+                "doi": "10.1177/20406223221091188",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "20406223221091188",
+                "score": 50282.152,
+                "text_hl": "Since previous studies suggested that @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@infliximab@@@ has a higher risk of serious @DISEASE_Infections @DISEASE_MESH:D007239 @@@infection@@@ than other anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ drugs, we isolated @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@infliximab@@@ from the anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ group in our analysis. ",
+                "citations": {
+                    "NLM": "Chiu HY, Hung YT, Huang SW, Huang YH. Comparative risk of herpes zoster in patients with psoriatic disease on systemic treatments: a systematic review and network meta-analysis Ther Adv Chronic Dis. 2022;13():20406223221091188. PMID: 35519434",
+                    "BibTeX": "@article{35519434, title={Comparative risk of herpes zoster in patients with psoriatic disease on systemic treatments: a systematic review and network meta-analysis}, author={Chiu HY and Hung YT and Huang SW and Huang YH}, journal={Ther Adv Chronic Dis}, volume={13}, pages={20406223221091188}}"
+                }
+            },
+            {
+                "_id": "38223592",
+                "pmid": 38223592,
+                "pmcid": "PMC10782290",
+                "title": "Frequency of latent tuberculosis in patients receiving Anti-TNF-Alpha therapy",
+                "journal": "Afr Health Sci",
+                "authors": [
+                    "Co\u015fkunol \u0130",
+                    "Turan O",
+                    "Baysak A",
+                    "Solmaz D",
+                    "Can G"
+                ],
+                "date": "2023-06-01T00:00:00Z",
+                "doi": "10.4314/ahs.v23i2.14",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "23",
+                "meta_issue": "2",
+                "meta_pages": "128-132",
+                "score": 50281.28,
+                "text_hl": "In our country, where @DISEASE_Tuberculosis @DISEASE_MESH:D014376 @@@tuberculosis@@@ is still prevalent, @SPECIES_9606 @@@patients@@@ receiving Anti @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ treatment (especially @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@infliximab@@@) should be carefully questioned and examined about @DISEASE_Tuberculosis @DISEASE_MESH:D014376 @@@tuberculosis@@@.",
+                "citations": {
+                    "NLM": "Co\u015fkunol \u0130, Turan O, Baysak A, Solmaz D, Can G. Frequency of latent tuberculosis in patients receiving Anti-TNF-Alpha therapy Afr Health Sci. 2023 Jun;23(2):128-132. PMID: 38223592",
+                    "BibTeX": "@article{38223592, title={Frequency of latent tuberculosis in patients receiving Anti-TNF-Alpha therapy}, author={Co\u015fkunol \u0130 and Turan O and Baysak A and Solmaz D and Can G}, journal={Afr Health Sci}, volume={23}, number={2}, pages={128-132}}"
+                }
+            },
+            {
+                "_id": "36177046",
+                "pmid": 36177046,
+                "pmcid": "PMC9513746",
+                "title": "HLAII peptide presentation of infliximab increases when complexed with TNF",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Casasola-LaMacchia A",
+                    "Seward RJ",
+                    "Tourdot S",
+                    "Willetts M",
+                    "Kruppa G",
+                    "Agostino MJ",
+                    "Bergeron G",
+                    "Ahyi-Amendah N",
+                    "Ciarla A",
+                    "Lu Z",
+                    "Kim HY",
+                    "Hickling TP",
+                    "Neubert H"
+                ],
+                "date": "2022-09-13T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.932252",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "932252",
+                "score": 50278.03,
+                "text_hl": "The aim of this study was to investigate the effect of biotherapeutic antibody-target immune complexes on the HLAII peptide presentation of biotherapeutics in @SPECIES_9606 @@@human@@@ primary monocyte-derived dendritic cells (DCs). The trimeric @<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor@@@ (@<m>GENE_TNF</m> @GENE_7124 @@@TNF@@@) and its biotherapeutic antagonists @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@infliximab@@@ (INFL), @CHEMICAL_Adalimumab @CHEMICAL_MESH:D000068879 @@@adalimumab@@@ (ADAL), and a single armed @GENE_FANCB @GENE_2187 @@@Fab@@@' were used as a model system. ",
+                "citations": {
+                    "NLM": "Casasola-LaMacchia A, Seward RJ, Tourdot S, Willetts M, Kruppa G, Agostino MJ, Bergeron G, Ahyi-Amendah N, Ciarla A, Lu Z, Kim HY, Hickling TP, Neubert H. HLAII peptide presentation of infliximab increases when complexed with TNF Front Immunol. 2022;13():932252. PMID: 36177046",
+                    "BibTeX": "@article{36177046, title={HLAII peptide presentation of infliximab increases when complexed with TNF}, author={Casasola-LaMacchia A and Seward RJ and Tourdot S and Willetts M and Kruppa G and Agostino MJ and Bergeron G and Ahyi-Amendah N and Ciarla A and Lu Z and Kim HY and Hickling TP and Neubert H}, journal={Front Immunol}, volume={13}, pages={932252}}"
+                }
+            },
+            {
+                "_id": "37168400",
+                "pmid": 37168400,
+                "pmcid": "PMC10164858",
+                "title": "Effects of visceral adipose tissue on anti-tumour necrosis factor-alpha in Crohn's disease",
+                "journal": "Therap Adv Gastroenterol",
+                "authors": [
+                    "Li K",
+                    "Gong P",
+                    "Zhang Y",
+                    "Liu M",
+                    "Zhang Z",
+                    "Yu X",
+                    "Ye M",
+                    "Tian L"
+                ],
+                "date": "2023-05-06T00:00:00Z",
+                "doi": "10.1177/17562848231171962",
+                "meta_date_publication": "2023",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "17562848231171962",
+                "score": 50277.5,
+                "text_hl": "If the @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@IFX@@@ drug concentration is too low, it will not be able to inhibit @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ activity. ",
+                "citations": {
+                    "NLM": "Li K, Gong P, Zhang Y, Liu M, Zhang Z, Yu X, Ye M, Tian L. Effects of visceral adipose tissue on anti-tumour necrosis factor-alpha in Crohn's disease Therap Adv Gastroenterol. 2023;16():17562848231171962. PMID: 37168400",
+                    "BibTeX": "@article{37168400, title={Effects of visceral adipose tissue on anti-tumour necrosis factor-alpha in Crohn's disease}, author={Li K and Gong P and Zhang Y and Liu M and Zhang Z and Yu X and Ye M and Tian L}, journal={Therap Adv Gastroenterol}, volume={16}, pages={17562848231171962}}"
+                }
+            },
+            {
+                "_id": "36040412",
+                "pmid": 36040412,
+                "pmcid": "PMC9825283",
+                "title": "Quantitative Fecal Microbiota Profiles Relate to Therapy Response During Induction With Tumor Necrosis Factor alpha Antagonist Infliximab in Pediatric Inflammatory Bowel Disease",
+                "journal": "Inflamm Bowel Dis",
+                "authors": [
+                    "H\u00f6yhty\u00e4 M",
+                    "Korpela K",
+                    "Saqib S",
+                    "Junkkari S",
+                    "Nissil\u00e4 E",
+                    "Nikkonen A",
+                    "Dikareva E",
+                    "Salonen A",
+                    "de Vos WM",
+                    "Kolho KL"
+                ],
+                "date": "2023-01-05T00:00:00Z",
+                "doi": "10.1093/ibd/izac182",
+                "meta_date_publication": "2023 Jan 5",
+                "meta_volume": "29",
+                "meta_issue": "1",
+                "meta_pages": "116-124",
+                "score": 50275.5,
+                "text_hl": "Quantitative Fecal Microbiota Profiles Relate to Therapy Response During Induction With @<m>GENE_TNF</m> @GENE_7124 @@@Tumor Necrosis Factor alpha@@@ Antagonist @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@Infliximab@@@ in Pediatric @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@Inflammatory Bowel Disease@@@",
+                "citations": {
+                    "NLM": "H\u00f6yhty\u00e4 M, Korpela K, Saqib S, Junkkari S, Nissil\u00e4 E, Nikkonen A, Dikareva E, Salonen A, de Vos WM, Kolho KL. Quantitative Fecal Microbiota Profiles Relate to Therapy Response During Induction With Tumor Necrosis Factor alpha Antagonist Infliximab in Pediatric Inflammatory Bowel Disease Inflamm Bowel Dis. 2023 Jan 5;29(1):116-124. PMID: 36040412",
+                    "BibTeX": "@article{36040412, title={Quantitative Fecal Microbiota Profiles Relate to Therapy Response During Induction With Tumor Necrosis Factor alpha Antagonist Infliximab in Pediatric Inflammatory Bowel Disease}, author={H\u00f6yhty\u00e4 M and Korpela K and Saqib S and Junkkari S and Nissil\u00e4 E and Nikkonen A and Dikareva E and Salonen A and de Vos WM and Kolho KL}, journal={Inflamm Bowel Dis}, volume={29}, number={1}, pages={116-124}}"
+                }
+            },
+            {
+                "_id": "33721267",
+                "pmid": 33721267,
+                "pmcid": "PMC8217376",
+                "title": "Efficacy and Safety of Anti-TNFalpha Therapy for Uveitis Associated with Juvenile Idiopathic Arthritis: A Systematic Review and Meta-Analysis",
+                "journal": "Rheumatol Ther",
+                "authors": [
+                    "Li Y",
+                    "Mao X",
+                    "Tang X",
+                    "Mao H"
+                ],
+                "date": "2021-06-01T00:00:00Z",
+                "doi": "10.1007/s40744-021-00296-x",
+                "meta_date_publication": "2021 Jun",
+                "meta_volume": "8",
+                "meta_issue": "2",
+                "meta_pages": "711-727",
+                "score": 50273.91,
+                "text_hl": "A total of 531 @SPECIES_9606 @@@patients@@@ were included and 399 @SPECIES_9606 @@@patients@@@ received anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@ therapy. Of them, 201 received @CHEMICAL_Adalimumab @CHEMICAL_MESH:D000068879 @@@ADA@@@, 139 received @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@IFX@@@, 36 received ETA, 20 received @CHEMICAL_golimumab @CHEMICAL_MESH:C529000 @@@GLM@@@, and 3 received @CHEMICAL_Certolizumab_Pegol @CHEMICAL_MESH:D000068582 @@@CZP@@@. ",
+                "citations": {
+                    "NLM": "Li Y, Mao X, Tang X, Mao H. Efficacy and Safety of Anti-TNFalpha Therapy for Uveitis Associated with Juvenile Idiopathic Arthritis: A Systematic Review and Meta-Analysis Rheumatol Ther. 2021 Jun;8(2):711-727. PMID: 33721267",
+                    "BibTeX": "@article{33721267, title={Efficacy and Safety of Anti-TNFalpha Therapy for Uveitis Associated with Juvenile Idiopathic Arthritis: A Systematic Review and Meta-Analysis}, author={Li Y and Mao X and Tang X and Mao H}, journal={Rheumatol Ther}, volume={8}, number={2}, pages={711-727}}"
+                }
+            },
+            {
+                "_id": "35082920",
+                "pmid": 35082920,
+                "pmcid": "PMC8785344",
+                "title": "Risk of consecutive immunogenic failure in switchers of anti-tumor necrosis factor alpha among patients with inflammatory bowel diseases",
+                "journal": "Therap Adv Gastroenterol",
+                "authors": [
+                    "Yanai H",
+                    "Ungar B",
+                    "Kopylov U",
+                    "Fischler TS",
+                    "Biron IA",
+                    "Ollech JE",
+                    "Goren I",
+                    "Matar M",
+                    "Perets TT",
+                    "Shamir R",
+                    "Dotan I",
+                    "Amir S",
+                    "Assa A"
+                ],
+                "date": "2022-01-21T00:00:00Z",
+                "doi": "10.1177/17562848211068659",
+                "meta_date_publication": "2022",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "17562848211068659",
+                "score": 50273.027,
+                "text_hl": "@CHEMICAL_Adalimumab @CHEMICAL_MESH:D000068879 @@@ADL@@@, @CHEMICAL_Adalimumab @CHEMICAL_MESH:D000068879 @@@adalimumab@@@; anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@, anti-@<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor alpha@@@; @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@IFX@@@, @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@infliximab@@@.",
+                "citations": {
+                    "NLM": "Yanai H, Ungar B, Kopylov U, Fischler TS, Biron IA, Ollech JE, Goren I, Matar M, Perets TT, Shamir R, Dotan I, Amir S, Assa A. Risk of consecutive immunogenic failure in switchers of anti-tumor necrosis factor alpha among patients with inflammatory bowel diseases Therap Adv Gastroenterol. 2022;15():17562848211068659. PMID: 35082920",
+                    "BibTeX": "@article{35082920, title={Risk of consecutive immunogenic failure in switchers of anti-tumor necrosis factor alpha among patients with inflammatory bowel diseases}, author={Yanai H and Ungar B and Kopylov U and Fischler TS and Biron IA and Ollech JE and Goren I and Matar M and Perets TT and Shamir R and Dotan I and Amir S and Assa A}, journal={Therap Adv Gastroenterol}, volume={15}, pages={17562848211068659}}"
+                }
+            },
+            {
+                "_id": "36654618",
+                "pmid": 36654618,
+                "pmcid": "PMC9839355",
+                "title": "Infliximab (IFX)-Biosimilar Induced Drug-Induced Liver Injury (DILI): A Case Report",
+                "journal": "Cureus",
+                "authors": [
+                    "Zachou M",
+                    "Pikramenos K",
+                    "Panoutsakou M",
+                    "Lalla E",
+                    "Androutsakos T"
+                ],
+                "date": "2022-12-14T00:00:00Z",
+                "doi": "10.7759/cureus.32525",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "14",
+                "meta_issue": "12",
+                "meta_pages": "e32525",
+                "score": 50272.37,
+                "text_hl": "...@<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@Infliximab@@@ (@<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@IFX@@@) is a monoclonal antibody that neutralizes the @SPECIES_9606 @@@human@@@ @<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor alpha@@@ (@<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@). ",
+                "citations": {
+                    "NLM": "Zachou M, Pikramenos K, Panoutsakou M, Lalla E, Androutsakos T. Infliximab (IFX)-Biosimilar Induced Drug-Induced Liver Injury (DILI): A Case Report Cureus. 2022 Dec;14(12):e32525. PMID: 36654618",
+                    "BibTeX": "@article{36654618, title={Infliximab (IFX)-Biosimilar Induced Drug-Induced Liver Injury (DILI): A Case Report}, author={Zachou M and Pikramenos K and Panoutsakou M and Lalla E and Androutsakos T}, journal={Cureus}, volume={14}, number={12}, pages={e32525}}"
+                }
+            },
+            {
+                "_id": "37294425",
+                "pmid": 37294425,
+                "pmcid": "PMC10624745",
+                "title": "Infliximab microencapsulation: an innovative approach for intra-articular administration of biologics in the management of rheumatoid arthritis:in vitro evaluation",
+                "journal": "Drug Deliv Transl Res",
+                "authors": [
+                    "Lamela-G\u00f3mez I",
+                    "Gon\u00e7alves LM",
+                    "Almeida AJ",
+                    "Luzardo-\u00c1lvarez A"
+                ],
+                "date": "2023-06-09T00:00:00Z",
+                "doi": "10.1007/s13346-023-01372-1",
+                "meta_date_publication": "2023 Jun 9",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50272.277,
+                "text_hl": "Both methods preserved @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@INF@@@ biological activity, with microencapsulated @<m>CHEMICAL_Infliximab</m> @CHEMICAL_MESH:D000069285 @@@INF@@@ showing higher efficacy than commercial formulations at comparable doses regarding bioactive @<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor-alpha@@@ (@<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@) neutralization according to @CELLLINE_CVCL:3619 @@@WEHI-13VAR@@@ bioassay. ",
+                "citations": {
+                    "NLM": "Lamela-G\u00f3mez I, Gon\u00e7alves LM, Almeida AJ, Luzardo-\u00c1lvarez A. Infliximab microencapsulation: an innovative approach for intra-articular administration of biologics in the management of rheumatoid arthritis:in vitro evaluation Drug Deliv Transl Res. 2023 Jun 9;():. PMID: 37294425",
+                    "BibTeX": "@article{37294425, title={Infliximab microencapsulation: an innovative approach for intra-articular administration of biologics in the management of rheumatoid arthritis:in vitro evaluation}, author={Lamela-G\u00f3mez I and Gon\u00e7alves LM and Almeida AJ and Luzardo-\u00c1lvarez A}, journal={Drug Deliv Transl Res}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Clin Exp Rheumatol",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "Inflamm Bowel Dis",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "Ann Rheum Dis",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "Arthritis Rheum",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "Rheumatology (Oxford)",
+                        "type": "int",
+                        "value": 50
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3031
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 863
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 106
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 103
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 155
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 149
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 148
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 148
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 143
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 139
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 125
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 100
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 67
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 5
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3141,
+        "total_pages": 315
+    }
+}

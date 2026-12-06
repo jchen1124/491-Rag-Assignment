@@ -1,0 +1,432 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_nutlin_3%7C%40GENE_TP53&page=1",
+    "retrieved_at": "2026-12-05T23:45:42.801886+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41352426",
+                "pmid": 41352426,
+                "title": "MDM2/p53-based live-cell quantitative FRET imaging for apoptosis drug discovery.",
+                "journal": "Methods",
+                "authors": [
+                    "Xiao Z",
+                    "Xie L",
+                    "Wu Z",
+                    "Cai X",
+                    "Zhuang Z",
+                    "Chen T"
+                ],
+                "date": "2025-12-04T00:00:00Z",
+                "doi": "10.1016/j.ymeth.2025.12.002",
+                "meta_date_publication": "2025 Dec 4",
+                "meta_volume": "246",
+                "meta_issue": "",
+                "meta_pages": "107-115",
+                "score": 50267.707,
+                "text_hl": "In addition, @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3@@@ treatment decreased the EDmax value in @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ wild-type @CELLLINE_CVCL:0042 @@@U2OS@@@ cells from 0.43 to 0.20. ",
+                "citations": {
+                    "NLM": "Xiao Z, Xie L, Wu Z, Cai X, Zhuang Z, Chen T. MDM2/p53-based live-cell quantitative FRET imaging for apoptosis drug discovery. Methods. 2025 Dec 4;246():107-115. PMID: 41352426",
+                    "BibTeX": "@article{41352426, title={MDM2/p53-based live-cell quantitative FRET imaging for apoptosis drug discovery.}, author={Xiao Z and Xie L and Wu Z and Cai X and Zhuang Z and Chen T}, journal={Methods}, volume={246}, pages={107-115}}"
+                }
+            },
+            {
+                "_id": "35598409",
+                "pmid": 35598409,
+                "title": "Clearing Chlamydia abortus infection in epithelial cells and primary human macrophages by use of antibiotics and the MDM2-p53-inhibitor nutlin-3.",
+                "journal": "Diagn Microbiol Infect Dis",
+                "authors": [
+                    "Diensthuber D",
+                    "Simnacher U",
+                    "Peters S",
+                    "Walther P",
+                    "Essig A",
+                    "Hagemann JB"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.1016/j.diagmicrobio.2022.115715",
+                "meta_date_publication": "2022 Jul",
+                "meta_volume": "103",
+                "meta_issue": "3",
+                "meta_pages": "115715",
+                "score": 50265.426,
+                "text_hl": "Clearing Chlamydia abortus infection in epithelial cells and primary @SPECIES_9606 @@@human@@@ macrophages by use of antibiotics and the @GENE_MDM2 @GENE_4193 @@@MDM2@@@-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@-inhibitor @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@nutlin-3@@@.",
+                "citations": {
+                    "NLM": "Diensthuber D, Simnacher U, Peters S, Walther P, Essig A, Hagemann JB. Clearing Chlamydia abortus infection in epithelial cells and primary human macrophages by use of antibiotics and the MDM2-p53-inhibitor nutlin-3. Diagn Microbiol Infect Dis. 2022 Jul;103(3):115715. PMID: 35598409",
+                    "BibTeX": "@article{35598409, title={Clearing Chlamydia abortus infection in epithelial cells and primary human macrophages by use of antibiotics and the MDM2-p53-inhibitor nutlin-3.}, author={Diensthuber D and Simnacher U and Peters S and Walther P and Essig A and Hagemann JB}, journal={Diagn Microbiol Infect Dis}, volume={103}, number={3}, pages={115715}}"
+                }
+            },
+            {
+                "_id": "36277372",
+                "pmid": 36277372,
+                "title": "Induction of synergistic apoptosis by tetramethoxystilbene and nutlin-3a in human cervical cancer cells.",
+                "journal": "Toxicol Res",
+                "authors": [
+                    "An HG",
+                    "Shin S",
+                    "Lee B",
+                    "Kwon Y",
+                    "Kwon TU",
+                    "Kwon YJ",
+                    "Chun YJ"
+                ],
+                "date": "2022-09-02T00:00:00Z",
+                "doi": "10.1007/s43188-022-00150-4",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "38",
+                "meta_issue": "4",
+                "meta_pages": "591-600",
+                "score": 50263.18,
+                "text_hl": "Several studies suggested that @CHEMICAL_2_4_3'_5'_tetramethoxystilbene @CHEMICAL_MESH:C440850 @@@TMS@@@ may act as a potent anti-@DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@ agent for @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@hormone-related cancer@@@ including @DISEASE_Uterine_Cervical_Neoplasms @DISEASE_MESH:D002583 @@@cervical cancer@@@. @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3a@@@ is a cis-imidazoline analog that interferes with the interaction between @GENE_MDM2 @GENE_4193 @@@mouse double minute 2 homolog@@@ (@GENE_MDM2 @GENE_4193 @@@MDM2@@@) and the @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ suppressor @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@. ",
+                "citations": {
+                    "NLM": "An HG, Shin S, Lee B, Kwon Y, Kwon TU, Kwon YJ, Chun YJ. Induction of synergistic apoptosis by tetramethoxystilbene and nutlin-3a in human cervical cancer cells. Toxicol Res. 2022 Oct;38(4):591-600. PMID: 36277372",
+                    "BibTeX": "@article{36277372, title={Induction of synergistic apoptosis by tetramethoxystilbene and nutlin-3a in human cervical cancer cells.}, author={An HG and Shin S and Lee B and Kwon Y and Kwon TU and Kwon YJ and Chun YJ}, journal={Toxicol Res}, volume={38}, number={4}, pages={591-600}}"
+                }
+            },
+            {
+                "_id": "40018815",
+                "pmid": 40018815,
+                "title": "Engineering Iridium Nanoclusters for Boosting Ferroptotic Cell Death by Regulating GPX4 and p53 Functions.",
+                "journal": "Adv Healthc Mater",
+                "authors": [
+                    "Cui X",
+                    "Chen B",
+                    "Chen Y",
+                    "Zhou M",
+                    "Cao L",
+                    "Hu B",
+                    "Wu J",
+                    "Ma X",
+                    "Ying T"
+                ],
+                "date": "2025-02-28T00:00:00Z",
+                "doi": "10.1002/adhm.202404895",
+                "meta_date_publication": "2025 Feb 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "e2404895",
+                "score": 50260.477,
+                "text_hl": "This NUT-IrOx NCs can induce @CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@glutathione@@@ (@CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@GSH@@@) depletion via enhanced Ir (VI)-Ir (III) transition, while @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@nutlin-3@@@, a well-established inhibitor of the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@-@GENE_MDM2 @GENE_4193 @@@MDM2@@@ interaction, suppresses @CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@GSH@@@ production by modulation of the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@/@GENE_SLC7A11 @GENE_23657 @@@SLC7A11@@@/@GENE_SLC7A11 @GENE_23657 @@@xCT@@@ signaling pathway. ",
+                "citations": {
+                    "NLM": "Cui X, Chen B, Chen Y, Zhou M, Cao L, Hu B, Wu J, Ma X, Ying T. Engineering Iridium Nanoclusters for Boosting Ferroptotic Cell Death by Regulating GPX4 and p53 Functions. Adv Healthc Mater. 2025 Feb 28;():e2404895. PMID: 40018815",
+                    "BibTeX": "@article{40018815, title={Engineering Iridium Nanoclusters for Boosting Ferroptotic Cell Death by Regulating GPX4 and p53 Functions.}, author={Cui X and Chen B and Chen Y and Zhou M and Cao L and Hu B and Wu J and Ma X and Ying T}, journal={Adv Healthc Mater}, pages={e2404895}}"
+                }
+            },
+            {
+                "_id": "37764441",
+                "pmid": 37764441,
+                "pmcid": "PMC10536213",
+                "title": "Molecular Docking and Molecular Dynamics Studies Reveal the Anticancer Potential of Medicinal-Plant-Derived Lignans as MDM2-P53 Interaction Inhibitors",
+                "journal": "Molecules",
+                "authors": [
+                    "Shoaib TH",
+                    "Abdelmoniem N",
+                    "Mukhtar RM",
+                    "Alqhtani AT",
+                    "Alalawi AL",
+                    "Alawaji R",
+                    "Althubyani MS",
+                    "Mohamed SGA",
+                    "Mohamed GA",
+                    "Ibrahim SRM",
+                    "Hussein HGA",
+                    "Alzain AA"
+                ],
+                "date": "2023-09-16T00:00:00Z",
+                "doi": "10.3390/molecules28186665",
+                "meta_date_publication": "2023 Sep 16",
+                "meta_volume": "28",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 50260.03,
+                "text_hl": ".@@@ (C) 6'-Hydroxy justicidin B. (D) @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3a@@@.",
+                "citations": {
+                    "NLM": "Shoaib TH, Abdelmoniem N, Mukhtar RM, Alqhtani AT, Alalawi AL, Alawaji R, Althubyani MS, Mohamed SGA, Mohamed GA, Ibrahim SRM, Hussein HGA, Alzain AA. Molecular Docking and Molecular Dynamics Studies Reveal the Anticancer Potential of Medicinal-Plant-Derived Lignans as MDM2-P53 Interaction Inhibitors Molecules. 2023 Sep 16;28(18):. PMID: 37764441",
+                    "BibTeX": "@article{37764441, title={Molecular Docking and Molecular Dynamics Studies Reveal the Anticancer Potential of Medicinal-Plant-Derived Lignans as MDM2-P53 Interaction Inhibitors}, author={Shoaib TH and Abdelmoniem N and Mukhtar RM and Alqhtani AT and Alalawi AL and Alawaji R and Althubyani MS and Mohamed SGA and Mohamed GA and Ibrahim SRM and Hussein HGA and Alzain AA}, journal={Molecules}, volume={28}, number={18}}"
+                }
+            },
+            {
+                "_id": "41013641",
+                "pmid": 41013641,
+                "title": "RHBDD1 induces cell cycle arrest in TP53-mutant NSCLC cells by promoting endoplasmic reticulum-associated degradation of p53 and DNA-PKcs.",
+                "journal": "Eur J Med Res",
+                "authors": [
+                    "Chen Y",
+                    "Wang Y",
+                    "Shen S",
+                    "Zhang L",
+                    "Liu J",
+                    "Yan X",
+                    "Peng H",
+                    "Xu Z"
+                ],
+                "date": "2025-09-26T00:00:00Z",
+                "doi": "10.1186/s40001-025-03116-y",
+                "meta_date_publication": "2025 Sep 26",
+                "meta_volume": "30",
+                "meta_issue": "1",
+                "meta_pages": "859",
+                "score": 50259.152,
+                "text_hl": "In @CELLLINE_CVCL:1571 @@@NCI-H596@@@ cells transfected with pcDNA-@GENE_RHBDD1 @GENE_84236 @@@RHBDD1@@@, the reduced levels of @GENE_PRKDC @GENE_5591 @@@DNA-PKcs@@@ and @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ were restored by co-treatment with @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ activators @CHEMICAL_HBX_41_108 @CHEMICAL_MESH:C546441 @@@HBX41108@@@ or @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3a@@@. ",
+                "citations": {
+                    "NLM": "Chen Y, Wang Y, Shen S, Zhang L, Liu J, Yan X, Peng H, Xu Z. RHBDD1 induces cell cycle arrest in TP53-mutant NSCLC cells by promoting endoplasmic reticulum-associated degradation of p53 and DNA-PKcs. Eur J Med Res. 2025 Sep 26;30(1):859. PMID: 41013641",
+                    "BibTeX": "@article{41013641, title={RHBDD1 induces cell cycle arrest in TP53-mutant NSCLC cells by promoting endoplasmic reticulum-associated degradation of p53 and DNA-PKcs.}, author={Chen Y and Wang Y and Shen S and Zhang L and Liu J and Yan X and Peng H and Xu Z}, journal={Eur J Med Res}, volume={30}, number={1}, pages={859}}"
+                }
+            },
+            {
+                "_id": "39435470",
+                "pmid": 39435470,
+                "title": "An update patent review of MDM2-p53 interaction inhibitors (2019-2023).",
+                "journal": "Expert Opin Ther Pat",
+                "authors": [
+                    "Twarda-Clapa A"
+                ],
+                "date": "2024-10-22T00:00:00Z",
+                "doi": "10.1080/13543776.2024.2419836",
+                "meta_date_publication": "2024 Oct 22",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50257.74,
+                "text_hl": "EXPERT OPINION: Despite twenty years of intensive studies after the discovery of the first-in-class small-molecule inhibitor, @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3@@@, no drugs targeting @SPECIES_224721 @@@MDM2@@@-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ interaction have reached the market. ",
+                "citations": {
+                    "NLM": "Twarda-Clapa A. An update patent review of MDM2-p53 interaction inhibitors (2019-2023). Expert Opin Ther Pat. 2024 Oct 22;():. PMID: 39435470",
+                    "BibTeX": "@article{39435470, title={An update patent review of MDM2-p53 interaction inhibitors (2019-2023).}, author={Twarda-Clapa A}, journal={Expert Opin Ther Pat}}"
+                }
+            },
+            {
+                "_id": "37119456",
+                "pmid": 37119456,
+                "title": "Cytoplasmic localization of Mdm2 in cells expressing mutated NPM is mediated by p53.",
+                "journal": "FEBS J",
+                "authors": [
+                    "Strachotov\u00e1 D",
+                    "Holoubek A",
+                    "Wolfov\u00e1 K",
+                    "Brodsk\u00e1 B",
+                    "He\u0159man P"
+                ],
+                "date": "2023-04-29T00:00:00Z",
+                "doi": "10.1111/febs.16810",
+                "meta_date_publication": "2023 Apr 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50256.285,
+                "text_hl": "This conclusion was supported by disruption of the @GENE_MDM2 @GENE_4193 @@@Mdm2@@@-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ interaction by @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3A@@@, which resulted in relocalization of @GENE_MDM2 @GENE_4193 @@@Mdm2@@@ to the nucleus, while both NPMmut and @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ remained in the cytoplasm. ",
+                "citations": {
+                    "NLM": "Strachotov\u00e1 D, Holoubek A, Wolfov\u00e1 K, Brodsk\u00e1 B, He\u0159man P. Cytoplasmic localization of Mdm2 in cells expressing mutated NPM is mediated by p53. FEBS J. 2023 Apr 29;():. PMID: 37119456",
+                    "BibTeX": "@article{37119456, title={Cytoplasmic localization of Mdm2 in cells expressing mutated NPM is mediated by p53.}, author={Strachotov\u00e1 D and Holoubek A and Wolfov\u00e1 K and Brodsk\u00e1 B and He\u0159man P}, journal={FEBS J}}"
+                }
+            },
+            {
+                "_id": "35008477",
+                "pmid": 35008477,
+                "pmcid": "PMC8744954",
+                "title": "A Quantitative Systems Approach to Define Novel Effects of Tumour p53 Mutations on Binding Oncoprotein MDM2",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Fuentes M",
+                    "Srivastava S",
+                    "Gronenborn AM",
+                    "LaBaer J"
+                ],
+                "date": "2021-12-21T00:00:00Z",
+                "doi": "10.3390/ijms23010053",
+                "meta_date_publication": "2021 Dec 21",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50256.03,
+                "text_hl": "@<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3@@@, a cis-imidazoline analog, displaces recombinant @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ from the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@-@GENE_MDM2 @GENE_4193 @@@MDM2@@@ complex with an IC50 in the 100-300 nM range. ",
+                "citations": {
+                    "NLM": "Fuentes M, Srivastava S, Gronenborn AM, LaBaer J. A Quantitative Systems Approach to Define Novel Effects of Tumour p53 Mutations on Binding Oncoprotein MDM2 Int J Mol Sci. 2021 Dec 21;23(1):. PMID: 35008477",
+                    "BibTeX": "@article{35008477, title={A Quantitative Systems Approach to Define Novel Effects of Tumour p53 Mutations on Binding Oncoprotein MDM2}, author={Fuentes M and Srivastava S and Gronenborn AM and LaBaer J}, journal={Int J Mol Sci}, volume={23}, number={1}}"
+                }
+            },
+            {
+                "_id": "35053170",
+                "pmid": 35053170,
+                "pmcid": "PMC8773640",
+                "title": "MDM2-Driven Ubiquitination Rapidly Removes p53 from Its Cognate Promoters",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Henningsen KM",
+                    "Manzini V",
+                    "Magerhans A",
+                    "Gerber S",
+                    "Dobbelstein M"
+                ],
+                "date": "2021-12-24T00:00:00Z",
+                "doi": "10.3390/biom12010022",
+                "meta_date_publication": "2021 Dec 24",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50253.207,
+                "text_hl": "In the present paper, we employ the @GENE_MDM2 @GENE_4193 @@@MDM2@@@-targeted small molecule @<m>CHEMICAL_nutlin_3</m> @CHEMICAL_MESH:C482205 @@@Nutlin-3a@@@ (Nutlin) to disrupt the interaction of @GENE_MDM2 @GENE_4193 @@@MDM2@@@ and @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ in three different @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@ cell lines: @CELLLINE_CVCL:1697 @@@SJSA-1@@@ (@DISEASE_Osteosarcoma @DISEASE_MESH:D012516 @@@osteosarcoma@@@), @CELLLINE_CVCL:U614 @@@93T449@@@ (@DISEASE_Liposarcoma @DISEASE_MESH:D008080 @@@liposarcoma@@@; both carrying amplified @GENE_MDM2 @GENE_4193 @@@MDM2@@@), and @CELLLINE_CVCL:0031 @@@MCF7@@@ (@DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast adenocarcinoma@@@). ",
+                "citations": {
+                    "NLM": "Henningsen KM, Manzini V, Magerhans A, Gerber S, Dobbelstein M. MDM2-Driven Ubiquitination Rapidly Removes p53 from Its Cognate Promoters Biomolecules. 2021 Dec 24;12(1):. PMID: 35053170",
+                    "BibTeX": "@article{35053170, title={MDM2-Driven Ubiquitination Rapidly Removes p53 from Its Cognate Promoters}, author={Henningsen KM and Manzini V and Magerhans A and Gerber S and Dobbelstein M}, journal={Biomolecules}, volume={12}, number={1}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancer Res",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Oncogene",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Biochem Pharmacol",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Br J Cancer",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 115
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 8
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 115,
+        "total_pages": 12
+    }
+}

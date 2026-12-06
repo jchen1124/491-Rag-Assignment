@@ -1,0 +1,422 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_olaparib%7C%40GENE_BRCA1&page=1",
+    "retrieved_at": "2026-12-05T23:46:07.561736+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36699082",
+                "pmid": 36699082,
+                "pmcid": "PMC9868654",
+                "title": "Discovery of a potent olaparib-chlorambucil hybrid inhibitor of PARP1 for the treatment of cancer",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Qin H",
+                    "Zhang J",
+                    "Zhao Y",
+                    "Zhang L",
+                    "Feng J",
+                    "Zhang L"
+                ],
+                "date": "2023-01-09T00:00:00Z",
+                "doi": "10.3389/fphar.2022.1054616",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "1054616",
+                "score": 50293.504,
+                "text_hl": "As the first approved @GENE_PARP1 @GENE_142 @@@PARP@@@ inhibitor, @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@olaparib@@@ exhibited potency in the inhibition of both @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-mutated and @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-unmutated @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancers@@@. ",
+                "citations": {
+                    "NLM": "Qin H, Zhang J, Zhao Y, Zhang L, Feng J, Zhang L. Discovery of a potent olaparib-chlorambucil hybrid inhibitor of PARP1 for the treatment of cancer Front Pharmacol. 2022;13():1054616. PMID: 36699082",
+                    "BibTeX": "@article{36699082, title={Discovery of a potent olaparib-chlorambucil hybrid inhibitor of PARP1 for the treatment of cancer}, author={Qin H and Zhang J and Zhao Y and Zhang L and Feng J and Zhang L}, journal={Front Pharmacol}, volume={13}, pages={1054616}}"
+                }
+            },
+            {
+                "_id": "33959007",
+                "pmid": 33959007,
+                "pmcid": "PMC8096350",
+                "title": "Cost-Effectiveness Analysis of Olaparib Maintenance Treatment for Germline BRCA-Mutated Metastatic Pancreatic Cancer ",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Li N",
+                    "Zheng H",
+                    "Huang Y",
+                    "Zheng B",
+                    "Cai H",
+                    "Liu M"
+                ],
+                "date": "2021-04-20T00:00:00Z",
+                "doi": "10.3389/fphar.2021.632818",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "632818",
+                "score": 50282.68,
+                "text_hl": "Cost-Effectiveness Analysis of @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@Olaparib@@@ Maintenance Treatment for Germline @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-Mutated Metastatic @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@Pancreatic Cancer@@@ ",
+                "citations": {
+                    "NLM": "Li N, Zheng H, Huang Y, Zheng B, Cai H, Liu M. Cost-Effectiveness Analysis of Olaparib Maintenance Treatment for Germline BRCA-Mutated Metastatic Pancreatic Cancer  Front Pharmacol. 2021;12():632818. PMID: 33959007",
+                    "BibTeX": "@article{33959007, title={Cost-Effectiveness Analysis of Olaparib Maintenance Treatment for Germline BRCA-Mutated Metastatic Pancreatic Cancer }, author={Li N and Zheng H and Huang Y and Zheng B and Cai H and Liu M}, journal={Front Pharmacol}, volume={12}, pages={632818}}"
+                }
+            },
+            {
+                "_id": "41900138",
+                "pmid": 41900138,
+                "title": "Epacadostat and Olaparib Synergistically Inhibit the Growth of BRCA-Proficient Triple-Negative Breast Cancer by Suppressing the Expression of BRCA1 and RAD51.",
+                "journal": "Molecules",
+                "authors": [
+                    "Huang L",
+                    "Yang Y",
+                    "Duan D",
+                    "Dai L",
+                    "Zhai B",
+                    "Qian B"
+                ],
+                "date": "2026-03-20T00:00:00Z",
+                "doi": "10.3390/molecules31061039",
+                "meta_date_publication": "2026 Mar 20",
+                "meta_volume": "31",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 50275.31,
+                "text_hl": "@CHEMICAL_epacadostat @CHEMICAL_MESH:C000613752 @@@Epacadostat@@@ and @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@Olaparib@@@ Synergistically Inhibit the Growth of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-Proficient @DISEASE_Triple_Negative_Breast_Neoplasms @DISEASE_MESH:D064726 @@@Triple-Negative Breast Cancer@@@ by Suppressing the Expression of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ and @GENE_RAD51 @GENE_5888 @@@RAD51@@@.",
+                "citations": {
+                    "NLM": "Huang L, Yang Y, Duan D, Dai L, Zhai B, Qian B. Epacadostat and Olaparib Synergistically Inhibit the Growth of BRCA-Proficient Triple-Negative Breast Cancer by Suppressing the Expression of BRCA1 and RAD51. Molecules. 2026 Mar 20;31(6):. PMID: 41900138",
+                    "BibTeX": "@article{41900138, title={Epacadostat and Olaparib Synergistically Inhibit the Growth of BRCA-Proficient Triple-Negative Breast Cancer by Suppressing the Expression of BRCA1 and RAD51.}, author={Huang L and Yang Y and Duan D and Dai L and Zhai B and Qian B}, journal={Molecules}, volume={31}, number={6}}"
+                }
+            },
+            {
+                "_id": "35974344",
+                "pmid": 35974344,
+                "pmcid": "PMC9379234",
+                "title": "Counting the cost of public and philanthropic R&D funding: the case of olaparib",
+                "journal": "J Pharm Policy Pract",
+                "authors": [
+                    "Schmidt L",
+                    "Sehic O",
+                    "Wild C"
+                ],
+                "date": "2022-08-16T00:00:00Z",
+                "doi": "10.1186/s40545-022-00445-9",
+                "meta_date_publication": "2022 Aug 16",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "47",
+                "score": 50275.15,
+                "text_hl": "This paper considers the case of @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@olaparib@@@ (Lynparza ), recently indicated for use among @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-mutant @<m>GENE_BRCA1</m> @GENE_672 @@@breast cancer@@@ @SPECIES_9606 @@@patients@@@, and estimates the extent of public and philanthropic R&D funding.",
+                "citations": {
+                    "NLM": "Schmidt L, Sehic O, Wild C. Counting the cost of public and philanthropic R&D funding: the case of olaparib J Pharm Policy Pract. 2022 Aug 16;15(1):47. PMID: 35974344",
+                    "BibTeX": "@article{35974344, title={Counting the cost of public and philanthropic R&D funding: the case of olaparib}, author={Schmidt L and Sehic O and Wild C}, journal={J Pharm Policy Pract}, volume={15}, number={1}, pages={47}}"
+                }
+            },
+            {
+                "_id": "37232812",
+                "pmid": 37232812,
+                "pmcid": "PMC10217075",
+                "title": "Olaparib versus Placebo in Maintenance Treatment of Germline BRCA-Mutated Metastatic Pancreatic Cancer: A Cost-Utility Analysis from the Canadian Public Payer's Perspective",
+                "journal": "Curr Oncol",
+                "authors": [
+                    "Mirzayeh Fashami F",
+                    "Levine M",
+                    "Xie F",
+                    "Blackhouse G",
+                    "Tarride JE"
+                ],
+                "date": "2023-05-02T00:00:00Z",
+                "doi": "10.3390/curroncol30050354",
+                "meta_date_publication": "2023 May 2",
+                "meta_volume": "30",
+                "meta_issue": "5",
+                "meta_pages": "4688-4699",
+                "score": 50274.055,
+                "text_hl": "@<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@Olaparib@@@ versus Placebo in Maintenance Treatment of Germline @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA-@@@Mutated @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@Metastatic Pancreatic Cancer@@@: A Cost-Utility Analysis from the Canadian Public Payer's Perspective",
+                "citations": {
+                    "NLM": "Mirzayeh Fashami F, Levine M, Xie F, Blackhouse G, Tarride JE. Olaparib versus Placebo in Maintenance Treatment of Germline BRCA-Mutated Metastatic Pancreatic Cancer: A Cost-Utility Analysis from the Canadian Public Payer's Perspective Curr Oncol. 2023 May 2;30(5):4688-4699. PMID: 37232812",
+                    "BibTeX": "@article{37232812, title={Olaparib versus Placebo in Maintenance Treatment of Germline BRCA-Mutated Metastatic Pancreatic Cancer: A Cost-Utility Analysis from the Canadian Public Payer's Perspective}, author={Mirzayeh Fashami F and Levine M and Xie F and Blackhouse G and Tarride JE}, journal={Curr Oncol}, volume={30}, number={5}, pages={4688-4699}}"
+                }
+            },
+            {
+                "_id": "39557132",
+                "pmid": 39557132,
+                "title": "Molecular mechanisms restoring olaparib efficacy through ATR/CHK1 pathway inhibition in olaparib-resistant BRCA1/2MUT ovarian Cancer models.",
+                "journal": "Biochim Biophys Acta Mol Basis Dis",
+                "authors": [
+                    "Biega\u0142a \u0141",
+                    "Statkiewicz M",
+                    "Gajek A",
+                    "Szymczak-Pajor I",
+                    "Rusetska N",
+                    "\u015aliwi\u0144ska A",
+                    "Marczak A",
+                    "Mikula M",
+                    "Rogalska A"
+                ],
+                "date": "2024-11-16T00:00:00Z",
+                "doi": "10.1016/j.bbadis.2024.167574",
+                "meta_date_publication": "2024 Nov 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "167574",
+                "score": 50273.12,
+                "text_hl": "Molecular mechanisms restoring @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@olaparib@@@ efficacy through @GENE_ATR @GENE_545 @@@ATR@@@/@GENE_CHEK1 @GENE_1111 @@@CHK1@@@ pathway inhibition in @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@olaparib@@@-resistant @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@/2MUT @DISEASE_Ovarian_Neoplasms @DISEASE_MESH:D010051 @@@ovarian Cancer@@@ models.",
+                "citations": {
+                    "NLM": "Biega\u0142a \u0141, Statkiewicz M, Gajek A, Szymczak-Pajor I, Rusetska N, \u015aliwi\u0144ska A, Marczak A, Mikula M, Rogalska A. Molecular mechanisms restoring olaparib efficacy through ATR/CHK1 pathway inhibition in olaparib-resistant BRCA1/2MUT ovarian Cancer models. Biochim Biophys Acta Mol Basis Dis. 2024 Nov 16;():167574. PMID: 39557132",
+                    "BibTeX": "@article{39557132, title={Molecular mechanisms restoring olaparib efficacy through ATR/CHK1 pathway inhibition in olaparib-resistant BRCA1/2MUT ovarian Cancer models.}, author={Biega\u0142a \u0141 and Statkiewicz M and Gajek A and Szymczak-Pajor I and Rusetska N and \u015aliwi\u0144ska A and Marczak A and Mikula M and Rogalska A}, journal={Biochim Biophys Acta Mol Basis Dis}, pages={167574}}"
+                }
+            },
+            {
+                "_id": "36605686",
+                "pmid": 36605686,
+                "pmcid": "PMC9807331",
+                "title": "Editorial Comment on \"Two cases of CRPC with BRCA mutation treated by olaparib after favorable response to cisplatin\"",
+                "journal": "IJU Case Rep",
+                "authors": [
+                    "Hatano K"
+                ],
+                "date": "2022-11-08T00:00:00Z",
+                "doi": "10.1002/iju5.12557",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "6",
+                "meta_issue": "1",
+                "meta_pages": "40",
+                "score": 50271.504,
+                "text_hl": "Editorial Comment on \"Two cases of CRPC with @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@ mutation treated by @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@olaparib@@@ after favorable response to @CHEMICAL_Cisplatin @CHEMICAL_MESH:D002945 @@@cisplatin@@@\"",
+                "citations": {
+                    "NLM": "Hatano K. Editorial Comment on \"Two cases of CRPC with BRCA mutation treated by olaparib after favorable response to cisplatin\" IJU Case Rep. 2023 Jan;6(1):40. PMID: 36605686",
+                    "BibTeX": "@article{36605686, title={Editorial Comment on \"Two cases of CRPC with BRCA mutation treated by olaparib after favorable response to cisplatin\"}, author={Hatano K}, journal={IJU Case Rep}, volume={6}, number={1}, pages={40}}"
+                }
+            },
+            {
+                "_id": "34487986",
+                "pmid": 34487986,
+                "title": "Unusual metastasis in BRCA mutated pancreatic cancer while on maintenance Olaparib: Two case reports and review of the literature.",
+                "journal": "Eur J Cancer",
+                "authors": [
+                    "Assaf I",
+                    "Mans L",
+                    "Sakr R",
+                    "Verset G",
+                    "Van Laethem JL"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1016/j.ejca.2021.07.042",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "157",
+                "meta_issue": "",
+                "meta_pages": "63-67",
+                "score": 50266.07,
+                "text_hl": "Unusual @DISEASE_Neoplasm_Metastasis @DISEASE_MESH:D009362 @@@metastasis@@@ in @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@ mutated @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@pancreatic cancer@@@ while on maintenance @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@Olaparib@@@: Two case reports and review of the literature.",
+                "citations": {
+                    "NLM": "Assaf I, Mans L, Sakr R, Verset G, Van Laethem JL. Unusual metastasis in BRCA mutated pancreatic cancer while on maintenance Olaparib: Two case reports and review of the literature. Eur J Cancer. 2021 Nov;157():63-67. PMID: 34487986",
+                    "BibTeX": "@article{34487986, title={Unusual metastasis in BRCA mutated pancreatic cancer while on maintenance Olaparib: Two case reports and review of the literature.}, author={Assaf I and Mans L and Sakr R and Verset G and Van Laethem JL}, journal={Eur J Cancer}, volume={157}, pages={63-67}}"
+                }
+            },
+            {
+                "_id": "42653863",
+                "pmid": 42653863,
+                "title": "XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway.",
+                "journal": "Molecules",
+                "authors": [
+                    "Yang Y",
+                    "Huang L",
+                    "Du Y",
+                    "Zhu Q",
+                    "Dai L",
+                    "Qian B"
+                ],
+                "date": "2026-08-10T00:00:00Z",
+                "doi": "10.3390/molecules31162781",
+                "meta_date_publication": "2026 Aug 10",
+                "meta_volume": "31",
+                "meta_issue": "16",
+                "meta_pages": "",
+                "score": 50265.68,
+                "text_hl": "XYL-1 and @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@Olaparib@@@ Synergistically Inhibit the Growth of @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@Pancreatic Cancer@@@ by Suppressing the @GENE_SCD @GENE_6319 @@@SCD1@@@/@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ Signaling Pathway.",
+                "citations": {
+                    "NLM": "Yang Y, Huang L, Du Y, Zhu Q, Dai L, Qian B. XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway. Molecules. 2026 Aug 10;31(16):. PMID: 42653863",
+                    "BibTeX": "@article{42653863, title={XYL-1 and Olaparib Synergistically Inhibit the Growth of Pancreatic Cancer by Suppressing the SCD1/BRCA1 Signaling Pathway.}, author={Yang Y and Huang L and Du Y and Zhu Q and Dai L and Qian B}, journal={Molecules}, volume={31}, number={16}}"
+                }
+            },
+            {
+                "_id": "38184505",
+                "pmid": 38184505,
+                "title": "Combination of Resveratrol and PARP inhibitor Olaparib efficiently deregulates homologous recombination repair pathway in breast cancer cells through inhibition of TIP60-mediated chromatin relaxation.",
+                "journal": "Med Oncol",
+                "authors": [
+                    "Sinha S",
+                    "Paul S",
+                    "Acharya SS",
+                    "Das C",
+                    "Dash SR",
+                    "Bhal S",
+                    "Pradhan R",
+                    "Das B",
+                    "Kundu CN"
+                ],
+                "date": "2024-01-06T00:00:00Z",
+                "doi": "10.1007/s12032-023-02279-0",
+                "meta_date_publication": "2024 Jan 6",
+                "meta_volume": "41",
+                "meta_issue": "2",
+                "meta_pages": "49",
+                "score": 50264.812,
+                "text_hl": "Western blot analysis showed that the HAT enzyme @GENE_KAT5 @GENE_10524 @@@TIP60@@@, @GENE_EP400 @GENE_57634 @@@P400@@@ and acetylated H4 were downregulated after @CHEMICAL_Resveratrol @CHEMICAL_MESH:D000077185 @@@RES@@@ + @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@OLA@@@ exposure. In the co-immunoprecipitation assay, it was observed that @CHEMICAL_Resveratrol @CHEMICAL_MESH:D000077185 @@@RES@@@ + @<m>CHEMICAL_olaparib</m> @CHEMICAL_MESH:C531550 @@@OLA@@@ caused abolition of @GENE_PARP1 @GENE_142 @@@PARP1@@@-@GENE_KAT5 @GENE_10524 @@@TIP60@@@-@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ interaction, which suggested the @GENE_PARP1 @GENE_142 @@@PARP1@@@-dependent @GENE_KAT5 @GENE_10524 @@@TIP60@@@-@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ association. ",
+                "citations": {
+                    "NLM": "Sinha S, Paul S, Acharya SS, Das C, Dash SR, Bhal S, Pradhan R, Das B, Kundu CN. Combination of Resveratrol and PARP inhibitor Olaparib efficiently deregulates homologous recombination repair pathway in breast cancer cells through inhibition of TIP60-mediated chromatin relaxation. Med Oncol. 2024 Jan 6;41(2):49. PMID: 38184505",
+                    "BibTeX": "@article{38184505, title={Combination of Resveratrol and PARP inhibitor Olaparib efficiently deregulates homologous recombination repair pathway in breast cancer cells through inhibition of TIP60-mediated chromatin relaxation.}, author={Sinha S and Paul S and Acharya SS and Das C and Dash SR and Bhal S and Pradhan R and Das B and Kundu CN}, journal={Med Oncol}, volume={41}, number={2}, pages={49}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Eur J Cancer",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Biomolecules",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Ann Oncol",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Cancer Discov",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 70,
+        "total_pages": 7
+    }
+}

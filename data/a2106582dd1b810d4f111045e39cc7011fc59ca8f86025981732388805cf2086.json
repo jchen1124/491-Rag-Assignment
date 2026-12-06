@@ -1,0 +1,1356 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/relations?e1=%40GENE_BRCA1&type=negative_correlate&e2=Chemical",
+    "retrieved_at": "2026-12-05T23:46:04.809507+00:00",
+    "response": [
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_olaparib",
+            "target": "@GENE_BRCA1",
+            "publications": 70
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Platinum",
+            "target": "@GENE_BRCA1",
+            "publications": 24
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Cisplatin",
+            "target": "@GENE_BRCA1",
+            "publications": 19
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Curcumin",
+            "target": "@GENE_BRCA1",
+            "publications": 11
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Reactive_Oxygen_Species",
+            "target": "@GENE_BRCA1",
+            "publications": 10
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_talazoparib",
+            "target": "@GENE_BRCA1",
+            "publications": 10
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Tamoxifen",
+            "target": "@GENE_BRCA1",
+            "publications": 8
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Vorinostat",
+            "target": "@GENE_BRCA1",
+            "publications": 7
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_niraparib",
+            "target": "@GENE_BRCA1",
+            "publications": 7
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Doxorubicin",
+            "target": "@GENE_BRCA1",
+            "publications": 6
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Estradiol",
+            "target": "@GENE_BRCA1",
+            "publications": 6
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Hydrogen_Peroxide",
+            "target": "@GENE_BRCA1",
+            "publications": 6
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_rucaparib",
+            "target": "@GENE_BRCA1",
+            "publications": 6
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Benzo(a)pyrene",
+            "target": "@GENE_BRCA1",
+            "publications": 5
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Genistein",
+            "target": "@GENE_BRCA1",
+            "publications": 5
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polychlorinated_Dibenzodioxins",
+            "target": "@GENE_BRCA1",
+            "publications": 5
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Resveratrol",
+            "target": "@GENE_BRCA1",
+            "publications": 5
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_veliparib",
+            "target": "@GENE_BRCA1",
+            "publications": 5
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Arsenic",
+            "target": "@GENE_BRCA1",
+            "publications": 4
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Mitomycin",
+            "target": "@GENE_BRCA1",
+            "publications": 4
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Paclitaxel",
+            "target": "@GENE_BRCA1",
+            "publications": 4
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Progesterone",
+            "target": "@GENE_BRCA1",
+            "publications": 4
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_7_8_Dihydro_7_8_dihydroxybenzo(a)pyrene_9_10_oxide",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Decitabine",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dinoprostone",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Fatty_Acids",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Lactic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_NVP_BKM120",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_N_(oxo_5_6_dihydrophenanthridin_2_yl)_N_N_dimethylacetamide_hydrochloride",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Oxaliplatin",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_alpha_naphthoflavone",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_dinaciclib",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_palbociclib",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_trichostatin_A",
+            "target": "@GENE_BRCA1",
+            "publications": 3
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_3_deazaneplanocin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_8_Hydroxy_2'_Deoxyguanosine",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Alcohols",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Anthracyclines",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Arsenic_Trioxide",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Cadmium",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Camptothecin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Carboplatin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Cholecalciferol",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Cyclosporine",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ethanol",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Etoposide",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Fatty_Acids_Omega_3",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Fulvestrant",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Glucose",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Homocysteine",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Hydrocortisone",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Hydroxyurea",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Imatinib_Mesylate",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Lead",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Melatonin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_NAD",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Nicotine",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Okadaic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Oligonucleotides",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Panobinostat",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polycyclic_Aromatic_Hydrocarbons",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Selenium",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Superoxides",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Valproic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Vincristine",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Wortmannin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_arsenite",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_casticin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_cediranib",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_dichloro(4_cymene)(1_3_5_triaza_7_phosphatricyclo(3.3.1.1)decane)ruthenium(II)",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_enzalutamide",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_pevonedistat",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_pyridostatin",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_riccardin_D",
+            "target": "@GENE_BRCA1",
+            "publications": 2
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_17_(dimethylaminoethylamino)_17_demethoxygeldanamycin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_1_(4_((2_(2_aminopyrimidin_5_yl)_7_methyl_4_morpholinothieno(3_2_d)pyrimidin_6_yl)methyl)piperazin_1_yl)_2_hydroxypropan_1_one",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_1_2_bis(2_aminophenoxy)ethane_N_N_N'_N'_tetraacetic_acid_acetoxymethyl_ester",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_2_(2_amino_3_methoxyphenyl)_4H_1_benzopyran_4_one",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_2_(4_morpholinyl)_8_phenyl_4H_1_benzopyran_4_one",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_2_4_5_2'_4'_5'_hexachlorobiphenyl",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_2_amino_1_methyl_6_phenylimidazo(4_5_b)pyridine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_3'_methoxy_4'_nitroflavone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_3_3'_(1H_3'H_5_5'_bibenzo(d)imidazole_2_2'_diyl)dianiline",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_3_3'_diindolylmethane",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_3_aminopyridine_2_carboxaldehyde_thiosemicarbazone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_4(2'_aminoethyl)amino_1_8_dimethylimidazo(1_2_a)quinoxaline",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_5_(2_4_dihydroxy_5_isopropylphenyl)_4_(4_morpholin_4_ylmethylphenyl)isoxazole_3_carboxylic_acid_ethylamide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_9_10_Dimethyl_1_2_benzanthracene",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_AD_013",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_AEIQS",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_AZD2461",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_AZD8835",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_A_trisaccharide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Adapalene",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Adenosine_Triphosphate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Aluminum_Chloride",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Arecoline",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ascorbic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Aspirin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Atrial_Natriuretic_Factor",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Azacitidine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Berberine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Bile_Acids_and_Salts",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Bleomycin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Bortezomib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_CB_5083",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_CCT245737",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Calcimycin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Calcitriol",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Carbon",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Carotenoids",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Clofibrate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Cycloheximide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_DDT",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dasatinib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Deoxycholic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dexamethasone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dibutyl_Phthalate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dichlorophen",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Dihydrotestosterone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Docetaxel",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Erlotinib_Hydrochloride",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Fatty_Acids_Nonesterified",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Folic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Fomepizole",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_H_87",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Hymecromone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_INCB054329",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Indoleacetic_Acids",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Irinotecan",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ketone_Bodies",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ketones",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_LAQ824",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Lapatinib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Linoleic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Lipids",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Lutein",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_MK_8776",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_MLN_8237",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_M_2_protocol",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Metformin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Methionine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Methoxsalen",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Methyl_Methanesulfonate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Mifepristone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_N_(2_amino_5_fluorobenzyl)_4_(N_(pyridine_3_acrylyl)aminomethyl)benzamide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Niacinamide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Nimustine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Nitric_Oxide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Nocodazole",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ouabain",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Oxamic_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Oxygen",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_PP242",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Pentostatin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Phenylbutyrates",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Phorbol_Esters",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polyamines",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polychlorinated_Biphenyls",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polyethylene_Glycols",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Polymers",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Propofol",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Pulsatilla_saponin_D",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_RAPTA_T",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_RO_3306",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Reactive_Nitrogen_Species",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Ruthenium",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_S_Adenosylmethionine",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Selenious_Acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Silver",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Silybin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Sirolimus",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Sodium_Selenite",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Tetradecanoylphorbol_Acetate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Thapsigargin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Thiostrepton",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Thiotepa",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Trabectedin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Tretinoin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Tungsten",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_UNC_0638",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Vitamin_B_12",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_Zinc_Oxide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_abexinostat",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_adavosertib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_ailanthone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_alectinib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_alpha_beta_diacryloxypropionic_acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_alpha_phellandrene",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_alsterpaullone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_aluminum_chlorhydrate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_amsonic_acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_anandamide",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_benzyloxycarbonylleucyl_leucyl_leucine_aldehyde",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_cinnamaldehyde",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_crispene_E",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_daidzein",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_decamethylcyclopentasiloxane",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_defactinib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_degrasyn",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_entinostat",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_epacadostat",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_eprenetapopt",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_fangchinoline",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_galactopyranosyl_1_4_paragloboside",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_gallocatechol",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_gambogic_acid",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_hexabromocyclododecane",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_hydroquinone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_molibresib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_octamethylcyclotetrasiloxane",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_pembrolizumab",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_phorbol_12_13_diacetate",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_pladienolide_B",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_retigeric_acid_B",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_ricolinostat",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_ruxolitinib",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_shikonin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_tanespimycin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_taxane",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_tempol",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_theasinensin_A",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_thymoquinone",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_transplatin",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        },
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_ulipristal",
+            "target": "@GENE_BRCA1",
+            "publications": 1
+        }
+    ]
+}

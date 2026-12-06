@@ -1,0 +1,457 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_ruxolitinib%7C%40GENE_JAK1&page=1",
+    "retrieved_at": "2026-12-05T23:30:17.020914+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36142375",
+                "pmid": 36142375,
+                "pmcid": "PMC9504736",
+                "title": "Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Kondratyev M",
+                    "Rudnev VR",
+                    "Nikolsky KS",
+                    "Stepanov AA",
+                    "Petrovsky DV",
+                    "Kulikova LI",
+                    "Kopylov AT",
+                    "Malsagova KA",
+                    "Kaysheva AL"
+                ],
+                "date": "2022-09-09T00:00:00Z",
+                "doi": "10.3390/ijms231810466",
+                "meta_date_publication": "2022 Sep 9",
+                "meta_volume": "23",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 50302.38,
+                "text_hl": "Atomic Simulation of the Binding of @<m>GENE_JAK1</m> @GENE_395681 @@@JAK1@@@ and @GENE_JAK2 @GENE_16452 @@@JAK2@@@ with the Selective Inhibitor @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@Ruxolitinib@@@",
+                "citations": {
+                    "NLM": "Kondratyev M, Rudnev VR, Nikolsky KS, Stepanov AA, Petrovsky DV, Kulikova LI, Kopylov AT, Malsagova KA, Kaysheva AL. Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib Int J Mol Sci. 2022 Sep 9;23(18):. PMID: 36142375",
+                    "BibTeX": "@article{36142375, title={Atomic Simulation of the Binding of JAK1 and JAK2 with the Selective Inhibitor Ruxolitinib}, author={Kondratyev M and Rudnev VR and Nikolsky KS and Stepanov AA and Petrovsky DV and Kulikova LI and Kopylov AT and Malsagova KA and Kaysheva AL}, journal={Int J Mol Sci}, volume={23}, number={18}}"
+                }
+            },
+            {
+                "_id": "37501130",
+                "pmid": 37501130,
+                "pmcid": "PMC10373260",
+                "title": "Ten years of treatment with ruxolitinib for myelofibrosis: a review of safety",
+                "journal": "J Hematol Oncol",
+                "authors": [
+                    "Verstovsek S",
+                    "Mesa RA",
+                    "Livingston RA",
+                    "Hu W",
+                    "Mascarenhas J"
+                ],
+                "date": "2023-07-27T00:00:00Z",
+                "doi": "10.1186/s13045-023-01471-z",
+                "meta_date_publication": "2023 Jul 27",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "82",
+                "score": 50297.02,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Verstovsek S, Mesa RA, Livingston RA, Hu W, Mascarenhas J. Ten years of treatment with ruxolitinib for myelofibrosis: a review of safety J Hematol Oncol. 2023 Jul 27;16(1):82. PMID: 37501130",
+                    "BibTeX": "@article{37501130, title={Ten years of treatment with ruxolitinib for myelofibrosis: a review of safety}, author={Verstovsek S and Mesa RA and Livingston RA and Hu W and Mascarenhas J}, journal={J Hematol Oncol}, volume={16}, number={1}, pages={82}}"
+                }
+            },
+            {
+                "_id": "36641455",
+                "pmid": 36641455,
+                "pmcid": "PMC9840363",
+                "title": "Trends in overall mortality among US veterans with primary myelofibrosis",
+                "journal": "BMC Cancer",
+                "authors": [
+                    "Tashi T",
+                    "Yu J",
+                    "Pandya S",
+                    "Dieyi C",
+                    "Scherber R",
+                    "Parasuraman S"
+                ],
+                "date": "2023-01-14T00:00:00Z",
+                "doi": "10.1186/s12885-022-10495-6",
+                "meta_date_publication": "2023 Jan 14",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "48",
+                "score": 50284.266,
+                "text_hl": "Management strategies for @DISEASE_Primary_Myelofibrosis @DISEASE_MESH:D055728 @@@PMF@@@ have evolved over the last two decades, including approval of @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@ as the first @<m>GENE_JAK1</m> @GENE_3716 @@@Janus kinase 1@@@ (@<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@)/@GENE_JAK2 @GENE_3717 @@@JAK2@@@ inhibitor for @SPECIES_9606 @@@patients@@@ with intermediate or high-risk @DISEASE_Primary_Myelofibrosis @DISEASE_MESH:D055728 @@@myelofibrosis@@@. ",
+                "citations": {
+                    "NLM": "Tashi T, Yu J, Pandya S, Dieyi C, Scherber R, Parasuraman S. Trends in overall mortality among US veterans with primary myelofibrosis BMC Cancer. 2023 Jan 14;23(1):48. PMID: 36641455",
+                    "BibTeX": "@article{36641455, title={Trends in overall mortality among US veterans with primary myelofibrosis}, author={Tashi T and Yu J and Pandya S and Dieyi C and Scherber R and Parasuraman S}, journal={BMC Cancer}, volume={23}, number={1}, pages={48}}"
+                }
+            },
+            {
+                "_id": "35679520",
+                "pmid": 35679520,
+                "title": "Light and shade of ruxolitinib: positive role of early treatment with ruxolitinib and ruxolitinib withdrawal syndrome in patients with myelofibrosis.",
+                "journal": "Expert Rev Hematol",
+                "authors": [
+                    "Baek DW",
+                    "Cho HJ",
+                    "Lee JM",
+                    "Kim J",
+                    "Moon JH",
+                    "Sohn SK"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.1080/17474086.2022.2088499",
+                "meta_date_publication": "2022 Jul",
+                "meta_volume": "15",
+                "meta_issue": "7",
+                "meta_pages": "573-581",
+                "score": 50282.816,
+                "text_hl": "INTRODUCTION: @DISEASE_Primary_Myelofibrosis @DISEASE_MESH:D055728 @@@Myelofibrosis@@@ (@DISEASE_Primary_Myelofibrosis @DISEASE_MESH:D055728 @@@MF@@@) is characterized by ineffective and hepatosplenic extramedullary hematopoiesis due to fibrotic changes in the bone marrow and systemic manifestations due to aberrant cytokine release. @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@Ruxolitinib@@@ (@<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@RUX@@@) is the first @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@GENE_JAK2 @GENE_3717 @@@JAK2@@@ inhibitor that is clinically approved to treat @DISEASE_Splenomegaly @DISEASE_MESH:D013163 @@@splenomegaly@@@ by ameliorating @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokines and myeloproliferation in @DISEASE_Primary_Myelofibrosis @DISEASE_MESH:D055728 @@@MF@@@. ",
+                "citations": {
+                    "NLM": "Baek DW, Cho HJ, Lee JM, Kim J, Moon JH, Sohn SK. Light and shade of ruxolitinib: positive role of early treatment with ruxolitinib and ruxolitinib withdrawal syndrome in patients with myelofibrosis. Expert Rev Hematol. 2022 Jul;15(7):573-581. PMID: 35679520",
+                    "BibTeX": "@article{35679520, title={Light and shade of ruxolitinib: positive role of early treatment with ruxolitinib and ruxolitinib withdrawal syndrome in patients with myelofibrosis.}, author={Baek DW and Cho HJ and Lee JM and Kim J and Moon JH and Sohn SK}, journal={Expert Rev Hematol}, volume={15}, number={7}, pages={573-581}}"
+                }
+            },
+            {
+                "_id": "36130301",
+                "pmid": 36130301,
+                "title": "Efficacy of JAK1/2 inhibition in murine immune bone marrow failure.",
+                "journal": "Blood",
+                "authors": [
+                    "Groarke EM",
+                    "Feng X",
+                    "Aggarwal N",
+                    "Manley AL",
+                    "Wu Z",
+                    "Gao S",
+                    "Patel BA",
+                    "Chen J",
+                    "Young NS"
+                ],
+                "date": "2023-01-05T00:00:00Z",
+                "doi": "10.1182/blood.2022015898",
+                "meta_date_publication": "2023 Jan 5",
+                "meta_volume": "141",
+                "meta_issue": "1",
+                "meta_pages": "72-89",
+                "score": 50282.38,
+                "text_hl": "Hematopoietic stem cell transplantation and immunosuppression are effective, but they entail costs and risks, and are not always successful. The @<m>GENE_JAK1</m> @GENE_16451;16452 @@@Janus kinase (JAK) 1/2@@@ inhibitor @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@ (@<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@RUX@@@) suppresses cytotoxic T-cell activation and inhibits cytokine production in models of @DISEASE_Graft_vs_Host_Disease @DISEASE_MESH:D006086 @@@graft-versus-host disease@@@. ",
+                "citations": {
+                    "NLM": "Groarke EM, Feng X, Aggarwal N, Manley AL, Wu Z, Gao S, Patel BA, Chen J, Young NS. Efficacy of JAK1/2 inhibition in murine immune bone marrow failure. Blood. 2023 Jan 5;141(1):72-89. PMID: 36130301",
+                    "BibTeX": "@article{36130301, title={Efficacy of JAK1/2 inhibition in murine immune bone marrow failure.}, author={Groarke EM and Feng X and Aggarwal N and Manley AL and Wu Z and Gao S and Patel BA and Chen J and Young NS}, journal={Blood}, volume={141}, number={1}, pages={72-89}}"
+                }
+            },
+            {
+                "_id": "33782031",
+                "pmid": 33782031,
+                "title": "Therapeutic Efficacy of Combined JAK1/2, Pan-PIM, and CDK4/6 Inhibition in Myeloproliferative Neoplasms.",
+                "journal": "Clin Cancer Res",
+                "authors": [
+                    "Rampal RK",
+                    "Pinzon-Ortiz M",
+                    "Somasundara AVH",
+                    "Durham B",
+                    "Koche R",
+                    "Spitzer B",
+                    "Mowla S",
+                    "Krishnan A",
+                    "Li B",
+                    "An W",
+                    "Derkach A",
+                    "Devlin S",
+                    "Rong X",
+                    "Longmire T",
+                    "Eisman SE",
+                    "Cordner K",
+                    "Whitfield JT",
+                    "Vanasse G",
+                    "Cao ZA",
+                    "Levine RL"
+                ],
+                "date": "2021-06-15T00:00:00Z",
+                "doi": "10.1158/1078-0432.CCR-20-4898",
+                "meta_date_publication": "2021 Jun 15",
+                "meta_volume": "27",
+                "meta_issue": "12",
+                "meta_pages": "3456-3468",
+                "score": 50280.22,
+                "text_hl": "...PURPOSE: The @<m>GENE_JAK1</m> @GENE_3716;3717 @@@JAK1/2@@@ inhibitor @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@ has demonstrated significant benefits for @SPECIES_9606 @@@patients@@@ with @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@myeloproliferative neoplasms@@@ (@DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@MPN@@@). ",
+                "citations": {
+                    "NLM": "Rampal RK, Pinzon-Ortiz M, Somasundara AVH, Durham B, Koche R, Spitzer B, Mowla S, Krishnan A, Li B, An W, Derkach A, Devlin S, Rong X, Longmire T, Eisman SE, Cordner K, Whitfield JT, Vanasse G, Cao ZA, Levine RL. Therapeutic Efficacy of Combined JAK1/2, Pan-PIM, and CDK4/6 Inhibition in Myeloproliferative Neoplasms. Clin Cancer Res. 2021 Jun 15;27(12):3456-3468. PMID: 33782031",
+                    "BibTeX": "@article{33782031, title={Therapeutic Efficacy of Combined JAK1/2, Pan-PIM, and CDK4/6 Inhibition in Myeloproliferative Neoplasms.}, author={Rampal RK and Pinzon-Ortiz M and Somasundara AVH and Durham B and Koche R and Spitzer B and Mowla S and Krishnan A and Li B and An W and Derkach A and Devlin S and Rong X and Longmire T and Eisman SE and Cordner K and Whitfield JT and Vanasse G and Cao ZA and Levine RL}, journal={Clin Cancer Res}, volume={27}, number={12}, pages={3456-3468}}"
+                }
+            },
+            {
+                "_id": "35674400",
+                "pmid": 35674400,
+                "title": "Review of Ruxolitinib in the Treatment of Atopic Dermatitis.",
+                "journal": "Ann Pharmacother",
+                "authors": [
+                    "Mohney LA",
+                    "Singh R",
+                    "Feldman SR"
+                ],
+                "date": "2023-02-01T00:00:00Z",
+                "doi": "10.1177/10600280221103282",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "57",
+                "meta_issue": "2",
+                "meta_pages": "207-216",
+                "score": 50280.062,
+                "text_hl": "OBJECTIVE: To review the pharmacokinetics, efficacy, and safety of a newly approved topical @<m>GENE_JAK1</m> @GENE_3716 @@@Janus kinase 1@@@ (@<m>GENE_JAK1</m> @GENE_3716 @@@JAK@@@) inhibitor, @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@ (@<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@RUX@@@), in @SPECIES_9606 @@@patients@@@ with @DISEASE_Dermatitis_Atopic @DISEASE_MESH:D003876 @@@atopic dermatitis@@@ (@DISEASE_Dermatitis_Atopic @DISEASE_MESH:D003876 @@@AD@@@). ",
+                "citations": {
+                    "NLM": "Mohney LA, Singh R, Feldman SR. Review of Ruxolitinib in the Treatment of Atopic Dermatitis. Ann Pharmacother. 2023 Feb;57(2):207-216. PMID: 35674400",
+                    "BibTeX": "@article{35674400, title={Review of Ruxolitinib in the Treatment of Atopic Dermatitis.}, author={Mohney LA and Singh R and Feldman SR}, journal={Ann Pharmacother}, volume={57}, number={2}, pages={207-216}}"
+                }
+            },
+            {
+                "_id": "39188724",
+                "pmid": 39188724,
+                "title": "The JAK1/JAK2 inhibitor ruxolitinib inhibits mediator release from human basophils and mast cells.",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Poto R",
+                    "Cristinziano L",
+                    "Criscuolo G",
+                    "Strisciuglio C",
+                    "Palestra F",
+                    "Lagnese G",
+                    "Di Salvatore A",
+                    "Marone G",
+                    "Spadaro G",
+                    "Loffredo S",
+                    "Varricchi G"
+                ],
+                "date": "2024-08-12T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1443704",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1443704",
+                "score": 50278.984,
+                "text_hl": "The @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@GENE_JAK2 @GENE_3717 @@@JAK2@@@ inhibitor @<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@ruxolitinib@@@ inhibits mediator release from @SPECIES_9606 @@@human@@@ basophils and mast cells.",
+                "citations": {
+                    "NLM": "Poto R, Cristinziano L, Criscuolo G, Strisciuglio C, Palestra F, Lagnese G, Di Salvatore A, Marone G, Spadaro G, Loffredo S, Varricchi G. The JAK1/JAK2 inhibitor ruxolitinib inhibits mediator release from human basophils and mast cells. Front Immunol. 2024;15():1443704. PMID: 39188724",
+                    "BibTeX": "@article{39188724, title={The JAK1/JAK2 inhibitor ruxolitinib inhibits mediator release from human basophils and mast cells.}, author={Poto R and Cristinziano L and Criscuolo G and Strisciuglio C and Palestra F and Lagnese G and Di Salvatore A and Marone G and Spadaro G and Loffredo S and Varricchi G}, journal={Front Immunol}, volume={15}, pages={1443704}}"
+                }
+            },
+            {
+                "_id": "33589712",
+                "pmid": 33589712,
+                "pmcid": "PMC7884429",
+                "title": "Transient prenatal ruxolitinib treatment suppresses astrogenesis during development and improves learning and memory in adult mice",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Lee HC",
+                    "Hamzah H",
+                    "Leong MP",
+                    "Md Yusof H",
+                    "Habib O",
+                    "Zainal Abidin S",
+                    "Seth EA",
+                    "Lim SM",
+                    "Vidyadaran S",
+                    "Mohd Moklas MA",
+                    "Abdullah MA",
+                    "Nordin N",
+                    "Hassan Z",
+                    "Cheah PS",
+                    "Ling KH"
+                ],
+                "date": "2021-02-15T00:00:00Z",
+                "doi": "10.1038/s41598-021-83222-z",
+                "meta_date_publication": "2021 Feb 15",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "3847",
+                "score": 50278.113,
+                "text_hl": "...@<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@Ruxolitinib@@@ is the first @<m>GENE_JAK1</m> @GENE_16451 @@@janus kinase 1@@@ (@<m>GENE_JAK1</m> @GENE_16451 @@@JAK1@@@) and @GENE_JAK2 @GENE_16452 @@@JAK2@@@ inhibitor that was approved by the United States Food and Drug Administration (FDA) agency for the treatment of @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@myeloproliferative neoplasms@@@. ",
+                "citations": {
+                    "NLM": "Lee HC, Hamzah H, Leong MP, Md Yusof H, Habib O, Zainal Abidin S, Seth EA, Lim SM, Vidyadaran S, Mohd Moklas MA, Abdullah MA, Nordin N, Hassan Z, Cheah PS, Ling KH. Transient prenatal ruxolitinib treatment suppresses astrogenesis during development and improves learning and memory in adult mice Sci Rep. 2021 Feb 15;11(1):3847. PMID: 33589712",
+                    "BibTeX": "@article{33589712, title={Transient prenatal ruxolitinib treatment suppresses astrogenesis during development and improves learning and memory in adult mice}, author={Lee HC and Hamzah H and Leong MP and Md Yusof H and Habib O and Zainal Abidin S and Seth EA and Lim SM and Vidyadaran S and Mohd Moklas MA and Abdullah MA and Nordin N and Hassan Z and Cheah PS and Ling KH}, journal={Sci Rep}, volume={11}, number={1}, pages={3847}}"
+                }
+            },
+            {
+                "_id": "39285571",
+                "pmid": 39285571,
+                "title": "OpzeluraTM (Ruxolitinib) Cream 1.5.",
+                "journal": "Skinmed",
+                "authors": [
+                    "Abramovits W",
+                    "Abraham A",
+                    "Vincent KD",
+                    "Gupta AK"
+                ],
+                "date": "2024-09-17T00:00:00Z",
+                "meta_date_publication": "2024",
+                "meta_volume": "22",
+                "meta_issue": "4",
+                "meta_pages": "288-289",
+                "score": 50278.07,
+                "text_hl": "OpzeluraTM (@<m>CHEMICAL_ruxolitinib</m> @CHEMICAL_MESH:C540383 @@@Ruxolitinib@@@) Cream 1.5.",
+                "citations": {
+                    "NLM": "Abramovits W, Abraham A, Vincent KD, Gupta AK. OpzeluraTM (Ruxolitinib) Cream 1.5. Skinmed. 2024;22(4):288-289. PMID: 39285571",
+                    "BibTeX": "@article{39285571, title={OpzeluraTM (Ruxolitinib) Cream 1.5.}, author={Abramovits W and Abraham A and Vincent KD and Gupta AK}, journal={Skinmed}, volume={22}, number={4}, pages={288-289}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Blood",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "Clin Lymphoma Myeloma Leuk",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Leukemia",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Clin Cancer Res",
+                        "type": "int",
+                        "value": 12
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 504
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 7
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 521,
+        "total_pages": 53
+    }
+}

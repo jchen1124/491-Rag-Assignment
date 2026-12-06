@@ -1,0 +1,550 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Dexamethasone%7C%40GENE_TNF&page=1",
+    "retrieved_at": "2026-12-05T23:47:34.934185+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33825169",
+                "pmid": 33825169,
+                "pmcid": "PMC8526482",
+                "title": "Dexamethasone Restores the Repressive Effect of Tumor Necrosis Factor-alpha on Follicular Growth and E2 Secretion During the In Vitro Culture of Preantral Follicles",
+                "journal": "Reprod Sci",
+                "authors": [
+                    "Wu Q",
+                    "Zhuang T",
+                    "Li Z"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1007/s43032-021-00521-6",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "28",
+                "meta_issue": "11",
+                "meta_pages": "3248-3257",
+                "score": 50280.22,
+                "text_hl": "...Impact of @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dexamethasone@@@ on the Effects of @<m>GENE_TNF</m> @GENE_280943 @@@TNF-alpha@@@",
+                "citations": {
+                    "NLM": "Wu Q, Zhuang T, Li Z. Dexamethasone Restores the Repressive Effect of Tumor Necrosis Factor-alpha on Follicular Growth and E2 Secretion During the In Vitro Culture of Preantral Follicles Reprod Sci. 2021 Nov;28(11):3248-3257. PMID: 33825169",
+                    "BibTeX": "@article{33825169, title={Dexamethasone Restores the Repressive Effect of Tumor Necrosis Factor-alpha on Follicular Growth and E2 Secretion During the In Vitro Culture of Preantral Follicles}, author={Wu Q and Zhuang T and Li Z}, journal={Reprod Sci}, volume={28}, number={11}, pages={3248-3257}}"
+                }
+            },
+            {
+                "_id": "37733709",
+                "pmid": 37733709,
+                "pmcid": "PMC10513268",
+                "title": "Dexamethasone treatment of murine auditory hair cells and cochlear explants attenuates tumor necrosis factor-alpha-initiated apoptotic damage",
+                "journal": "PLoS One",
+                "authors": [
+                    "Kang BC",
+                    "Yi J",
+                    "Kim SH",
+                    "Pak JH",
+                    "Chung JW"
+                ],
+                "date": "2023-09-21T00:00:00Z",
+                "doi": "10.1371/journal.pone.0291780",
+                "meta_date_publication": "2023",
+                "meta_volume": "18",
+                "meta_issue": "9",
+                "meta_pages": "e0291780",
+                "score": 50277.676,
+                "text_hl": "...Cell culture and @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@/@<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEX@@@ treatment",
+                "citations": {
+                    "NLM": "Kang BC, Yi J, Kim SH, Pak JH, Chung JW. Dexamethasone treatment of murine auditory hair cells and cochlear explants attenuates tumor necrosis factor-alpha-initiated apoptotic damage PLoS One. 2023;18(9):e0291780. PMID: 37733709",
+                    "BibTeX": "@article{37733709, title={Dexamethasone treatment of murine auditory hair cells and cochlear explants attenuates tumor necrosis factor-alpha-initiated apoptotic damage}, author={Kang BC and Yi J and Kim SH and Pak JH and Chung JW}, journal={PLoS One}, volume={18}, number={9}, pages={e0291780}}"
+                }
+            },
+            {
+                "_id": "36793921",
+                "pmid": 36793921,
+                "pmcid": "PMC9922998",
+                "title": "Cytochrome P450 3A4 suppression by epimedium and active compound kaempferol leads to synergistic anti-inflammatory effect with corticosteroid",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Li K",
+                    "Yu XH",
+                    "Maskey AR",
+                    "Musa I",
+                    "Wang ZZ",
+                    "Garcia V",
+                    "Guo A",
+                    "Yang N",
+                    "Srivastava K",
+                    "Dunkin D",
+                    "Li JX",
+                    "Guo L",
+                    "Cheng YC",
+                    "Yuan H",
+                    "Tiwari R",
+                    "Li XM"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.3389/fphar.2022.1042756",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "1042756",
+                "score": 50266.02,
+                "text_hl": "When Epimedium was added to @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@, the @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ levels were suppressed by 88%. ",
+                "citations": {
+                    "NLM": "Li K, Yu XH, Maskey AR, Musa I, Wang ZZ, Garcia V, Guo A, Yang N, Srivastava K, Dunkin D, Li JX, Guo L, Cheng YC, Yuan H, Tiwari R, Li XM. Cytochrome P450 3A4 suppression by epimedium and active compound kaempferol leads to synergistic anti-inflammatory effect with corticosteroid Front Pharmacol. 2022;13():1042756. PMID: 36793921",
+                    "BibTeX": "@article{36793921, title={Cytochrome P450 3A4 suppression by epimedium and active compound kaempferol leads to synergistic anti-inflammatory effect with corticosteroid}, author={Li K and Yu XH and Maskey AR and Musa I and Wang ZZ and Garcia V and Guo A and Yang N and Srivastava K and Dunkin D and Li JX and Guo L and Cheng YC and Yuan H and Tiwari R and Li XM}, journal={Front Pharmacol}, volume={13}, pages={1042756}}"
+                }
+            },
+            {
+                "_id": "36811108",
+                "pmid": 36811108,
+                "pmcid": "PMC9938934",
+                "title": "TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways",
+                "journal": "Iran J Biotechnol",
+                "authors": [
+                    "Jiang Y",
+                    "Liu B",
+                    "Bao X",
+                    "Zhou P",
+                    "Li J"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.30498/ijb.2022.298590.3117",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "e3117",
+                "score": 50265.168,
+                "text_hl": "Cells were treated with ten ng.mL-1 @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ for six hours; after pre-treatment with QNZ, @CHEMICAL_SB_203580 @CHEMICAL_MESH:C093642 @@@SB203580@@@, and @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ for one hour, cells were then treated with ten ng.mL-1 @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ for six hours. ",
+                "citations": {
+                    "NLM": "Jiang Y, Liu B, Bao X, Zhou P, Li J. TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways Iran J Biotechnol. 2023 Jan;21(1):e3117. PMID: 36811108",
+                    "BibTeX": "@article{36811108, title={TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways}, author={Jiang Y and Liu B and Bao X and Zhou P and Li J}, journal={Iran J Biotechnol}, volume={21}, number={1}, pages={e3117}}"
+                }
+            },
+            {
+                "_id": "34207223",
+                "pmid": 34207223,
+                "pmcid": "PMC8234689",
+                "title": "Dexamethasone-Loaded Nanostructured Lipid Carriers for the Treatment of Dry Eye Disease",
+                "journal": "Pharmaceutics",
+                "authors": [
+                    "Kumari S",
+                    "Dandamudi M",
+                    "Rani S",
+                    "Behaeghel E",
+                    "Behl G",
+                    "Kent D",
+                    "O'Reilly NJ",
+                    "O'Donovan O",
+                    "McLoughlin P",
+                    "Fitzhenry L"
+                ],
+                "date": "2021-06-18T00:00:00Z",
+                "doi": "10.3390/pharmaceutics13060905",
+                "meta_date_publication": "2021 Jun 18",
+                "meta_volume": "13",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 50263.71,
+                "text_hl": "The most successful @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@-loaded NLC showed a 5-fold reduction of @<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@ production over @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ solution alone, with comparable results for @GENE_MMP9 @GENE_4318 @@@MMP-9@@@ and @GENE_IL6 @GENE_3569 @@@IL-6@@@. ",
+                "citations": {
+                    "NLM": "Kumari S, Dandamudi M, Rani S, Behaeghel E, Behl G, Kent D, O'Reilly NJ, O'Donovan O, McLoughlin P, Fitzhenry L. Dexamethasone-Loaded Nanostructured Lipid Carriers for the Treatment of Dry Eye Disease Pharmaceutics. 2021 Jun 18;13(6):. PMID: 34207223",
+                    "BibTeX": "@article{34207223, title={Dexamethasone-Loaded Nanostructured Lipid Carriers for the Treatment of Dry Eye Disease}, author={Kumari S and Dandamudi M and Rani S and Behaeghel E and Behl G and Kent D and O'Reilly NJ and O'Donovan O and McLoughlin P and Fitzhenry L}, journal={Pharmaceutics}, volume={13}, number={6}}"
+                }
+            },
+            {
+                "_id": "33920403",
+                "pmid": 33920403,
+                "pmcid": "PMC8068797",
+                "title": "Dexamethasone-Loaded Lipomers: Development, Characterization, and Skin Biodistribution Studies",
+                "journal": "Pharmaceutics",
+                "authors": [
+                    "Pena-Rodr\u00edguez E",
+                    "Lajarin-Reinares M",
+                    "Mata-Ventosa A",
+                    "P\u00e9rez-Torras S",
+                    "Fern\u00e1ndez-Campos F"
+                ],
+                "date": "2021-04-11T00:00:00Z",
+                "doi": "10.3390/pharmaceutics13040533",
+                "meta_date_publication": "2021 Apr 11",
+                "meta_volume": "13",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 50262.637,
+                "text_hl": "The anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ (via @<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@) efficacy of the @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@-loaded lipomers was demonstrated in vitro in an @CELLLINE_CVCL:3700 @@@HEK001@@@ @SPECIES_9606 @@@human@@@ keratinocytes cell culture and the in vitro @DISEASE_Drug_Related_Side_Effects_and_Adverse_Reactions @DISEASE_MESH:D064420 @@@cytotoxicity@@@ of the nanoformulation was investigated.",
+                "citations": {
+                    "NLM": "Pena-Rodr\u00edguez E, Lajarin-Reinares M, Mata-Ventosa A, P\u00e9rez-Torras S, Fern\u00e1ndez-Campos F. Dexamethasone-Loaded Lipomers: Development, Characterization, and Skin Biodistribution Studies Pharmaceutics. 2021 Apr 11;13(4):. PMID: 33920403",
+                    "BibTeX": "@article{33920403, title={Dexamethasone-Loaded Lipomers: Development, Characterization, and Skin Biodistribution Studies}, author={Pena-Rodr\u00edguez E and Lajarin-Reinares M and Mata-Ventosa A and P\u00e9rez-Torras S and Fern\u00e1ndez-Campos F}, journal={Pharmaceutics}, volume={13}, number={4}}"
+                }
+            },
+            {
+                "_id": "35885778",
+                "pmid": 35885778,
+                "pmcid": "PMC9320239",
+                "title": "Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice",
+                "journal": "Healthcare (Basel)",
+                "authors": [
+                    "Son JY",
+                    "Kwack WG",
+                    "Chung EK",
+                    "Shin S",
+                    "Choi YJ"
+                ],
+                "date": "2022-07-04T00:00:00Z",
+                "doi": "10.3390/healthcare10071247",
+                "meta_date_publication": "2022 Jul 4",
+                "meta_volume": "10",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 50261.266,
+                "text_hl": "@SPECIES_10090 @@@Mice@@@ treated with high-dose @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ (5 mg/kg) had a significantly lowered serum @<m>GENE_TNF</m> @GENE_21926 @@@TNF-alpha@@@ (134.41 +- 15.83 vs. 408.83 +- 18.32) and @GENE_IL6 @GENE_16193 @@@IL-6@@@ (22.08 +- 4.34 vs. 91.27 +- 8.56) compared with those without @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@. ",
+                "citations": {
+                    "NLM": "Son JY, Kwack WG, Chung EK, Shin S, Choi YJ. Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice Healthcare (Basel). 2022 Jul 4;10(7):. PMID: 35885778",
+                    "BibTeX": "@article{35885778, title={Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice}, author={Son JY and Kwack WG and Chung EK and Shin S and Choi YJ}, journal={Healthcare (Basel)}, volume={10}, number={7}}"
+                }
+            },
+            {
+                "_id": "38823605",
+                "pmid": 38823605,
+                "title": "Dexamethasone weakens the respiratory effects of pro-inflammatory cytokine TNF-alpha in rat.",
+                "journal": "Respir Physiol Neurobiol",
+                "authors": [
+                    "Aleksandrova NP",
+                    "Danilova GA"
+                ],
+                "date": "2024-05-31T00:00:00Z",
+                "doi": "10.1016/j.resp.2024.104284",
+                "meta_date_publication": "2024 May 31",
+                "meta_volume": "327",
+                "meta_issue": "",
+                "meta_pages": "104284",
+                "score": 50260.62,
+                "text_hl": "@<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dexamethasone@@@ weakens the respiratory effects of pro-inflammatory cytokine @<m>GENE_TNF</m> @GENE_24835 @@@TNF-alpha@@@ in @SPECIES_10116 @@@rat@@@.",
+                "citations": {
+                    "NLM": "Aleksandrova NP, Danilova GA. Dexamethasone weakens the respiratory effects of pro-inflammatory cytokine TNF-alpha in rat. Respir Physiol Neurobiol. 2024 May 31;327():104284. PMID: 38823605",
+                    "BibTeX": "@article{38823605, title={Dexamethasone weakens the respiratory effects of pro-inflammatory cytokine TNF-alpha in rat.}, author={Aleksandrova NP and Danilova GA}, journal={Respir Physiol Neurobiol}, volume={327}, pages={104284}}"
+                }
+            },
+            {
+                "_id": "37340409",
+                "pmid": 37340409,
+                "pmcid": "PMC10283268",
+                "title": "Glucocorticoid nanoformulations relieve chronic pelvic pain syndrome and may alleviate depression in mice",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Yang Y",
+                    "Hu R",
+                    "Zheng J",
+                    "Wang Q",
+                    "Xu S",
+                    "Zhou Z",
+                    "Zhang D",
+                    "Shen W"
+                ],
+                "date": "2023-06-21T00:00:00Z",
+                "doi": "10.1186/s12951-023-01893-4",
+                "meta_date_publication": "2023 Jun 21",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "198",
+                "score": 50257.73,
+                "text_hl": "Moreover, the levels of proinflammatory factors (e.g., @<m>GENE_TNF</m> @GENE_21926 @@@TNF-alpha@@@, @GENE_IL1B @GENE_16176 @@@IL-1beta@@@, and @GENE_IL17A @GENE_16171 @@@IL-17 A@@@) in these cells were significantly decreased by @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dex@@@ nanoformulations treatment through the release of @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dex@@@, phytochemical and elimination of @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@. ",
+                "citations": {
+                    "NLM": "Yang Y, Hu R, Zheng J, Wang Q, Xu S, Zhou Z, Zhang D, Shen W. Glucocorticoid nanoformulations relieve chronic pelvic pain syndrome and may alleviate depression in mice J Nanobiotechnology. 2023 Jun 21;21(1):198. PMID: 37340409",
+                    "BibTeX": "@article{37340409, title={Glucocorticoid nanoformulations relieve chronic pelvic pain syndrome and may alleviate depression in mice}, author={Yang Y and Hu R and Zheng J and Wang Q and Xu S and Zhou Z and Zhang D and Shen W}, journal={J Nanobiotechnology}, volume={21}, number={1}, pages={198}}"
+                }
+            },
+            {
+                "_id": "38150443",
+                "pmid": 38150443,
+                "pmcid": "PMC10752552",
+                "title": "Dexamethasone restores TNFalpha-induced epithelial barrier dysfunction in primary rat alveolar epithelial cells",
+                "journal": "PLoS One",
+                "authors": [
+                    "Kutsuzawa N",
+                    "Ito Y",
+                    "Kagawa S",
+                    "Kohno C",
+                    "Takiguchi H",
+                    "Asano K"
+                ],
+                "date": "2023-12-27T00:00:00Z",
+                "doi": "10.1371/journal.pone.0295684",
+                "meta_date_publication": "2023",
+                "meta_volume": "18",
+                "meta_issue": "12",
+                "meta_pages": "e0295684",
+                "score": 50257.09,
+                "text_hl": "@<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dexamethasone@@@ restores @<m>GENE_TNF</m> @GENE_24835 @@@TNFalpha@@@-induced epithelial barrier dysfunction in primary @SPECIES_10116 @@@rat@@@ alveolar epithelial cells",
+                "citations": {
+                    "NLM": "Kutsuzawa N, Ito Y, Kagawa S, Kohno C, Takiguchi H, Asano K. Dexamethasone restores TNFalpha-induced epithelial barrier dysfunction in primary rat alveolar epithelial cells PLoS One. 2023;18(12):e0295684. PMID: 38150443",
+                    "BibTeX": "@article{38150443, title={Dexamethasone restores TNFalpha-induced epithelial barrier dysfunction in primary rat alveolar epithelial cells}, author={Kutsuzawa N and Ito Y and Kagawa S and Kohno C and Takiguchi H and Asano K}, journal={PLoS One}, volume={18}, number={12}, pages={e0295684}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "J Immunol",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Am J Physiol",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Eur J Pharmacol",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Am J Respir Cell Mol Biol",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Br J Pharmacol",
+                        "type": "int",
+                        "value": 15
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 882
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 885,
+        "total_pages": 89
+    }
+}

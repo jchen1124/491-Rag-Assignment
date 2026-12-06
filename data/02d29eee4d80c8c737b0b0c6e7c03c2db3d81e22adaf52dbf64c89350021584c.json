@@ -1,0 +1,441 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Platinum%7C%40GENE_BRCA1&page=1",
+    "retrieved_at": "2026-12-05T23:46:10.181953+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34007132",
+                "pmid": 34007132,
+                "pmcid": "PMC8108028",
+                "title": "BRCA mutated pancreatic cancer: A change is coming",
+                "journal": "World J Gastroenterol",
+                "authors": [
+                    "Rosen MN",
+                    "Goodwin RA",
+                    "Vickers MM"
+                ],
+                "date": "2021-05-07T00:00:00Z",
+                "doi": "10.3748/wjg.v27.i17.1943",
+                "meta_date_publication": "2021 May 7",
+                "meta_volume": "27",
+                "meta_issue": "17",
+                "meta_pages": "1943-1958",
+                "score": 50262.26,
+                "text_hl": "Retrospective studies of @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-chemotherapies in @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-mutated @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@pancreatic ductal adenocarcinoma@@@",
+                "citations": {
+                    "NLM": "Rosen MN, Goodwin RA, Vickers MM. BRCA mutated pancreatic cancer: A change is coming World J Gastroenterol. 2021 May 7;27(17):1943-1958. PMID: 34007132",
+                    "BibTeX": "@article{34007132, title={BRCA mutated pancreatic cancer: A change is coming}, author={Rosen MN and Goodwin RA and Vickers MM}, journal={World J Gastroenterol}, volume={27}, number={17}, pages={1943-1958}}"
+                }
+            },
+            {
+                "_id": "33941784",
+                "pmid": 33941784,
+                "pmcid": "PMC8093258",
+                "title": "Molecular and clinical determinants of response and resistance to rucaparib for recurrent ovarian cancer treatment in ARIEL2 (Parts 1 and 2)",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Swisher EM",
+                    "Kwan TT",
+                    "Oza AM",
+                    "Tinker AV",
+                    "Ray-Coquard I",
+                    "Oaknin A",
+                    "Coleman RL",
+                    "Aghajanian C",
+                    "Konecny GE",
+                    "O'Malley DM",
+                    "Leary A",
+                    "Provencher D",
+                    "Welch S",
+                    "Chen LM",
+                    "Wahner Hendrickson AE",
+                    "Ma L",
+                    "Ghatage P",
+                    "Kristeleit RS",
+                    "Dorigo O",
+                    "Musafer A",
+                    "Kaufmann SH",
+                    "Elvin JA",
+                    "Lin DI",
+                    "Chambers SK",
+                    "Dominy E",
+                    "Vo LT",
+                    "Goble S",
+                    "Maloney L",
+                    "Giordano H",
+                    "Harding T",
+                    "Dobrovic A",
+                    "Scott CL",
+                    "Lin KK",
+                    "McNeish IA"
+                ],
+                "date": "2021-05-03T00:00:00Z",
+                "doi": "10.1038/s41467-021-22582-6",
+                "meta_date_publication": "2021 May 3",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "2487",
+                "score": 50249.88,
+                "text_hl": "@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ methylation loss may be a major cross-resistance mechanism to @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@ and PARPi. ",
+                "citations": {
+                    "NLM": "Swisher EM, Kwan TT, Oza AM, Tinker AV, Ray-Coquard I, Oaknin A, Coleman RL, Aghajanian C, Konecny GE, O'Malley DM, Leary A, Provencher D, Welch S, Chen LM, Wahner Hendrickson AE, Ma L, Ghatage P, Kristeleit RS, Dorigo O, Musafer A, Kaufmann SH, Elvin JA, Lin DI, Chambers SK, Dominy E, Vo LT, Goble S, Maloney L, Giordano H, Harding T, Dobrovic A, Scott CL, Lin KK, McNeish IA. Molecular and clinical determinants of response and resistance to rucaparib for recurrent ovarian cancer treatment in ARIEL2 (Parts 1 and 2) Nat Commun. 2021 May 3;12(1):2487. PMID: 33941784",
+                    "BibTeX": "@article{33941784, title={Molecular and clinical determinants of response and resistance to rucaparib for recurrent ovarian cancer treatment in ARIEL2 (Parts 1 and 2)}, author={Swisher EM and Kwan TT and Oza AM and Tinker AV and Ray-Coquard I and Oaknin A and Coleman RL and Aghajanian C and Konecny GE and O'Malley DM and Leary A and Provencher D and Welch S and Chen LM and Wahner Hendrickson AE and Ma L and Ghatage P and Kristeleit RS and Dorigo O and Musafer A and Kaufmann SH and Elvin JA and Lin DI and Chambers SK and Dominy E and Vo LT and Goble S and Maloney L and Giordano H and Harding T and Dobrovic A and Scott CL and Lin KK and McNeish IA}, journal={Nat Commun}, volume={12}, number={1}, pages={2487}}"
+                }
+            },
+            {
+                "_id": "35509769",
+                "pmid": 35509769,
+                "pmcid": "PMC9058357",
+                "title": "Optimizing Chemotherapy of Pancreatic Acinar Cell Carcinoma: Our Experiences and Pooled Analysis of Literature",
+                "journal": "Clin Med Insights Oncol",
+                "authors": [
+                    "Xu JY",
+                    "Guan WL",
+                    "Lu SX",
+                    "Wei XL",
+                    "Shi WJ",
+                    "Ren C",
+                    "Li YH",
+                    "Li SP",
+                    "Qiu MZ",
+                    "Wang FH"
+                ],
+                "date": "2022-04-30T00:00:00Z",
+                "doi": "10.1177/11795549221090186",
+                "meta_date_publication": "2022",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "11795549221090186",
+                "score": 50232.863,
+                "text_hl": "For @SPECIES_9606 @@@patients@@@ with @DISEASE_Neoplasm_Metastasis @DISEASE_MESH:D009362 @@@metastasis@@@, a @CHEMICAL_Fluorouracil @CHEMICAL_MESH:D005472 @@@fluorouracil@@@-based regimen such as @CHEMICAL_folfirinox @CHEMICAL_MESH:C000627770 @@@FOLFIRINOX@@@ may be preferred, and maintenance treatment of poly ADP-ribose polymerase (PARP) inhibitors after effective @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-containing treatment for @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast cancer susceptibility gene@@@ (@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@) mutation @SPECIES_9606 @@@patients@@@ must be assessed.",
+                "citations": {
+                    "NLM": "Xu JY, Guan WL, Lu SX, Wei XL, Shi WJ, Ren C, Li YH, Li SP, Qiu MZ, Wang FH. Optimizing Chemotherapy of Pancreatic Acinar Cell Carcinoma: Our Experiences and Pooled Analysis of Literature Clin Med Insights Oncol. 2022;16():11795549221090186. PMID: 35509769",
+                    "BibTeX": "@article{35509769, title={Optimizing Chemotherapy of Pancreatic Acinar Cell Carcinoma: Our Experiences and Pooled Analysis of Literature}, author={Xu JY and Guan WL and Lu SX and Wei XL and Shi WJ and Ren C and Li YH and Li SP and Qiu MZ and Wang FH}, journal={Clin Med Insights Oncol}, volume={16}, pages={11795549221090186}}"
+                }
+            },
+            {
+                "_id": "40705098",
+                "pmid": 40705098,
+                "title": "Genomic and epigenomic ctDNA profiling in liquid biopsies from heavily pre-treated patients with DNA damage response-deficient tumors.",
+                "journal": "Clin Cancer Res",
+                "authors": [
+                    "Silverman IM",
+                    "Schonoft JD",
+                    "Herzberg B",
+                    "Yablonovitch A",
+                    "Lagow E",
+                    "Fiaux PC",
+                    "Safabakhsh P",
+                    "Sethuraman S",
+                    "Ulanet D",
+                    "Yang J",
+                    "Kim I",
+                    "Basciano P",
+                    "Cecchini M",
+                    "Lee E",
+                    "Lheureux S",
+                    "Fontana E",
+                    "Carneiro BA",
+                    "Reis-Filho JS",
+                    "Yap TA",
+                    "Zinda M",
+                    "Rosen EY",
+                    "Rimkunas V"
+                ],
+                "date": "2025-07-24T00:00:00Z",
+                "doi": "10.1158/1078-0432.CCR-25-1248",
+                "meta_date_publication": "2025 Jul 24",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50228.902,
+                "text_hl": "RESULTS: In a phase I heavily pretreated @SPECIES_9606 @@@patient@@@ population with DDR defects, ctDNA can detect complex genomic alterations (HRD, biallelic loss, complex reversions) that historically require @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ tissue biopsies. Within the cohort of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA@@@-associated @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ types previously treated with PARPi or @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@, HRD reversions were detected in 44% of evaluable @SPECIES_9606 @@@patients@@@ and included large genomic rearrangements leading to deletion of whole or partial exons which have been underrepresented in the literature due to technological limitations. ",
+                "citations": {
+                    "NLM": "Silverman IM, Schonoft JD, Herzberg B, Yablonovitch A, Lagow E, Fiaux PC, Safabakhsh P, Sethuraman S, Ulanet D, Yang J, Kim I, Basciano P, Cecchini M, Lee E, Lheureux S, Fontana E, Carneiro BA, Reis-Filho JS, Yap TA, Zinda M, Rosen EY, Rimkunas V. Genomic and epigenomic ctDNA profiling in liquid biopsies from heavily pre-treated patients with DNA damage response-deficient tumors. Clin Cancer Res. 2025 Jul 24;():. PMID: 40705098",
+                    "BibTeX": "@article{40705098, title={Genomic and epigenomic ctDNA profiling in liquid biopsies from heavily pre-treated patients with DNA damage response-deficient tumors.}, author={Silverman IM and Schonoft JD and Herzberg B and Yablonovitch A and Lagow E and Fiaux PC and Safabakhsh P and Sethuraman S and Ulanet D and Yang J and Kim I and Basciano P and Cecchini M and Lee E and Lheureux S and Fontana E and Carneiro BA and Reis-Filho JS and Yap TA and Zinda M and Rosen EY and Rimkunas V}, journal={Clin Cancer Res}}"
+                }
+            },
+            {
+                "_id": "34454564",
+                "pmid": 34454564,
+                "pmcid": "PMC8399736",
+                "title": "Cytotoxic and targeted therapy for BRCA1/2-driven cancers",
+                "journal": "Hered Cancer Clin Pract",
+                "authors": [
+                    "Imyanitov EN"
+                ],
+                "date": "2021-08-28T00:00:00Z",
+                "doi": "10.1186/s13053-021-00193-y",
+                "meta_date_publication": "2021 Aug 28",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "36",
+                "score": 50227.586,
+                "text_hl": "These data are supported by clinical observations of extraordinarily good response in @SPECIES_9606 @@@patients@@@ with deletion of large fragments of BRCA1/2 genes, i.e., in instances where BRCA1/2 function cannot be restored by the secondary mutation. Studies on @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@-mutated @DISEASE_Ovarian_Neoplasms @DISEASE_MESH:D010051 @@@ovarian carcinomas@@@ demonstrated the persistence of a small fraction of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@-proficient cells even in chemonaive @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumors@@@; these cells rapidly repopulate @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ mass during the first weeks of @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-based therapy thus explaining the phenomenon of inevitable emergence of @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-resistance. ",
+                "citations": {
+                    "NLM": "Imyanitov EN. Cytotoxic and targeted therapy for BRCA1/2-driven cancers Hered Cancer Clin Pract. 2021 Aug 28;19(1):36. PMID: 34454564",
+                    "BibTeX": "@article{34454564, title={Cytotoxic and targeted therapy for BRCA1/2-driven cancers}, author={Imyanitov EN}, journal={Hered Cancer Clin Pract}, volume={19}, number={1}, pages={36}}"
+                }
+            },
+            {
+                "_id": "29021870",
+                "pmid": 29021870,
+                "pmcid": "PMC5622493",
+                "title": "The potential role of miRNAs in therapy of breast and ovarian cancers associated with BRCA1 mutation",
+                "journal": "Hered Cancer Clin Pract",
+                "authors": [
+                    "Strumid\u0142o A",
+                    "Skiba S",
+                    "Scott RJ",
+                    "Lubi\u0144ski J"
+                ],
+                "date": "2017-09-29T00:00:00Z",
+                "doi": "10.1186/s13053-017-0076-7",
+                "meta_date_publication": "2017",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "15",
+                "score": 50073.414,
+                "text_hl": "The results of this study revealed that low @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ expression and high expression of miRNA-9 was associated with @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@ sensitivity and longer PFS (low vs high @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ expression: median PFS = 37.3 months vs 15.2 months; high vs low miRNA-9 expression, median PFS = 26.4 months, vs 15.4 months).",
+                "citations": {
+                    "NLM": "Strumid\u0142o A, Skiba S, Scott RJ, Lubi\u0144ski J. The potential role of miRNAs in therapy of breast and ovarian cancers associated with BRCA1 mutation Hered Cancer Clin Pract. 2017;15():15. PMID: 29021870",
+                    "BibTeX": "@article{29021870, title={The potential role of miRNAs in therapy of breast and ovarian cancers associated with BRCA1 mutation}, author={Strumid\u0142o A and Skiba S and Scott RJ and Lubi\u0144ski J}, journal={Hered Cancer Clin Pract}, volume={15}, pages={15}}"
+                }
+            },
+            {
+                "_id": "23146216",
+                "pmid": 23146216,
+                "pmcid": "PMC4053124",
+                "title": "Platinum chemotherapy for BRCA1-related breast cancer: do we need more evidence?",
+                "journal": "Breast Cancer Res",
+                "authors": [
+                    "Turner NC",
+                    "Tutt AN"
+                ],
+                "date": "2012-11-13T00:00:00Z",
+                "doi": "10.1186/bcr3332",
+                "meta_date_publication": "2012 Nov 13",
+                "meta_volume": "14",
+                "meta_issue": "6",
+                "meta_pages": "115",
+                "score": 50068.582,
+                "text_hl": "@<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@Platinum@@@ chemotherapy for @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@-related @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast cancer@@@: do we need more evidence?",
+                "citations": {
+                    "NLM": "Turner NC, Tutt AN. Platinum chemotherapy for BRCA1-related breast cancer: do we need more evidence? Breast Cancer Res. 2012 Nov 13;14(6):115. PMID: 23146216",
+                    "BibTeX": "@article{23146216, title={Platinum chemotherapy for BRCA1-related breast cancer: do we need more evidence?}, author={Turner NC and Tutt AN}, journal={Breast Cancer Res}, volume={14}, number={6}, pages={115}}"
+                }
+            },
+            {
+                "_id": "23292835",
+                "pmid": 23292835,
+                "title": "Prognostic significance of BRCA1 expression in gastric cancer.",
+                "journal": "Med Oncol",
+                "authors": [
+                    "Chen W",
+                    "Wang J",
+                    "Li X",
+                    "Li J",
+                    "Zhou L",
+                    "Qiu T",
+                    "Zhang M",
+                    "Liu P"
+                ],
+                "date": "2013-03-01T00:00:00Z",
+                "doi": "10.1007/s12032-012-0423-5",
+                "meta_date_publication": "2013 Mar",
+                "meta_volume": "30",
+                "meta_issue": "1",
+                "meta_pages": "423",
+                "score": 50065.03,
+                "text_hl": "@SPECIES_9606 @@@Patients@@@ without @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ expression can benefit from @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-based adjuvant chemotherapy. ",
+                "citations": {
+                    "NLM": "Chen W, Wang J, Li X, Li J, Zhou L, Qiu T, Zhang M, Liu P. Prognostic significance of BRCA1 expression in gastric cancer. Med Oncol. 2013 Mar;30(1):423. PMID: 23292835",
+                    "BibTeX": "@article{23292835, title={Prognostic significance of BRCA1 expression in gastric cancer.}, author={Chen W and Wang J and Li X and Li J and Zhou L and Qiu T and Zhang M and Liu P}, journal={Med Oncol}, volume={30}, number={1}, pages={423}}"
+                }
+            },
+            {
+                "_id": "20878461",
+                "pmid": 20878461,
+                "title": "The RING heterodimer BRCA1-BARD1 is a ubiquitin ligase inactivated by the platinum-based anticancer drugs.",
+                "journal": "Breast Cancer Res Treat",
+                "authors": [
+                    "Atipairin A",
+                    "Canyuk B",
+                    "Ratanaphan A"
+                ],
+                "date": "2011-02-01T00:00:00Z",
+                "doi": "10.1007/s10549-010-1182-7",
+                "meta_date_publication": "2011 Feb",
+                "meta_volume": "126",
+                "meta_issue": "1",
+                "meta_pages": "203-9",
+                "score": 50062.797,
+                "text_hl": "The RING heterodimer @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@-@GENE_BARD1 @GENE_580 @@@BARD1@@@ is a ubiquitin ligase inactivated by the @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@-based anticancer drugs.",
+                "citations": {
+                    "NLM": "Atipairin A, Canyuk B, Ratanaphan A. The RING heterodimer BRCA1-BARD1 is a ubiquitin ligase inactivated by the platinum-based anticancer drugs. Breast Cancer Res Treat. 2011 Feb;126(1):203-9. PMID: 20878461",
+                    "BibTeX": "@article{20878461, title={The RING heterodimer BRCA1-BARD1 is a ubiquitin ligase inactivated by the platinum-based anticancer drugs.}, author={Atipairin A and Canyuk B and Ratanaphan A}, journal={Breast Cancer Res Treat}, volume={126}, number={1}, pages={203-9}}"
+                }
+            },
+            {
+                "_id": "25076338",
+                "pmid": 25076338,
+                "title": "PARP-inhibitors in BRCA-associated pancreatic cancer.",
+                "journal": "JOP",
+                "authors": [
+                    "Bhalla A",
+                    "Saif MW"
+                ],
+                "date": "2014-07-28T00:00:00Z",
+                "doi": "10.6092/1590-8577/2690",
+                "meta_date_publication": "2014 Jul 28",
+                "meta_volume": "15",
+                "meta_issue": "4",
+                "meta_pages": "340-3",
+                "score": 50059.0,
+                "text_hl": "Recent data suggests that treating @SPECIES_9606 @@@patients@@@ with @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@pancreatic cancer@@@ that express mutations in @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@, @GENE_BRCA2 @GENE_675 @@@BRCA2@@@, and @GENE_PALB2 @GENE_79728 @@@PALB2@@@ with chemotherapy which targets the DNA repair defect in these cells, such as @<m>CHEMICAL_Platinum</m> @CHEMICAL_MESH:D010984 @@@platinum@@@ based therapies or PARPi [poly (ADP-ribose) polymerase inhibitor], may be more beneficial in these @SPECIES_9606 @@@patients@@@. ",
+                "citations": {
+                    "NLM": "Bhalla A, Saif MW. PARP-inhibitors in BRCA-associated pancreatic cancer. JOP. 2014 Jul 28;15(4):340-3. PMID: 25076338",
+                    "BibTeX": "@article{25076338, title={PARP-inhibitors in BRCA-associated pancreatic cancer.}, author={Bhalla A and Saif MW}, journal={JOP}, volume={15}, number={4}, pages={340-3}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Hered Cancer Clin Pract",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Clin Cancer Res",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "ACS Appl Mater Interfaces",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Ann Oncol",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Breast Cancer Res",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 24,
+        "total_pages": 3
+    }
+}

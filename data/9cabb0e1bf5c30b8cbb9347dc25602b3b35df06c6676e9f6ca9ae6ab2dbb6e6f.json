@@ -1,0 +1,513 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_tocilizumab%7C%40GENE_IL6&page=1",
+    "retrieved_at": "2026-12-05T23:47:04.241118+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33790504",
+                "pmid": 33790504,
+                "pmcid": "PMC7991771",
+                "title": "Tocilizumab: An Effective Therapy for Severely and Critically Ill COVID-19 Patients",
+                "journal": "Indian J Crit Care Med",
+                "authors": [
+                    "Bhandari S",
+                    "Rankawat G",
+                    "Singh A"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.5005/jp-journals-10071-23747",
+                "meta_date_publication": "2021 Mar",
+                "meta_volume": "25",
+                "meta_issue": "3",
+                "meta_pages": "260-266",
+                "score": 50276.902,
+                "text_hl": "...Background: @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@Tocilizumab@@@ (@<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@TCZ@@@), a monoclonal antibody against the most prevalent cytokine @<m>GENE_IL6</m> @GENE_3569 @@@interleukin-6@@@ (@<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@), is an emerging therapeutic option for @DISEASE_COVID_19 @DISEASE_MESH:D000086382 @@@COVID-19 infections@@@. ",
+                "citations": {
+                    "NLM": "Bhandari S, Rankawat G, Singh A. Tocilizumab: An Effective Therapy for Severely and Critically Ill COVID-19 Patients Indian J Crit Care Med. 2021 Mar;25(3):260-266. PMID: 33790504",
+                    "BibTeX": "@article{33790504, title={Tocilizumab: An Effective Therapy for Severely and Critically Ill COVID-19 Patients}, author={Bhandari S and Rankawat G and Singh A}, journal={Indian J Crit Care Med}, volume={25}, number={3}, pages={260-266}}"
+                }
+            },
+            {
+                "_id": "35203527",
+                "pmid": 35203527,
+                "pmcid": "PMC8869570",
+                "title": "Targeting Systemic Sclerosis from Pathogenic Mechanisms to Clinical Manifestations: Why IL-6?",
+                "journal": "Biomedicines",
+                "authors": [
+                    "Cardoneanu A",
+                    "Burlui AM",
+                    "Macovei LA",
+                    "Bratoiu I",
+                    "Richter P",
+                    "Rezus E"
+                ],
+                "date": "2022-01-29T00:00:00Z",
+                "doi": "10.3390/biomedicines10020318",
+                "meta_date_publication": "2022 Jan 29",
+                "meta_volume": "10",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 50276.88,
+                "text_hl": "@<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@Tocilizumab@@@ is a humanized monoclonal antibody that inhibits @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ binding to mIL-6R (membrane @GENE_IL6R @GENE_3570 @@@IL-6R@@@) and sIL-6R and prevents its pro-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ and fibrotic effects. ",
+                "citations": {
+                    "NLM": "Cardoneanu A, Burlui AM, Macovei LA, Bratoiu I, Richter P, Rezus E. Targeting Systemic Sclerosis from Pathogenic Mechanisms to Clinical Manifestations: Why IL-6? Biomedicines. 2022 Jan 29;10(2):. PMID: 35203527",
+                    "BibTeX": "@article{35203527, title={Targeting Systemic Sclerosis from Pathogenic Mechanisms to Clinical Manifestations: Why IL-6?}, author={Cardoneanu A and Burlui AM and Macovei LA and Bratoiu I and Richter P and Rezus E}, journal={Biomedicines}, volume={10}, number={2}}"
+                }
+            },
+            {
+                "_id": "33937333",
+                "pmid": 33937333,
+                "pmcid": "PMC8084410",
+                "title": "Administration Timing and Efficacy of Tocilizumab in Patients With COVID-19 and Elevated IL-6",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Li P",
+                    "Lu Z",
+                    "Li Q",
+                    "Wang Z",
+                    "Guo Y",
+                    "Cai C",
+                    "Wang S",
+                    "Liu P",
+                    "Su X",
+                    "Huang Y",
+                    "Dong Y",
+                    "Qiu W",
+                    "Ling Y",
+                    "Yarmus L",
+                    "Luo F",
+                    "Zeng L",
+                    "Bai C",
+                    "Zhang W"
+                ],
+                "date": "2021-04-15T00:00:00Z",
+                "doi": "10.3389/fmolb.2021.651662",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "651662",
+                "score": 50275.684,
+                "text_hl": "...The changing trend of @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ levels before and after @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ treatment (A). ",
+                "citations": {
+                    "NLM": "Li P, Lu Z, Li Q, Wang Z, Guo Y, Cai C, Wang S, Liu P, Su X, Huang Y, Dong Y, Qiu W, Ling Y, Yarmus L, Luo F, Zeng L, Bai C, Zhang W. Administration Timing and Efficacy of Tocilizumab in Patients With COVID-19 and Elevated IL-6 Front Mol Biosci. 2021;8():651662. PMID: 33937333",
+                    "BibTeX": "@article{33937333, title={Administration Timing and Efficacy of Tocilizumab in Patients With COVID-19 and Elevated IL-6}, author={Li P and Lu Z and Li Q and Wang Z and Guo Y and Cai C and Wang S and Liu P and Su X and Huang Y and Dong Y and Qiu W and Ling Y and Yarmus L and Luo F and Zeng L and Bai C and Zhang W}, journal={Front Mol Biosci}, volume={8}, pages={651662}}"
+                }
+            },
+            {
+                "_id": "35566412",
+                "pmid": 35566412,
+                "pmcid": "PMC9101084",
+                "title": "Effectiveness of Tocilizumab in Patients with Severe or Critical Lung Involvement in COVID-19: A Retrospective Study",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Chober D",
+                    "Aksak-W\u0105s B",
+                    "Bobrek-Lesiakowska K",
+                    "Budny-Finster A",
+                    "Ho\u0142da E",
+                    "Mie\u017cy\u0144ska-Kurtycz J",
+                    "Jamro G",
+                    "Parczewski M"
+                ],
+                "date": "2022-04-20T00:00:00Z",
+                "doi": "10.3390/jcm11092286",
+                "meta_date_publication": "2022 Apr 20",
+                "meta_volume": "11",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 50275.664,
+                "text_hl": "In cases where the @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ was administered based on an increase in @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ in the subsequent days of hospitalization, the last @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ value prior to the drug administration was used.",
+                "citations": {
+                    "NLM": "Chober D, Aksak-W\u0105s B, Bobrek-Lesiakowska K, Budny-Finster A, Ho\u0142da E, Mie\u017cy\u0144ska-Kurtycz J, Jamro G, Parczewski M. Effectiveness of Tocilizumab in Patients with Severe or Critical Lung Involvement in COVID-19: A Retrospective Study J Clin Med. 2022 Apr 20;11(9):. PMID: 35566412",
+                    "BibTeX": "@article{35566412, title={Effectiveness of Tocilizumab in Patients with Severe or Critical Lung Involvement in COVID-19: A Retrospective Study}, author={Chober D and Aksak-W\u0105s B and Bobrek-Lesiakowska K and Budny-Finster A and Ho\u0142da E and Mie\u017cy\u0144ska-Kurtycz J and Jamro G and Parczewski M}, journal={J Clin Med}, volume={11}, number={9}}"
+                }
+            },
+            {
+                "_id": "34909094",
+                "pmid": 34909094,
+                "pmcid": "PMC8641632",
+                "title": "Outcomes of treatment of severe COVID-19 pneumonia with tocilizumab: a report of two cases from Tunisia",
+                "journal": "Pan Afr Med J",
+                "authors": [
+                    "Azaiz MB",
+                    "Chatbri B",
+                    "Sellami W",
+                    "Romdhani C",
+                    "Lamine K",
+                    "Ghazouani E",
+                    "Oueslati R",
+                    "Gharsallah H",
+                    "Ferjani M"
+                ],
+                "date": "2021-11-02T00:00:00Z",
+                "doi": "10.11604/pamj.2021.40.126.28020",
+                "meta_date_publication": "2021",
+                "meta_volume": "40",
+                "meta_issue": "",
+                "meta_pages": "126",
+                "score": 50274.324,
+                "text_hl": "Very high level of @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ were found in the two @SPECIES_9606 @@@patients@@@ prior to @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ administration (maximum: 3400 pg/ml). ",
+                "citations": {
+                    "NLM": "Azaiz MB, Chatbri B, Sellami W, Romdhani C, Lamine K, Ghazouani E, Oueslati R, Gharsallah H, Ferjani M. Outcomes of treatment of severe COVID-19 pneumonia with tocilizumab: a report of two cases from Tunisia Pan Afr Med J. 2021;40():126. PMID: 34909094",
+                    "BibTeX": "@article{34909094, title={Outcomes of treatment of severe COVID-19 pneumonia with tocilizumab: a report of two cases from Tunisia}, author={Azaiz MB and Chatbri B and Sellami W and Romdhani C and Lamine K and Ghazouani E and Oueslati R and Gharsallah H and Ferjani M}, journal={Pan Afr Med J}, volume={40}, pages={126}}"
+                }
+            },
+            {
+                "_id": "36503381",
+                "pmid": 36503381,
+                "pmcid": "PMC9742033",
+                "title": "Drug-induced liver injury following the use of tocilizumab or sarilumab in patients with coronavirus disease 2019",
+                "journal": "BMC Infect Dis",
+                "authors": [
+                    "Gao Q",
+                    "Yin X",
+                    "Tan B",
+                    "Wang J",
+                    "Chen J",
+                    "Zhao B",
+                    "Yang Q",
+                    "Li Z"
+                ],
+                "date": "2022-12-12T00:00:00Z",
+                "doi": "10.1186/s12879-022-07896-0",
+                "meta_date_publication": "2022 Dec 12",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "929",
+                "score": 50273.59,
+                "text_hl": "...@<m>GENE_IL6</m> @GENE_3569 @@@Interleukin-6@@@ (@<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@) blockers including @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ and @CHEMICAL_sarilumab @CHEMICAL_MESH:C000592401 @@@sarilumab@@@ were approved by the U.S. ",
+                "citations": {
+                    "NLM": "Gao Q, Yin X, Tan B, Wang J, Chen J, Zhao B, Yang Q, Li Z. Drug-induced liver injury following the use of tocilizumab or sarilumab in patients with coronavirus disease 2019 BMC Infect Dis. 2022 Dec 12;22(1):929. PMID: 36503381",
+                    "BibTeX": "@article{36503381, title={Drug-induced liver injury following the use of tocilizumab or sarilumab in patients with coronavirus disease 2019}, author={Gao Q and Yin X and Tan B and Wang J and Chen J and Zhao B and Yang Q and Li Z}, journal={BMC Infect Dis}, volume={22}, number={1}, pages={929}}"
+                }
+            },
+            {
+                "_id": "32726514",
+                "pmid": 32726514,
+                "pmcid": "PMC7754484",
+                "title": "Pharmacokinetics and Pharmacodynamics of Subcutaneous Sarilumab and Intravenous Tocilizumab Following Single-Dose Administration in Patients With Active Rheumatoid Arthritis on Stable Methotrexate",
+                "journal": "J Clin Pharmacol",
+                "authors": [
+                    "Paccaly AJ",
+                    "Kovalenko P",
+                    "Parrino J",
+                    "Boyapati A",
+                    "Xu C",
+                    "van Hoogstraten H",
+                    "Ishii T",
+                    "Davis JD",
+                    "DiCioccio AT"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1002/jcph.1703",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "61",
+                "meta_issue": "1",
+                "meta_pages": "90-104",
+                "score": 50273.25,
+                "text_hl": "Peak @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ was 60.0-94.3 pg/mL for subcutaneous @CHEMICAL_sarilumab @CHEMICAL_MESH:C000592401 @@@sarilumab@@@ and 68.4-88.2 pg/mL for intravenous @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ (Table 2). ",
+                "citations": {
+                    "NLM": "Paccaly AJ, Kovalenko P, Parrino J, Boyapati A, Xu C, van Hoogstraten H, Ishii T, Davis JD, DiCioccio AT. Pharmacokinetics and Pharmacodynamics of Subcutaneous Sarilumab and Intravenous Tocilizumab Following Single-Dose Administration in Patients With Active Rheumatoid Arthritis on Stable Methotrexate J Clin Pharmacol. 2021 Jan;61(1):90-104. PMID: 32726514",
+                    "BibTeX": "@article{32726514, title={Pharmacokinetics and Pharmacodynamics of Subcutaneous Sarilumab and Intravenous Tocilizumab Following Single-Dose Administration in Patients With Active Rheumatoid Arthritis on Stable Methotrexate}, author={Paccaly AJ and Kovalenko P and Parrino J and Boyapati A and Xu C and van Hoogstraten H and Ishii T and Davis JD and DiCioccio AT}, journal={J Clin Pharmacol}, volume={61}, number={1}, pages={90-104}}"
+                }
+            },
+            {
+                "_id": "33603870",
+                "pmid": 33603870,
+                "pmcid": "PMC7851683",
+                "title": "Multifactorial expression of IL-6 with update on COVID-19 and the therapeutic strategies of its blockade (Review)",
+                "journal": "Exp Ther Med",
+                "authors": [
+                    "Niculet E",
+                    "Chioncel V",
+                    "Elisei AM",
+                    "Miulescu M",
+                    "Buzia OD",
+                    "Nwabudike LC",
+                    "Craescu M",
+                    "Draganescu M",
+                    "Bujoreanu F",
+                    "Marinescu E",
+                    "Arbune M",
+                    "Radaschin DS",
+                    "Bobeica C",
+                    "Nechita A",
+                    "Tatu AL"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.3892/etm.2021.9693",
+                "meta_date_publication": "2021 Mar",
+                "meta_volume": "21",
+                "meta_issue": "3",
+                "meta_pages": "263",
+                "score": 50273.004,
+                "text_hl": "The blockade of @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ by neutralizing @GENE_IL6R @GENE_3570 @@@IL-6R@@@ with monoclonal antibody @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ (an @GENE_IL6R @GENE_3570 @@@interleukin-6 receptor@@@ antagonist) reduces @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@systemic and articular inflammation@@@.",
+                "citations": {
+                    "NLM": "Niculet E, Chioncel V, Elisei AM, Miulescu M, Buzia OD, Nwabudike LC, Craescu M, Draganescu M, Bujoreanu F, Marinescu E, Arbune M, Radaschin DS, Bobeica C, Nechita A, Tatu AL. Multifactorial expression of IL-6 with update on COVID-19 and the therapeutic strategies of its blockade (Review) Exp Ther Med. 2021 Mar;21(3):263. PMID: 33603870",
+                    "BibTeX": "@article{33603870, title={Multifactorial expression of IL-6 with update on COVID-19 and the therapeutic strategies of its blockade (Review)}, author={Niculet E and Chioncel V and Elisei AM and Miulescu M and Buzia OD and Nwabudike LC and Craescu M and Draganescu M and Bujoreanu F and Marinescu E and Arbune M and Radaschin DS and Bobeica C and Nechita A and Tatu AL}, journal={Exp Ther Med}, volume={21}, number={3}, pages={263}}"
+                }
+            },
+            {
+                "_id": "33378989",
+                "pmid": 33378989,
+                "pmcid": "PMC7524677",
+                "title": "Tocilizumab combined with favipiravir in the treatment of COVID-19: A multicenter trial in a small sample size",
+                "journal": "Biomed Pharmacother",
+                "authors": [
+                    "Zhao H",
+                    "Zhu Q",
+                    "Zhang C",
+                    "Li J",
+                    "Wei M",
+                    "Qin Y",
+                    "Chen G",
+                    "Wang K",
+                    "Yu J",
+                    "Wu Z",
+                    "Chen X",
+                    "Wang G"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1016/j.biopha.2020.110825",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "133",
+                "meta_issue": "",
+                "meta_pages": "110825",
+                "score": 50272.793,
+                "text_hl": "(C) In the early stage of the treatment of @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@, the clearance of @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ decreased (because of @<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@tocilizumab@@@ bound to @GENE_IL6R @GENE_3570 @@@IL-6R@@@), which led to the further increase of @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ in peripheral blood. ",
+                "citations": {
+                    "NLM": "Zhao H, Zhu Q, Zhang C, Li J, Wei M, Qin Y, Chen G, Wang K, Yu J, Wu Z, Chen X, Wang G. Tocilizumab combined with favipiravir in the treatment of COVID-19: A multicenter trial in a small sample size Biomed Pharmacother. 2021 Jan;133():110825. PMID: 33378989",
+                    "BibTeX": "@article{33378989, title={Tocilizumab combined with favipiravir in the treatment of COVID-19: A multicenter trial in a small sample size}, author={Zhao H and Zhu Q and Zhang C and Li J and Wei M and Qin Y and Chen G and Wang K and Yu J and Wu Z and Chen X and Wang G}, journal={Biomed Pharmacother}, volume={133}, pages={110825}}"
+                }
+            },
+            {
+                "_id": "37109418",
+                "pmid": 37109418,
+                "pmcid": "PMC10142952",
+                "title": "Tocilizumab for Severe COVID-19 Infection and Multisystem Inflammatory Syndrome in Adults and Children",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Edinoff AN",
+                    "Alpaugh ES",
+                    "Newgaard O",
+                    "Wajid I",
+                    "Klapper RJ",
+                    "Cornett EM",
+                    "Kaye AM",
+                    "Iyer P",
+                    "Kaye AD"
+                ],
+                "date": "2023-03-27T00:00:00Z",
+                "doi": "10.3390/life13040889",
+                "meta_date_publication": "2023 Mar 27",
+                "meta_volume": "13",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 50272.727,
+                "text_hl": "@<m>CHEMICAL_tocilizumab</m> @CHEMICAL_MESH:C502936 @@@Tocilizumab@@@ is an @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ inhibitor most widely investigated to target @DISEASE_Cytokine_Release_Syndrome @DISEASE_MESH:D000080424 @@@cytokine@@@ storm syndrome. ",
+                "citations": {
+                    "NLM": "Edinoff AN, Alpaugh ES, Newgaard O, Wajid I, Klapper RJ, Cornett EM, Kaye AM, Iyer P, Kaye AD. Tocilizumab for Severe COVID-19 Infection and Multisystem Inflammatory Syndrome in Adults and Children Life (Basel). 2023 Mar 27;13(4):. PMID: 37109418",
+                    "BibTeX": "@article{37109418, title={Tocilizumab for Severe COVID-19 Infection and Multisystem Inflammatory Syndrome in Adults and Children}, author={Edinoff AN and Alpaugh ES and Newgaard O and Wajid I and Klapper RJ and Cornett EM and Kaye AM and Iyer P and Kaye AD}, journal={Life (Basel)}, volume={13}, number={4}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Mod Rheumatol",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "Cureus",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Ann Rheum Dis",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Clin Exp Rheumatol",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 12
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 845
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 247
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 18
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 123
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 116
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 105
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 903,
+        "total_pages": 91
+    }
+}

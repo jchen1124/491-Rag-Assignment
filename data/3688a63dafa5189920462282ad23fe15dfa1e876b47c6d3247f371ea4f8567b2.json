@@ -1,0 +1,466 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Acetylcysteine%7C%40GENE_TP53&page=1",
+    "retrieved_at": "2026-12-05T23:45:45.626009+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36300938",
+                "pmid": 36300938,
+                "title": "Porcine Circovirus 2 Activates the PERK-Reactive Oxygen Species Axis To Induce p53 Phosphorylation with Subsequent Cell Cycle Arrest at S Phase in Favor of Its Replication.",
+                "journal": "J Virol",
+                "authors": [
+                    "Deng Z",
+                    "Sun R",
+                    "Han X",
+                    "Zhang Y",
+                    "Zhou Y",
+                    "Shan Y",
+                    "Xu J",
+                    "Li X",
+                    "He F",
+                    "Fang W"
+                ],
+                "date": "2022-11-23T00:00:00Z",
+                "doi": "10.1128/jvi.01274-22",
+                "meta_date_publication": "2022 Nov 23",
+                "meta_volume": "96",
+                "meta_issue": "22",
+                "meta_pages": "e0127422",
+                "score": 50247.387,
+                "text_hl": "Scavenging of ROS with @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-acetylcysteine@@@ (@<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@) of @SPECIES_85708 @@@PCV2@@@-infected cells downregulated t-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ and p-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@. ",
+                "citations": {
+                    "NLM": "Deng Z, Sun R, Han X, Zhang Y, Zhou Y, Shan Y, Xu J, Li X, He F, Fang W. Porcine Circovirus 2 Activates the PERK-Reactive Oxygen Species Axis To Induce p53 Phosphorylation with Subsequent Cell Cycle Arrest at S Phase in Favor of Its Replication. J Virol. 2022 Nov 23;96(22):e0127422. PMID: 36300938",
+                    "BibTeX": "@article{36300938, title={Porcine Circovirus 2 Activates the PERK-Reactive Oxygen Species Axis To Induce p53 Phosphorylation with Subsequent Cell Cycle Arrest at S Phase in Favor of Its Replication.}, author={Deng Z and Sun R and Han X and Zhang Y and Zhou Y and Shan Y and Xu J and Li X and He F and Fang W}, journal={J Virol}, volume={96}, number={22}, pages={e0127422}}"
+                }
+            },
+            {
+                "_id": "38556235",
+                "pmid": 38556235,
+                "title": "p53 inhibitor or antioxidants reduce the severity of ethmoid plate deformities in zebrafish Type 3 Treacher Collins syndrome model.",
+                "journal": "Int J Biol Macromol",
+                "authors": [
+                    "Ulhaq ZS",
+                    "You MS",
+                    "Jiang YJ",
+                    "Tse WKF"
+                ],
+                "date": "2024-03-29T00:00:00Z",
+                "doi": "10.1016/j.ijbiomac.2024.131216",
+                "meta_date_publication": "2024 Mar 29",
+                "meta_volume": "266",
+                "meta_issue": "Pt 2",
+                "meta_pages": "131216",
+                "score": 50245.758,
+                "text_hl": "Utilizing @<m>GENE_TP53</m> @GENE_30590 @@@p53@@@ inhibitor (@CHEMICAL_pifithrin @CHEMICAL_MESH:C121565 @@@Pifithrin-alpha@@@; @CHEMICAL_pifithrin @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@) or antioxidants (@CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@Glutathione@@@; @CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@GSH@@@ and @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-Acetyl-L-cysteine@@@; @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@) effectively corrected migrated NCC distribution in the pharyngeal arch (PA), suppressed oxidative stress, prevented cell death, and modulated EMT inducers. ",
+                "citations": {
+                    "NLM": "Ulhaq ZS, You MS, Jiang YJ, Tse WKF. p53 inhibitor or antioxidants reduce the severity of ethmoid plate deformities in zebrafish Type 3 Treacher Collins syndrome model. Int J Biol Macromol. 2024 Mar 29;266(Pt 2):131216. PMID: 38556235",
+                    "BibTeX": "@article{38556235, title={p53 inhibitor or antioxidants reduce the severity of ethmoid plate deformities in zebrafish Type 3 Treacher Collins syndrome model.}, author={Ulhaq ZS and You MS and Jiang YJ and Tse WKF}, journal={Int J Biol Macromol}, volume={266}, number={Pt 2}, pages={131216}}"
+                }
+            },
+            {
+                "_id": "37372022",
+                "pmid": 37372022,
+                "pmcid": "PMC10295688",
+                "title": "A Deadly Liaison between Oxidative Injury and p53 Drives Methyl-Gallate-Induced Autophagy and Apoptosis in HCT116 Colon Cancer Cells",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Notaro A",
+                    "Lauricella M",
+                    "Di Liberto D",
+                    "Emanuele S",
+                    "Giuliano M",
+                    "Attanzio A",
+                    "Tesoriere L",
+                    "Carlisi D",
+                    "Allegra M",
+                    "De Blasio A",
+                    "Calvaruso G",
+                    "D'Anneo A"
+                ],
+                "date": "2023-06-16T00:00:00Z",
+                "doi": "10.3390/antiox12061292",
+                "meta_date_publication": "2023 Jun 16",
+                "meta_volume": "12",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 50245.273,
+                "text_hl": "Indeed, the addition of @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-acetylcysteine@@@ (@<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@), which is a @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@ scavenger, counteracted the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ increase, as well as the @CHEMICAL_methyl_gallate @CHEMICAL_MESH:C052082 @@@MG@@@ effect on cell viability. ",
+                "citations": {
+                    "NLM": "Notaro A, Lauricella M, Di Liberto D, Emanuele S, Giuliano M, Attanzio A, Tesoriere L, Carlisi D, Allegra M, De Blasio A, Calvaruso G, D'Anneo A. A Deadly Liaison between Oxidative Injury and p53 Drives Methyl-Gallate-Induced Autophagy and Apoptosis in HCT116 Colon Cancer Cells Antioxidants (Basel). 2023 Jun 16;12(6):. PMID: 37372022",
+                    "BibTeX": "@article{37372022, title={A Deadly Liaison between Oxidative Injury and p53 Drives Methyl-Gallate-Induced Autophagy and Apoptosis in HCT116 Colon Cancer Cells}, author={Notaro A and Lauricella M and Di Liberto D and Emanuele S and Giuliano M and Attanzio A and Tesoriere L and Carlisi D and Allegra M and De Blasio A and Calvaruso G and D'Anneo A}, journal={Antioxidants (Basel)}, volume={12}, number={6}}"
+                }
+            },
+            {
+                "_id": "34447990",
+                "pmid": 34447990,
+                "title": "Increased H2O2 levels and p53 stabilization lead to mitochondrial dysfunction in XPC-deficient cells.",
+                "journal": "Carcinogenesis",
+                "authors": [
+                    "Freire TS",
+                    "Mori MP",
+                    "Miranda JNFA",
+                    "Muta LYM",
+                    "Machado FT",
+                    "Moreno NC",
+                    "Souza-Pinto NC"
+                ],
+                "date": "2021-11-12T00:00:00Z",
+                "doi": "10.1093/carcin/bgab079",
+                "meta_date_publication": "2021 Nov 12",
+                "meta_volume": "42",
+                "meta_issue": "11",
+                "meta_pages": "1380-1389",
+                "score": 50242.83,
+                "text_hl": "On the other hand, treatment with the antioxidant @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-acetylcysteine@@@ increased @CHEMICAL_Glutathione @CHEMICAL_MESH:D005978 @@@glutathione@@@ concentration and decreased basal @CHEMICAL_Hydrogen_Peroxide @CHEMICAL_MESH:D006861 @@@H2O2@@@ production, @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ levels and sensitivity to AA treatment in the @GENE_XPC @GENE_7508 @@@XPC@@@-null back to the levels found in @GENE_XPC @GENE_7508 @@@XPC@@@-wt cells. ",
+                "citations": {
+                    "NLM": "Freire TS, Mori MP, Miranda JNFA, Muta LYM, Machado FT, Moreno NC, Souza-Pinto NC. Increased H2O2 levels and p53 stabilization lead to mitochondrial dysfunction in XPC-deficient cells. Carcinogenesis. 2021 Nov 12;42(11):1380-1389. PMID: 34447990",
+                    "BibTeX": "@article{34447990, title={Increased H2O2 levels and p53 stabilization lead to mitochondrial dysfunction in XPC-deficient cells.}, author={Freire TS and Mori MP and Miranda JNFA and Muta LYM and Machado FT and Moreno NC and Souza-Pinto NC}, journal={Carcinogenesis}, volume={42}, number={11}, pages={1380-1389}}"
+                }
+            },
+            {
+                "_id": "37023393",
+                "pmid": 37023393,
+                "title": "Reactive Oxygen Species Control Osteoblast Apoptosis through SIRT1/PGC-1alpha/P53Lys382 Signaling, Mediating the Onset of Cd-Induced Osteoporosis.",
+                "journal": "J Agric Food Chem",
+                "authors": [
+                    "Ran D",
+                    "Zhou D",
+                    "Liu G",
+                    "Ma Y",
+                    "Ali W",
+                    "Yu R",
+                    "Wang Q",
+                    "Zhao H",
+                    "Zhu J",
+                    "Zou H",
+                    "Liu Z"
+                ],
+                "date": "2023-04-06T00:00:00Z",
+                "doi": "10.1021/acs.jafc.2c08505",
+                "meta_date_publication": "2023 Apr 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50241.895,
+                "text_hl": "Suppressing @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@reactive oxygen species@@@ (@CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@) release with @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-acetyl-l-cysteine@@@ (@<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@) abolished @CHEMICAL_Cadmium @CHEMICAL_MESH:D002104 @@@Cd@@@-induced reduction of @GENE_SIRT1 @GENE_23411 @@@SIRT1@@@ protein, deacetylation of @<m>GENE_TP53</m> @GENE_7157 @@@P53@@@, OB apoptosis, and attenuated @DISEASE_Osteoporosis @DISEASE_MESH:D010024 @@@OP@@@. ",
+                "citations": {
+                    "NLM": "Ran D, Zhou D, Liu G, Ma Y, Ali W, Yu R, Wang Q, Zhao H, Zhu J, Zou H, Liu Z. Reactive Oxygen Species Control Osteoblast Apoptosis through SIRT1/PGC-1alpha/P53Lys382 Signaling, Mediating the Onset of Cd-Induced Osteoporosis. J Agric Food Chem. 2023 Apr 6;():. PMID: 37023393",
+                    "BibTeX": "@article{37023393, title={Reactive Oxygen Species Control Osteoblast Apoptosis through SIRT1/PGC-1alpha/P53Lys382 Signaling, Mediating the Onset of Cd-Induced Osteoporosis.}, author={Ran D and Zhou D and Liu G and Ma Y and Ali W and Yu R and Wang Q and Zhao H and Zhu J and Zou H and Liu Z}, journal={J Agric Food Chem}}"
+                }
+            },
+            {
+                "_id": "34681647",
+                "pmid": 34681647,
+                "pmcid": "PMC8536041",
+                "title": "Reactive Oxygen Species Mediate 6c-Induced Mitochondrial and Lysosomal Dysfunction, Autophagic Cell Death, and DNA Damage in Hepatocellular Carcinoma",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Wang S",
+                    "Xu X",
+                    "Che D",
+                    "Fan R",
+                    "Gao M",
+                    "Cao Y",
+                    "Ge C",
+                    "Feng Y",
+                    "Li J",
+                    "Xie S",
+                    "Wang C",
+                    "Dai F",
+                    "Gao L",
+                    "Wang Y"
+                ],
+                "date": "2021-10-12T00:00:00Z",
+                "doi": "10.3390/ijms222010987",
+                "meta_date_publication": "2021 Oct 12",
+                "meta_volume": "22",
+                "meta_issue": "20",
+                "meta_pages": "",
+                "score": 50239.0,
+                "text_hl": "Compound 6c-induced DNA damage was characterized by comet assay, @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ phosphorylation, and gammaH2A.X, which was diminished by pretreatment with @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@. ",
+                "citations": {
+                    "NLM": "Wang S, Xu X, Che D, Fan R, Gao M, Cao Y, Ge C, Feng Y, Li J, Xie S, Wang C, Dai F, Gao L, Wang Y. Reactive Oxygen Species Mediate 6c-Induced Mitochondrial and Lysosomal Dysfunction, Autophagic Cell Death, and DNA Damage in Hepatocellular Carcinoma Int J Mol Sci. 2021 Oct 12;22(20):. PMID: 34681647",
+                    "BibTeX": "@article{34681647, title={Reactive Oxygen Species Mediate 6c-Induced Mitochondrial and Lysosomal Dysfunction, Autophagic Cell Death, and DNA Damage in Hepatocellular Carcinoma}, author={Wang S and Xu X and Che D and Fan R and Gao M and Cao Y and Ge C and Feng Y and Li J and Xie S and Wang C and Dai F and Gao L and Wang Y}, journal={Int J Mol Sci}, volume={22}, number={20}}"
+                }
+            },
+            {
+                "_id": "41771427",
+                "pmid": 41771427,
+                "title": "Novel 1,2,3-triazole-based compound triggers apoptosis through DNA damage response involving ATM/ATR signaling in liver cancer cells.",
+                "journal": "Biochem Pharmacol",
+                "authors": [
+                    "Lu Y",
+                    "Cheng S",
+                    "Zhang Y",
+                    "Li Y",
+                    "Liu L"
+                ],
+                "date": "2026-02-28T00:00:00Z",
+                "doi": "10.1016/j.bcp.2026.117856",
+                "meta_date_publication": "2026 Feb 28",
+                "meta_volume": "248",
+                "meta_issue": "",
+                "meta_pages": "117856",
+                "score": 50238.992,
+                "text_hl": "After KJ-9 treatment, @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@ were suppressed by the addition of the antioxidant @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-Acetylcysteine@@@ (@<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@), leading to increased levels of p-@GENE_AKT1 @GENE_207 @@@AKT@@@ and reduced levels of p-@GENE_ATM @GENE_472 @@@ATM@@@, p-@GENE_ATR @GENE_545 @@@ATR@@@, p-@<m>GENE_TP53</m> @GENE_7157 @@@p53@@@, cleaved @GENE_CASP3 @GENE_836 @@@caspase-3@@@, and @GENE_H2AX @GENE_3014 @@@gamma-H2AX@@@. ",
+                "citations": {
+                    "NLM": "Lu Y, Cheng S, Zhang Y, Li Y, Liu L. Novel 1,2,3-triazole-based compound triggers apoptosis through DNA damage response involving ATM/ATR signaling in liver cancer cells. Biochem Pharmacol. 2026 Feb 28;248():117856. PMID: 41771427",
+                    "BibTeX": "@article{41771427, title={Novel 1,2,3-triazole-based compound triggers apoptosis through DNA damage response involving ATM/ATR signaling in liver cancer cells.}, author={Lu Y and Cheng S and Zhang Y and Li Y and Liu L}, journal={Biochem Pharmacol}, volume={248}, pages={117856}}"
+                }
+            },
+            {
+                "_id": "27689798",
+                "pmid": 27689798,
+                "pmcid": "PMC5045209",
+                "title": "1800MHz Microwave Induces p53 and p53-Mediated Caspase-3 Activation Leading to Cell Apoptosis In Vitro",
+                "journal": "PLoS One",
+                "authors": [
+                    "Xing F",
+                    "Zhan Q",
+                    "He Y",
+                    "Cui J",
+                    "He S",
+                    "Wang G"
+                ],
+                "date": "2016-09-30T00:00:00Z",
+                "doi": "10.1371/journal.pone.0163935",
+                "meta_date_publication": "2016",
+                "meta_volume": "11",
+                "meta_issue": "9",
+                "meta_pages": "e0163935",
+                "score": 50060.82,
+                "text_hl": "Here, we found that @GENE_TRP53_PS @GENE_22060 @@@p53@@@ and @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ target gene induced by 1800MHz microwave irradiation was inhibited by @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@ and @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ inhibitor @CHEMICAL_pifithrin @CHEMICAL_MESH:C121565 @@@PIF-alpha@@@ pretreatment, suggesting that @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@ is involved in regulating the expression of @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ (Fig 5). ",
+                "citations": {
+                    "NLM": "Xing F, Zhan Q, He Y, Cui J, He S, Wang G. 1800MHz Microwave Induces p53 and p53-Mediated Caspase-3 Activation Leading to Cell Apoptosis In Vitro PLoS One. 2016;11(9):e0163935. PMID: 27689798",
+                    "BibTeX": "@article{27689798, title={1800MHz Microwave Induces p53 and p53-Mediated Caspase-3 Activation Leading to Cell Apoptosis In Vitro}, author={Xing F and Zhan Q and He Y and Cui J and He S and Wang G}, journal={PLoS One}, volume={11}, number={9}, pages={e0163935}}"
+                }
+            },
+            {
+                "_id": "24734887",
+                "pmid": 24734887,
+                "title": "Protective effect of N-acetylcysteine (NAC) on renal ischemia/reperfusion injury through Nrf2 signaling pathway.",
+                "journal": "J Recept Signal Transduct Res",
+                "authors": [
+                    "Zhang L",
+                    "Zhu Z",
+                    "Liu J",
+                    "Zhu Z",
+                    "Hu Z"
+                ],
+                "date": "2014-10-01T00:00:00Z",
+                "doi": "10.3109/10799893.2014.908916",
+                "meta_date_publication": "2014 Oct",
+                "meta_volume": "34",
+                "meta_issue": "5",
+                "meta_pages": "396-400",
+                "score": 50060.703,
+                "text_hl": "Furthermore, @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@NAC@@@ significantly decreased cleaved @GENE_CASP3 @GENE_836 @@@caspase 3@@@, @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ and renal epithelial tubular cell apoptosis. ",
+                "citations": {
+                    "NLM": "Zhang L, Zhu Z, Liu J, Zhu Z, Hu Z. Protective effect of N-acetylcysteine (NAC) on renal ischemia/reperfusion injury through Nrf2 signaling pathway. J Recept Signal Transduct Res. 2014 Oct;34(5):396-400. PMID: 24734887",
+                    "BibTeX": "@article{24734887, title={Protective effect of N-acetylcysteine (NAC) on renal ischemia/reperfusion injury through Nrf2 signaling pathway.}, author={Zhang L and Zhu Z and Liu J and Zhu Z and Hu Z}, journal={J Recept Signal Transduct Res}, volume={34}, number={5}, pages={396-400}}"
+                }
+            },
+            {
+                "_id": "8743957",
+                "pmid": 8743957,
+                "title": "Oxidative stress is involved in the UV activation of p53.",
+                "journal": "J Cell Sci",
+                "authors": [
+                    "Renzing J",
+                    "Hansen S",
+                    "Lane DP"
+                ],
+                "date": "1996-05-01T00:00:00Z",
+                "doi": "10.1242/jcs.109.5.1105",
+                "meta_date_publication": "1996 May",
+                "meta_volume": "109 ( Pt 5)",
+                "meta_issue": "",
+                "meta_pages": "1105-12",
+                "score": 50060.14,
+                "text_hl": "Pretreatment of cells with @<m>CHEMICAL_Acetylcysteine</m> @CHEMICAL_MESH:D000111 @@@N-acetylcysteine@@@, an agent known to counteract oxidative stress, attenuates the cellular @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ response to ultraviolet light by reducing the number of cells with high @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ levels but does not affect the response to ionizing radiation. ",
+                "citations": {
+                    "NLM": "Renzing J, Hansen S, Lane DP. Oxidative stress is involved in the UV activation of p53. J Cell Sci. 1996 May;109 ( Pt 5)():1105-12. PMID: 8743957",
+                    "BibTeX": "@article{8743957, title={Oxidative stress is involved in the UV activation of p53.}, author={Renzing J and Hansen S and Lane DP}, journal={J Cell Sci}, volume={109 ( Pt 5)}, pages={1105-12}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Mol Carcinog",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Int J Mol Med",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "J Biol Chem",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 73
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 73,
+        "total_pages": 8
+    }
+}

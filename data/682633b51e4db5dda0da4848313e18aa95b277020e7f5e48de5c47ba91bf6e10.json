@@ -1,0 +1,370 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_upadacitinib%7C%40GENE_JAK1&page=1",
+    "retrieved_at": "2026-12-05T23:30:18.782741+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35056087",
+                "pmid": 35056087,
+                "pmcid": "PMC8778839",
+                "title": "Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Taldaev A",
+                    "Rudnev VR",
+                    "Nikolsky KS",
+                    "Kulikova LI",
+                    "Kaysheva AL"
+                ],
+                "date": "2021-12-25T00:00:00Z",
+                "doi": "10.3390/ph15010030",
+                "meta_date_publication": "2021 Dec 25",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50312.11,
+                "text_hl": "Currently, details on the molecular recognition of @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ by @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ are not available. ",
+                "citations": {
+                    "NLM": "Taldaev A, Rudnev VR, Nikolsky KS, Kulikova LI, Kaysheva AL. Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family Pharmaceuticals (Basel). 2021 Dec 25;15(1):. PMID: 35056087",
+                    "BibTeX": "@article{35056087, title={Molecular Modeling Insights into Upadacitinib Selectivity upon Binding to JAK Protein Family}, author={Taldaev A and Rudnev VR and Nikolsky KS and Kulikova LI and Kaysheva AL}, journal={Pharmaceuticals (Basel)}, volume={15}, number={1}}"
+                }
+            },
+            {
+                "_id": "35224383",
+                "pmid": 35224383,
+                "pmcid": "PMC8867477",
+                "title": "Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sk MF",
+                    "Jonniya NA",
+                    "Roy R",
+                    "Kar P"
+                ],
+                "date": "2022-02-09T00:00:00Z",
+                "doi": "10.1021/acsomega.1c06715",
+                "meta_date_publication": "2022 Feb 22",
+                "meta_volume": "7",
+                "meta_issue": "7",
+                "meta_pages": "6195-6209",
+                "score": 50305.38,
+                "text_hl": "...In contrast, the @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ complex showed a moderate negative or anticorrelation movement (Figure 4E). ",
+                "citations": {
+                    "NLM": "Sk MF, Jonniya NA, Roy R, Kar P. Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1 ACS Omega. 2022 Feb 22;7(7):6195-6209. PMID: 35224383",
+                    "BibTeX": "@article{35224383, title={Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1}, author={Sk MF and Jonniya NA and Roy R and Kar P}, journal={ACS Omega}, volume={7}, number={7}, pages={6195-6209}}"
+                }
+            },
+            {
+                "_id": "33950225",
+                "pmid": 33950225,
+                "pmcid": "PMC8098104",
+                "title": "Phase III trials of JAK1 selective inhibitors in rheumatoid arthritis",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Mysler E",
+                    "Lizarraga A"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keaa823",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii17-ii23",
+                "score": 50304.24,
+                "text_hl": "...@<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@Upadacitinib@@@ (@<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@UPA@@@) is a JAK inhibitor selective for @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ 74-fold over @GENE_JAK2 @GENE_3717 @@@JAK2@@@. ",
+                "citations": {
+                    "NLM": "Mysler E, Lizarraga A. Phase III trials of JAK1 selective inhibitors in rheumatoid arthritis Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii17-ii23. PMID: 33950225",
+                    "BibTeX": "@article{33950225, title={Phase III trials of JAK1 selective inhibitors in rheumatoid arthritis}, author={Mysler E and Lizarraga A}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii17-ii23}}"
+                }
+            },
+            {
+                "_id": "39920358",
+                "pmid": 39920358,
+                "title": "Off-label use of JAK1 inhibitor upadacitinib in dermatology.",
+                "journal": "Arch Dermatol Res",
+                "authors": [
+                    "Zhang TY",
+                    "Zeng YP"
+                ],
+                "date": "2025-02-07T00:00:00Z",
+                "doi": "10.1007/s00403-025-03890-z",
+                "meta_date_publication": "2025 Feb 7",
+                "meta_volume": "317",
+                "meta_issue": "1",
+                "meta_pages": "363",
+                "score": 50302.66,
+                "text_hl": "Off-label use of @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ inhibitor @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ in dermatology.",
+                "citations": {
+                    "NLM": "Zhang TY, Zeng YP. Off-label use of JAK1 inhibitor upadacitinib in dermatology. Arch Dermatol Res. 2025 Feb 7;317(1):363. PMID: 39920358",
+                    "BibTeX": "@article{39920358, title={Off-label use of JAK1 inhibitor upadacitinib in dermatology.}, author={Zhang TY and Zeng YP}, journal={Arch Dermatol Res}, volume={317}, number={1}, pages={363}}"
+                }
+            },
+            {
+                "_id": "36268520",
+                "pmid": 36268520,
+                "pmcid": "PMC9578786",
+                "title": "Management of Axial Spondyloarthritis - Insights into Upadacitinib",
+                "journal": "Drug Des Devel Ther",
+                "authors": [
+                    "Braun J",
+                    "Kiltz U",
+                    "Baraliakos X"
+                ],
+                "date": "2022-10-19T00:00:00Z",
+                "doi": "10.2147/DDDT.S330413",
+                "meta_date_publication": "2022",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "3609-3620",
+                "score": 50301.9,
+                "text_hl": "In this review, we summarize current clinical trial data and evaluate the use of the @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ selective inhibitor @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ in the treatment of @DISEASE_Axial_Spondyloarthritis @DISEASE_MESH:D000089183 @@@axSpA@@@, including @DISEASE_Non_Radiographic_Axial_Spondyloarthritis @DISEASE_MESH:D000089202 @@@nr-axSpA@@@ and r-@DISEASE_Axial_Spondyloarthritis @DISEASE_MESH:D000089183 @@@axSpA.@@@ Even though the efficacy and safety of @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ over shorter periods of time has been convincing to date, long-term trials are needed to fully establish its performance and also evaluate the safety at higher doses, and its use in @DISEASE_Arthritis_Psoriatic @DISEASE_MESH:D015535 @@@PsA",
+                "citations": {
+                    "NLM": "Braun J, Kiltz U, Baraliakos X. Management of Axial Spondyloarthritis - Insights into Upadacitinib Drug Des Devel Ther. 2022;16():3609-3620. PMID: 36268520",
+                    "BibTeX": "@article{36268520, title={Management of Axial Spondyloarthritis - Insights into Upadacitinib}, author={Braun J and Kiltz U and Baraliakos X}, journal={Drug Des Devel Ther}, volume={16}, pages={3609-3620}}"
+                }
+            },
+            {
+                "_id": "36923487",
+                "pmid": 36923487,
+                "pmcid": "PMC10009038",
+                "title": "Update on the role of upadacitinib in the treatment of adults with moderately to severely active ulcerative colitis",
+                "journal": "Therap Adv Gastroenterol",
+                "authors": [
+                    "Ernest-Suarez K",
+                    "Panaccione R"
+                ],
+                "date": "2023-03-11T00:00:00Z",
+                "doi": "10.1177/17562848231158235",
+                "meta_date_publication": "2023",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "17562848231158235",
+                "score": 50297.44,
+                "text_hl": "...@<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@UPA@@@ is an oral, once-a-day, small molecule selective @<m>GENE_JAK1</m> @GENE_84598 @@@JAK1@@@ inhibitor. ",
+                "citations": {
+                    "NLM": "Ernest-Suarez K, Panaccione R. Update on the role of upadacitinib in the treatment of adults with moderately to severely active ulcerative colitis Therap Adv Gastroenterol. 2023;16():17562848231158235. PMID: 36923487",
+                    "BibTeX": "@article{36923487, title={Update on the role of upadacitinib in the treatment of adults with moderately to severely active ulcerative colitis}, author={Ernest-Suarez K and Panaccione R}, journal={Therap Adv Gastroenterol}, volume={16}, pages={17562848231158235}}"
+                }
+            },
+            {
+                "_id": "33950230",
+                "pmid": 33950230,
+                "pmcid": "PMC8098103",
+                "title": "The safety of JAK-1 inhibitors",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Clarke B",
+                    "Yates M",
+                    "Adas M",
+                    "Bechman K",
+                    "Galloway J"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keaa895",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii24-ii30",
+                "score": 50294.125,
+                "text_hl": "...@<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@Upadacitinib@@@ and @CHEMICAL_GLPG0634 @CHEMICAL_MESH:C584571 @@@filgotinib@@@ distinguish themselves from @CHEMICAL_baricitinib @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ and @CHEMICAL_tofacitinib @CHEMICAL_MESH:C479163 @@@tofacitinib@@@ as having greater selectivity for @<m>GENE_JAK1</m> @GENE_3716 @@@JAK-1@@@. ",
+                "citations": {
+                    "NLM": "Clarke B, Yates M, Adas M, Bechman K, Galloway J. The safety of JAK-1 inhibitors Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii24-ii30. PMID: 33950230",
+                    "BibTeX": "@article{33950230, title={The safety of JAK-1 inhibitors}, author={Clarke B and Yates M and Adas M and Bechman K and Galloway J}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii24-ii30}}"
+                }
+            },
+            {
+                "_id": "41562806",
+                "pmid": 41562806,
+                "title": "Fatal Suicide Attempt with Upadacitinib (Rinvoq ) in an Adolescent: A Case Report.",
+                "journal": "Reports (MDPI)",
+                "authors": [
+                    "Stoykova S",
+                    "Ivanov I",
+                    "Byrzashka E",
+                    "Atanasov V"
+                ],
+                "date": "2025-12-24T00:00:00Z",
+                "doi": "10.3390/reports9010009",
+                "meta_date_publication": "2025 Dec 24",
+                "meta_volume": "9",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50291.066,
+                "text_hl": "Background and Clinical Significance: @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@Upadacitinib@@@, a selective @<m>GENE_JAK1</m> @GENE_3716 @@@Janus kinase 1@@@ (@<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@) inhibitor, is increasingly prescribed for @DISEASE_Autoimmune_Diseases @DISEASE_MESH:D001327 @@@autoimmune and inflammatory diseases@@@. ",
+                "citations": {
+                    "NLM": "Stoykova S, Ivanov I, Byrzashka E, Atanasov V. Fatal Suicide Attempt with Upadacitinib (Rinvoq ) in an Adolescent: A Case Report. Reports (MDPI). 2025 Dec 24;9(1):. PMID: 41562806",
+                    "BibTeX": "@article{41562806, title={Fatal Suicide Attempt with Upadacitinib (Rinvoq ) in an Adolescent: A Case Report.}, author={Stoykova S and Ivanov I and Byrzashka E and Atanasov V}, journal={Reports (MDPI)}, volume={9}, number={1}}"
+                }
+            },
+            {
+                "_id": "33950228",
+                "pmid": 33950228,
+                "pmcid": "PMC8098113",
+                "title": "Early phase studies of JAK1 selective inhibitors in rheumatoid arthritis",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Avci AB",
+                    "Feist E",
+                    "Burmester GR"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keaa893",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii11-ii16",
+                "score": 50287.637,
+                "text_hl": "In summary, the results of these Phase II studies provided evidence for efficacy and safety of the selective @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ inhibitor, @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@, in refractory populations of @DISEASE_Arthritis_Rheumatoid @DISEASE_MESH:D001172 @@@RA@@@ @SPECIES_9606 @@@patients@@@ with inadequate response or intolerance to @CHEMICAL_Methotrexate @CHEMICAL_MESH:D008727 @@@MTX@@@ or @GENE_TNF @GENE_7124 @@@TNF@@@-inhibitors. ",
+                "citations": {
+                    "NLM": "Avci AB, Feist E, Burmester GR. Early phase studies of JAK1 selective inhibitors in rheumatoid arthritis Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii11-ii16. PMID: 33950228",
+                    "BibTeX": "@article{33950228, title={Early phase studies of JAK1 selective inhibitors in rheumatoid arthritis}, author={Avci AB and Feist E and Burmester GR}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii11-ii16}}"
+                }
+            },
+            {
+                "_id": "33950231",
+                "pmid": 33950231,
+                "pmcid": "PMC8098107",
+                "title": "Clinical use of Jak 1 inhibitors for rheumatoid arthritis",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Nash P"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.1093/rheumatology/keab265",
+                "meta_date_publication": "2021 May 5",
+                "meta_volume": "60",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "ii31-ii38",
+                "score": 50287.22,
+                "text_hl": "Newer generations of Jak inhibitors, like @<m>CHEMICAL_upadacitinib</m> @CHEMICAL_MESH:C000613732 @@@upadacitinib@@@ and @CHEMICAL_GLPG0634 @CHEMICAL_MESH:C584571 @@@filgotinib@@@, target @<m>GENE_JAK1</m> @GENE_3716 @@@Jak 1@@@ selectively with the aim of maximizing efficacy and to improve safety. ",
+                "citations": {
+                    "NLM": "Nash P. Clinical use of Jak 1 inhibitors for rheumatoid arthritis Rheumatology (Oxford). 2021 May 5;60(Suppl 2):ii31-ii38. PMID: 33950231",
+                    "BibTeX": "@article{33950231, title={Clinical use of Jak 1 inhibitors for rheumatoid arthritis}, author={Nash P}, journal={Rheumatology (Oxford)}, volume={60}, number={Suppl 2}, pages={ii31-ii38}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Clin Cosmet Investig Dermatol",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "J Dermatol",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "J Dermatolog Treat",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "J Clin Pharmacol",
+                        "type": "int",
+                        "value": 7
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 265
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Case Reports",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 16
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 77
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 281,
+        "total_pages": 29
+    }
+}

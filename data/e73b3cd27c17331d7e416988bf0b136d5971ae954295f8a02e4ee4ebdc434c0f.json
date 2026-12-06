@@ -1,0 +1,430 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_baricitinib%7C%40GENE_JAK1&page=1",
+    "retrieved_at": "2026-12-05T23:30:20.833862+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35578304",
+                "pmid": 35578304,
+                "pmcid": "PMC9109322",
+                "title": "Baricitinib decreases anti-dsDNA in patients with systemic lupus erythematosus: results from a phase II double-blind, randomized, placebo-controlled trial",
+                "journal": "Arthritis Res Ther",
+                "authors": [
+                    "D\u00f6rner T",
+                    "van Vollenhoven RF",
+                    "Doria A",
+                    "Jia B",
+                    "Ross Terres JA",
+                    "Silk ME",
+                    "de Bono S",
+                    "Fischer P",
+                    "Wallace DJ"
+                ],
+                "date": "2022-05-16T00:00:00Z",
+                "doi": "10.1186/s13075-022-02794-x",
+                "meta_date_publication": "2022 May 16",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "112",
+                "score": 50293.457,
+                "text_hl": "Thus, through its inhibition of @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@GENE_JAK2 @GENE_3717 @@@JAK2@@@ signaling, @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ may exert downstream effects on B cell activity, thereby mediating its effect on clinical symptoms in @DISEASE_Lupus_Erythematosus_Systemic @DISEASE_MESH:D008180 @@@SLE@@@.",
+                "citations": {
+                    "NLM": "D\u00f6rner T, van Vollenhoven RF, Doria A, Jia B, Ross Terres JA, Silk ME, de Bono S, Fischer P, Wallace DJ. Baricitinib decreases anti-dsDNA in patients with systemic lupus erythematosus: results from a phase II double-blind, randomized, placebo-controlled trial Arthritis Res Ther. 2022 May 16;24(1):112. PMID: 35578304",
+                    "BibTeX": "@article{35578304, title={Baricitinib decreases anti-dsDNA in patients with systemic lupus erythematosus: results from a phase II double-blind, randomized, placebo-controlled trial}, author={D\u00f6rner T and van Vollenhoven RF and Doria A and Jia B and Ross Terres JA and Silk ME and de Bono S and Fischer P and Wallace DJ}, journal={Arthritis Res Ther}, volume={24}, number={1}, pages={112}}"
+                }
+            },
+            {
+                "_id": "35224383",
+                "pmid": 35224383,
+                "pmcid": "PMC8867477",
+                "title": "Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sk MF",
+                    "Jonniya NA",
+                    "Roy R",
+                    "Kar P"
+                ],
+                "date": "2022-02-09T00:00:00Z",
+                "doi": "10.1021/acsomega.1c06715",
+                "meta_date_publication": "2022 Feb 22",
+                "meta_volume": "7",
+                "meta_issue": "7",
+                "meta_pages": "6195-6209",
+                "score": 50293.152,
+                "text_hl": "The @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ complex shows the highest probability of the highest-ranked community, indicating a compact network of the @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@/@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ complex, consistent with its higher stability than the rest of the four systems. ",
+                "citations": {
+                    "NLM": "Sk MF, Jonniya NA, Roy R, Kar P. Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1 ACS Omega. 2022 Feb 22;7(7):6195-6209. PMID: 35224383",
+                    "BibTeX": "@article{35224383, title={Unraveling the Molecular Mechanism of Recognition of Selected Next-Generation Antirheumatoid Arthritis Inhibitors by Janus Kinase 1}, author={Sk MF and Jonniya NA and Roy R and Kar P}, journal={ACS Omega}, volume={7}, number={7}, pages={6195-6209}}"
+                }
+            },
+            {
+                "_id": "34828623",
+                "pmid": 34828623,
+                "pmcid": "PMC8623121",
+                "title": "Baricitinib: The First Jak Inhibitor Approved in Europe for the Treatment of Moderate to Severe Atopic Dermatitis in Adult Patients",
+                "journal": "Healthcare (Basel)",
+                "authors": [
+                    "Radi G",
+                    "Simonetti O",
+                    "Rizzetto G",
+                    "Diotallevi F",
+                    "Molinelli E",
+                    "Offidani A"
+                ],
+                "date": "2021-11-18T00:00:00Z",
+                "doi": "10.3390/healthcare9111575",
+                "meta_date_publication": "2021 Nov 18",
+                "meta_volume": "9",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 50290.38,
+                "text_hl": "...@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Baricitinib@@@ is the first JAK inhibitor (selective and reversible inhibitor of @<m>GENE_JAK1</m> @GENE_3716 @@@JAK 1@@@ and @GENE_JAK2 @GENE_3717 @@@JAK2@@@) that has been approved in Europe by EMA on 17 September 2020 for the treatment of moderate to severe @DISEASE_Dermatitis_Atopic @DISEASE_MESH:D003876 @@@AD@@@. ",
+                "citations": {
+                    "NLM": "Radi G, Simonetti O, Rizzetto G, Diotallevi F, Molinelli E, Offidani A. Baricitinib: The First Jak Inhibitor Approved in Europe for the Treatment of Moderate to Severe Atopic Dermatitis in Adult Patients Healthcare (Basel). 2021 Nov 18;9(11):. PMID: 34828623",
+                    "BibTeX": "@article{34828623, title={Baricitinib: The First Jak Inhibitor Approved in Europe for the Treatment of Moderate to Severe Atopic Dermatitis in Adult Patients}, author={Radi G and Simonetti O and Rizzetto G and Diotallevi F and Molinelli E and Offidani A}, journal={Healthcare (Basel)}, volume={9}, number={11}}"
+                }
+            },
+            {
+                "_id": "35733864",
+                "pmid": 35733864,
+                "pmcid": "PMC9208297",
+                "title": "JAK1/2 Inhibitor Baricitinib Improves Skin Fibrosis and Digital Ulcers in Systemic Sclerosis",
+                "journal": "Front Med (Lausanne)",
+                "authors": [
+                    "Hou Z",
+                    "Su X",
+                    "Han G",
+                    "Xue R",
+                    "Chen Y",
+                    "Chen Y",
+                    "Wang H",
+                    "Yang B",
+                    "Liang Y",
+                    "Ji S"
+                ],
+                "date": "2022-06-06T00:00:00Z",
+                "doi": "10.3389/fmed.2022.859330",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "859330",
+                "score": 50289.633,
+                "text_hl": "Our results indicate that selective @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ and @GENE_JAK2 @GENE_3717 @@@JAK2@@@ inhibitor alleviates @DISEASE_Fibrosis @DISEASE_MESH:D005355 @@@skin fibrosis@@@, and oral JAK1/2 inhibitor @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ is a potentially effective treatment for @DISEASE_Scleroderma_Diffuse @DISEASE_MESH:D045743 @@@dcSSc@@@ @SPECIES_9606 @@@patients@@@ with @DISEASE_Fibrosis @DISEASE_MESH:D005355 @@@skin fibrosis@@@ and @DISEASE_digital_ulcers @DISEASE_MESH:C000721267 @@@DU@@@. ",
+                "citations": {
+                    "NLM": "Hou Z, Su X, Han G, Xue R, Chen Y, Chen Y, Wang H, Yang B, Liang Y, Ji S. JAK1/2 Inhibitor Baricitinib Improves Skin Fibrosis and Digital Ulcers in Systemic Sclerosis Front Med (Lausanne). 2022;9():859330. PMID: 35733864",
+                    "BibTeX": "@article{35733864, title={JAK1/2 Inhibitor Baricitinib Improves Skin Fibrosis and Digital Ulcers in Systemic Sclerosis}, author={Hou Z and Su X and Han G and Xue R and Chen Y and Chen Y and Wang H and Yang B and Liang Y and Ji S}, journal={Front Med (Lausanne)}, volume={9}, pages={859330}}"
+                }
+            },
+            {
+                "_id": "35330989",
+                "pmid": 35330989,
+                "pmcid": "PMC8939862",
+                "title": "Application of Baricitinib in Dermatology",
+                "journal": "J Inflamm Res",
+                "authors": [
+                    "Zhang J",
+                    "Qi F",
+                    "Dong J",
+                    "Tan Y",
+                    "Gao L",
+                    "Liu F"
+                ],
+                "date": "2022-03-18T00:00:00Z",
+                "doi": "10.2147/JIR.S356316",
+                "meta_date_publication": "2022",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1935-1941",
+                "score": 50284.645,
+                "text_hl": "@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Baricitinib@@@ mainly acts on @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ and @GENE_JAK2 @GENE_3717 @@@JAK2@@@ subtypes and has a weak potency against other subtypes. ",
+                "citations": {
+                    "NLM": "Zhang J, Qi F, Dong J, Tan Y, Gao L, Liu F. Application of Baricitinib in Dermatology J Inflamm Res. 2022;15():1935-1941. PMID: 35330989",
+                    "BibTeX": "@article{35330989, title={Application of Baricitinib in Dermatology}, author={Zhang J and Qi F and Dong J and Tan Y and Gao L and Liu F}, journal={J Inflamm Res}, volume={15}, pages={1935-1941}}"
+                }
+            },
+            {
+                "_id": "38701735",
+                "pmid": 38701735,
+                "title": "Baricitinib protects ICIs-related myocarditis by targeting JAK1/STAT3 to regulate Macrophage polarization.",
+                "journal": "Cytokine",
+                "authors": [
+                    "Wang X",
+                    "Chen J",
+                    "Shen Y",
+                    "Zhang H",
+                    "Xu Y",
+                    "Zhang J",
+                    "Cheng L"
+                ],
+                "date": "2024-07-01T00:00:00Z",
+                "doi": "10.1016/j.cyto.2024.156620",
+                "meta_date_publication": "2024 Jul",
+                "meta_volume": "179",
+                "meta_issue": "",
+                "meta_pages": "156620",
+                "score": 50282.367,
+                "text_hl": "@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Baricitinib@@@ protects ICIs-related myocarditis by targeting @<m>GENE_JAK1</m> @GENE_16451 @@@JAK1@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ to regulate Macrophage polarization.",
+                "citations": {
+                    "NLM": "Wang X, Chen J, Shen Y, Zhang H, Xu Y, Zhang J, Cheng L. Baricitinib protects ICIs-related myocarditis by targeting JAK1/STAT3 to regulate Macrophage polarization. Cytokine. 2024 Jul;179():156620. PMID: 38701735",
+                    "BibTeX": "@article{38701735, title={Baricitinib protects ICIs-related myocarditis by targeting JAK1/STAT3 to regulate Macrophage polarization.}, author={Wang X and Chen J and Shen Y and Zhang H and Xu Y and Zhang J and Cheng L}, journal={Cytokine}, volume={179}, pages={156620}}"
+                }
+            },
+            {
+                "_id": "34274356",
+                "pmid": 34274356,
+                "title": "The JAK1/2 inhibitor baricitinib suppresses eosinophil effector function and restricts allergen-induced airway eosinophilia.",
+                "journal": "Biochem Pharmacol",
+                "authors": [
+                    "Luschnig P",
+                    "Kienzl M",
+                    "Roula D",
+                    "Pilic J",
+                    "Atallah R",
+                    "Heinemann A",
+                    "Sturm EM"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.1016/j.bcp.2021.114690",
+                "meta_date_publication": "2021 Oct",
+                "meta_volume": "192",
+                "meta_issue": "",
+                "meta_pages": "114690",
+                "score": 50278.355,
+                "text_hl": "The @<m>GENE_JAK1</m> @GENE_16451;16452 @@@JAK1/2@@@ inhibitor @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ suppresses eosinophil effector function and restricts allergen-induced @DISEASE_Eosinophilia @DISEASE_MESH:D004802 @@@airway eosinophilia@@@.",
+                "citations": {
+                    "NLM": "Luschnig P, Kienzl M, Roula D, Pilic J, Atallah R, Heinemann A, Sturm EM. The JAK1/2 inhibitor baricitinib suppresses eosinophil effector function and restricts allergen-induced airway eosinophilia. Biochem Pharmacol. 2021 Oct;192():114690. PMID: 34274356",
+                    "BibTeX": "@article{34274356, title={The JAK1/2 inhibitor baricitinib suppresses eosinophil effector function and restricts allergen-induced airway eosinophilia.}, author={Luschnig P and Kienzl M and Roula D and Pilic J and Atallah R and Heinemann A and Sturm EM}, journal={Biochem Pharmacol}, volume={192}, pages={114690}}"
+                }
+            },
+            {
+                "_id": "34379541",
+                "pmid": 34379541,
+                "title": "Baricitinib for the treatment of atopic dermatitis.",
+                "journal": "J Dermatolog Treat",
+                "authors": [
+                    "Melo A",
+                    "Carrascosa JM",
+                    "Torres T"
+                ],
+                "date": "2022-08-01T00:00:00Z",
+                "doi": "10.1080/09546634.2021.1967268",
+                "meta_date_publication": "2022 Aug",
+                "meta_volume": "33",
+                "meta_issue": "5",
+                "meta_pages": "2404-2413",
+                "score": 50278.348,
+                "text_hl": "The increasing knowledge of the pathophysiology of @DISEASE_Alzheimer_Disease @DISEASE_MESH:D000544 @@@AD@@@ and the role of the Janus kinase (JAK) and signal transducer and activator of transcription (STAT) pathway in the development and maintenance of @DISEASE_Alzheimer_Disease @DISEASE_MESH:D000544 @@@AD@@@, has led to the development of agents blocking this intracellular signaling pathway, the JAK inhibitors. @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Baricitinib@@@ shows high selectivity for @<m>GENE_JAK1</m> @GENE_3716 @@@JAK1@@@ and @GENE_JAK2 @GENE_3717 @@@JAK2@@@, making it appealing for the treatment of this condition. ",
+                "citations": {
+                    "NLM": "Melo A, Carrascosa JM, Torres T. Baricitinib for the treatment of atopic dermatitis. J Dermatolog Treat. 2022 Aug;33(5):2404-2413. PMID: 34379541",
+                    "BibTeX": "@article{34379541, title={Baricitinib for the treatment of atopic dermatitis.}, author={Melo A and Carrascosa JM and Torres T}, journal={J Dermatolog Treat}, volume={33}, number={5}, pages={2404-2413}}"
+                }
+            },
+            {
+                "_id": "43004054",
+                "pmid": 43004054,
+                "title": "Baricitinib Ameliorates Cutaneous Leukocytoclastic Angiitis in Rats.",
+                "journal": "Pharmacol Res Perspect",
+                "authors": [
+                    "Arata Y",
+                    "Ogawa N",
+                    "Arai S",
+                    "Abe T",
+                    "Sasaki A",
+                    "Fukuyama M",
+                    "Miyatake H",
+                    "Takai K",
+                    "Washio C",
+                    "Ogawa H",
+                    "Hori I",
+                    "Nishibata Y",
+                    "Masuda S",
+                    "Tomaru U",
+                    "Kawakami T",
+                    "Ishizu A"
+                ],
+                "date": "2026-12-01T00:00:00Z",
+                "doi": "10.1002/prp2.70351",
+                "meta_date_publication": "2026 Dec",
+                "meta_volume": "14",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 50278.277,
+                "text_hl": "Interestingly, @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@baricitinib@@@ suppressed leukocytoclastosis particularly, suggesting that @<m>GENE_JAK1</m> @GENE_84598 @@@JAK1@@@ or @GENE_JAK2 @GENE_24514 @@@JAK2@@@ might be implicated in the mechanism underlying leukocytoclastosis. ",
+                "citations": {
+                    "NLM": "Arata Y, Ogawa N, Arai S, Abe T, Sasaki A, Fukuyama M, Miyatake H, Takai K, Washio C, Ogawa H, Hori I, Nishibata Y, Masuda S, Tomaru U, Kawakami T, Ishizu A. Baricitinib Ameliorates Cutaneous Leukocytoclastic Angiitis in Rats. Pharmacol Res Perspect. 2026 Dec;14(6):. PMID: 43004054",
+                    "BibTeX": "@article{43004054, title={Baricitinib Ameliorates Cutaneous Leukocytoclastic Angiitis in Rats.}, author={Arata Y and Ogawa N and Arai S and Abe T and Sasaki A and Fukuyama M and Miyatake H and Takai K and Washio C and Ogawa H and Hori I and Nishibata Y and Masuda S and Tomaru U and Kawakami T and Ishizu A}, journal={Pharmacol Res Perspect}, volume={14}, number={6}}"
+                }
+            },
+            {
+                "_id": "40441588",
+                "pmid": 40441588,
+                "title": "JAK1/JAK2 inhibitor baricitinib ameliorates sepsis-induced acute kidney injury in rats.",
+                "journal": "Eur J Pharmacol",
+                "authors": [
+                    "\u00c7ak\u0131r M",
+                    "Tarak\u00e7\u0131 B",
+                    "Ayd\u0131n A",
+                    "Bircan B",
+                    "F\u0131rat S",
+                    "\u015eekerci G"
+                ],
+                "date": "2025-05-27T00:00:00Z",
+                "doi": "10.1016/j.ejphar.2025.177770",
+                "meta_date_publication": "2025 May 27",
+                "meta_volume": "1002",
+                "meta_issue": "",
+                "meta_pages": "177770",
+                "score": 50278.133,
+                "text_hl": "...BACKGROUND: @<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Baricitinib@@@ (@<m>CHEMICAL_baricitinib</m> @CHEMICAL_MESH:C000596027 @@@Bar@@@), used in the management of @DISEASE_Arthritis_Rheumatoid @DISEASE_MESH:D001172 @@@rheumatoid arthritis@@@, is a selective inhibitor of @<m>GENE_JAK1</m> @GENE_84598 @@@JAK1@@@/@GENE_JAK2 @GENE_24514 @@@JAK2@@@. ",
+                "citations": {
+                    "NLM": "\u00c7ak\u0131r M, Tarak\u00e7\u0131 B, Ayd\u0131n A, Bircan B, F\u0131rat S, \u015eekerci G. JAK1/JAK2 inhibitor baricitinib ameliorates sepsis-induced acute kidney injury in rats. Eur J Pharmacol. 2025 May 27;1002():177770. PMID: 40441588",
+                    "BibTeX": "@article{40441588, title={JAK1/JAK2 inhibitor baricitinib ameliorates sepsis-induced acute kidney injury in rats.}, author={\u00c7ak\u0131r M and Tarak\u00e7\u0131 B and Ayd\u0131n A and Bircan B and F\u0131rat S and \u015eekerci G}, journal={Eur J Pharmacol}, volume={1002}, pages={177770}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Arthritis Rheumatol",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Clin Exp Rheumatol",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Br J Dermatol",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Front Med (Lausanne)",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 176,
+        "total_pages": 18
+    }
+}

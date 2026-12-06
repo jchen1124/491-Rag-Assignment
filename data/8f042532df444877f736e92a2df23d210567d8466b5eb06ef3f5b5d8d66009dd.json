@@ -1,0 +1,440 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Cisplatin%7C%40GENE_BRCA1&page=1",
+    "retrieved_at": "2026-12-05T23:46:13.327445+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "40720252",
+                "pmid": 40720252,
+                "title": "beta-TrCP overexpression enhances cisplatin sensitivity by depleting BRCA1.",
+                "journal": "Mol Oncol",
+                "authors": [
+                    "Jim\u00e9nez-Guerrero R",
+                    "Belmonte-Fern\u00e1ndez A",
+                    "Gonz\u00e1lez-Moreno M",
+                    "Rodr\u00edguez-Cordero L",
+                    "P\u00e9rez-Valderrama B",
+                    "Herrero-Ru\u00edz J",
+                    "Romero F",
+                    "S\u00e1ez C",
+                    "Jap\u00f3n M\u00c1"
+                ],
+                "date": "2025-07-28T00:00:00Z",
+                "doi": "10.1002/1878-0261.70089",
+                "meta_date_publication": "2025 Jul 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50266.836,
+                "text_hl": "@GENE_BTRC @GENE_8945 @@@beta-TrCP@@@ overexpression enhances @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ sensitivity by depleting @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@.",
+                "citations": {
+                    "NLM": "Jim\u00e9nez-Guerrero R, Belmonte-Fern\u00e1ndez A, Gonz\u00e1lez-Moreno M, Rodr\u00edguez-Cordero L, P\u00e9rez-Valderrama B, Herrero-Ru\u00edz J, Romero F, S\u00e1ez C, Jap\u00f3n M\u00c1. beta-TrCP overexpression enhances cisplatin sensitivity by depleting BRCA1. Mol Oncol. 2025 Jul 28;():. PMID: 40720252",
+                    "BibTeX": "@article{40720252, title={beta-TrCP overexpression enhances cisplatin sensitivity by depleting BRCA1.}, author={Jim\u00e9nez-Guerrero R and Belmonte-Fern\u00e1ndez A and Gonz\u00e1lez-Moreno M and Rodr\u00edguez-Cordero L and P\u00e9rez-Valderrama B and Herrero-Ru\u00edz J and Romero F and S\u00e1ez C and Jap\u00f3n M\u00c1}, journal={Mol Oncol}}"
+                }
+            },
+            {
+                "_id": "20603439",
+                "pmid": 20603439,
+                "title": "BRCA1 mRNA expression and outcome to neoadjuvant cisplatin-based chemotherapy in bladder cancer.",
+                "journal": "Ann Oncol",
+                "authors": [
+                    "Font A",
+                    "Taron M",
+                    "Gago JL",
+                    "Costa C",
+                    "S\u00e1nchez JJ",
+                    "Carrato C",
+                    "Mora M",
+                    "Celiz P",
+                    "Perez L",
+                    "Rodr\u00edguez D",
+                    "Gimenez-Capitan A",
+                    "Quiroga V",
+                    "Benlloch S",
+                    "Ibarz L",
+                    "Rosell R"
+                ],
+                "date": "2011-01-01T00:00:00Z",
+                "doi": "10.1093/annonc/mdq333",
+                "meta_date_publication": "2011 Jan",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "139-144",
+                "score": 50062.82,
+                "text_hl": "@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ mRNA expression and outcome to neoadjuvant @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@-based chemotherapy in @DISEASE_Urinary_Bladder_Neoplasms @DISEASE_MESH:D001749 @@@bladder cancer@@@.",
+                "citations": {
+                    "NLM": "Font A, Taron M, Gago JL, Costa C, S\u00e1nchez JJ, Carrato C, Mora M, Celiz P, Perez L, Rodr\u00edguez D, Gimenez-Capitan A, Quiroga V, Benlloch S, Ibarz L, Rosell R. BRCA1 mRNA expression and outcome to neoadjuvant cisplatin-based chemotherapy in bladder cancer. Ann Oncol. 2011 Jan;22(1):139-144. PMID: 20603439",
+                    "BibTeX": "@article{20603439, title={BRCA1 mRNA expression and outcome to neoadjuvant cisplatin-based chemotherapy in bladder cancer.}, author={Font A and Taron M and Gago JL and Costa C and S\u00e1nchez JJ and Carrato C and Mora M and Celiz P and Perez L and Rodr\u00edguez D and Gimenez-Capitan A and Quiroga V and Benlloch S and Ibarz L and Rosell R}, journal={Ann Oncol}, volume={22}, number={1}, pages={139-144}}"
+                }
+            },
+            {
+                "_id": "19690636",
+                "pmid": 19690636,
+                "pmcid": "PMC2716781",
+                "title": "BRCA1 Expression is an Important Biomarker for Chemosensitivity: Suppression of BRCA1 Increases the Apoptosis via Up-regulation of p53 and p21 During Cisplatin Treatment in Ovarian Cancer Cells",
+                "journal": "Biomark Insights",
+                "authors": [
+                    "Horiuchi A",
+                    "Wang C",
+                    "Kikuchi N",
+                    "Osada R",
+                    "Nikaido T",
+                    "Konishi I"
+                ],
+                "date": "2007-03-02T00:00:00Z",
+                "meta_date_publication": "2007 Mar 2",
+                "meta_volume": "1",
+                "meta_issue": "",
+                "meta_pages": "49-59",
+                "score": 50061.656,
+                "text_hl": "...Suppression of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ results in an increase of apoptosis under @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ treatment",
+                "citations": {
+                    "NLM": "Horiuchi A, Wang C, Kikuchi N, Osada R, Nikaido T, Konishi I. BRCA1 Expression is an Important Biomarker for Chemosensitivity: Suppression of BRCA1 Increases the Apoptosis via Up-regulation of p53 and p21 During Cisplatin Treatment in Ovarian Cancer Cells Biomark Insights. 2007 Mar 2;1():49-59. PMID: 19690636",
+                    "BibTeX": "@article{19690636, title={BRCA1 Expression is an Important Biomarker for Chemosensitivity: Suppression of BRCA1 Increases the Apoptosis via Up-regulation of p53 and p21 During Cisplatin Treatment in Ovarian Cancer Cells}, author={Horiuchi A and Wang C and Kikuchi N and Osada R and Nikaido T and Konishi I}, journal={Biomark Insights}, volume={1}, pages={49-59}}"
+                }
+            },
+            {
+                "_id": "24168967",
+                "pmid": 24168967,
+                "title": "miR-9 regulation of BRCA1 and ovarian cancer sensitivity to cisplatin and PARP inhibition.",
+                "journal": "J Natl Cancer Inst",
+                "authors": [
+                    "Sun C",
+                    "Li N",
+                    "Yang Z",
+                    "Zhou B",
+                    "He Y",
+                    "Weng D",
+                    "Fang Y",
+                    "Wu P",
+                    "Chen P",
+                    "Yang X",
+                    "Ma D",
+                    "Zhou J",
+                    "Chen G"
+                ],
+                "date": "2013-11-20T00:00:00Z",
+                "doi": "10.1093/jnci/djt302",
+                "meta_date_publication": "2013 Nov 20",
+                "meta_volume": "105",
+                "meta_issue": "22",
+                "meta_pages": "1750-8",
+                "score": 50059.492,
+                "text_hl": "miR-9 regulation of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ and @DISEASE_Ovarian_Neoplasms @DISEASE_MESH:D010051 @@@ovarian cancer@@@ sensitivity to @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ and @GENE_PARP1 @GENE_142 @@@PARP@@@ inhibition.",
+                "citations": {
+                    "NLM": "Sun C, Li N, Yang Z, Zhou B, He Y, Weng D, Fang Y, Wu P, Chen P, Yang X, Ma D, Zhou J, Chen G. miR-9 regulation of BRCA1 and ovarian cancer sensitivity to cisplatin and PARP inhibition. J Natl Cancer Inst. 2013 Nov 20;105(22):1750-8. PMID: 24168967",
+                    "BibTeX": "@article{24168967, title={miR-9 regulation of BRCA1 and ovarian cancer sensitivity to cisplatin and PARP inhibition.}, author={Sun C and Li N and Yang Z and Zhou B and He Y and Weng D and Fang Y and Wu P and Chen P and Yang X and Ma D and Zhou J and Chen G}, journal={J Natl Cancer Inst}, volume={105}, number={22}, pages={1750-8}}"
+                }
+            },
+            {
+                "_id": "20100965",
+                "pmid": 20100965,
+                "title": "Efficacy of neoadjuvant Cisplatin in triple-negative breast cancer.",
+                "journal": "J Clin Oncol",
+                "authors": [
+                    "Silver DP",
+                    "Richardson AL",
+                    "Eklund AC",
+                    "Wang ZC",
+                    "Szallasi Z",
+                    "Li Q",
+                    "Juul N",
+                    "Leong CO",
+                    "Calogrias D",
+                    "Buraimoh A",
+                    "Fatima A",
+                    "Gelman RS",
+                    "Ryan PD",
+                    "Tung NM",
+                    "De Nicolo A",
+                    "Ganesan S",
+                    "Miron A",
+                    "Colin C",
+                    "Sgroi DC",
+                    "Ellisen LW",
+                    "Winer EP",
+                    "Garber JE"
+                ],
+                "date": "2010-03-01T00:00:00Z",
+                "doi": "10.1200/JCO.2009.22.4725",
+                "meta_date_publication": "2010 Mar 1",
+                "meta_volume": "28",
+                "meta_issue": "7",
+                "meta_pages": "1145-53",
+                "score": 50057.43,
+                "text_hl": "Decreased @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ expression may identify subsets of TNBCs that are @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ sensitive. ",
+                "citations": {
+                    "NLM": "Silver DP, Richardson AL, Eklund AC, Wang ZC, Szallasi Z, Li Q, Juul N, Leong CO, Calogrias D, Buraimoh A, Fatima A, Gelman RS, Ryan PD, Tung NM, De Nicolo A, Ganesan S, Miron A, Colin C, Sgroi DC, Ellisen LW, Winer EP, Garber JE. Efficacy of neoadjuvant Cisplatin in triple-negative breast cancer. J Clin Oncol. 2010 Mar 1;28(7):1145-53. PMID: 20100965",
+                    "BibTeX": "@article{20100965, title={Efficacy of neoadjuvant Cisplatin in triple-negative breast cancer.}, author={Silver DP and Richardson AL and Eklund AC and Wang ZC and Szallasi Z and Li Q and Juul N and Leong CO and Calogrias D and Buraimoh A and Fatima A and Gelman RS and Ryan PD and Tung NM and De Nicolo A and Ganesan S and Miron A and Colin C and Sgroi DC and Ellisen LW and Winer EP and Garber JE}, journal={J Clin Oncol}, volume={28}, number={7}, pages={1145-53}}"
+                }
+            },
+            {
+                "_id": "15317748",
+                "pmid": 15317748,
+                "title": "BRCA1 mRNA expression levels as an indicator of chemoresistance in lung cancer.",
+                "journal": "Hum Mol Genet",
+                "authors": [
+                    "Taron M",
+                    "Rosell R",
+                    "Felip E",
+                    "Mendez P",
+                    "Souglakos J",
+                    "Ronco MS",
+                    "Queralt C",
+                    "Majo J",
+                    "Sanchez JM",
+                    "Sanchez JJ",
+                    "Maestre J"
+                ],
+                "date": "2004-10-15T00:00:00Z",
+                "doi": "10.1093/hmg/ddh260",
+                "meta_date_publication": "2004 Oct 15",
+                "meta_volume": "13",
+                "meta_issue": "20",
+                "meta_pages": "2443-9",
+                "score": 50055.953,
+                "text_hl": "@<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ plays a central role in DNA repair, and decreased @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ mRNA expression in the @SPECIES_9606 @@@human@@@ @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast cancer@@@ @CELLLINE_CVCL:0290 @@@HCC1937@@@ cell line caused @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ hypersensitivity, but the relation between @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ and survival in @DISEASE_Lung_Neoplasms @DISEASE_MESH:D008175 @@@lung cancer@@@ @SPECIES_9606 @@@patients@@@ has never been examined. ",
+                "citations": {
+                    "NLM": "Taron M, Rosell R, Felip E, Mendez P, Souglakos J, Ronco MS, Queralt C, Majo J, Sanchez JM, Sanchez JJ, Maestre J. BRCA1 mRNA expression levels as an indicator of chemoresistance in lung cancer. Hum Mol Genet. 2004 Oct 15;13(20):2443-9. PMID: 15317748",
+                    "BibTeX": "@article{15317748, title={BRCA1 mRNA expression levels as an indicator of chemoresistance in lung cancer.}, author={Taron M and Rosell R and Felip E and Mendez P and Souglakos J and Ronco MS and Queralt C and Majo J and Sanchez JM and Sanchez JJ and Maestre J}, journal={Hum Mol Genet}, volume={13}, number={20}, pages={2443-9}}"
+                }
+            },
+            {
+                "_id": "21875488",
+                "pmid": 21875488,
+                "title": "[Relationship between BRCA1 mRNA expression in tumor cells from malignant effusions and chemosensitivity to cisplatin in patients with metastatic malignant effusions].",
+                "journal": "Zhonghua Zhong Liu Za Zhi",
+                "authors": [
+                    "Qian XP",
+                    "Liu BR",
+                    "Jiang M",
+                    "Hu J",
+                    "Yu LX",
+                    "Wang LF",
+                    "Hu WJ",
+                    "Zou ZY"
+                ],
+                "date": "2011-06-01T00:00:00Z",
+                "meta_date_publication": "2011 Jun",
+                "meta_volume": "33",
+                "meta_issue": "6",
+                "meta_pages": "457-60",
+                "score": 50054.582,
+                "text_hl": "The level of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ mRNA was negatively correlated with the chemosensitivity in terms of IC(50) of @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ (P < 0.001). ",
+                "citations": {
+                    "NLM": "Qian XP, Liu BR, Jiang M, Hu J, Yu LX, Wang LF, Hu WJ, Zou ZY. [Relationship between BRCA1 mRNA expression in tumor cells from malignant effusions and chemosensitivity to cisplatin in patients with metastatic malignant effusions]. Zhonghua Zhong Liu Za Zhi. 2011 Jun;33(6):457-60. PMID: 21875488",
+                    "BibTeX": "@article{21875488, title={[Relationship between BRCA1 mRNA expression in tumor cells from malignant effusions and chemosensitivity to cisplatin in patients with metastatic malignant effusions].}, author={Qian XP and Liu BR and Jiang M and Hu J and Yu LX and Wang LF and Hu WJ and Zou ZY}, journal={Zhonghua Zhong Liu Za Zhi}, volume={33}, number={6}, pages={457-60}}"
+                }
+            },
+            {
+                "_id": "31807162",
+                "pmid": 31807162,
+                "pmcid": "PMC6876329",
+                "title": "The inhibitory effects of cisplatin-radiation combination treatment on malignant osteosarcoma MG-63 cells and BRCA1-p53 pathways are more efficient than single treatments",
+                "journal": "Oncol Lett",
+                "authors": [
+                    "Sun HB",
+                    "Wang HY",
+                    "Wu B",
+                    "Wang ZF",
+                    "Wang LZ",
+                    "Li FQ",
+                    "Wu JD",
+                    "Zhang LN"
+                ],
+                "date": "2019-12-01T00:00:00Z",
+                "doi": "10.3892/ol.2019.11019",
+                "meta_date_publication": "2019 Dec",
+                "meta_volume": "18",
+                "meta_issue": "6",
+                "meta_pages": "6385-6396",
+                "score": 50053.797,
+                "text_hl": "Effects of radiation and @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ on the expression levels of @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@, @GENE_TP53 @GENE_7157 @@@",
+                "citations": {
+                    "NLM": "Sun HB, Wang HY, Wu B, Wang ZF, Wang LZ, Li FQ, Wu JD, Zhang LN. The inhibitory effects of cisplatin-radiation combination treatment on malignant osteosarcoma MG-63 cells and BRCA1-p53 pathways are more efficient than single treatments Oncol Lett. 2019 Dec;18(6):6385-6396. PMID: 31807162",
+                    "BibTeX": "@article{31807162, title={The inhibitory effects of cisplatin-radiation combination treatment on malignant osteosarcoma MG-63 cells and BRCA1-p53 pathways are more efficient than single treatments}, author={Sun HB and Wang HY and Wu B and Wang ZF and Wang LZ and Li FQ and Wu JD and Zhang LN}, journal={Oncol Lett}, volume={18}, number={6}, pages={6385-6396}}"
+                }
+            },
+            {
+                "_id": "21854619",
+                "pmid": 21854619,
+                "pmcid": "PMC3175148",
+                "title": "The effect of the histone deacetylase inhibitor M344 on BRCA1 expression in breast and ovarian cancer cells",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Weberpals JI",
+                    "O'Brien AM",
+                    "Niknejad N",
+                    "Garbuio KD",
+                    "Clark-Knowles KV",
+                    "Dimitroulakos J"
+                ],
+                "date": "2011-08-19T00:00:00Z",
+                "doi": "10.1186/1475-2867-11-29",
+                "meta_date_publication": "2011 Aug 19",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "29",
+                "score": 50053.492,
+                "text_hl": "With @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ treatment, there was an increase in @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ DNA bound to acetylated histones. ",
+                "citations": {
+                    "NLM": "Weberpals JI, O'Brien AM, Niknejad N, Garbuio KD, Clark-Knowles KV, Dimitroulakos J. The effect of the histone deacetylase inhibitor M344 on BRCA1 expression in breast and ovarian cancer cells Cancer Cell Int. 2011 Aug 19;11(1):29. PMID: 21854619",
+                    "BibTeX": "@article{21854619, title={The effect of the histone deacetylase inhibitor M344 on BRCA1 expression in breast and ovarian cancer cells}, author={Weberpals JI and O'Brien AM and Niknejad N and Garbuio KD and Clark-Knowles KV and Dimitroulakos J}, journal={Cancer Cell Int}, volume={11}, number={1}, pages={29}}"
+                }
+            },
+            {
+                "_id": "25992773",
+                "pmid": 25992773,
+                "pmcid": "PMC4546479",
+                "title": "Pit-1 inhibits BRCA1 and sensitizes human breast tumors to cisplatin and vitamin D treatment",
+                "journal": "Oncotarget",
+                "authors": [
+                    "Seoane S",
+                    "Arias E",
+                    "Sigueiro R",
+                    "Sendon-Lago J",
+                    "Martinez-Ordo\u00f1ez A",
+                    "Castelao E",
+                    "Eir\u00f3 N",
+                    "Garcia-Caballero T",
+                    "Macia M",
+                    "Lopez-Lopez R",
+                    "Maestro M",
+                    "Vizoso F",
+                    "Mouri\u00f1o A",
+                    "Perez-Fernandez R"
+                ],
+                "date": "2015-06-10T00:00:00Z",
+                "doi": "10.18632/oncotarget.3894",
+                "meta_date_publication": "2015 Jun 10",
+                "meta_volume": "6",
+                "meta_issue": "16",
+                "meta_pages": "14456-71",
+                "score": 50051.953,
+                "text_hl": "@GENE_POU1F1 @GENE_5449 @@@Pit-1@@@ inhibits @<m>GENE_BRCA1</m> @GENE_672 @@@BRCA1@@@ and sensitizes @SPECIES_9606 @@@human@@@ @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast tumors@@@ to @<m>CHEMICAL_Cisplatin</m> @CHEMICAL_MESH:D002945 @@@cisplatin@@@ and @CHEMICAL_Vitamin_D @CHEMICAL_MESH:D014807 @@@vitamin D@@@ treatment",
+                "citations": {
+                    "NLM": "Seoane S, Arias E, Sigueiro R, Sendon-Lago J, Martinez-Ordo\u00f1ez A, Castelao E, Eir\u00f3 N, Garcia-Caballero T, Macia M, Lopez-Lopez R, Maestro M, Vizoso F, Mouri\u00f1o A, Perez-Fernandez R. Pit-1 inhibits BRCA1 and sensitizes human breast tumors to cisplatin and vitamin D treatment Oncotarget. 2015 Jun 10;6(16):14456-71. PMID: 25992773",
+                    "BibTeX": "@article{25992773, title={Pit-1 inhibits BRCA1 and sensitizes human breast tumors to cisplatin and vitamin D treatment}, author={Seoane S and Arias E and Sigueiro R and Sendon-Lago J and Martinez-Ordo\u00f1ez A and Castelao E and Eir\u00f3 N and Garcia-Caballero T and Macia M and Lopez-Lopez R and Maestro M and Vizoso F and Mouri\u00f1o A and Perez-Fernandez R}, journal={Oncotarget}, volume={6}, number={16}, pages={14456-71}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Oncol Lett",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Ann Oncol",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Anticancer Drugs",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Biomark Insights",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Breast Cancer Res Treat",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 19,
+        "total_pages": 2
+    }
+}

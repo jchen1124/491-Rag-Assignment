@@ -1,0 +1,474 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Adalimumab%7C%40GENE_TNF&page=1",
+    "retrieved_at": "2026-12-05T23:47:33.021412+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34880764",
+                "pmid": 34880764,
+                "pmcid": "PMC8645831",
+                "title": "Delanzomib, a Novel Proteasome Inhibitor, Combined With Adalimumab Drastically Ameliorates Collagen-Induced Arthritis in Rats by Improving and Prolonging the Anti-TNF-alpha Effect of Adalimumab",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Wang L",
+                    "Liu L",
+                    "Hong X",
+                    "Liu D",
+                    "Cheng Z"
+                ],
+                "date": "2021-11-22T00:00:00Z",
+                "doi": "10.3389/fphar.2021.782385",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "782385",
+                "score": 50285.105,
+                "text_hl": "The slower elimination of @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@ in @SPECIES_10116 @@@rats@@@ further prolonged the anti-@<m>GENE_TNF</m> @GENE_24835 @@@TNF-alpha@@@ effect of @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@. ",
+                "citations": {
+                    "NLM": "Wang L, Liu L, Hong X, Liu D, Cheng Z. Delanzomib, a Novel Proteasome Inhibitor, Combined With Adalimumab Drastically Ameliorates Collagen-Induced Arthritis in Rats by Improving and Prolonging the Anti-TNF-alpha Effect of Adalimumab Front Pharmacol. 2021;12():782385. PMID: 34880764",
+                    "BibTeX": "@article{34880764, title={Delanzomib, a Novel Proteasome Inhibitor, Combined With Adalimumab Drastically Ameliorates Collagen-Induced Arthritis in Rats by Improving and Prolonging the Anti-TNF-alpha Effect of Adalimumab}, author={Wang L and Liu L and Hong X and Liu D and Cheng Z}, journal={Front Pharmacol}, volume={12}, pages={782385}}"
+                }
+            },
+            {
+                "_id": "32651971",
+                "pmid": 32651971,
+                "pmcid": "PMC7861631",
+                "title": "Dose-dependent effects of adalimumab in neonatal rats with hypoxia/reoxygenation-induced intestinal damage",
+                "journal": "Bosn J Basic Med Sci",
+                "authors": [
+                    "Kocamaz H",
+                    "\u00d6zdemir \u00d6M",
+                    "T\u00fcrk N\u015e",
+                    "Enli Y",
+                    "\u015eahin B",
+                    "Ergin H"
+                ],
+                "date": "2021-02-01T00:00:00Z",
+                "doi": "10.17305/bjbms.2020.4823",
+                "meta_date_publication": "2021 Feb 1",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "33-38",
+                "score": 50281.785,
+                "text_hl": "However, the high-dose @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@ was not found to be significantly effective on the levels of @GENE_MPO @GENE_303413 @@@MPO@@@, @<m>GENE_TNF</m> @GENE_24835 @@@TNF-alpha@@@, TAC, TOC, and OSI. ",
+                "citations": {
+                    "NLM": "Kocamaz H, \u00d6zdemir \u00d6M, T\u00fcrk N\u015e, Enli Y, \u015eahin B, Ergin H. Dose-dependent effects of adalimumab in neonatal rats with hypoxia/reoxygenation-induced intestinal damage Bosn J Basic Med Sci. 2021 Feb 1;21(1):33-38. PMID: 32651971",
+                    "BibTeX": "@article{32651971, title={Dose-dependent effects of adalimumab in neonatal rats with hypoxia/reoxygenation-induced intestinal damage}, author={Kocamaz H and \u00d6zdemir \u00d6M and T\u00fcrk N\u015e and Enli Y and \u015eahin B and Ergin H}, journal={Bosn J Basic Med Sci}, volume={21}, number={1}, pages={33-38}}"
+                }
+            },
+            {
+                "_id": "34301319",
+                "pmid": 34301319,
+                "pmcid": "PMC8299604",
+                "title": "Differential impacts of TNFalpha inhibitors on the transcriptome of Th cells",
+                "journal": "Arthritis Res Ther",
+                "authors": [
+                    "Ho CH",
+                    "Silva AA",
+                    "Tomita B",
+                    "Weng HY",
+                    "Ho IC"
+                ],
+                "date": "2021-07-23T00:00:00Z",
+                "doi": "10.1186/s13075-021-02558-z",
+                "meta_date_publication": "2021 Jul 23",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "199",
+                "score": 50281.24,
+                "text_hl": "The unique effects of @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@ were not due to preferential neutralization of soluble @<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@ but instead were mediated by several distinct mechanisms independent or dependent of Fc-facilitated physical interaction between Th cells and @GENE_CD14 @GENE_929 @@@CD14@@@+ monocytes.",
+                "citations": {
+                    "NLM": "Ho CH, Silva AA, Tomita B, Weng HY, Ho IC. Differential impacts of TNFalpha inhibitors on the transcriptome of Th cells Arthritis Res Ther. 2021 Jul 23;23(1):199. PMID: 34301319",
+                    "BibTeX": "@article{34301319, title={Differential impacts of TNFalpha inhibitors on the transcriptome of Th cells}, author={Ho CH and Silva AA and Tomita B and Weng HY and Ho IC}, journal={Arthritis Res Ther}, volume={23}, number={1}, pages={199}}"
+                }
+            },
+            {
+                "_id": "34336477",
+                "pmid": 34336477,
+                "pmcid": "PMC8317671",
+                "title": "A Case of Adalimumab-Induced Granulomatous Interstitial Nephritis",
+                "journal": "Cureus",
+                "authors": [
+                    "Plant R",
+                    "Rafi Ahmed A",
+                    "Mchale T",
+                    "Giblin L"
+                ],
+                "date": "2021-06-28T00:00:00Z",
+                "doi": "10.7759/cureus.15986",
+                "meta_date_publication": "2021 Jun",
+                "meta_volume": "13",
+                "meta_issue": "6",
+                "meta_pages": "e15986",
+                "score": 50277.426,
+                "text_hl": "...@<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@Adalimumab@@@ is a monoclonal antibody targeting tumour necrosis factor-alpha (@<m>GENE_TNF</m> @GENE_7124 @@@TNF-alpha@@@) and is used for the treatment of numerous @DISEASE_Autoimmune_Diseases @DISEASE_MESH:D001327 @@@autoimmune conditions@@@. ",
+                "citations": {
+                    "NLM": "Plant R, Rafi Ahmed A, Mchale T, Giblin L. A Case of Adalimumab-Induced Granulomatous Interstitial Nephritis Cureus. 2021 Jun;13(6):e15986. PMID: 34336477",
+                    "BibTeX": "@article{34336477, title={A Case of Adalimumab-Induced Granulomatous Interstitial Nephritis}, author={Plant R and Rafi Ahmed A and Mchale T and Giblin L}, journal={Cureus}, volume={13}, number={6}, pages={e15986}}"
+                }
+            },
+            {
+                "_id": "34886761",
+                "pmid": 34886761,
+                "pmcid": "PMC8809985",
+                "title": "Preparation and characterization of a fully human monoclonal antibody specific for human tumor necrosis factor alpha",
+                "journal": "Bioengineered",
+                "authors": [
+                    "Liao X",
+                    "Liang H",
+                    "Pan J",
+                    "Zhang Q",
+                    "Niu J",
+                    "Xue C",
+                    "Ni J",
+                    "Cui D"
+                ],
+                "date": "2021-12-01T00:00:00Z",
+                "doi": "10.1080/21655979.2021.1967710",
+                "meta_date_publication": "2021 Dec",
+                "meta_volume": "12",
+                "meta_issue": "2",
+                "meta_pages": "10821-10834",
+                "score": 50275.793,
+                "text_hl": "(a) affinity of Haidalimumab and @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@Humira@@@. The KD (affinity constant) of Haidalimumab for @<m>GENE_TNF</m> @GENE_21926 @@@TNFalpha@@@ was 7.74 (+- 0.14) E-. ",
+                "citations": {
+                    "NLM": "Liao X, Liang H, Pan J, Zhang Q, Niu J, Xue C, Ni J, Cui D. Preparation and characterization of a fully human monoclonal antibody specific for human tumor necrosis factor alpha Bioengineered. 2021 Dec;12(2):10821-10834. PMID: 34886761",
+                    "BibTeX": "@article{34886761, title={Preparation and characterization of a fully human monoclonal antibody specific for human tumor necrosis factor alpha}, author={Liao X and Liang H and Pan J and Zhang Q and Niu J and Xue C and Ni J and Cui D}, journal={Bioengineered}, volume={12}, number={2}, pages={10821-10834}}"
+                }
+            },
+            {
+                "_id": "37274971",
+                "pmid": 37274971,
+                "pmcid": "PMC10235369",
+                "title": "Adalimumab (Humira ) Induced Recurrent Peritonsillar Abscess in A Patient Received Three Different Anti-TNF Therapies: A Case Report",
+                "journal": "Indian J Otolaryngol Head Neck Surg",
+                "authors": [
+                    "Vural S",
+                    "Ku\u015fdo\u011fan M",
+                    "Kaya HB",
+                    "\u0130kiz V",
+                    "Albayrak L"
+                ],
+                "date": "2023-06-01T00:00:00Z",
+                "doi": "10.1007/s12070-022-03203-0",
+                "meta_date_publication": "2023 Jun",
+                "meta_volume": "75",
+                "meta_issue": "2",
+                "meta_pages": "1013-1015",
+                "score": 50274.773,
+                "text_hl": "@<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@Adalimumab@@@ (@<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@Humira@@@ ) Induced Recurrent @DISEASE_Peritonsillar_Abscess @DISEASE_MESH:D000039 @@@Peritonsillar Abscess@@@ in A @SPECIES_9606 @@@Patient@@@ Received Three Different Anti-@<m>GENE_TNF</m> @GENE_7124 @@@TNF@@@ Therapies: A Case Report",
+                "citations": {
+                    "NLM": "Vural S, Ku\u015fdo\u011fan M, Kaya HB, \u0130kiz V, Albayrak L. Adalimumab (Humira ) Induced Recurrent Peritonsillar Abscess in A Patient Received Three Different Anti-TNF Therapies: A Case Report Indian J Otolaryngol Head Neck Surg. 2023 Jun;75(2):1013-1015. PMID: 37274971",
+                    "BibTeX": "@article{37274971, title={Adalimumab (Humira ) Induced Recurrent Peritonsillar Abscess in A Patient Received Three Different Anti-TNF Therapies: A Case Report}, author={Vural S and Ku\u015fdo\u011fan M and Kaya HB and \u0130kiz V and Albayrak L}, journal={Indian J Otolaryngol Head Neck Surg}, volume={75}, number={2}, pages={1013-1015}}"
+                }
+            },
+            {
+                "_id": "36874325",
+                "pmid": 36874325,
+                "pmcid": "PMC9981541",
+                "title": "Adalimumab-Induced Lupus Serositis: A Case Report and Review of the Literature",
+                "journal": "Cureus",
+                "authors": [
+                    "Lee S",
+                    "Lafian A",
+                    "Mahani T",
+                    "Hojjati M"
+                ],
+                "date": "2023-02-02T00:00:00Z",
+                "doi": "10.7759/cureus.34568",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "e34568",
+                "score": 50273.42,
+                "text_hl": "Herein, we present a case of @DISEASE_Pericarditis @DISEASE_MESH:D010493 @@@pericarditis@@@ induced by @<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor-alpha@@@ antagonist, @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@. ",
+                "citations": {
+                    "NLM": "Lee S, Lafian A, Mahani T, Hojjati M. Adalimumab-Induced Lupus Serositis: A Case Report and Review of the Literature Cureus. 2023 Feb;15(2):e34568. PMID: 36874325",
+                    "BibTeX": "@article{36874325, title={Adalimumab-Induced Lupus Serositis: A Case Report and Review of the Literature}, author={Lee S and Lafian A and Mahani T and Hojjati M}, journal={Cureus}, volume={15}, number={2}, pages={e34568}}"
+                }
+            },
+            {
+                "_id": "34428173",
+                "pmid": 34428173,
+                "title": "Ophthalmic use of TNFalpha inhibitor: adalimumab treatment in uveitis",
+                "journal": "Orv Hetil",
+                "authors": [
+                    "G\u00e9hl Z",
+                    "Szepessy Z",
+                    "Nagy ZZ"
+                ],
+                "date": "2021-08-22T00:00:00Z",
+                "doi": "10.1556/650.2021.32188",
+                "meta_date_publication": "2021 Aug 22",
+                "meta_volume": "162",
+                "meta_issue": "34",
+                "meta_pages": "1370-1375",
+                "score": 50271.46,
+                "text_hl": "Ophthalmic use of @<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@ inhibitor: @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@ treatment in @DISEASE_Uveitis @DISEASE_MESH:D014605 @@@uveitis@@@",
+                "citations": {
+                    "NLM": "G\u00e9hl Z, Szepessy Z, Nagy ZZ. Ophthalmic use of TNFalpha inhibitor: adalimumab treatment in uveitis Orv Hetil. 2021 Aug 22;162(34):1370-1375. PMID: 34428173",
+                    "BibTeX": "@article{34428173, title={Ophthalmic use of TNFalpha inhibitor: adalimumab treatment in uveitis}, author={G\u00e9hl Z and Szepessy Z and Nagy ZZ}, journal={Orv Hetil}, volume={162}, number={34}, pages={1370-1375}}"
+                }
+            },
+            {
+                "_id": "37658801",
+                "pmid": 37658801,
+                "title": "Comparison of Two Clinical Laboratory Assays for Measuring Serum Adalimumab and Antibodies to Adalimumab.",
+                "journal": "J Appl Lab Med",
+                "authors": [
+                    "Jain D",
+                    "Pido MTJ",
+                    "Delgado JC",
+                    "Willrich MAV",
+                    "L\u00e1z\u00e1r-Moln\u00e1r E"
+                ],
+                "date": "2023-09-02T00:00:00Z",
+                "doi": "10.1093/jalm/jfad048",
+                "meta_date_publication": "2023 Sep 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50269.59,
+                "text_hl": "...BACKGROUND: @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@Adalimumab@@@ is a fully human monoclonal antibody developed against @<m>GENE_TNF</m> @GENE_7124 @@@tumor necrosis factor@@@ (@<m>GENE_TNF</m> @GENE_7124 @@@TNF@@@), used for the treatment of @DISEASE_Hepatitis_Autoimmune @DISEASE_MESH:D019693 @@@autoimmune and chronic inflammatory diseases@@@. ",
+                "citations": {
+                    "NLM": "Jain D, Pido MTJ, Delgado JC, Willrich MAV, L\u00e1z\u00e1r-Moln\u00e1r E. Comparison of Two Clinical Laboratory Assays for Measuring Serum Adalimumab and Antibodies to Adalimumab. J Appl Lab Med. 2023 Sep 2;():. PMID: 37658801",
+                    "BibTeX": "@article{37658801, title={Comparison of Two Clinical Laboratory Assays for Measuring Serum Adalimumab and Antibodies to Adalimumab.}, author={Jain D and Pido MTJ and Delgado JC and Willrich MAV and L\u00e1z\u00e1r-Moln\u00e1r E}, journal={J Appl Lab Med}}"
+                }
+            },
+            {
+                "_id": "36642375",
+                "pmid": 36642375,
+                "title": "Impact of Stress on the Immunogenic Potential of Adalimumab.",
+                "journal": "J Pharm Sci",
+                "authors": [
+                    "Heljo P",
+                    "Ahmadi M",
+                    "Schack MMH",
+                    "Cunningham R",
+                    "Manin A",
+                    "Nielsen PF",
+                    "Tian X",
+                    "Fogg M",
+                    "Bunce C",
+                    "Baunsgaard D",
+                    "Jiskoot W"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.1016/j.xphs.2022.12.027",
+                "meta_date_publication": "2023 Apr",
+                "meta_volume": "112",
+                "meta_issue": "4",
+                "meta_pages": "1000-1010",
+                "score": 50268.99,
+                "text_hl": "This study investigates the relationship between particles, oligomerization, folding and chemical degradation on the in vitro cytokine response toward the @<m>GENE_TNF</m> @GENE_7124 @@@TNFalpha@@@ inhibitor @<m>CHEMICAL_Adalimumab</m> @CHEMICAL_MESH:D000068879 @@@adalimumab@@@. ",
+                "citations": {
+                    "NLM": "Heljo P, Ahmadi M, Schack MMH, Cunningham R, Manin A, Nielsen PF, Tian X, Fogg M, Bunce C, Baunsgaard D, Jiskoot W. Impact of Stress on the Immunogenic Potential of Adalimumab. J Pharm Sci. 2023 Apr;112(4):1000-1010. PMID: 36642375",
+                    "BibTeX": "@article{36642375, title={Impact of Stress on the Immunogenic Potential of Adalimumab.}, author={Heljo P and Ahmadi M and Schack MMH and Cunningham R and Manin A and Nielsen PF and Tian X and Fogg M and Bunce C and Baunsgaard D and Jiskoot W}, journal={J Pharm Sci}, volume={112}, number={4}, pages={1000-1010}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "Rheumatology (Oxford)",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "Inflamm Bowel Dis",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "Cureus",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "Clin Rheumatol",
+                        "type": "int",
+                        "value": 27
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 1837
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 539
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 91
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 45
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 115
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 115
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 93
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 87
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 83
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 77
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 1938,
+        "total_pages": 194
+    }
+}

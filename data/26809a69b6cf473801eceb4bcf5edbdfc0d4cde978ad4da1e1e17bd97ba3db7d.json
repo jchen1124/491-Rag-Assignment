@@ -1,0 +1,547 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Dexamethasone%7C%40GENE_IL6&page=1",
+    "retrieved_at": "2026-12-05T23:47:06.666385+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35885778",
+                "pmid": 35885778,
+                "pmcid": "PMC9320239",
+                "title": "Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice",
+                "journal": "Healthcare (Basel)",
+                "authors": [
+                    "Son JY",
+                    "Kwack WG",
+                    "Chung EK",
+                    "Shin S",
+                    "Choi YJ"
+                ],
+                "date": "2022-07-04T00:00:00Z",
+                "doi": "10.3390/healthcare10071247",
+                "meta_date_publication": "2022 Jul 4",
+                "meta_volume": "10",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 50261.91,
+                "text_hl": "@SPECIES_10090 @@@Mice@@@ treated with high-dose @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ (5 mg/kg) had a significantly lowered serum @GENE_TNF @GENE_21926 @@@TNF-alpha@@@ (134.41 +- 15.83 vs. 408.83 +- 18.32) and @<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@ (22.08 +- 4.34 vs. 91.27 +- 8.56) compared with those without @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@. ",
+                "citations": {
+                    "NLM": "Son JY, Kwack WG, Chung EK, Shin S, Choi YJ. Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice Healthcare (Basel). 2022 Jul 4;10(7):. PMID: 35885778",
+                    "BibTeX": "@article{35885778, title={Effects of Early Initiation of High-Dose Dexamethasone Therapy on Pro-Inflammatory Cytokines and Mortality in LPS-Challenged Mice}, author={Son JY and Kwack WG and Chung EK and Shin S and Choi YJ}, journal={Healthcare (Basel)}, volume={10}, number={7}}"
+                }
+            },
+            {
+                "_id": "34955648",
+                "pmid": 34955648,
+                "pmcid": "PMC8694576",
+                "title": "Metal-Stimulated Interleukin-6 Production Through a Proton-Sensing Receptor, Ovarian Cancer G Protein-Coupled Receptor 1, in Human Bronchial Smooth Muscle Cells: A Response Inhibited by Dexamethasone",
+                "journal": "J Inflamm Res",
+                "authors": [
+                    "Kadowaki M",
+                    "Sato K",
+                    "Kamio H",
+                    "Kumagai M",
+                    "Sato R",
+                    "Nyui T",
+                    "Umeda Y",
+                    "Waseda Y",
+                    "Anzai M",
+                    "Aoki-Saito H",
+                    "Koga Y",
+                    "Hisada T",
+                    "Tomura H",
+                    "Okajima F",
+                    "Ishizuka T"
+                ],
+                "date": "2021-12-18T00:00:00Z",
+                "doi": "10.2147/JIR.S326964",
+                "meta_date_publication": "2021",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "7021-7034",
+                "score": 50261.195,
+                "text_hl": "To investigate the effects of @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEX@@@ on @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ secretion, @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEX@@@ was also added 30 minutes before stimulation. ",
+                "citations": {
+                    "NLM": "Kadowaki M, Sato K, Kamio H, Kumagai M, Sato R, Nyui T, Umeda Y, Waseda Y, Anzai M, Aoki-Saito H, Koga Y, Hisada T, Tomura H, Okajima F, Ishizuka T. Metal-Stimulated Interleukin-6 Production Through a Proton-Sensing Receptor, Ovarian Cancer G Protein-Coupled Receptor 1, in Human Bronchial Smooth Muscle Cells: A Response Inhibited by Dexamethasone J Inflamm Res. 2021;14():7021-7034. PMID: 34955648",
+                    "BibTeX": "@article{34955648, title={Metal-Stimulated Interleukin-6 Production Through a Proton-Sensing Receptor, Ovarian Cancer G Protein-Coupled Receptor 1, in Human Bronchial Smooth Muscle Cells: A Response Inhibited by Dexamethasone}, author={Kadowaki M and Sato K and Kamio H and Kumagai M and Sato R and Nyui T and Umeda Y and Waseda Y and Anzai M and Aoki-Saito H and Koga Y and Hisada T and Tomura H and Okajima F and Ishizuka T}, journal={J Inflamm Res}, volume={14}, pages={7021-7034}}"
+                }
+            },
+            {
+                "_id": "36811108",
+                "pmid": 36811108,
+                "pmcid": "PMC9938934",
+                "title": "TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways",
+                "journal": "Iran J Biotechnol",
+                "authors": [
+                    "Jiang Y",
+                    "Liu B",
+                    "Bao X",
+                    "Zhou P",
+                    "Li J"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.30498/ijb.2022.298590.3117",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "e3117",
+                "score": 50261.195,
+                "text_hl": "Pre-incubation with QNZ, @CHEMICAL_SB_203580 @CHEMICAL_MESH:C093642 @@@SB203580@@@, and @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ decreased the @GENE_TNF @GENE_7124 @@@TNF-alpha@@@ and @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ mRNA expression significantly (Fig. 3A, B). ",
+                "citations": {
+                    "NLM": "Jiang Y, Liu B, Bao X, Zhou P, Li J. TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways Iran J Biotechnol. 2023 Jan;21(1):e3117. PMID: 36811108",
+                    "BibTeX": "@article{36811108, title={TNF-alpha Regulates the Glucocorticoid Receptor Alpha Expression in Human Nasal Epithelial Cells Via p65-NF-kappab and p38-MAPK Signaling Pathways}, author={Jiang Y and Liu B and Bao X and Zhou P and Li J}, journal={Iran J Biotechnol}, volume={21}, number={1}, pages={e3117}}"
+                }
+            },
+            {
+                "_id": "43041278",
+                "pmid": 43041278,
+                "title": "Effects of Intravenous Dexamethasone on IL-6 Levels in Children Undergoing Cardiac Surgery With Cardiopulmonary Bypass.",
+                "journal": "Cureus",
+                "authors": [
+                    "Al-Mahmud M",
+                    "Das RS",
+                    "Yeasmeen S",
+                    "Saha SK",
+                    "Saha P",
+                    "Ahmad MA",
+                    "Prima TA",
+                    "Meena A",
+                    "Suravi AS",
+                    "Rahman MM"
+                ],
+                "date": "2026-10-16T00:00:00Z",
+                "doi": "10.7759/cureus.118037",
+                "meta_date_publication": "2026 Oct",
+                "meta_volume": "18",
+                "meta_issue": "10",
+                "meta_pages": "e118037",
+                "score": 50260.54,
+                "text_hl": "Effects of Intravenous @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dexamethasone@@@ on @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ Levels in Children Undergoing Cardiac Surgery With Cardiopulmonary Bypass.",
+                "citations": {
+                    "NLM": "Al-Mahmud M, Das RS, Yeasmeen S, Saha SK, Saha P, Ahmad MA, Prima TA, Meena A, Suravi AS, Rahman MM. Effects of Intravenous Dexamethasone on IL-6 Levels in Children Undergoing Cardiac Surgery With Cardiopulmonary Bypass. Cureus. 2026 Oct;18(10):e118037. PMID: 43041278",
+                    "BibTeX": "@article{43041278, title={Effects of Intravenous Dexamethasone on IL-6 Levels in Children Undergoing Cardiac Surgery With Cardiopulmonary Bypass.}, author={Al-Mahmud M and Das RS and Yeasmeen S and Saha SK and Saha P and Ahmad MA and Prima TA and Meena A and Suravi AS and Rahman MM}, journal={Cureus}, volume={18}, number={10}, pages={e118037}}"
+                }
+            },
+            {
+                "_id": "36281151",
+                "pmid": 36281151,
+                "pmcid": "PMC9592332",
+                "title": "Application of dexamethasone combined with tranexamic acid in perioperative period of total hip arthroplasty",
+                "journal": "Medicine (Baltimore)",
+                "authors": [
+                    "Li F",
+                    "Huang X",
+                    "Liu W",
+                    "Huang W",
+                    "Wang C",
+                    "Yin D"
+                ],
+                "date": "2022-10-21T00:00:00Z",
+                "doi": "10.1097/MD.0000000000031223",
+                "meta_date_publication": "2022 Oct 21",
+                "meta_volume": "101",
+                "meta_issue": "42",
+                "meta_pages": "e31223",
+                "score": 50259.99,
+                "text_hl": "In our study, 20 mg @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEXA@@@ was intravenously administered before surgery and 24 hours later, and the postoperative @GENE_CRP @GENE_1401 @@@CRP@@@ and @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ levels were significantly reduced, which was consistent with previous studies. ",
+                "citations": {
+                    "NLM": "Li F, Huang X, Liu W, Huang W, Wang C, Yin D. Application of dexamethasone combined with tranexamic acid in perioperative period of total hip arthroplasty Medicine (Baltimore). 2022 Oct 21;101(42):e31223. PMID: 36281151",
+                    "BibTeX": "@article{36281151, title={Application of dexamethasone combined with tranexamic acid in perioperative period of total hip arthroplasty}, author={Li F and Huang X and Liu W and Huang W and Wang C and Yin D}, journal={Medicine (Baltimore)}, volume={101}, number={42}, pages={e31223}}"
+                }
+            },
+            {
+                "_id": "33771121",
+                "pmid": 33771121,
+                "pmcid": "PMC7995394",
+                "title": "Mutant glucocorticoid receptor binding elements on the interleukin-6 promoter regulate dexamethasone effects",
+                "journal": "BMC Immunol",
+                "authors": [
+                    "Chang WT",
+                    "Hong MY",
+                    "Chen CL",
+                    "Hwang CY",
+                    "Tsai CC",
+                    "Chuang CC"
+                ],
+                "date": "2021-03-26T00:00:00Z",
+                "doi": "10.1186/s12865-021-00413-z",
+                "meta_date_publication": "2021 Mar 26",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "24",
+                "score": 50258.945,
+                "text_hl": "Mutant @GENE_NR3C1 @GENE_2908 @@@glucocorticoid receptor@@@ binding elements on the @<m>GENE_IL6</m> @GENE_3569 @@@interleukin-6@@@ promoter regulate @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ effects",
+                "citations": {
+                    "NLM": "Chang WT, Hong MY, Chen CL, Hwang CY, Tsai CC, Chuang CC. Mutant glucocorticoid receptor binding elements on the interleukin-6 promoter regulate dexamethasone effects BMC Immunol. 2021 Mar 26;22(1):24. PMID: 33771121",
+                    "BibTeX": "@article{33771121, title={Mutant glucocorticoid receptor binding elements on the interleukin-6 promoter regulate dexamethasone effects}, author={Chang WT and Hong MY and Chen CL and Hwang CY and Tsai CC and Chuang CC}, journal={BMC Immunol}, volume={22}, number={1}, pages={24}}"
+                }
+            },
+            {
+                "_id": "37950063",
+                "pmid": 37950063,
+                "pmcid": "PMC10638361",
+                "title": "Dexamethasone with aggressive warming facilitates pain reduction, reduced blood loss, and quicker recovery after total hip arthroplasty",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Li F",
+                    "Huang X",
+                    "Liu W",
+                    "Huang W",
+                    "Cheng J",
+                    "Yin D"
+                ],
+                "date": "2023-11-09T00:00:00Z",
+                "doi": "10.1038/s41598-023-47050-7",
+                "meta_date_publication": "2023 Nov 9",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "19582",
+                "score": 50257.05,
+                "text_hl": "On postoperative day 3, the dynamic visual analogue scale scores and @GENE_CRP @GENE_1401 @@@C-reactive protein@@@ (@GENE_CRP @GENE_1401 @@@CRP@@@) and @<m>GENE_IL6</m> @GENE_3569 @@@interleukin-6@@@ (@<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@) levels in participants administered with @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEX@@@ twice after surgery were significantly lower than those who did not receive the second dose. ",
+                "citations": {
+                    "NLM": "Li F, Huang X, Liu W, Huang W, Cheng J, Yin D. Dexamethasone with aggressive warming facilitates pain reduction, reduced blood loss, and quicker recovery after total hip arthroplasty Sci Rep. 2023 Nov 9;13(1):19582. PMID: 37950063",
+                    "BibTeX": "@article{37950063, title={Dexamethasone with aggressive warming facilitates pain reduction, reduced blood loss, and quicker recovery after total hip arthroplasty}, author={Li F and Huang X and Liu W and Huang W and Cheng J and Yin D}, journal={Sci Rep}, volume={13}, number={1}, pages={19582}}"
+                }
+            },
+            {
+                "_id": "37526089",
+                "pmid": 37526089,
+                "pmcid": "PMC10651268",
+                "title": "Preoperative dexamethasone administration in hepatectomy of 25-min intermittent Pringle's maneuver for hepatocellular carcinoma: a randomized controlled trial",
+                "journal": "Int J Surg",
+                "authors": [
+                    "Huang Y",
+                    "Xu L",
+                    "Wang N",
+                    "Wei Y",
+                    "Wang W",
+                    "Xu M",
+                    "Jiang L"
+                ],
+                "date": "2023-08-01T00:00:00Z",
+                "doi": "10.1097/JS9.0000000000000622",
+                "meta_date_publication": "2023 Aug 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50256.29,
+                "text_hl": "Serial measurements of serum (A) @GENE_CRP @GENE_1401 @@@CRP@@@, (B) @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@, and (C) PCT for the @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ and control group. ",
+                "citations": {
+                    "NLM": "Huang Y, Xu L, Wang N, Wei Y, Wang W, Xu M, Jiang L. Preoperative dexamethasone administration in hepatectomy of 25-min intermittent Pringle's maneuver for hepatocellular carcinoma: a randomized controlled trial Int J Surg. 2023 Aug 1;():. PMID: 37526089",
+                    "BibTeX": "@article{37526089, title={Preoperative dexamethasone administration in hepatectomy of 25-min intermittent Pringle's maneuver for hepatocellular carcinoma: a randomized controlled trial}, author={Huang Y and Xu L and Wang N and Wei Y and Wang W and Xu M and Jiang L}, journal={Int J Surg}}"
+                }
+            },
+            {
+                "_id": "39284346",
+                "pmid": 39284346,
+                "title": "Dexamethasone, Remdesivir and Azithromycin modulate ACE2 and IL-6 in Lung Epithelial Cells.",
+                "journal": "Pneumologie",
+                "authors": [
+                    "Ulrich-Merzenich GS",
+                    "Shcherbakova A",
+                    "Pizarro C",
+                    "Skowasch D"
+                ],
+                "date": "2024-09-16T00:00:00Z",
+                "doi": "10.1055/a-2372-3632",
+                "meta_date_publication": "2024 Sep 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50254.547,
+                "text_hl": "Only @<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@DEX@@@ significantly reduced @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@-induced @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ releases in alveolar cells substantially. ",
+                "citations": {
+                    "NLM": "Ulrich-Merzenich GS, Shcherbakova A, Pizarro C, Skowasch D. Dexamethasone, Remdesivir and Azithromycin modulate ACE2 and IL-6 in Lung Epithelial Cells. Pneumologie. 2024 Sep 16;():. PMID: 39284346",
+                    "BibTeX": "@article{39284346, title={Dexamethasone, Remdesivir and Azithromycin modulate ACE2 and IL-6 in Lung Epithelial Cells.}, author={Ulrich-Merzenich GS and Shcherbakova A and Pizarro C and Skowasch D}, journal={Pneumologie}}"
+                }
+            },
+            {
+                "_id": "34483461",
+                "pmid": 34483461,
+                "pmcid": "PMC8404755",
+                "title": "Computational insights into binding mechanism of drugs as potential inhibitors against SARS-CoV-2 targets",
+                "journal": "Chem Zvesti",
+                "authors": [
+                    "Arooj M",
+                    "Shehadi I",
+                    "Nassab CN",
+                    "Mohamed AA"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1007/s11696-021-01843-0",
+                "meta_date_publication": "2022",
+                "meta_volume": "76",
+                "meta_issue": "1",
+                "meta_pages": "111-121",
+                "score": 50253.637,
+                "text_hl": "A @GENE_S @GENE_43740568 @@@spike@@@-@GENE_CTD @GENE_1283 @@@CTD@@@-@<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dex@@@, B @GENE_NEWENTRY @GENE_8673700 @@@Mpro@@@-Dex, C @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@-@<m>CHEMICAL_Dexamethasone</m> @CHEMICAL_MESH:D003907 @@@Dex@@@, (D) @GENE_S @GENE_43740568 @@@spike@@@-@GENE_CTD @GENE_1283 @@@CTD@@@-Boc, E @GENE_NEWENTRY @GENE_8673700 @@@Mpro@@@-Boc, and F @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@-Boc. ",
+                "citations": {
+                    "NLM": "Arooj M, Shehadi I, Nassab CN, Mohamed AA. Computational insights into binding mechanism of drugs as potential inhibitors against SARS-CoV-2 targets Chem Zvesti. 2022;76(1):111-121. PMID: 34483461",
+                    "BibTeX": "@article{34483461, title={Computational insights into binding mechanism of drugs as potential inhibitors against SARS-CoV-2 targets}, author={Arooj M and Shehadi I and Nassab CN and Mohamed AA}, journal={Chem Zvesti}, volume={76}, number={1}, pages={111-121}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "J Clin Endocrinol Metab",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Cytokine",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "J Immunol",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Endocrinology",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Int Immunopharmacol",
+                        "type": "int",
+                        "value": 8
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 579
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 581,
+        "total_pages": 59
+    }
+}

@@ -1,0 +1,498 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Curcumin%7C%40GENE_IL6&page=1",
+    "retrieved_at": "2026-12-05T23:47:09.453377+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36700039",
+                "pmid": 36700039,
+                "pmcid": "PMC9870680",
+                "title": "Profiling Inflammatory Biomarkers following Curcumin Supplementation: An Umbrella Meta-Analysis of Randomized Clinical Trials",
+                "journal": "Evid Based Complement Alternat Med",
+                "authors": [
+                    "Naghsh N",
+                    "Musazadeh V",
+                    "Nikpayam O",
+                    "Kavyani Z",
+                    "Moridpour AH",
+                    "Golandam F",
+                    "Faghfouri AH",
+                    "Ostadrahimi A"
+                ],
+                "date": "2023-01-16T00:00:00Z",
+                "doi": "10.1155/2023/4875636",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "4875636",
+                "score": 50272.605,
+                "text_hl": "...3.4. The Effects of @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@Curcumin@@@ on @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ Levels",
+                "citations": {
+                    "NLM": "Naghsh N, Musazadeh V, Nikpayam O, Kavyani Z, Moridpour AH, Golandam F, Faghfouri AH, Ostadrahimi A. Profiling Inflammatory Biomarkers following Curcumin Supplementation: An Umbrella Meta-Analysis of Randomized Clinical Trials Evid Based Complement Alternat Med. 2023;2023():4875636. PMID: 36700039",
+                    "BibTeX": "@article{36700039, title={Profiling Inflammatory Biomarkers following Curcumin Supplementation: An Umbrella Meta-Analysis of Randomized Clinical Trials}, author={Naghsh N and Musazadeh V and Nikpayam O and Kavyani Z and Moridpour AH and Golandam F and Faghfouri AH and Ostadrahimi A}, journal={Evid Based Complement Alternat Med}, volume={2023}, pages={4875636}}"
+                }
+            },
+            {
+                "_id": "38201900",
+                "pmid": 38201900,
+                "pmcid": "PMC10780365",
+                "title": "Anti-Inflammatory Mechanisms of Curcumin and Its Metabolites in White Adipose Tissue and Cultured Adipocytes",
+                "journal": "Nutrients",
+                "authors": [
+                    "Islam T",
+                    "Scoggin S",
+                    "Gong X",
+                    "Zabet-Moghaddam M",
+                    "Kalupahana NS",
+                    "Moustaid-Moussa N"
+                ],
+                "date": "2023-12-25T00:00:00Z",
+                "doi": "10.3390/nu16010070",
+                "meta_date_publication": "2023 Dec 25",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50269.383,
+                "text_hl": "@<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@Curcumin@@@'s ability to reduce @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@-induced @<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@ secretion implies that @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ targets the @GENE_TLR4 @GENE_21898 @@@Tlr-4@@@/NfkB/@<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@ @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ pathway. ",
+                "citations": {
+                    "NLM": "Islam T, Scoggin S, Gong X, Zabet-Moghaddam M, Kalupahana NS, Moustaid-Moussa N. Anti-Inflammatory Mechanisms of Curcumin and Its Metabolites in White Adipose Tissue and Cultured Adipocytes Nutrients. 2023 Dec 25;16(1):. PMID: 38201900",
+                    "BibTeX": "@article{38201900, title={Anti-Inflammatory Mechanisms of Curcumin and Its Metabolites in White Adipose Tissue and Cultured Adipocytes}, author={Islam T and Scoggin S and Gong X and Zabet-Moghaddam M and Kalupahana NS and Moustaid-Moussa N}, journal={Nutrients}, volume={16}, number={1}}"
+                }
+            },
+            {
+                "_id": "36432591",
+                "pmid": 36432591,
+                "pmcid": "PMC9698604",
+                "title": "Curcumin-Added Whey Protein Positively Modulates Skeletal Muscle Inflammation and Oxidative Damage after Exhaustive Exercise",
+                "journal": "Nutrients",
+                "authors": [
+                    "Dias KA",
+                    "da Concei\u00e7\u00e3o AR",
+                    "Pereira SMS",
+                    "Oliveira LA",
+                    "da Silva Rodrigues JV",
+                    "Dias RS",
+                    "de Paula SO",
+                    "Natali AJ",
+                    "da Matta SLP",
+                    "Gon\u00e7alves RV",
+                    "Tako E",
+                    "Martino HSD",
+                    "Lucia CMD"
+                ],
+                "date": "2022-11-19T00:00:00Z",
+                "doi": "10.3390/nu14224905",
+                "meta_date_publication": "2022 Nov 19",
+                "meta_volume": "14",
+                "meta_issue": "22",
+                "meta_pages": "",
+                "score": 50267.08,
+                "text_hl": "An ET was performed 4 weeks after the start of the diet and animals were euthanized 24 h post ET. (3) Results: WPC + @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@CCM@@@ and @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@CCM@@@ groups reduced @<m>GENE_IL6</m> @GENE_24498 @@@IL-6@@@ and increased @GENE_IL10 @GENE_25325 @@@IL-10@@@ expression in muscle tissue. ",
+                "citations": {
+                    "NLM": "Dias KA, da Concei\u00e7\u00e3o AR, Pereira SMS, Oliveira LA, da Silva Rodrigues JV, Dias RS, de Paula SO, Natali AJ, da Matta SLP, Gon\u00e7alves RV, Tako E, Martino HSD, Lucia CMD. Curcumin-Added Whey Protein Positively Modulates Skeletal Muscle Inflammation and Oxidative Damage after Exhaustive Exercise Nutrients. 2022 Nov 19;14(22):. PMID: 36432591",
+                    "BibTeX": "@article{36432591, title={Curcumin-Added Whey Protein Positively Modulates Skeletal Muscle Inflammation and Oxidative Damage after Exhaustive Exercise}, author={Dias KA and da Concei\u00e7\u00e3o AR and Pereira SMS and Oliveira LA and da Silva Rodrigues JV and Dias RS and de Paula SO and Natali AJ and da Matta SLP and Gon\u00e7alves RV and Tako E and Martino HSD and Lucia CMD}, journal={Nutrients}, volume={14}, number={22}}"
+                }
+            },
+            {
+                "_id": "34202657",
+                "pmid": 34202657,
+                "pmcid": "PMC8300831",
+                "title": "The Effects of Nano-Curcumin Supplementation on Risk Factors for Cardiovascular Disease: A GRADE-Assessed Systematic Review and Meta-Analysis of Clinical Trials",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Ashtary-Larky D",
+                    "Rezaei Kelishadi M",
+                    "Bagheri R",
+                    "Moosavian SP",
+                    "Wong A",
+                    "Davoodi SH",
+                    "Khalili P",
+                    "Dutheil F",
+                    "Suzuki K",
+                    "Asbaghi O"
+                ],
+                "date": "2021-06-24T00:00:00Z",
+                "doi": "10.3390/antiox10071015",
+                "meta_date_publication": "2021 Jun 24",
+                "meta_volume": "10",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 50264.32,
+                "text_hl": "Nano-@<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ supplementation also showed favorable anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ effects by decreasing @GENE_CRP @GENE_1401 @@@CRP@@@ and @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@. ",
+                "citations": {
+                    "NLM": "Ashtary-Larky D, Rezaei Kelishadi M, Bagheri R, Moosavian SP, Wong A, Davoodi SH, Khalili P, Dutheil F, Suzuki K, Asbaghi O. The Effects of Nano-Curcumin Supplementation on Risk Factors for Cardiovascular Disease: A GRADE-Assessed Systematic Review and Meta-Analysis of Clinical Trials Antioxidants (Basel). 2021 Jun 24;10(7):. PMID: 34202657",
+                    "BibTeX": "@article{34202657, title={The Effects of Nano-Curcumin Supplementation on Risk Factors for Cardiovascular Disease: A GRADE-Assessed Systematic Review and Meta-Analysis of Clinical Trials}, author={Ashtary-Larky D and Rezaei Kelishadi M and Bagheri R and Moosavian SP and Wong A and Davoodi SH and Khalili P and Dutheil F and Suzuki K and Asbaghi O}, journal={Antioxidants (Basel)}, volume={10}, number={7}}"
+                }
+            },
+            {
+                "_id": "36845969",
+                "pmid": 36845969,
+                "pmcid": "PMC9957624",
+                "title": "Block Copolymer Nanomicelle-Encapsulated Curcumin Attenuates Cerebral Ischemia Injury and Affects Stem Cell Marker Expression by Inhibiting lncRNA GAS5",
+                "journal": "Stem Cells Int",
+                "authors": [
+                    "Li F",
+                    "Xu Y",
+                    "Wang X",
+                    "Cai X",
+                    "Li W",
+                    "Cheng W",
+                    "Li X",
+                    "Yan G"
+                ],
+                "date": "2023-02-17T00:00:00Z",
+                "doi": "10.1155/2023/9821500",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "9821500",
+                "score": 50263.914,
+                "text_hl": "The results showed that both @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ and low-expressed lncRNA @GENE_GAS5 @GENE_81714 @@@GAS5@@@ could inhibit the expression of @GENE_IL1B @GENE_24494 @@@IL-1beta@@@, @GENE_TNF @GENE_24835 @@@TNF-alpha@@@, and @<m>GENE_IL6</m> @GENE_24498 @@@IL-6@@@, and when lncRNA @GENE_GAS5 @GENE_81714 @@@GAS5@@@ was overexpressed, the inhibitory effect of @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ on the expression of @GENE_IL1B @GENE_24494 @@@IL-1beta@@@, @GENE_TNF @GENE_24835 @@@TNF-alpha@@@, and @<m>GENE_IL6</m> @GENE_24498 @@@IL-6@@@ disappeared. ",
+                "citations": {
+                    "NLM": "Li F, Xu Y, Wang X, Cai X, Li W, Cheng W, Li X, Yan G. Block Copolymer Nanomicelle-Encapsulated Curcumin Attenuates Cerebral Ischemia Injury and Affects Stem Cell Marker Expression by Inhibiting lncRNA GAS5 Stem Cells Int. 2023;2023():9821500. PMID: 36845969",
+                    "BibTeX": "@article{36845969, title={Block Copolymer Nanomicelle-Encapsulated Curcumin Attenuates Cerebral Ischemia Injury and Affects Stem Cell Marker Expression by Inhibiting lncRNA GAS5}, author={Li F and Xu Y and Wang X and Cai X and Li W and Cheng W and Li X and Yan G}, journal={Stem Cells Int}, volume={2023}, pages={9821500}}"
+                }
+            },
+            {
+                "_id": "34968533",
+                "pmid": 34968533,
+                "pmcid": "PMC8712435",
+                "title": "Silymarin/curcumin loaded albumin nanoparticles coated by chitosan as muco-inhalable delivery system observing anti-inflammatory and anti COVID-19 characterizations in oleic acid triggered lung injury and in vitro COVID-19 experiment",
+                "journal": "Int J Biol Macromol",
+                "authors": [
+                    "Hanafy NAN",
+                    "El-Kemary MA"
+                ],
+                "date": "2022-02-15T00:00:00Z",
+                "doi": "10.1016/j.ijbiomac.2021.12.073",
+                "meta_date_publication": "2022 Feb 15",
+                "meta_volume": "198",
+                "meta_issue": "",
+                "meta_pages": "101-110",
+                "score": 50260.35,
+                "text_hl": "While, the characteristic adsorption peak of @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ was measured at 432 nm in both pure @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@ and Encap. ",
+                "citations": {
+                    "NLM": "Hanafy NAN, El-Kemary MA. Silymarin/curcumin loaded albumin nanoparticles coated by chitosan as muco-inhalable delivery system observing anti-inflammatory and anti COVID-19 characterizations in oleic acid triggered lung injury and in vitro COVID-19 experiment Int J Biol Macromol. 2022 Feb 15;198():101-110. PMID: 34968533",
+                    "BibTeX": "@article{34968533, title={Silymarin/curcumin loaded albumin nanoparticles coated by chitosan as muco-inhalable delivery system observing anti-inflammatory and anti COVID-19 characterizations in oleic acid triggered lung injury and in vitro COVID-19 experiment}, author={Hanafy NAN and El-Kemary MA}, journal={Int J Biol Macromol}, volume={198}, pages={101-110}}"
+                }
+            },
+            {
+                "_id": "36770985",
+                "pmid": 36770985,
+                "pmcid": "PMC9921521",
+                "title": "Production and Anti-Inflammatory Performance of PVA Hydrogels Loaded with Curcumin Encapsulated in Octenyl Succinic Anhydride Modified Schizophyllan as Wound Dressings",
+                "journal": "Molecules",
+                "authors": [
+                    "Tu L",
+                    "Fan Y",
+                    "Deng Y",
+                    "Hu L",
+                    "Sun H",
+                    "Zheng B",
+                    "Lu D",
+                    "Guo C",
+                    "Zhou L"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.3390/molecules28031321",
+                "meta_date_publication": "2023 Jan 30",
+                "meta_volume": "28",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 50259.984,
+                "text_hl": "Due to the excellent anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ properties of @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@curcumin@@@, the hydrogel also significantly reduces the generation of @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ factors, such as @GENE_TNF @GENE_21926 @@@TNF-alpha@@@ and @<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@, and thus has a potential application as a wound dressing medicinal material.",
+                "citations": {
+                    "NLM": "Tu L, Fan Y, Deng Y, Hu L, Sun H, Zheng B, Lu D, Guo C, Zhou L. Production and Anti-Inflammatory Performance of PVA Hydrogels Loaded with Curcumin Encapsulated in Octenyl Succinic Anhydride Modified Schizophyllan as Wound Dressings Molecules. 2023 Jan 30;28(3):. PMID: 36770985",
+                    "BibTeX": "@article{36770985, title={Production and Anti-Inflammatory Performance of PVA Hydrogels Loaded with Curcumin Encapsulated in Octenyl Succinic Anhydride Modified Schizophyllan as Wound Dressings}, author={Tu L and Fan Y and Deng Y and Hu L and Sun H and Zheng B and Lu D and Guo C and Zhou L}, journal={Molecules}, volume={28}, number={3}}"
+                }
+            },
+            {
+                "_id": "33923773",
+                "pmid": 33923773,
+                "pmcid": "PMC8073247",
+                "title": "Comparative Study on Curcumin Loaded in Golden Pompano (Trachinotus blochii) Head Phospholipid and Soybean Lecithin Liposomes: Preparation, Characteristics and Anti-Inflammatory Properties",
+                "journal": "Molecules",
+                "authors": [
+                    "Gao X",
+                    "Yi X",
+                    "Liu Z",
+                    "Dong X",
+                    "Xia G",
+                    "Zhang X",
+                    "Shen X"
+                ],
+                "date": "2021-04-16T00:00:00Z",
+                "doi": "10.3390/molecules26082328",
+                "meta_date_publication": "2021 Apr 16",
+                "meta_volume": "26",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 50259.91,
+                "text_hl": "As indicated in Figure 6, the expression of @GENE_TNF @GENE_7124 @@@TNF-alpha@@@, @GENE_IL1B @GENE_3553 @@@IL-1beta@@@, and @<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@ significantly increased after @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@ treatment (1.0 mg/mL), while @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@CUR@@@, GPL-lipo, and @GENE_SPC @GENE_20693 @@@SPC@@@-lipo effectively downregulated the over-expression of these @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokines. ",
+                "citations": {
+                    "NLM": "Gao X, Yi X, Liu Z, Dong X, Xia G, Zhang X, Shen X. Comparative Study on Curcumin Loaded in Golden Pompano (Trachinotus blochii) Head Phospholipid and Soybean Lecithin Liposomes: Preparation, Characteristics and Anti-Inflammatory Properties Molecules. 2021 Apr 16;26(8):. PMID: 33923773",
+                    "BibTeX": "@article{33923773, title={Comparative Study on Curcumin Loaded in Golden Pompano (Trachinotus blochii) Head Phospholipid and Soybean Lecithin Liposomes: Preparation, Characteristics and Anti-Inflammatory Properties}, author={Gao X and Yi X and Liu Z and Dong X and Xia G and Zhang X and Shen X}, journal={Molecules}, volume={26}, number={8}}"
+                }
+            },
+            {
+                "_id": "37596598",
+                "pmid": 37596598,
+                "pmcid": "PMC10436423",
+                "title": "Oral hydrogel nanoemulsion co-delivery system treats inflammatory bowel disease via anti-inflammatory and promoting intestinal mucosa repair",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Lei F",
+                    "Zeng F",
+                    "Yu X",
+                    "Deng Y",
+                    "Zhang Z",
+                    "Xu M",
+                    "Ding N",
+                    "Tian J",
+                    "Li C"
+                ],
+                "date": "2023-08-18T00:00:00Z",
+                "doi": "10.1186/s12951-023-02045-4",
+                "meta_date_publication": "2023 Aug 18",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "275",
+                "score": 50259.49,
+                "text_hl": "...@<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@Curcumin@@@ (@<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@CUR@@@) has significant anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ properties, which reduces the levels of pro-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokines @GENE_TNF @GENE_21926 @@@TNF-alpha@@@ and @<m>GENE_IL6</m> @GENE_16193 @@@IL-6@@@ and elevates the levels of anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokine @GENE_IL10 @GENE_16153 @@@IL-10@@@. ",
+                "citations": {
+                    "NLM": "Lei F, Zeng F, Yu X, Deng Y, Zhang Z, Xu M, Ding N, Tian J, Li C. Oral hydrogel nanoemulsion co-delivery system treats inflammatory bowel disease via anti-inflammatory and promoting intestinal mucosa repair J Nanobiotechnology. 2023 Aug 18;21(1):275. PMID: 37596598",
+                    "BibTeX": "@article{37596598, title={Oral hydrogel nanoemulsion co-delivery system treats inflammatory bowel disease via anti-inflammatory and promoting intestinal mucosa repair}, author={Lei F and Zeng F and Yu X and Deng Y and Zhang Z and Xu M and Ding N and Tian J and Li C}, journal={J Nanobiotechnology}, volume={21}, number={1}, pages={275}}"
+                }
+            },
+            {
+                "_id": "37675183",
+                "pmid": 37675183,
+                "pmcid": "PMC10478781",
+                "title": "Curcumin Alleviates Epidermal Psoriasis-Like Dermatitis and IL-6/STAT3 Pathway of Mice",
+                "journal": "Clin Cosmet Investig Dermatol",
+                "authors": [
+                    "Cai Z",
+                    "Zeng Y",
+                    "Liu Z",
+                    "Zhu R",
+                    "Wang W"
+                ],
+                "date": "2023-09-01T00:00:00Z",
+                "doi": "10.2147/CCID.S423922",
+                "meta_date_publication": "2023",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "2399-2408",
+                "score": 50257.527,
+                "text_hl": "The Levels of @GENE_TNF @GENE_7124 @@@TNF-alpha@@@ and @<m>GENE_IL6</m> @GENE_3569 @@@IL-6@@@ in the Skin Can Be Regulated by @<m>CHEMICAL_Curcumin</m> @CHEMICAL_MESH:D003474 @@@CUR@@@",
+                "citations": {
+                    "NLM": "Cai Z, Zeng Y, Liu Z, Zhu R, Wang W. Curcumin Alleviates Epidermal Psoriasis-Like Dermatitis and IL-6/STAT3 Pathway of Mice Clin Cosmet Investig Dermatol. 2023;16():2399-2408. PMID: 37675183",
+                    "BibTeX": "@article{37675183, title={Curcumin Alleviates Epidermal Psoriasis-Like Dermatitis and IL-6/STAT3 Pathway of Mice}, author={Cai Z and Zeng Y and Liu Z and Zhu R and Wang W}, journal={Clin Cosmet Investig Dermatol}, volume={16}, pages={2399-2408}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int Immunopharmacol",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Inflammopharmacology",
+                        "type": "int",
+                        "value": 6
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 438
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Systematic Review",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 440,
+        "total_pages": 44
+    }
+}

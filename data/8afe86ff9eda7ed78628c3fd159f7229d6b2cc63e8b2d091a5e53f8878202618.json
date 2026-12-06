@@ -1,0 +1,516 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Gefitinib%7C%40GENE_EGFR&page=1",
+    "retrieved_at": "2026-12-05T23:46:33.991964+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36581856",
+                "pmid": 36581856,
+                "pmcid": "PMC9801654",
+                "title": "Osteosclerotic change as a therapeutic response to gefitinib in symptomatic non-small cell lung cancer bone metastasis",
+                "journal": "BMC Pulm Med",
+                "authors": [
+                    "Miyagi M",
+                    "Katagiri H",
+                    "Murata H",
+                    "Wasa J",
+                    "Takahashi T",
+                    "Murakami H",
+                    "Harada H",
+                    "Mori K",
+                    "Takahashi M"
+                ],
+                "date": "2022-12-29T00:00:00Z",
+                "doi": "10.1186/s12890-022-02226-1",
+                "meta_date_publication": "2022 Dec 29",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "491",
+                "score": 50285.94,
+                "text_hl": "@<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@Gefitinib@@@ is indicated for the treatment of @SPECIES_9606 @@@patients@@@ positive for @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI sensitizing mutations. ",
+                "citations": {
+                    "NLM": "Miyagi M, Katagiri H, Murata H, Wasa J, Takahashi T, Murakami H, Harada H, Mori K, Takahashi M. Osteosclerotic change as a therapeutic response to gefitinib in symptomatic non-small cell lung cancer bone metastasis BMC Pulm Med. 2022 Dec 29;22(1):491. PMID: 36581856",
+                    "BibTeX": "@article{36581856, title={Osteosclerotic change as a therapeutic response to gefitinib in symptomatic non-small cell lung cancer bone metastasis}, author={Miyagi M and Katagiri H and Murata H and Wasa J and Takahashi T and Murakami H and Harada H and Mori K and Takahashi M}, journal={BMC Pulm Med}, volume={22}, number={1}, pages={491}}"
+                }
+            },
+            {
+                "_id": "36788891",
+                "pmid": 36788891,
+                "pmcid": "PMC9921039",
+                "title": "Comparing Gefitinib and Traditional Chemotherapy for Better Survival in Patients With Non-Small Cell Lung Cancer: A Systematic Review",
+                "journal": "Cureus",
+                "authors": [
+                    "Kanagalingam S",
+                    "Ul Haq Z",
+                    "Victory Srinivasan N",
+                    "Khan AI",
+                    "Mashat GD",
+                    "Hazique M",
+                    "Khan KI",
+                    "Ramesh P",
+                    "Khan S"
+                ],
+                "date": "2023-01-12T00:00:00Z",
+                "doi": "10.7759/cureus.33691",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "e33691",
+                "score": 50285.684,
+                "text_hl": "...@<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@Gefitinib@@@ Effectiveness on @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ Mutations",
+                "citations": {
+                    "NLM": "Kanagalingam S, Ul Haq Z, Victory Srinivasan N, Khan AI, Mashat GD, Hazique M, Khan KI, Ramesh P, Khan S. Comparing Gefitinib and Traditional Chemotherapy for Better Survival in Patients With Non-Small Cell Lung Cancer: A Systematic Review Cureus. 2023 Jan;15(1):e33691. PMID: 36788891",
+                    "BibTeX": "@article{36788891, title={Comparing Gefitinib and Traditional Chemotherapy for Better Survival in Patients With Non-Small Cell Lung Cancer: A Systematic Review}, author={Kanagalingam S and Ul Haq Z and Victory Srinivasan N and Khan AI and Mashat GD and Hazique M and Khan KI and Ramesh P and Khan S}, journal={Cureus}, volume={15}, number={1}, pages={e33691}}"
+                }
+            },
+            {
+                "_id": "35369607",
+                "pmid": 35369607,
+                "pmcid": "PMC8966141",
+                "title": "RELAY+: Exploratory Study of Ramucirumab Plus Gefitinib in Untreated Patients With EGFR-Mutated Metastatic NSCLC",
+                "journal": "JTO Clin Res Rep",
+                "authors": [
+                    "Nishio M",
+                    "Nishio K",
+                    "Reck M",
+                    "Garon EB",
+                    "Imamura F",
+                    "Kawaguchi T",
+                    "Yamaguchi H",
+                    "Ikeda S",
+                    "Hirano K",
+                    "Visseren-Grul C",
+                    "Ceccarelli M",
+                    "Wijayawardana SR",
+                    "Zimmermann A",
+                    "Matsui T",
+                    "Enatsu S",
+                    "Nakagawa K"
+                ],
+                "date": "2022-02-26T00:00:00Z",
+                "doi": "10.1016/j.jtocrr.2022.100303",
+                "meta_date_publication": "2022 Apr",
+                "meta_volume": "3",
+                "meta_issue": "4",
+                "meta_pages": "100303",
+                "score": 50284.99,
+                "text_hl": "@CHEMICAL_Erlotinib_Hydrochloride @CHEMICAL_MESH:D000069347 @@@ERL@@@ and @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@ (@<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@GEF@@@) are first-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ TKIs used for first-line treatment of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-mutated @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@. ",
+                "citations": {
+                    "NLM": "Nishio M, Nishio K, Reck M, Garon EB, Imamura F, Kawaguchi T, Yamaguchi H, Ikeda S, Hirano K, Visseren-Grul C, Ceccarelli M, Wijayawardana SR, Zimmermann A, Matsui T, Enatsu S, Nakagawa K. RELAY+: Exploratory Study of Ramucirumab Plus Gefitinib in Untreated Patients With EGFR-Mutated Metastatic NSCLC JTO Clin Res Rep. 2022 Apr;3(4):100303. PMID: 35369607",
+                    "BibTeX": "@article{35369607, title={RELAY+: Exploratory Study of Ramucirumab Plus Gefitinib in Untreated Patients With EGFR-Mutated Metastatic NSCLC}, author={Nishio M and Nishio K and Reck M and Garon EB and Imamura F and Kawaguchi T and Yamaguchi H and Ikeda S and Hirano K and Visseren-Grul C and Ceccarelli M and Wijayawardana SR and Zimmermann A and Matsui T and Enatsu S and Nakagawa K}, journal={JTO Clin Res Rep}, volume={3}, number={4}, pages={100303}}"
+                }
+            },
+            {
+                "_id": "36376983",
+                "pmid": 36376983,
+                "pmcid": "PMC9664721",
+                "title": "Potential use of EGFR-targeted molecular therapies for tumor suppressor CYLD-negative and poor prognosis oral squamous cell carcinoma with chemoresistance",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Kanemaru A",
+                    "Shinriki S",
+                    "Kai M",
+                    "Tsurekawa K",
+                    "Ozeki K",
+                    "Uchino S",
+                    "Suenaga N",
+                    "Yonemaru K",
+                    "Miyake S",
+                    "Masuda T",
+                    "Kariya R",
+                    "Okada S",
+                    "Takeshita H",
+                    "Seki Y",
+                    "Yano H",
+                    "Komohara Y",
+                    "Yoshida R",
+                    "Nakayama H",
+                    "Li JD",
+                    "Saito H",
+                    "Jono H"
+                ],
+                "date": "2022-11-15T00:00:00Z",
+                "doi": "10.1186/s12935-022-02781-x",
+                "meta_date_publication": "2022 Nov 15",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "358",
+                "score": 50284.51,
+                "text_hl": "To further determine the involvement of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ phosphorylation in @GENE_CYLD @GENE_1540 @@@CYLD@@@-knockdown @DISEASE_Squamous_Cell_Carcinoma_of_Head_and_Neck @DISEASE_MESH:D000077195 @@@OSCC@@@ cells, the cell viability was assessed by treatment with @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@, a well-known @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ @GENE_TXK @GENE_7294 @@@tyrosine kinase@@@ inhibitor (@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI). ",
+                "citations": {
+                    "NLM": "Kanemaru A, Shinriki S, Kai M, Tsurekawa K, Ozeki K, Uchino S, Suenaga N, Yonemaru K, Miyake S, Masuda T, Kariya R, Okada S, Takeshita H, Seki Y, Yano H, Komohara Y, Yoshida R, Nakayama H, Li JD, Saito H, Jono H. Potential use of EGFR-targeted molecular therapies for tumor suppressor CYLD-negative and poor prognosis oral squamous cell carcinoma with chemoresistance Cancer Cell Int. 2022 Nov 15;22(1):358. PMID: 36376983",
+                    "BibTeX": "@article{36376983, title={Potential use of EGFR-targeted molecular therapies for tumor suppressor CYLD-negative and poor prognosis oral squamous cell carcinoma with chemoresistance}, author={Kanemaru A and Shinriki S and Kai M and Tsurekawa K and Ozeki K and Uchino S and Suenaga N and Yonemaru K and Miyake S and Masuda T and Kariya R and Okada S and Takeshita H and Seki Y and Yano H and Komohara Y and Yoshida R and Nakayama H and Li JD and Saito H and Jono H}, journal={Cancer Cell Int}, volume={22}, number={1}, pages={358}}"
+                }
+            },
+            {
+                "_id": "38100532",
+                "pmid": 38100532,
+                "pmcid": "PMC10732196",
+                "title": "Shenqi Fuzheng injection restores the sensitivity to gefitinib in non-small cell lung cancer by inhibiting the IL-22/STAT3/AKT pathway",
+                "journal": "Pharm Biol",
+                "authors": [
+                    "Wang J",
+                    "He X",
+                    "Jia Z",
+                    "Yan A",
+                    "Xiao K",
+                    "Liu S",
+                    "Hou M",
+                    "Long Y",
+                    "Ding X"
+                ],
+                "date": "2024-12-01T00:00:00Z",
+                "doi": "10.1080/13880209.2023.2292266",
+                "meta_date_publication": "2024 Dec",
+                "meta_volume": "62",
+                "meta_issue": "1",
+                "meta_pages": "33-41",
+                "score": 50283.492,
+                "text_hl": "Significant advances have been made in the clinical management of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ mutations through targeted therapies, including first-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@ and third-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI @CHEMICAL_osimertinib @CHEMICAL_MESH:C000596361 @@@osimertinib@@@. ",
+                "citations": {
+                    "NLM": "Wang J, He X, Jia Z, Yan A, Xiao K, Liu S, Hou M, Long Y, Ding X. Shenqi Fuzheng injection restores the sensitivity to gefitinib in non-small cell lung cancer by inhibiting the IL-22/STAT3/AKT pathway Pharm Biol. 2024 Dec;62(1):33-41. PMID: 38100532",
+                    "BibTeX": "@article{38100532, title={Shenqi Fuzheng injection restores the sensitivity to gefitinib in non-small cell lung cancer by inhibiting the IL-22/STAT3/AKT pathway}, author={Wang J and He X and Jia Z and Yan A and Xiao K and Liu S and Hou M and Long Y and Ding X}, journal={Pharm Biol}, volume={62}, number={1}, pages={33-41}}"
+                }
+            },
+            {
+                "_id": "35991226",
+                "pmid": 35991226,
+                "pmcid": "PMC9378400",
+                "title": "Comparison of Gefitinib in the treatment of patients with non-small cell lung cancer and clinical effects of Osimertinib and EGFR Gene mutation",
+                "journal": "Pak J Med Sci",
+                "authors": [
+                    "Li X",
+                    "Zhai Z",
+                    "Zhu Y",
+                    "Zhou H"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.12669/pjms.38.6.5456",
+                "meta_date_publication": "2022 Jul-Aug",
+                "meta_volume": "38",
+                "meta_issue": "6",
+                "meta_pages": "1589-1594",
+                "score": 50282.023,
+                "text_hl": "To compare the clinical effects of @CHEMICAL_osimertinib @CHEMICAL_MESH:C000596361 @@@Osimertinib@@@ and @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@Gefitinib@@@ in the treatment of @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@non-small cell lung@@@ (NSCLC) complicated with @<m>GENE_EGFR</m> @GENE_1956 @@@epidermal growth factor receptor@@@ (@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@) gene mutation.",
+                "citations": {
+                    "NLM": "Li X, Zhai Z, Zhu Y, Zhou H. Comparison of Gefitinib in the treatment of patients with non-small cell lung cancer and clinical effects of Osimertinib and EGFR Gene mutation Pak J Med Sci. 2022 Jul-Aug;38(6):1589-1594. PMID: 35991226",
+                    "BibTeX": "@article{35991226, title={Comparison of Gefitinib in the treatment of patients with non-small cell lung cancer and clinical effects of Osimertinib and EGFR Gene mutation}, author={Li X and Zhai Z and Zhu Y and Zhou H}, journal={Pak J Med Sci}, volume={38}, number={6}, pages={1589-1594}}"
+                }
+            },
+            {
+                "_id": "34451888",
+                "pmid": 34451888,
+                "pmcid": "PMC8401258",
+                "title": "Repurposing FDA Drug Compounds against Breast Cancer by Targeting EGFR/HER2",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Balbuena-Rebolledo I",
+                    "Padilla-Mart\u00ednez II",
+                    "Rosales-Hern\u00e1ndez MC",
+                    "Bello M"
+                ],
+                "date": "2021-08-12T00:00:00Z",
+                "doi": "10.3390/ph14080791",
+                "meta_date_publication": "2021 Aug 12",
+                "meta_volume": "14",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 50281.35,
+                "text_hl": "These four compounds showed a slightly lower affinity for @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ than @CHEMICAL_Lapatinib @CHEMICAL_MESH:D000077341 @@@lapatinib@@@ (-58 +- 5 kcal/mol) but a higher affinity than that reported between @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ and @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@ (-39 +- 2 kcal/mol). ",
+                "citations": {
+                    "NLM": "Balbuena-Rebolledo I, Padilla-Mart\u00ednez II, Rosales-Hern\u00e1ndez MC, Bello M. Repurposing FDA Drug Compounds against Breast Cancer by Targeting EGFR/HER2 Pharmaceuticals (Basel). 2021 Aug 12;14(8):. PMID: 34451888",
+                    "BibTeX": "@article{34451888, title={Repurposing FDA Drug Compounds against Breast Cancer by Targeting EGFR/HER2}, author={Balbuena-Rebolledo I and Padilla-Mart\u00ednez II and Rosales-Hern\u00e1ndez MC and Bello M}, journal={Pharmaceuticals (Basel)}, volume={14}, number={8}}"
+                }
+            },
+            {
+                "_id": "34434112",
+                "pmid": 34434112,
+                "pmcid": "PMC8382571",
+                "title": "Association of EGFR Tyrosine Kinase Inhibitor Treatment With Progression-Free Survival Among Taiwanese Patients With Advanced Lung Adenocarcinoma and EGFR Mutation",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Chen PY",
+                    "Wang CC",
+                    "Hsu CN",
+                    "Chen CY"
+                ],
+                "date": "2021-08-09T00:00:00Z",
+                "doi": "10.3389/fphar.2021.720687",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "720687",
+                "score": 50278.043,
+                "text_hl": "Background: There is limited data on the relative survival rate of first-line therapy of @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@, @CHEMICAL_Erlotinib_Hydrochloride @CHEMICAL_MESH:D000069347 @@@erlotinib@@@ (first-generation @<m>GENE_EGFR</m> @GENE_1956 @@@epidermal growth factor receptor@@@-@GENE_TXK @GENE_7294 @@@tyrosine kinase@@@ inhibitor [@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI]), and @CHEMICAL_Afatinib @CHEMICAL_MESH:D000077716 @@@afatinib@@@ (second-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI) in @SPECIES_9606 @@@patients@@@ with @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-mutated advanced @DISEASE_Adenocarcinoma_of_Lung @DISEASE_MESH:D000077192 @@@lung adenocarcinoma@@@ in real-world data, especially in the Asian population. ",
+                "citations": {
+                    "NLM": "Chen PY, Wang CC, Hsu CN, Chen CY. Association of EGFR Tyrosine Kinase Inhibitor Treatment With Progression-Free Survival Among Taiwanese Patients With Advanced Lung Adenocarcinoma and EGFR Mutation Front Pharmacol. 2021;12():720687. PMID: 34434112",
+                    "BibTeX": "@article{34434112, title={Association of EGFR Tyrosine Kinase Inhibitor Treatment With Progression-Free Survival Among Taiwanese Patients With Advanced Lung Adenocarcinoma and EGFR Mutation}, author={Chen PY and Wang CC and Hsu CN and Chen CY}, journal={Front Pharmacol}, volume={12}, pages={720687}}"
+                }
+            },
+            {
+                "_id": "37310466",
+                "pmid": 37310466,
+                "pmcid": "PMC10264517",
+                "title": "Efficacy and safety of EGFR inhibitor gefitinib in recurrent or metastatic cervical cancer: a preliminary report",
+                "journal": "Med Oncol",
+                "authors": [
+                    "Krishna A",
+                    "Sathya M",
+                    "Mukesh S",
+                    "Athiyamaan MS",
+                    "Banerjee S",
+                    "Sunny J",
+                    "Srinivas C",
+                    "Lobo D",
+                    "Makkapatti BS",
+                    "Jawahar V"
+                ],
+                "date": "2023-06-13T00:00:00Z",
+                "doi": "10.1007/s12032-023-02070-1",
+                "meta_date_publication": "2023 Jun 13",
+                "meta_volume": "40",
+                "meta_issue": "7",
+                "meta_pages": "203",
+                "score": 50277.72,
+                "text_hl": "Efficacy and safety of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ inhibitor @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@ in recurrent or metastatic @DISEASE_Uterine_Cervical_Neoplasms @DISEASE_MESH:D002583 @@@cervical cancer@@@: a preliminary report",
+                "citations": {
+                    "NLM": "Krishna A, Sathya M, Mukesh S, Athiyamaan MS, Banerjee S, Sunny J, Srinivas C, Lobo D, Makkapatti BS, Jawahar V. Efficacy and safety of EGFR inhibitor gefitinib in recurrent or metastatic cervical cancer: a preliminary report Med Oncol. 2023 Jun 13;40(7):203. PMID: 37310466",
+                    "BibTeX": "@article{37310466, title={Efficacy and safety of EGFR inhibitor gefitinib in recurrent or metastatic cervical cancer: a preliminary report}, author={Krishna A and Sathya M and Mukesh S and Athiyamaan MS and Banerjee S and Sunny J and Srinivas C and Lobo D and Makkapatti BS and Jawahar V}, journal={Med Oncol}, volume={40}, number={7}, pages={203}}"
+                }
+            },
+            {
+                "_id": "34707044",
+                "pmid": 34707044,
+                "pmcid": "PMC9177374",
+                "title": "Rhabdomyolysis Caused by Gefitinib Overdose",
+                "journal": "Intern Med",
+                "authors": [
+                    "Obayashi S",
+                    "Tomomatsu K",
+                    "Urata M",
+                    "Tanaka J",
+                    "Niimi K",
+                    "Hayama N",
+                    "Oguma T",
+                    "Asano K",
+                    "Ito Y"
+                ],
+                "date": "2022-05-15T00:00:00Z",
+                "doi": "10.2169/internalmedicine.8168-21",
+                "meta_date_publication": "2022 May 15",
+                "meta_volume": "61",
+                "meta_issue": "10",
+                "meta_pages": "1577-1580",
+                "score": 50276.055,
+                "text_hl": "...@<m>GENE_EGFR</m> @GENE_1956 @@@Epidermal growth factor receptor@@@ (@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@) tyrosine kinase inhibitors (TKIs), such as @<m>CHEMICAL_Gefitinib</m> @CHEMICAL_MESH:D000077156 @@@gefitinib@@@, @CHEMICAL_Erlotinib_Hydrochloride @CHEMICAL_MESH:D000069347 @@@erlotinib@@@, @CHEMICAL_Afatinib @CHEMICAL_MESH:D000077716 @@@afatinib@@@ and @CHEMICAL_osimertinib @CHEMICAL_MESH:C000596361 @@@osimertinib@@@, are the first-line treatment for @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ mutation-positive advanced @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@non-small-cell lung cancer@@@. ",
+                "citations": {
+                    "NLM": "Obayashi S, Tomomatsu K, Urata M, Tanaka J, Niimi K, Hayama N, Oguma T, Asano K, Ito Y. Rhabdomyolysis Caused by Gefitinib Overdose Intern Med. 2022 May 15;61(10):1577-1580. PMID: 34707044",
+                    "BibTeX": "@article{34707044, title={Rhabdomyolysis Caused by Gefitinib Overdose}, author={Obayashi S and Tomomatsu K and Urata M and Tanaka J and Niimi K and Hayama N and Oguma T and Asano K and Ito Y}, journal={Intern Med}, volume={61}, number={10}, pages={1577-1580}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Clin Cancer Res",
+                        "type": "int",
+                        "value": 118
+                    },
+                    {
+                        "name": "Lung Cancer",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "Cancer Res",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 57
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3124
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 566
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 83
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 50
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 183
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 159
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 155
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 143
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 134
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 6
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3208,
+        "total_pages": 321
+    }
+}

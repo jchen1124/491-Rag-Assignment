@@ -116,6 +116,26 @@ def resolve_gene(gene):
 
     raise ValueError(f"Could not resolve gene: {gene}")
 
+def get_relations(entity_id):
+    url = f"{BASE_URL}/relations"
+
+    params = {
+        "e1": entity_id,
+        "type": "negative_correlate",
+        "e2": "Chemical"
+    }
+
+    return get_cached_response(url, params)
+
+def search_relation_articles(relation, page=1):
+    relation_type = relation["type"]
+    source = relation["source"]
+    target = relation["target"]
+
+    query = f"relations:{relation_type}|{source}|{target}"
+
+    return search_articles(query, page)
+
 if __name__ == "__main__":
     results = search_articles("JAK1")
     pmids = extract_pmids(results)

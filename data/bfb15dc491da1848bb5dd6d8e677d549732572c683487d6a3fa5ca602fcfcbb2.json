@@ -1,0 +1,464 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_pifithrin%7C%40GENE_TP53&page=1",
+    "retrieved_at": "2026-12-05T23:45:40.032875+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38136192",
+                "pmid": 38136192,
+                "pmcid": "PMC10740515",
+                "title": "Blue Light Damage and p53: Unravelling the Role of p53 in Oxidative-Stress-Induced Retinal Apoptosis",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Fietz A",
+                    "Corsi F",
+                    "Hurst J",
+                    "Schnichels S"
+                ],
+                "date": "2023-12-04T00:00:00Z",
+                "doi": "10.3390/antiox12122072",
+                "meta_date_publication": "2023 Dec 4",
+                "meta_volume": "12",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 50287.492,
+                "text_hl": "To further investigate the role of @<m>GENE_TP53</m> @GENE_397276 @@@p53@@@ in @DISEASE_Photophobia @DISEASE_MESH:D020795 @@@BL@@@-induced @DISEASE_Retinitis @DISEASE_MESH:D012173 @@@retinal cell death@@@, the @<m>GENE_TP53</m> @GENE_397276 @@@p53@@@-inhibitor, @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@pifithrin-alpha@@@ (@<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@), was used in the next step. ",
+                "citations": {
+                    "NLM": "Fietz A, Corsi F, Hurst J, Schnichels S. Blue Light Damage and p53: Unravelling the Role of p53 in Oxidative-Stress-Induced Retinal Apoptosis Antioxidants (Basel). 2023 Dec 4;12(12):. PMID: 38136192",
+                    "BibTeX": "@article{38136192, title={Blue Light Damage and p53: Unravelling the Role of p53 in Oxidative-Stress-Induced Retinal Apoptosis}, author={Fietz A and Corsi F and Hurst J and Schnichels S}, journal={Antioxidants (Basel)}, volume={12}, number={12}}"
+                }
+            },
+            {
+                "_id": "36467924",
+                "pmid": 36467924,
+                "pmcid": "PMC9713874",
+                "title": "Identification of 3-Phenylquinoline Derivative PQ1 as an Antagonist of p53 Transcriptional Activity",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Wu X",
+                    "Wang L",
+                    "Li Z"
+                ],
+                "date": "2022-11-15T00:00:00Z",
+                "doi": "10.1021/acsomega.2c05891",
+                "meta_date_publication": "2022 Nov 29",
+                "meta_volume": "7",
+                "meta_issue": "47",
+                "meta_pages": "43180-43189",
+                "score": 50277.285,
+                "text_hl": "In consonance with the well-known @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ inhibitor @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFTalpha@@@, all compounds inhibited @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ activity in a dose-dependent manner (Figure 2C). ",
+                "citations": {
+                    "NLM": "Wu X, Wang L, Li Z. Identification of 3-Phenylquinoline Derivative PQ1 as an Antagonist of p53 Transcriptional Activity ACS Omega. 2022 Nov 29;7(47):43180-43189. PMID: 36467924",
+                    "BibTeX": "@article{36467924, title={Identification of 3-Phenylquinoline Derivative PQ1 as an Antagonist of p53 Transcriptional Activity}, author={Wu X and Wang L and Li Z}, journal={ACS Omega}, volume={7}, number={47}, pages={43180-43189}}"
+                }
+            },
+            {
+                "_id": "34959709",
+                "pmid": 34959709,
+                "pmcid": "PMC8704259",
+                "title": "Mulberry Leaf Polyphenol Extract and Rutin Induces Autophagy Regulated by p53 in Human Hepatoma HepG2 Cells",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Yu MH",
+                    "Tsai MC",
+                    "Wang CC",
+                    "Wu SW",
+                    "Chang YJ",
+                    "Wu CH",
+                    "Wang CJ"
+                ],
+                "date": "2021-12-15T00:00:00Z",
+                "doi": "10.3390/ph14121310",
+                "meta_date_publication": "2021 Dec 15",
+                "meta_volume": "14",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 50274.594,
+                "text_hl": "These results indicate that autophagy inhibition by the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ inhibitor @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@ led to MLPE-induced apoptosis, and that @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ is a key regulator.",
+                "citations": {
+                    "NLM": "Yu MH, Tsai MC, Wang CC, Wu SW, Chang YJ, Wu CH, Wang CJ. Mulberry Leaf Polyphenol Extract and Rutin Induces Autophagy Regulated by p53 in Human Hepatoma HepG2 Cells Pharmaceuticals (Basel). 2021 Dec 15;14(12):. PMID: 34959709",
+                    "BibTeX": "@article{34959709, title={Mulberry Leaf Polyphenol Extract and Rutin Induces Autophagy Regulated by p53 in Human Hepatoma HepG2 Cells}, author={Yu MH and Tsai MC and Wang CC and Wu SW and Chang YJ and Wu CH and Wang CJ}, journal={Pharmaceuticals (Basel)}, volume={14}, number={12}}"
+                }
+            },
+            {
+                "_id": "36196935",
+                "pmid": 36196935,
+                "title": "SIRT1720 promotes survival of corneal epithelial cells via the P53 pathway.",
+                "journal": "J Popul Ther Clin Pharmacol",
+                "authors": [
+                    "Jalil HA",
+                    "Al-Sudani BT",
+                    "Jasim GA"
+                ],
+                "date": "2022-07-16T00:00:00Z",
+                "doi": "10.47750/jptcp.2022.906",
+                "meta_date_publication": "2022",
+                "meta_volume": "29",
+                "meta_issue": "3",
+                "meta_pages": "e17-e33",
+                "score": 50274.14,
+                "text_hl": "NAM's destructive effect was eliminated by @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@, a suppressor of the @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ pathway. ",
+                "citations": {
+                    "NLM": "Jalil HA, Al-Sudani BT, Jasim GA. SIRT1720 promotes survival of corneal epithelial cells via the P53 pathway. J Popul Ther Clin Pharmacol. 2022;29(3):e17-e33. PMID: 36196935",
+                    "BibTeX": "@article{36196935, title={SIRT1720 promotes survival of corneal epithelial cells via the P53 pathway.}, author={Jalil HA and Al-Sudani BT and Jasim GA}, journal={J Popul Ther Clin Pharmacol}, volume={29}, number={3}, pages={e17-e33}}"
+                }
+            },
+            {
+                "_id": "37298128",
+                "pmid": 37298128,
+                "pmcid": "PMC10253206",
+                "title": "Role of p53 in Cisplatin-Induced Myotube Atrophy",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Matsumoto C",
+                    "Sekine H",
+                    "Zhang N",
+                    "Mogami S",
+                    "Fujitsuka N",
+                    "Takeda H"
+                ],
+                "date": "2023-05-24T00:00:00Z",
+                "doi": "10.3390/ijms24119176",
+                "meta_date_publication": "2023 May 24",
+                "meta_volume": "24",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 50273.625,
+                "text_hl": "Therefore, the aim of this study was to elucidate the involvement of @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ in @CHEMICAL_Cisplatin @CHEMICAL_MESH:D002945 @@@cisplatin@@@-induced @CELLLINE_CVCL:0188 @@@C2C12@@@ @DISEASE_Atrophy @DISEASE_MESH:D001284 @@@myotube atrophy@@@ using @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@pifithrin-alpha@@@ (@<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@), a @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@-specific inhibitor, to study the relationships between @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@, mitochondrial function, and @DISEASE_Atrophy @DISEASE_MESH:D001284 @@@myotube atrophy@@@. ",
+                "citations": {
+                    "NLM": "Matsumoto C, Sekine H, Zhang N, Mogami S, Fujitsuka N, Takeda H. Role of p53 in Cisplatin-Induced Myotube Atrophy Int J Mol Sci. 2023 May 24;24(11):. PMID: 37298128",
+                    "BibTeX": "@article{37298128, title={Role of p53 in Cisplatin-Induced Myotube Atrophy}, author={Matsumoto C and Sekine H and Zhang N and Mogami S and Fujitsuka N and Takeda H}, journal={Int J Mol Sci}, volume={24}, number={11}}"
+                }
+            },
+            {
+                "_id": "40367353",
+                "pmid": 40367353,
+                "title": "Transcriptional profiling reveals upregulation of p53 signaling in porcine embryos produced in vitro .",
+                "journal": "Biol Reprod",
+                "authors": [
+                    "Noland RS",
+                    "Redel BK",
+                    "LaMartina MG",
+                    "Prather RS",
+                    "Chen PR"
+                ],
+                "date": "2025-05-14T00:00:00Z",
+                "doi": "10.1093/biolre/ioaf113",
+                "meta_date_publication": "2025 May 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50272.68,
+                "text_hl": "Culture with 50 uM @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-\u03b1@@@ improved development to the blastocyst stage (P < 0.05), but total cell number and transcript abundance of @<m>GENE_TP53</m> @GENE_397276 @@@p53@@@ target genes remained unaltered. ",
+                "citations": {
+                    "NLM": "Noland RS, Redel BK, LaMartina MG, Prather RS, Chen PR. Transcriptional profiling reveals upregulation of p53 signaling in porcine embryos produced in vitro . Biol Reprod. 2025 May 14;():. PMID: 40367353",
+                    "BibTeX": "@article{40367353, title={Transcriptional profiling reveals upregulation of p53 signaling in porcine embryos produced in vitro .}, author={Noland RS and Redel BK and LaMartina MG and Prather RS and Chen PR}, journal={Biol Reprod}}"
+                }
+            },
+            {
+                "_id": "36535509",
+                "pmid": 36535509,
+                "title": "RPS14 promotes the development and progression of glioma via p53 signaling pathway.",
+                "journal": "Exp Cell Res",
+                "authors": [
+                    "Hu S",
+                    "Cai J",
+                    "Fang H",
+                    "Chen Z",
+                    "Zhang J",
+                    "Cai R"
+                ],
+                "date": "2023-02-01T00:00:00Z",
+                "doi": "10.1016/j.yexcr.2022.113451",
+                "meta_date_publication": "2023 Feb 1",
+                "meta_volume": "423",
+                "meta_issue": "1",
+                "meta_pages": "113451",
+                "score": 50264.504,
+                "text_hl": "Additionally, @SPECIES_9606 @@@human@@@ phospho-kinase array profiling and Western blot analysis revealed that the effects of @GENE_RPS14 @GENE_6208 @@@RPS14@@@ knockdown on @DISEASE_Glioma @DISEASE_MESH:D005910 @@@glioma@@@ may be closely associated with @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ signaling pathway. Further study indicated that addition of @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ inhibitor @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@pifithrin-alpha@@@ (@<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@) could attenuate the influences of @GENE_RPS14 @GENE_6208 @@@RPS14@@@ knockdown on cell proliferation and apoptosis. ",
+                "citations": {
+                    "NLM": "Hu S, Cai J, Fang H, Chen Z, Zhang J, Cai R. RPS14 promotes the development and progression of glioma via p53 signaling pathway. Exp Cell Res. 2023 Feb 1;423(1):113451. PMID: 36535509",
+                    "BibTeX": "@article{36535509, title={RPS14 promotes the development and progression of glioma via p53 signaling pathway.}, author={Hu S and Cai J and Fang H and Chen Z and Zhang J and Cai R}, journal={Exp Cell Res}, volume={423}, number={1}, pages={113451}}"
+                }
+            },
+            {
+                "_id": "41456973",
+                "pmid": 41456973,
+                "title": "TP53 Genotype-Dependent Cellular Responses to DVDMS-Sonodynamic Therapy in Oral Squamous Cell Carcinoma.",
+                "journal": "Ultrasound Med Biol",
+                "authors": [
+                    "Dong GG",
+                    "Pan PX",
+                    "Zhang FT",
+                    "Zhang XM",
+                    "Yang FY",
+                    "Jia LM",
+                    "Zhang WH",
+                    "Lv YH"
+                ],
+                "date": "2025-12-27T00:00:00Z",
+                "doi": "10.1016/j.ultrasmedbio.2025.11.011",
+                "meta_date_publication": "2025 Dec 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 50263.973,
+                "text_hl": "The @<m>GENE_TP53</m> @GENE_7157 @@@p53@@@ inhibitor @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@pifithrin-alpha@@@ (@<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@PFT-alpha@@@) was utilized to determine its modulatory effects on SDT-induced cellular responses in SAS cells. ",
+                "citations": {
+                    "NLM": "Dong GG, Pan PX, Zhang FT, Zhang XM, Yang FY, Jia LM, Zhang WH, Lv YH. TP53 Genotype-Dependent Cellular Responses to DVDMS-Sonodynamic Therapy in Oral Squamous Cell Carcinoma. Ultrasound Med Biol. 2025 Dec 27;():. PMID: 41456973",
+                    "BibTeX": "@article{41456973, title={TP53 Genotype-Dependent Cellular Responses to DVDMS-Sonodynamic Therapy in Oral Squamous Cell Carcinoma.}, author={Dong GG and Pan PX and Zhang FT and Zhang XM and Yang FY and Jia LM and Zhang WH and Lv YH}, journal={Ultrasound Med Biol}}"
+                }
+            },
+            {
+                "_id": "34887869",
+                "pmid": 34887869,
+                "pmcid": "PMC8650707",
+                "title": "The Zebrafish Antiapoptotic Protein BIRC2 Promotes Edwardsiella piscicida Infection by Inhibiting Caspases and Accumulating p53 in a p53 Transcription-Dependent and -Independent Manner",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Cao L",
+                    "Yan D",
+                    "Xiao J",
+                    "Feng H",
+                    "Chang MX"
+                ],
+                "date": "2021-11-23T00:00:00Z",
+                "doi": "10.3389/fimmu.2021.781680",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "781680",
+                "score": 50263.55,
+                "text_hl": "Here, the @<m>GENE_TP53</m> @GENE_30590 @@@p53@@@ inactivators @CHEMICAL_2_phenylacetylenesulfonamide @CHEMICAL_MESH:C545747 @@@pifithrin-mu@@@ and @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@pifithrin-alpha@@@ were used to inhibit the cytoplasmic and nuclear @<m>GENE_TP53</m> @GENE_30590 @@@p53@@@, respectively. ",
+                "citations": {
+                    "NLM": "Cao L, Yan D, Xiao J, Feng H, Chang MX. The Zebrafish Antiapoptotic Protein BIRC2 Promotes Edwardsiella piscicida Infection by Inhibiting Caspases and Accumulating p53 in a p53 Transcription-Dependent and -Independent Manner Front Immunol. 2021;12():781680. PMID: 34887869",
+                    "BibTeX": "@article{34887869, title={The Zebrafish Antiapoptotic Protein BIRC2 Promotes Edwardsiella piscicida Infection by Inhibiting Caspases and Accumulating p53 in a p53 Transcription-Dependent and -Independent Manner}, author={Cao L and Yan D and Xiao J and Feng H and Chang MX}, journal={Front Immunol}, volume={12}, pages={781680}}"
+                }
+            },
+            {
+                "_id": "36012294",
+                "pmid": 36012294,
+                "pmcid": "PMC9409426",
+                "title": "Craniofacial Defects in Embryos with Homozygous Deletion of Eftud2 in Their Neural Crest Cells Are Not Rescued by Trp53 Deletion",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Beauchamp MC",
+                    "Boucher A",
+                    "Dong Y",
+                    "Aber R",
+                    "Jerome-Majewska LA"
+                ],
+                "date": "2022-08-12T00:00:00Z",
+                "doi": "10.3390/ijms23169033",
+                "meta_date_publication": "2022 Aug 12",
+                "meta_volume": "23",
+                "meta_issue": "16",
+                "meta_pages": "",
+                "score": 50263.48,
+                "text_hl": "...2.1. @<m>CHEMICAL_pifithrin</m> @CHEMICAL_MESH:C121565 @@@Pifithrin-alpha@@@ Reduces Levels of Nuclear @<m>GENE_TP53</m> @GENE_7157 @@@P53@@@, @<m>GENE_TP53</m> @GENE_7157 @@@P53@@@-Target Genes and Apoptosis in the Neural Tubes of Eftud2ncc-/- Embryos",
+                "citations": {
+                    "NLM": "Beauchamp MC, Boucher A, Dong Y, Aber R, Jerome-Majewska LA. Craniofacial Defects in Embryos with Homozygous Deletion of Eftud2 in Their Neural Crest Cells Are Not Rescued by Trp53 Deletion Int J Mol Sci. 2022 Aug 12;23(16):. PMID: 36012294",
+                    "BibTeX": "@article{36012294, title={Craniofacial Defects in Embryos with Homozygous Deletion of Eftud2 in Their Neural Crest Cells Are Not Rescued by Trp53 Deletion}, author={Beauchamp MC and Boucher A and Dong Y and Aber R and Jerome-Majewska LA}, journal={Int J Mol Sci}, volume={23}, number={16}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Int J Oncol",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "Biochem Biophys Res Commun",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "J Biol Chem",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 10
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 501
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Retracted Publication",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 501,
+        "total_pages": 51
+    }
+}

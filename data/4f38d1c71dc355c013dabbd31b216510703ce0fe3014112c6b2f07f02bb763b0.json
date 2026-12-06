@@ -1,0 +1,518 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Erlotinib_Hydrochloride%7C%40GENE_EGFR&page=1",
+    "retrieved_at": "2026-12-05T23:46:36.169299+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35224311",
+                "pmid": 35224311,
+                "pmcid": "PMC8844835",
+                "title": "A multifunctional nanotheranostic agent potentiates erlotinib to EGFR wild-type non-small cell lung cancer",
+                "journal": "Bioact Mater",
+                "authors": [
+                    "Wang D",
+                    "Zhou J",
+                    "Fang W",
+                    "Huang C",
+                    "Chen Z",
+                    "Fan M",
+                    "Zhang MR",
+                    "Xiao Z",
+                    "Hu K",
+                    "Luo L"
+                ],
+                "date": "2021-11-04T00:00:00Z",
+                "doi": "10.1016/j.bioactmat.2021.10.046",
+                "meta_date_publication": "2022 Jul",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "312-323",
+                "score": 50296.434,
+                "text_hl": "...A @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@Erlotinib@@@-based nanoagent shows remarkable efficacy to inhibit @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-wt NSCLCs.",
+                "citations": {
+                    "NLM": "Wang D, Zhou J, Fang W, Huang C, Chen Z, Fan M, Zhang MR, Xiao Z, Hu K, Luo L. A multifunctional nanotheranostic agent potentiates erlotinib to EGFR wild-type non-small cell lung cancer Bioact Mater. 2022 Jul;13():312-323. PMID: 35224311",
+                    "BibTeX": "@article{35224311, title={A multifunctional nanotheranostic agent potentiates erlotinib to EGFR wild-type non-small cell lung cancer}, author={Wang D and Zhou J and Fang W and Huang C and Chen Z and Fan M and Zhang MR and Xiao Z and Hu K and Luo L}, journal={Bioact Mater}, volume={13}, pages={312-323}}"
+                }
+            },
+            {
+                "_id": "35453931",
+                "pmid": 35453931,
+                "pmcid": "PMC9032381",
+                "title": "Relationship between Biodistribution and Tracer Kinetics of 11C-Erlotinib, 18F-Afatinib and 11C-Osimertinib and Image Quality Evaluation Using Pharmacokinetic/Pharmacodynamic Analysis in Advanced Stage Non-Small Cell Lung Cancer Patients",
+                "journal": "Diagnostics (Basel)",
+                "authors": [
+                    "van de Stadt EA",
+                    "Yaqub M",
+                    "Schuit RC",
+                    "Bartelink IH",
+                    "Leeuwerik AF",
+                    "Schwarte LA",
+                    "de Langen AJ",
+                    "Hendrikse H",
+                    "Bahce I"
+                ],
+                "date": "2022-04-01T00:00:00Z",
+                "doi": "10.3390/diagnostics12040883",
+                "meta_date_publication": "2022 Apr 1",
+                "meta_volume": "12",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 50288.453,
+                "text_hl": "In this study we aimed to compare the biodistribution and kinetics of three different @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI, i.e., @CHEMICAL_Carbon_11 @CHEMICAL_MESH:C000615233 @@@11C@@@-@<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@erlotinib@@@, 18F-afatinib and 11C-osimertinib. ",
+                "citations": {
+                    "NLM": "van de Stadt EA, Yaqub M, Schuit RC, Bartelink IH, Leeuwerik AF, Schwarte LA, de Langen AJ, Hendrikse H, Bahce I. Relationship between Biodistribution and Tracer Kinetics of 11C-Erlotinib, 18F-Afatinib and 11C-Osimertinib and Image Quality Evaluation Using Pharmacokinetic/Pharmacodynamic Analysis in Advanced Stage Non-Small Cell Lung Cancer Patients Diagnostics (Basel). 2022 Apr 1;12(4):. PMID: 35453931",
+                    "BibTeX": "@article{35453931, title={Relationship between Biodistribution and Tracer Kinetics of 11C-Erlotinib, 18F-Afatinib and 11C-Osimertinib and Image Quality Evaluation Using Pharmacokinetic/Pharmacodynamic Analysis in Advanced Stage Non-Small Cell Lung Cancer Patients}, author={van de Stadt EA and Yaqub M and Schuit RC and Bartelink IH and Leeuwerik AF and Schwarte LA and de Langen AJ and Hendrikse H and Bahce I}, journal={Diagnostics (Basel)}, volume={12}, number={4}}"
+                }
+            },
+            {
+                "_id": "33188726",
+                "pmid": 33188726,
+                "pmcid": "PMC7858278",
+                "title": "Genome-scale CRISPR screening identifies cell cycle and protein ubiquitination processes as druggable targets for erlotinib-resistant lung cancer",
+                "journal": "Mol Oncol",
+                "authors": [
+                    "Lee J",
+                    "Choi A",
+                    "Cho SY",
+                    "Jun Y",
+                    "Na D",
+                    "Lee A",
+                    "Jang G",
+                    "Kwon JY",
+                    "Kim J",
+                    "Lee S",
+                    "Lee C"
+                ],
+                "date": "2021-02-01T00:00:00Z",
+                "doi": "10.1002/1878-0261.12853",
+                "meta_date_publication": "2021 Feb",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "487-502",
+                "score": 50288.125,
+                "text_hl": "...@<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@Erlotinib@@@ is highly effective in @DISEASE_Lung_Neoplasms @DISEASE_MESH:D008175 @@@lung cancer@@@ @SPECIES_9606 @@@patients@@@ with @<m>GENE_EGFR</m> @GENE_1956 @@@epidermal growth factor receptor@@@ (@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@) mutations. ",
+                "citations": {
+                    "NLM": "Lee J, Choi A, Cho SY, Jun Y, Na D, Lee A, Jang G, Kwon JY, Kim J, Lee S, Lee C. Genome-scale CRISPR screening identifies cell cycle and protein ubiquitination processes as druggable targets for erlotinib-resistant lung cancer Mol Oncol. 2021 Feb;15(2):487-502. PMID: 33188726",
+                    "BibTeX": "@article{33188726, title={Genome-scale CRISPR screening identifies cell cycle and protein ubiquitination processes as druggable targets for erlotinib-resistant lung cancer}, author={Lee J and Choi A and Cho SY and Jun Y and Na D and Lee A and Jang G and Kwon JY and Kim J and Lee S and Lee C}, journal={Mol Oncol}, volume={15}, number={2}, pages={487-502}}"
+                }
+            },
+            {
+                "_id": "35898964",
+                "pmid": 35898964,
+                "pmcid": "PMC9310205",
+                "title": "Comparison of afatinib and erlotinib combined with bevacizumab in untreated stage IIIB/IV epidermal growth factor receptor-mutated lung adenocarcinoma patients: a multicenter clinical analysis study",
+                "journal": "Ther Adv Med Oncol",
+                "authors": [
+                    "Lee SH",
+                    "Lin YC",
+                    "Chiu LC",
+                    "Ju JS",
+                    "Tung PH",
+                    "Huang AC",
+                    "Li SH",
+                    "Fang YF",
+                    "Chen CH",
+                    "Kuo SC",
+                    "Wang CC",
+                    "Yang CT",
+                    "Hsu PC"
+                ],
+                "date": "2022-07-23T00:00:00Z",
+                "doi": "10.1177/17588359221113278",
+                "meta_date_publication": "2022",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "17588359221113278",
+                "score": 50286.67,
+                "text_hl": "...The first-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@erlotinib@@@ has been approved as a standard first-line therapy for advanced @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-mutated @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@ @SPECIES_9606 @@@patients@@@ based on the results shown in previous clinical trials (EURTAC and OPTIMAL). ",
+                "citations": {
+                    "NLM": "Lee SH, Lin YC, Chiu LC, Ju JS, Tung PH, Huang AC, Li SH, Fang YF, Chen CH, Kuo SC, Wang CC, Yang CT, Hsu PC. Comparison of afatinib and erlotinib combined with bevacizumab in untreated stage IIIB/IV epidermal growth factor receptor-mutated lung adenocarcinoma patients: a multicenter clinical analysis study Ther Adv Med Oncol. 2022;14():17588359221113278. PMID: 35898964",
+                    "BibTeX": "@article{35898964, title={Comparison of afatinib and erlotinib combined with bevacizumab in untreated stage IIIB/IV epidermal growth factor receptor-mutated lung adenocarcinoma patients: a multicenter clinical analysis study}, author={Lee SH and Lin YC and Chiu LC and Ju JS and Tung PH and Huang AC and Li SH and Fang YF and Chen CH and Kuo SC and Wang CC and Yang CT and Hsu PC}, journal={Ther Adv Med Oncol}, volume={14}, pages={17588359221113278}}"
+                }
+            },
+            {
+                "_id": "37077340",
+                "pmid": 37077340,
+                "pmcid": "PMC10110379",
+                "title": "The Use of Cytotoxic Drugs as First Line Chemotherapy for EGFR (+) Nonsquamous NSCLC: A Network Meta-Analysis",
+                "journal": "Dis Markers",
+                "authors": [
+                    "Li D",
+                    "Li M",
+                    "Li H",
+                    "Shi P",
+                    "Chen M",
+                    "Yang T"
+                ],
+                "date": "2023-04-10T00:00:00Z",
+                "doi": "10.1155/2023/5272125",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "5272125",
+                "score": 50285.414,
+                "text_hl": "@CHEMICAL_Gefitinib @CHEMICAL_MESH:D000077156 @@@Gefitinib@@@, @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@erlotinib@@@, and @CHEMICAL_icotinib @CHEMICAL_MESH:C531470 @@@icotinib@@@ are first-generation @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKIs that can reversibly inhibit @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@. ",
+                "citations": {
+                    "NLM": "Li D, Li M, Li H, Shi P, Chen M, Yang T. The Use of Cytotoxic Drugs as First Line Chemotherapy for EGFR (+) Nonsquamous NSCLC: A Network Meta-Analysis Dis Markers. 2023;2023():5272125. PMID: 37077340",
+                    "BibTeX": "@article{37077340, title={The Use of Cytotoxic Drugs as First Line Chemotherapy for EGFR (+) Nonsquamous NSCLC: A Network Meta-Analysis}, author={Li D and Li M and Li H and Shi P and Chen M and Yang T}, journal={Dis Markers}, volume={2023}, pages={5272125}}"
+                }
+            },
+            {
+                "_id": "34773474",
+                "pmid": 34773474,
+                "pmcid": "PMC8739290",
+                "title": "A phase 1b study of erlotinib and momelotinib for the treatment of EGFR-mutated, tyrosine kinase inhibitor-naive metastatic non-small cell lung cancer",
+                "journal": "Cancer Chemother Pharmacol",
+                "authors": [
+                    "Padda SK",
+                    "Reckamp KL",
+                    "Koczywas M",
+                    "Neal JW",
+                    "Kawashima J",
+                    "Kong S",
+                    "Huang DB",
+                    "Kowalski M",
+                    "Wakelee HA"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1007/s00280-021-04369-0",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "89",
+                "meta_issue": "1",
+                "meta_pages": "105-115",
+                "score": 50283.996,
+                "text_hl": "A phase 1b study of @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@erlotinib@@@ and @CHEMICAL_CYT_387 @CHEMICAL_MESH:C546012 @@@momelotinib@@@ for the treatment of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-mutated, @GENE_TXK @GENE_7294 @@@tyrosine kinase@@@ inhibitor-naive metastatic @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@non-small cell lung cancer@@@",
+                "citations": {
+                    "NLM": "Padda SK, Reckamp KL, Koczywas M, Neal JW, Kawashima J, Kong S, Huang DB, Kowalski M, Wakelee HA. A phase 1b study of erlotinib and momelotinib for the treatment of EGFR-mutated, tyrosine kinase inhibitor-naive metastatic non-small cell lung cancer Cancer Chemother Pharmacol. 2022 Jan;89(1):105-115. PMID: 34773474",
+                    "BibTeX": "@article{34773474, title={A phase 1b study of erlotinib and momelotinib for the treatment of EGFR-mutated, tyrosine kinase inhibitor-naive metastatic non-small cell lung cancer}, author={Padda SK and Reckamp KL and Koczywas M and Neal JW and Kawashima J and Kong S and Huang DB and Kowalski M and Wakelee HA}, journal={Cancer Chemother Pharmacol}, volume={89}, number={1}, pages={105-115}}"
+                }
+            },
+            {
+                "_id": "33990928",
+                "pmid": 33990928,
+                "pmcid": "PMC8593121",
+                "title": "A Real-World Analysis of Patients with Untreated Metastatic Epidermal Growth Factor Receptor (EGFR)-Mutated Lung Adenocarcinoma Receiving First-Line Erlotinib and Bevacizumab Combination Therapy",
+                "journal": "Oncol Ther",
+                "authors": [
+                    "Wang CC",
+                    "Chiu LC",
+                    "Tung PH",
+                    "Kuo SC",
+                    "Chu CH",
+                    "Huang AC",
+                    "Wang CL",
+                    "Chen CH",
+                    "Yang CT",
+                    "Hsu PC"
+                ],
+                "date": "2021-12-01T00:00:00Z",
+                "doi": "10.1007/s40487-021-00152-6",
+                "meta_date_publication": "2021 Dec",
+                "meta_volume": "9",
+                "meta_issue": "2",
+                "meta_pages": "489-503",
+                "score": 50283.62,
+                "text_hl": "A Real-World Analysis of @SPECIES_9606 @@@Patients@@@ with Untreated Metastatic @<m>GENE_EGFR</m> @GENE_1956 @@@Epidermal Growth Factor Receptor@@@ (@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@)-Mutated @DISEASE_Adenocarcinoma_of_Lung @DISEASE_MESH:D000077192 @@@Lung Adenocarcinoma@@@ Receiving First-Line @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@Erlotinib@@@ and @CHEMICAL_Bevacizumab @CHEMICAL_MESH:D000068258 @@@Bevacizumab@@@ Combination Therapy",
+                "citations": {
+                    "NLM": "Wang CC, Chiu LC, Tung PH, Kuo SC, Chu CH, Huang AC, Wang CL, Chen CH, Yang CT, Hsu PC. A Real-World Analysis of Patients with Untreated Metastatic Epidermal Growth Factor Receptor (EGFR)-Mutated Lung Adenocarcinoma Receiving First-Line Erlotinib and Bevacizumab Combination Therapy Oncol Ther. 2021 Dec;9(2):489-503. PMID: 33990928",
+                    "BibTeX": "@article{33990928, title={A Real-World Analysis of Patients with Untreated Metastatic Epidermal Growth Factor Receptor (EGFR)-Mutated Lung Adenocarcinoma Receiving First-Line Erlotinib and Bevacizumab Combination Therapy}, author={Wang CC and Chiu LC and Tung PH and Kuo SC and Chu CH and Huang AC and Wang CL and Chen CH and Yang CT and Hsu PC}, journal={Oncol Ther}, volume={9}, number={2}, pages={489-503}}"
+                }
+            },
+            {
+                "_id": "34572731",
+                "pmid": 34572731,
+                "pmcid": "PMC8470972",
+                "title": "Erlotinib Promotes Ligand-Induced EGFR Degradation in 3D but Not 2D Cultures of Pancreatic Ductal Adenocarcinoma Cells",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Betriu N",
+                    "Andreeva A",
+                    "Semino CE"
+                ],
+                "date": "2021-09-07T00:00:00Z",
+                "doi": "10.3390/cancers13184504",
+                "meta_date_publication": "2021 Sep 7",
+                "meta_volume": "13",
+                "meta_issue": "18",
+                "meta_pages": "",
+                "score": 50283.312,
+                "text_hl": "Effect of @GENE_EGF @GENE_1950 @@@EGF@@@ and @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@Erlotinib@@@ on @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ Degradation",
+                "citations": {
+                    "NLM": "Betriu N, Andreeva A, Semino CE. Erlotinib Promotes Ligand-Induced EGFR Degradation in 3D but Not 2D Cultures of Pancreatic Ductal Adenocarcinoma Cells Cancers (Basel). 2021 Sep 7;13(18):. PMID: 34572731",
+                    "BibTeX": "@article{34572731, title={Erlotinib Promotes Ligand-Induced EGFR Degradation in 3D but Not 2D Cultures of Pancreatic Ductal Adenocarcinoma Cells}, author={Betriu N and Andreeva A and Semino CE}, journal={Cancers (Basel)}, volume={13}, number={18}}"
+                }
+            },
+            {
+                "_id": "37691865",
+                "pmid": 37691865,
+                "pmcid": "PMC10483085",
+                "title": "Impact of ramucirumab plus erlotinib on circulating cell-free DNA from patients with untreated metastatic non-small cell lung cancer with EGFR-activating mutations (RELAY phase 3 randomized study)",
+                "journal": "Transl Lung Cancer Res",
+                "authors": [
+                    "Nishio K",
+                    "Sakai K",
+                    "Nishio M",
+                    "Seto T",
+                    "Visseren-Grul C",
+                    "Carlsen M",
+                    "Matsui T",
+                    "Enatsu S",
+                    "Nakagawa K"
+                ],
+                "date": "2023-08-30T00:00:00Z",
+                "doi": "10.21037/tlcr-22-736",
+                "meta_date_publication": "2023 Aug 30",
+                "meta_volume": "12",
+                "meta_issue": "8",
+                "meta_pages": "1702-1716",
+                "score": 50281.707,
+                "text_hl": "NGS, next-generation sequencing; TR, translational research; @CHEMICAL_ramucirumab @CHEMICAL_MESH:C543333 @@@RAM@@@, @CHEMICAL_ramucirumab @CHEMICAL_MESH:C543333 @@@ramucirumab@@@; @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@ERL@@@, @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@erlotinib@@@; PL, placebo; @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@, @<m>GENE_EGFR</m> @GENE_1956 @@@epidermal growth factor receptor@@@.",
+                "citations": {
+                    "NLM": "Nishio K, Sakai K, Nishio M, Seto T, Visseren-Grul C, Carlsen M, Matsui T, Enatsu S, Nakagawa K. Impact of ramucirumab plus erlotinib on circulating cell-free DNA from patients with untreated metastatic non-small cell lung cancer with EGFR-activating mutations (RELAY phase 3 randomized study) Transl Lung Cancer Res. 2023 Aug 30;12(8):1702-1716. PMID: 37691865",
+                    "BibTeX": "@article{37691865, title={Impact of ramucirumab plus erlotinib on circulating cell-free DNA from patients with untreated metastatic non-small cell lung cancer with EGFR-activating mutations (RELAY phase 3 randomized study)}, author={Nishio K and Sakai K and Nishio M and Seto T and Visseren-Grul C and Carlsen M and Matsui T and Enatsu S and Nakagawa K}, journal={Transl Lung Cancer Res}, volume={12}, number={8}, pages={1702-1716}}"
+                }
+            },
+            {
+                "_id": "35626731",
+                "pmid": 35626731,
+                "pmcid": "PMC9139342",
+                "title": "Mediating EGFR-TKI Resistance by VEGF/VEGFR Autocrine Pathway in Non-Small Cell Lung Cancer",
+                "journal": "Cells",
+                "authors": [
+                    "Osude C",
+                    "Lin L",
+                    "Patel M",
+                    "Eckburg A",
+                    "Berei J",
+                    "Kuckovic A",
+                    "Dube N",
+                    "Rastogi A",
+                    "Gautam S",
+                    "Smith TJ",
+                    "Sreenivassappa SB",
+                    "Puri N"
+                ],
+                "date": "2022-05-19T00:00:00Z",
+                "doi": "10.3390/cells11101694",
+                "meta_date_publication": "2022 May 19",
+                "meta_volume": "11",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 50281.438,
+                "text_hl": "We investigated the mechanisms of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-TKI resistance in @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@ cell lines with @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ mutations or acquired resistance to @<m>CHEMICAL_Erlotinib_Hydrochloride</m> @CHEMICAL_MESH:D000069347 @@@Erlotinib@@@. ",
+                "citations": {
+                    "NLM": "Osude C, Lin L, Patel M, Eckburg A, Berei J, Kuckovic A, Dube N, Rastogi A, Gautam S, Smith TJ, Sreenivassappa SB, Puri N. Mediating EGFR-TKI Resistance by VEGF/VEGFR Autocrine Pathway in Non-Small Cell Lung Cancer Cells. 2022 May 19;11(10):. PMID: 35626731",
+                    "BibTeX": "@article{35626731, title={Mediating EGFR-TKI Resistance by VEGF/VEGFR Autocrine Pathway in Non-Small Cell Lung Cancer}, author={Osude C and Lin L and Patel M and Eckburg A and Berei J and Kuckovic A and Dube N and Rastogi A and Gautam S and Smith TJ and Sreenivassappa SB and Puri N}, journal={Cells}, volume={11}, number={10}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Clin Cancer Res",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "Lung Cancer",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "Cancer Res",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 57
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2844
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 579
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 122
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 34
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 187
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 187
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 184
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 181
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 180
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 148
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 143
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 134
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 110
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 91
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 67
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 2938,
+        "total_pages": 294
+    }
+}

@@ -1,0 +1,524 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=relations%3Anegative_correlate%7C%40CHEMICAL_Cetuximab%7C%40GENE_EGFR&page=1",
+    "retrieved_at": "2026-12-05T23:46:38.400721+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35008337",
+                "pmid": 35008337,
+                "pmcid": "PMC8750287",
+                "title": "The Tumour Suppressor CYLD Is Required for Clathrin-Mediated Endocytosis of EGFR and Cetuximab-Induced Apoptosis in Head and Neck Squamous Cell Carcinoma",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Liu R",
+                    "Shinriki S",
+                    "Maeshiro M",
+                    "Hirayama M",
+                    "Jono H",
+                    "Yoshida R",
+                    "Nakayama H",
+                    "Matsui H"
+                ],
+                "date": "2021-12-30T00:00:00Z",
+                "doi": "10.3390/cancers14010173",
+                "meta_date_publication": "2021 Dec 30",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50294.004,
+                "text_hl": "3.1. CME and Degradation of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ Are Essential for @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@CTX@@@-Induced Apoptosis",
+                "citations": {
+                    "NLM": "Liu R, Shinriki S, Maeshiro M, Hirayama M, Jono H, Yoshida R, Nakayama H, Matsui H. The Tumour Suppressor CYLD Is Required for Clathrin-Mediated Endocytosis of EGFR and Cetuximab-Induced Apoptosis in Head and Neck Squamous Cell Carcinoma Cancers (Basel). 2021 Dec 30;14(1):. PMID: 35008337",
+                    "BibTeX": "@article{35008337, title={The Tumour Suppressor CYLD Is Required for Clathrin-Mediated Endocytosis of EGFR and Cetuximab-Induced Apoptosis in Head and Neck Squamous Cell Carcinoma}, author={Liu R and Shinriki S and Maeshiro M and Hirayama M and Jono H and Yoshida R and Nakayama H and Matsui H}, journal={Cancers (Basel)}, volume={14}, number={1}}"
+                }
+            },
+            {
+                "_id": "34568028",
+                "pmid": 34568028,
+                "pmcid": "PMC8462273",
+                "title": "The Role of Akt in Acquired Cetuximab Resistant Head and Neck Squamous Cell Carcinoma: An In Vitro Study on a Novel Combination Strategy",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Zaryouh H",
+                    "De Pauw I",
+                    "Baysal H",
+                    "Pauwels P",
+                    "Peeters M",
+                    "Vermorken JB",
+                    "Lardon F",
+                    "Wouters A"
+                ],
+                "date": "2021-09-10T00:00:00Z",
+                "doi": "10.3389/fonc.2021.697967",
+                "meta_date_publication": "2021",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "697967",
+                "score": 50287.43,
+                "text_hl": "Resistance to @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-targeted therapies, such as @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@cetuximab@@@, poses a challenging problem. ",
+                "citations": {
+                    "NLM": "Zaryouh H, De Pauw I, Baysal H, Pauwels P, Peeters M, Vermorken JB, Lardon F, Wouters A. The Role of Akt in Acquired Cetuximab Resistant Head and Neck Squamous Cell Carcinoma: An In Vitro Study on a Novel Combination Strategy Front Oncol. 2021;11():697967. PMID: 34568028",
+                    "BibTeX": "@article{34568028, title={The Role of Akt in Acquired Cetuximab Resistant Head and Neck Squamous Cell Carcinoma: An In Vitro Study on a Novel Combination Strategy}, author={Zaryouh H and De Pauw I and Baysal H and Pauwels P and Peeters M and Vermorken JB and Lardon F and Wouters A}, journal={Front Oncol}, volume={11}, pages={697967}}"
+                }
+            },
+            {
+                "_id": "33499047",
+                "pmid": 33499047,
+                "pmcid": "PMC7865832",
+                "title": "Effect of Cetuximab-Conjugated Gold Nanoparticles on the Cytotoxicity and Phenotypic Evolution of Colorectal Cancer Cells",
+                "journal": "Molecules",
+                "authors": [
+                    "El Hallal R",
+                    "Lyu N",
+                    "Wang Y"
+                ],
+                "date": "2021-01-22T00:00:00Z",
+                "doi": "10.3390/molecules26030567",
+                "meta_date_publication": "2021 Jan 22",
+                "meta_volume": "26",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 50286.535,
+                "text_hl": "In addition to their effect on ligand binding, @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@cetuximab@@@ can promote @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ internalization and subsequent degradation, thus decreasing the cell surface level of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@. ",
+                "citations": {
+                    "NLM": "El Hallal R, Lyu N, Wang Y. Effect of Cetuximab-Conjugated Gold Nanoparticles on the Cytotoxicity and Phenotypic Evolution of Colorectal Cancer Cells Molecules. 2021 Jan 22;26(3):. PMID: 33499047",
+                    "BibTeX": "@article{33499047, title={Effect of Cetuximab-Conjugated Gold Nanoparticles on the Cytotoxicity and Phenotypic Evolution of Colorectal Cancer Cells}, author={El Hallal R and Lyu N and Wang Y}, journal={Molecules}, volume={26}, number={3}}"
+                }
+            },
+            {
+                "_id": "37438719",
+                "pmid": 37438719,
+                "pmcid": "PMC10337176",
+                "title": "RUNX3 regulates the susceptibility against EGFR-targeted non-small cell lung cancer therapy using 47Sc-conjugated cetuximab",
+                "journal": "BMC Cancer",
+                "authors": [
+                    "Kim DM",
+                    "Lee SY",
+                    "Lim JC",
+                    "Cho EH",
+                    "Park UJ"
+                ],
+                "date": "2023-07-12T00:00:00Z",
+                "doi": "10.1186/s12885-023-11161-1",
+                "meta_date_publication": "2023 Jul 12",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "652",
+                "score": 50281.918,
+                "text_hl": "@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ has a high binding affinity for the extracellular domain of @SPECIES_9606 @@@human@@@ @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ and abrogates ligand-induced @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ phosphorylation. ",
+                "citations": {
+                    "NLM": "Kim DM, Lee SY, Lim JC, Cho EH, Park UJ. RUNX3 regulates the susceptibility against EGFR-targeted non-small cell lung cancer therapy using 47Sc-conjugated cetuximab BMC Cancer. 2023 Jul 12;23(1):652. PMID: 37438719",
+                    "BibTeX": "@article{37438719, title={RUNX3 regulates the susceptibility against EGFR-targeted non-small cell lung cancer therapy using 47Sc-conjugated cetuximab}, author={Kim DM and Lee SY and Lim JC and Cho EH and Park UJ}, journal={BMC Cancer}, volume={23}, number={1}, pages={652}}"
+                }
+            },
+            {
+                "_id": "36668877",
+                "pmid": 36668877,
+                "pmcid": "PMC9867398",
+                "title": "A Novel EGFR Targeted Immunotoxin Based on Cetuximab and Type 1 RIP Quinoin Overcomes the Cetuximab Resistance in Colorectal Cancer Cells",
+                "journal": "Toxins (Basel)",
+                "authors": [
+                    "Landi N",
+                    "Ciaramella V",
+                    "Ragucci S",
+                    "Chambery A",
+                    "Ciardiello F",
+                    "Pedone PV",
+                    "Troiani T",
+                    "Di Maro A"
+                ],
+                "date": "2023-01-09T00:00:00Z",
+                "doi": "10.3390/toxins15010057",
+                "meta_date_publication": "2023 Jan 9",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50281.14,
+                "text_hl": "A Novel @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ Targeted Immunotoxin Based on @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ and Type 1 @GENE_RIPK1 @GENE_8737 @@@RIP@@@ Quinoin Overcomes the @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ Resistance in @DISEASE_Colorectal_Neoplasms @DISEASE_MESH:D015179 @@@Colorectal Cancer@@@ Cells",
+                "citations": {
+                    "NLM": "Landi N, Ciaramella V, Ragucci S, Chambery A, Ciardiello F, Pedone PV, Troiani T, Di Maro A. A Novel EGFR Targeted Immunotoxin Based on Cetuximab and Type 1 RIP Quinoin Overcomes the Cetuximab Resistance in Colorectal Cancer Cells Toxins (Basel). 2023 Jan 9;15(1):. PMID: 36668877",
+                    "BibTeX": "@article{36668877, title={A Novel EGFR Targeted Immunotoxin Based on Cetuximab and Type 1 RIP Quinoin Overcomes the Cetuximab Resistance in Colorectal Cancer Cells}, author={Landi N and Ciaramella V and Ragucci S and Chambery A and Ciardiello F and Pedone PV and Troiani T and Di Maro A}, journal={Toxins (Basel)}, volume={15}, number={1}}"
+                }
+            },
+            {
+                "_id": "35011716",
+                "pmid": 35011716,
+                "pmcid": "PMC8750399",
+                "title": "Comprehensive Molecular Landscape of Cetuximab Resistance in Head and Neck Cancer Cell Lines",
+                "journal": "Cells",
+                "authors": [
+                    "Gomes INF",
+                    "da Silva-Oliveira RJ",
+                    "da Silva LS",
+                    "Martinho O",
+                    "Evangelista AF",
+                    "van Helvoort Lengert A",
+                    "Leal LF",
+                    "Silva VAO",
+                    "Dos Santos SP",
+                    "Nascimento FC",
+                    "Lopes Carvalho A",
+                    "Reis RM"
+                ],
+                "date": "2022-01-04T00:00:00Z",
+                "doi": "10.3390/cells11010154",
+                "meta_date_publication": "2022 Jan 4",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 50280.37,
+                "text_hl": "@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ is a chimeric monoclonal antibody that targets @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ by competitively inhibiting their natural ligands, fostering @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ internalization, and altering @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-dependent signaling. ",
+                "citations": {
+                    "NLM": "Gomes INF, da Silva-Oliveira RJ, da Silva LS, Martinho O, Evangelista AF, van Helvoort Lengert A, Leal LF, Silva VAO, Dos Santos SP, Nascimento FC, Lopes Carvalho A, Reis RM. Comprehensive Molecular Landscape of Cetuximab Resistance in Head and Neck Cancer Cell Lines Cells. 2022 Jan 4;11(1):. PMID: 35011716",
+                    "BibTeX": "@article{35011716, title={Comprehensive Molecular Landscape of Cetuximab Resistance in Head and Neck Cancer Cell Lines}, author={Gomes INF and da Silva-Oliveira RJ and da Silva LS and Martinho O and Evangelista AF and van Helvoort Lengert A and Leal LF and Silva VAO and Dos Santos SP and Nascimento FC and Lopes Carvalho A and Reis RM}, journal={Cells}, volume={11}, number={1}}"
+                }
+            },
+            {
+                "_id": "35356388",
+                "pmid": 35356388,
+                "pmcid": "PMC8958314",
+                "title": "The dogma of Cetuximab and Radiotherapy in head and neck cancer - A dawn to dusk journey",
+                "journal": "Clin Transl Radiat Oncol",
+                "authors": [
+                    "Krishnamurthy S",
+                    "Ahmed I",
+                    "Bhise R",
+                    "Mohanti BK",
+                    "Sharma A",
+                    "Rieckmann T",
+                    "Paterson C",
+                    "Bonomo P"
+                ],
+                "date": "2022-03-23T00:00:00Z",
+                "doi": "10.1016/j.ctro.2022.03.009",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "34",
+                "meta_issue": "",
+                "meta_pages": "75-81",
+                "score": 50279.484,
+                "text_hl": "...@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ is a recombinant chimeric IgG1 monoclonal antibody against the ligand binding domain of @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@. ",
+                "citations": {
+                    "NLM": "Krishnamurthy S, Ahmed I, Bhise R, Mohanti BK, Sharma A, Rieckmann T, Paterson C, Bonomo P. The dogma of Cetuximab and Radiotherapy in head and neck cancer - A dawn to dusk journey Clin Transl Radiat Oncol. 2022 May;34():75-81. PMID: 35356388",
+                    "BibTeX": "@article{35356388, title={The dogma of Cetuximab and Radiotherapy in head and neck cancer - A dawn to dusk journey}, author={Krishnamurthy S and Ahmed I and Bhise R and Mohanti BK and Sharma A and Rieckmann T and Paterson C and Bonomo P}, journal={Clin Transl Radiat Oncol}, volume={34}, pages={75-81}}"
+                }
+            },
+            {
+                "_id": "37626832",
+                "pmid": 37626832,
+                "pmcid": "PMC10453612",
+                "title": "Human Blood Serum Can Diminish EGFR-Targeted Inhibition of Squamous Carcinoma Cell Growth through Reactivation of MAPK and EGFR Pathways",
+                "journal": "Cells",
+                "authors": [
+                    "Kamashev D",
+                    "Shaban N",
+                    "Lebedev T",
+                    "Prassolov V",
+                    "Suntsova M",
+                    "Raevskiy M",
+                    "Gaifullin N",
+                    "Sekacheva M",
+                    "Garazha A",
+                    "Poddubskaya E",
+                    "Sorokin M",
+                    "Buzdin A"
+                ],
+                "date": "2023-08-08T00:00:00Z",
+                "doi": "10.3390/cells12162022",
+                "meta_date_publication": "2023 Aug 8",
+                "meta_volume": "12",
+                "meta_issue": "16",
+                "meta_pages": "",
+                "score": 50279.434,
+                "text_hl": "Here, we report that @SPECIES_9606 @@@human@@@ serum can dramatically abolish the cell growth rate inhibition by @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@-specific drugs @<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@cetuximab@@@ and @CHEMICAL_Erlotinib_Hydrochloride @CHEMICAL_MESH:D000069347 @@@erlotinib@@@. ",
+                "citations": {
+                    "NLM": "Kamashev D, Shaban N, Lebedev T, Prassolov V, Suntsova M, Raevskiy M, Gaifullin N, Sekacheva M, Garazha A, Poddubskaya E, Sorokin M, Buzdin A. Human Blood Serum Can Diminish EGFR-Targeted Inhibition of Squamous Carcinoma Cell Growth through Reactivation of MAPK and EGFR Pathways Cells. 2023 Aug 8;12(16):. PMID: 37626832",
+                    "BibTeX": "@article{37626832, title={Human Blood Serum Can Diminish EGFR-Targeted Inhibition of Squamous Carcinoma Cell Growth through Reactivation of MAPK and EGFR Pathways}, author={Kamashev D and Shaban N and Lebedev T and Prassolov V and Suntsova M and Raevskiy M and Gaifullin N and Sekacheva M and Garazha A and Poddubskaya E and Sorokin M and Buzdin A}, journal={Cells}, volume={12}, number={16}}"
+                }
+            },
+            {
+                "_id": "37376189",
+                "pmid": 37376189,
+                "pmcid": "PMC10304812",
+                "title": "Enhancing Anticancer Efficacy of Chemotherapeutics Using Targeting Ligand-Functionalized Synthetic Antigen Receptor-Mesenchymal Stem Cells",
+                "journal": "Pharmaceutics",
+                "authors": [
+                    "Nethi SK",
+                    "Li X",
+                    "Bhatnagar S",
+                    "Prabha S"
+                ],
+                "date": "2023-06-15T00:00:00Z",
+                "doi": "10.3390/pharmaceutics15061742",
+                "meta_date_publication": "2023 Jun 15",
+                "meta_volume": "15",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 50279.36,
+                "text_hl": "@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ (@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cmab@@@) is an anti-@<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ monoclonal Ab used to treat metastatic @DISEASE_Lung_Neoplasms @DISEASE_MESH:D008175 @@@lung cancer@@@. ",
+                "citations": {
+                    "NLM": "Nethi SK, Li X, Bhatnagar S, Prabha S. Enhancing Anticancer Efficacy of Chemotherapeutics Using Targeting Ligand-Functionalized Synthetic Antigen Receptor-Mesenchymal Stem Cells Pharmaceutics. 2023 Jun 15;15(6):. PMID: 37376189",
+                    "BibTeX": "@article{37376189, title={Enhancing Anticancer Efficacy of Chemotherapeutics Using Targeting Ligand-Functionalized Synthetic Antigen Receptor-Mesenchymal Stem Cells}, author={Nethi SK and Li X and Bhatnagar S and Prabha S}, journal={Pharmaceutics}, volume={15}, number={6}}"
+                }
+            },
+            {
+                "_id": "35236282",
+                "pmid": 35236282,
+                "pmcid": "PMC8903543",
+                "title": "Senescence-associated reprogramming induced by interleukin-1 impairs response to EGFR neutralization",
+                "journal": "Cell Mol Biol Lett",
+                "authors": [
+                    "Romaniello D",
+                    "Gelfo V",
+                    "Pagano F",
+                    "Ferlizza E",
+                    "Sgarzi M",
+                    "Mazzeschi M",
+                    "Morselli A",
+                    "Miano C",
+                    "D'Uva G",
+                    "Lauriola M"
+                ],
+                "date": "2022-03-02T00:00:00Z",
+                "doi": "10.1186/s11658-022-00319-7",
+                "meta_date_publication": "2022 Mar 2",
+                "meta_volume": "27",
+                "meta_issue": "1",
+                "meta_pages": "20",
+                "score": 50278.9,
+                "text_hl": "...@<m>CHEMICAL_Cetuximab</m> @CHEMICAL_MESH:D000068818 @@@Cetuximab@@@ decreases cell proliferation, induces @<m>GENE_EGFR</m> @GENE_1956 @@@EGFR@@@ degradation, and increases HP1y protein expression during short-time treatment",
+                "citations": {
+                    "NLM": "Romaniello D, Gelfo V, Pagano F, Ferlizza E, Sgarzi M, Mazzeschi M, Morselli A, Miano C, D'Uva G, Lauriola M. Senescence-associated reprogramming induced by interleukin-1 impairs response to EGFR neutralization Cell Mol Biol Lett. 2022 Mar 2;27(1):20. PMID: 35236282",
+                    "BibTeX": "@article{35236282, title={Senescence-associated reprogramming induced by interleukin-1 impairs response to EGFR neutralization}, author={Romaniello D and Gelfo V and Pagano F and Ferlizza E and Sgarzi M and Mazzeschi M and Morselli A and Miano C and D'Uva G and Lauriola M}, journal={Cell Mol Biol Lett}, volume={27}, number={1}, pages={20}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Clin Cancer Res",
+                        "type": "int",
+                        "value": 118
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "Mol Cancer Ther",
+                        "type": "int",
+                        "value": 38
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2698
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 750
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 29
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 158
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 153
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 146
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 123
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 122
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 100
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 77
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 2766,
+        "total_pages": 277
+    }
+}
