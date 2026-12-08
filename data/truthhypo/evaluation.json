@@ -1,0 +1,38 @@
+{
+    "text_rag": {
+        "link_metrics": {
+            "tp": 25,
+            "fp": 5,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+        },
+        "label_accuracy": 0.23333333333333334
+    },
+    "knowhd": {
+        "link_metrics": {
+            "tp": 25,
+            "fp": 5,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+        },
+        "label_accuracy": 0.4666666666666667
+    },
+    "qbaf_quem": {
+        "link_metrics": {
+            "tp": 25,
+            "fp": 5,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+        },
+        "label_accuracy": 0.5333333333333333
+    }
+}
