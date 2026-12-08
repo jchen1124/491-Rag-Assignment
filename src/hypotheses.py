@@ -1,6 +1,7 @@
 import json
 from llm import generate_answer
-from truthhypo import load_dataset, sample_dataset
+# from truthhypo import load_dataset, sample_dataset
+from truthhypo import DATA_DIR
 
 RELATION_LABELS = {
     "Chemical & Gene": [
@@ -58,16 +59,48 @@ def generate_candidates(example):
 
     return candidates
 
-if __name__ == "__main__":
-    dataset = load_dataset()
-    samples = sample_dataset(dataset)
+def generate_all_candidates():
+    with open(DATA_DIR / "samples.json", "r") as file: #where the 30 samples are stored
+        samples = json.load(file)
 
-    # Test using an example outside the evaluation set
-    example = next(
-        row for row in dataset if row not in samples
+    output_file = DATA_DIR / "candidates.json"
+
+    # Load previously generated candidates if they exist
+    if output_file.exists():
+        with open(output_file, "r") as file:
+            results = json.load(file)
+    else:
+        results = []
+
+    # Continue from where we left off
+    for i in range(len(results), len(samples)):
+        example = samples[i]
+
+        print(f"Generating candidates for example {i + 1}/{len(samples)}")
+
+        candidates = generate_candidates(example)
+
+        results.append({
+            "example_id": i + 1,
+            "x_id": example["x_id"],
+            "y_id": example["y_id"],
+            "rel_type": example["rel_type"],
+            "question": example["question"],
+            "candidates": candidates
+        })
+
+        # Save after every completed example
+        with open(output_file, "w") as file:
+            json.dump(results, file, indent=4)
+
+    return results
+
+if __name__ == "__main__":
+    results = generate_all_candidates()
+
+    total_candidates = sum(
+        len(result["candidates"]) for result in results
     )
 
-    candidates = generate_candidates(example)
-
-    print("Question:", example["question"])
-    print(json.dumps(candidates, indent=4))
+    print("\nTotal entity pairs:", len(results))
+    print("Total candidate hypotheses:", total_candidates)
