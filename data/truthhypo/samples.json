@@ -1,0 +1,272 @@
+[
+    {
+        "x_id": "Disease|MESH:C566623",
+        "y_id": "Gene|101800742",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "no_relation",
+        "question": "Can we hypothesize the potential relation between Disease hypogenitalism (MESH:C566623) and Gene MSTN (101800742)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C440869",
+        "y_id": "Gene|268930",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical PD0166285 (MESH:C440869) and Gene PKMYT1 (268930)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C000657125",
+        "y_id": "Gene|2160",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical osocimab (MESH:C000657125) and Gene FXI (2160)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Gene|179381",
+        "y_id": "Gene|180990",
+        "x_type": "Gene",
+        "y_type": "Gene",
+        "rel_type": "Gene & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Gene FSHR-1 (179381) and Gene unc-10 (180990)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C549479",
+        "y_id": "Gene|100616480",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "no_relation",
+        "question": "Can we hypothesize the potential relation between Chemical 2-acetyl-1-methylpyrrole (MESH:C549479) and Gene miR-4479 (100616480)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C501636",
+        "y_id": "Gene|298288",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "no_relation",
+        "question": "Can we hypothesize the potential relation between Chemical 4'-hydroxywogonin (MESH:C501636) and Gene C8a (298288)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D018033",
+        "y_id": "Gene|55507",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical BsAb (MESH:D018033) and Gene GPRC5D (55507)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D000068579",
+        "y_id": "Gene|22861",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical celecoxib (MESH:D000068579) and Gene NLRP1 (22861)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Gene|16452",
+        "y_id": "Gene|83433",
+        "x_type": "Gene",
+        "y_type": "Gene",
+        "rel_type": "Gene & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Gene JAK2 (16452) and Gene TREM2 (83433)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C115643",
+        "y_id": "Gene|16193",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical punicalin (MESH:C115643) and Gene IL-6 (16193)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:C565377",
+        "y_id": "Gene|8797",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "stimulate",
+        "question": "Can we hypothesize the potential relation between Disease social isolation (MESH:C565377) and Gene DR4 (8797)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Gene|1763",
+        "y_id": "Gene|373509",
+        "x_type": "Gene",
+        "y_type": "Gene",
+        "rel_type": "Gene & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Gene DNA2 (1763) and Gene USP50 (373509)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Gene|1654",
+        "y_id": "Gene|29126",
+        "x_type": "Gene",
+        "y_type": "Gene",
+        "rel_type": "Gene & Gene",
+        "relation": "positive_correlate",
+        "question": "Can we hypothesize the potential relation between Gene DDX3X (1654) and Gene PD-L1 (29126)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D008687",
+        "y_id": "Gene|442893",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "positive_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical metformin (MESH:D008687) and Gene miR-151a (442893)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C058433",
+        "y_id": "Gene|5610",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical K3 (MESH:C058433) and Gene PKR (5610)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:C572568",
+        "y_id": "Gene|8314",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "inhibit",
+        "question": "Can we hypothesize the potential relation between Disease SIN (MESH:C572568) and Gene BAP1 (8314)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C424803",
+        "y_id": "Gene|192950",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "no_relation",
+        "question": "Can we hypothesize the potential relation between Chemical 4,15-epoxy-8 beta-hydroxyasterolide (MESH:C424803) and Gene Nacad (192950)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C000720612",
+        "y_id": "Gene|5133",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical belzutifan (MESH:C000720612) and Gene PD-1 (5133)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C000712973",
+        "y_id": "Gene|3605",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical spesolimab (MESH:C000712973) and Gene IL-17 (3605)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C078669",
+        "y_id": "Gene|83817",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical cedrol (MESH:C078669) and Gene acetylcholinesterase (83817)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D016264",
+        "y_id": "Gene|5563",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical dextran sulfate sodium (MESH:D016264) and Gene AMPK (5563)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D056692",
+        "y_id": "Gene|3605",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical prebiotics (MESH:D056692) and Gene IL-17 (3605)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D001205",
+        "y_id": "Gene|9365",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "positive_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical ascorbic acid (MESH:D001205) and Gene Klotho (9365)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:D006528",
+        "y_id": "Gene|6540",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "inhibit",
+        "question": "Can we hypothesize the potential relation between Disease hepatocellular carcinoma (MESH:D006528) and Gene SLC6A13 (6540)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:C000708435",
+        "y_id": "Gene|7040",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical Yoda1 (MESH:C000708435) and Gene TGF-beta (7040)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D012643",
+        "y_id": "Gene|5293",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "positive_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical selenium (MESH:D012643) and Gene PI3K (5293)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Chemical|MESH:D010126",
+        "y_id": "Gene|9370",
+        "x_type": "Chemical",
+        "y_type": "Gene",
+        "rel_type": "Chemical & Gene",
+        "relation": "negative_correlate",
+        "question": "Can we hypothesize the potential relation between Chemical ozone (MESH:D010126) and Gene adiponectin (9370)? The final hypothesis can be one of ['positive_correlate', 'negative_correlate', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:D021441",
+        "y_id": "Gene|51703",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "stimulate",
+        "question": "Can we hypothesize the potential relation between Disease pancreatic ductal adenocarcinoma (MESH:D021441) and Gene ACSL5 (51703)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:D020820",
+        "y_id": "Gene|26297",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "no_relation",
+        "question": "Can we hypothesize the potential relation between Disease involuntary movements (MESH:D020820) and Gene SERGEF (26297)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    },
+    {
+        "x_id": "Disease|MESH:D007511",
+        "y_id": "Gene|6361",
+        "x_type": "Disease",
+        "y_type": "Gene",
+        "rel_type": "Disease & Gene",
+        "relation": "stimulate",
+        "question": "Can we hypothesize the potential relation between Disease ischemia (MESH:D007511) and Gene CCL17 (6361)? The final hypothesis can be one of ['stimulate', 'inhibit', 'no_relation']."
+    }
+]
