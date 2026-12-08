@@ -1,0 +1,411 @@
+{
+    "metrics": {
+        "text_rag": {
+            "correct": 23,
+            "total": 30,
+            "accuracy": 0.7666666666666667
+        },
+        "knowhd": {
+            "correct": 23,
+            "total": 30,
+            "accuracy": 0.7666666666666667
+        },
+        "qbaf_quem": {
+            "correct": 24,
+            "total": 30,
+            "accuracy": 0.8
+        }
+    },
+    "details": [
+        {
+            "example_id": 21,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "dextran sulfate sodium positively correlates with AMPK.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 4,
+            "relation": "negative_correlate",
+            "claim_id": "C1",
+            "claim": "FSHR-1 negatively correlates with unc-10.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.8957626489102353
+        },
+        {
+            "example_id": 1,
+            "relation": "inhibit",
+            "claim_id": "C3",
+            "claim": "MSTN (myostatin) primarily functions in muscle development and has been implicated in some aspects of skeletal growth.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.8840016067853445
+        },
+        {
+            "example_id": 24,
+            "relation": "stimulate",
+            "claim_id": "C5",
+            "claim": "It is possible that SLC6A13 could stimulate tumor growth or proliferation in HCC.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 9,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "JAK2 positively correlates with TREM2.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.44005839346800546
+        },
+        {
+            "example_id": 8,
+            "relation": "positive_correlate",
+            "claim_id": "C6",
+            "claim": "The exact nature of this relationship remains uncertain.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.75
+        },
+        {
+            "example_id": 8,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "celecoxib positively correlates with NLRP1.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.7195295561127135
+        },
+        {
+            "example_id": 5,
+            "relation": "negative_correlate",
+            "claim_id": "C1",
+            "claim": "2-acetyl-1-methylpyrrole negatively correlates with miR-4479.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 24,
+            "relation": "stimulate",
+            "claim_id": "C4",
+            "claim": "SLC6A13 could influence cellular processes relevant to hepatocellular carcinoma (HCC) through amino acid metabolism.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.8951996372028135
+        },
+        {
+            "example_id": 4,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "FSHR-1 positively correlates with unc-10.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.25
+        },
+        {
+            "example_id": 22,
+            "relation": "positive_correlate",
+            "claim_id": "C2",
+            "claim": "The ability of prebiotics to modulate gut microbiota might influence the expression of IL-17.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.723958583391002
+        },
+        {
+            "example_id": 30,
+            "relation": "inhibit",
+            "claim_id": "C2",
+            "claim": "The gene CCL17 plays a role in inflammation and immune responses.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.7256224810737999
+        },
+        {
+            "example_id": 28,
+            "relation": "stimulate",
+            "claim_id": "C3",
+            "claim": "ACSL5 can promote lipid metabolism",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.8749476321941156
+        },
+        {
+            "example_id": 17,
+            "relation": "no_relation",
+            "claim_id": "C2",
+            "claim": "The lack of a direct biochemical pathway connecting Chemical 4,15-epoxy-8 \u03b2-hydroxyasterolide (MESH:C424803) and Gene Nacad (192950) suggests no established relationship.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 3,
+            "relation": "negative_correlate",
+            "claim_id": "C2",
+            "claim": "osocimab inhibits the expression or function of FXI",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.7075034858781527
+        },
+        {
+            "example_id": 19,
+            "relation": "negative_correlate",
+            "claim_id": "C3",
+            "claim": "inhibiting key inflammatory pathways potentially reduces the production or activity of IL-17",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.6923994314648594
+        },
+        {
+            "example_id": 14,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "metformin positively correlates with miR-151a.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.9
+        },
+        {
+            "example_id": 1,
+            "relation": "inhibit",
+            "claim_id": "C5",
+            "claim": "A potential inhibitory role might exist between MSTN and hypogenitalism due to shared signaling pathways or cross-regulation.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 1,
+            "relation": "inhibit",
+            "claim_id": "C4",
+            "claim": "Direct involvement of MSTN in sexual organ development is uncertain.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 3,
+            "relation": "negative_correlate",
+            "claim_id": "C3",
+            "claim": "the lack of current evidence linking osocimab's mechanism of action directly with FXI's biological functions",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 7,
+            "relation": "no_relation",
+            "claim_id": "C1",
+            "claim": "No relationship exists between BsAb and GPRC5D.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 8,
+            "relation": "positive_correlate",
+            "claim_id": "C3",
+            "claim": "Inhibition of COX-2 could potentially modulate inflammation.",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.75
+        },
+        {
+            "example_id": 16,
+            "relation": "inhibit",
+            "claim_id": "C2",
+            "claim": "BAP1 plays a crucial role in tumor suppression",
+            "manual_supported": 1,
+            "predictions": {
+                "text_rag": 1,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.7093663176079592
+        },
+        {
+            "example_id": 19,
+            "relation": "no_relation",
+            "claim_id": "C2",
+            "claim": "The lack of a direct relation between spesolimab and IL-17 suggests that spesolimab may not directly interact with or modulate the expression or activity of the IL-17 gene.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 30,
+            "relation": "inhibit",
+            "claim_id": "C3",
+            "claim": "CCL17 could inhibit certain processes related to ischemia by modulating inflammatory responses.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 1,
+                "qbaf_quem": 1
+            },
+            "quem_strength": 0.75
+        },
+        {
+            "example_id": 18,
+            "relation": "negative_correlate",
+            "claim_id": "C1",
+            "claim": "belzutifan negatively correlates with PD-1.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 7,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "BsAb positively correlates with GPRC5D.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        },
+        {
+            "example_id": 23,
+            "relation": "no_relation",
+            "claim_id": "C1",
+            "claim": "No relationship exists between ascorbic acid and Klotho.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.2572678790325714
+        },
+        {
+            "example_id": 21,
+            "relation": "negative_correlate",
+            "claim_id": "C1",
+            "claim": "dextran sulfate sodium negatively correlates with AMPK.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.26979358540680487
+        },
+        {
+            "example_id": 23,
+            "relation": "positive_correlate",
+            "claim_id": "C1",
+            "claim": "ascorbic acid positively correlates with Klotho.",
+            "manual_supported": 0,
+            "predictions": {
+                "text_rag": 0,
+                "knowhd": 0,
+                "qbaf_quem": 0
+            },
+            "quem_strength": 0.5
+        }
+    ]
+}

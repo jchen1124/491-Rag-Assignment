@@ -1,0 +1,1008 @@
+[
+    {
+        "example_id": 21,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "dextran sulfate sodium positively correlates with AMPK.",
+        "text_evidence": [
+            {
+                "pmid": "40840121",
+                "title": "Network pharmacology and experimental validation reveal clotrimazole alleviates dextran sulfate sodium-induced ulcerative colitis by inhibiting intestinal senescence.",
+                "text": "inhibitor of intestinal senescence, revealing its therapeutic potential for colitis. Experimental validation confirms that clotrimazole alleviates dextran sulfate sodium-induced colitis by targeting cellular senescence, highlighting antisenescence as a promising strategy for colitis treatment.",
+                "bm25_score": 18.11207386475879,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "33766052",
+                "title": "Graphene oxide exacerbates dextran sodium sulfate-induced colitis via ROS/AMPK/p53 signaling to mediate apoptosis.",
+                "text": "underlying mechanisms. RESULTS: Our findings indicated that oral gavage of GO worsened acute colitis induced by 2.5% dextran sodium sulfate (DSS) in mice. In vitro, GO exacerbated DSS-induced inflammation and apoptosis in the FHC cell line, an ideal model of intestinal epithelial cells (IECs). Further, the potential mechanism underlying GO aggravated mice colitis and cell inflammation was explored. Our results revealed that GO treatment triggered apoptosis in FHC cells through the activation of reactive oxygen species (ROS)/AMP-activated protein kinase (AMPK)/p53",
+                "bm25_score": 16.730583247654536,
+                "initial_strength": 0.9237254315867017
+            },
+            {
+                "pmid": "39182265",
+                "title": "Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.",
+                "text": "geniposide, and LP-5 could regulate several signaling pathways, such as protein digestion and absorption, aminoacyl-tRNA biosynthesis, and ABC transporters. Additionally, LP-5 alleviated dextran sulfate sodium (DSS)-induced colitis by modulating autophagy and inflammasome pathways. Western blotting demonstrated that LP-5 reduced the expressions of NLRP3, Caspase-1, ASC and IL-1beta, and increased the expressions of Beclin-1 and LC3-II/LC3-I, corresponding to activation of the AMPK/mTOR/ULK1 pathway. These findings suggested that LP-5 activated autophagy in vivo to suppress inflammation and modulate metabolic substances, highlighting potential",
+                "bm25_score": 15.932181003785072,
+                "initial_strength": 0.879644215386334
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 4,
+        "relation": "negative_correlate",
+        "claim_id": "C1",
+        "claim": "FSHR-1 negatively correlates with unc-10.",
+        "text_evidence": [
+            {
+                "pmid": "41584454",
+                "title": "Differential roles for CLA-1L and UNC-10 in endosomal maturation and peptide release at C. elegans synapses impacting lifespan.",
+                "text": "the synaptic active zone and has been implicated in recycling of the key autophagy protein ATG-9. In this study, we show that cla-1L and unc-10 mutants negatively impact proteins involved in endocytic processing (ITSN-1 and AP-2) and endolysosomal maturation (RAB-5 and RAB-7). These abnormalities correlate with an accumulation of synaptic pleiomorphic vesicles by EM, in both cla-1L and unc-10 mutants. In addition, unc-10 mutants accumulate dense core vesicles, due to a dramatic reduction in neuropeptide release. These observations are accompanied",
+                "bm25_score": 18.37121978271699,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "39662532",
+                "title": "UNC-10/SYD-2 links kinesin-3 to RAB-3-containing vesicles in the absence of the motor's PH domain.",
+                "text": "we hypothesize that other, more specific, interaction schemes exist. From the literature, it is evident that UNC-104 regulator SYD-2 interacts with UNC-10 and that UNC-10 itself interacts with RAB-3 bound to synaptic vesicles. RT-PCR and Western blot experiments expose genetic relationships between unc-10 and syd-2, but not between unc-10 and rab-3. Also, neither unc-10 nor rab-3 affects UNC-104 expression. However, co-immunoprecipitation and bimolecular fluorescence complementation (BiFC) assays reveal functional interactions between UNC-104, SYD-2, UNC-10 and RAB-3. Though both SNB-1 and",
+                "bm25_score": 17.718970393383522,
+                "initial_strength": 0.9644961305211164
+            },
+            {
+                "pmid": "38405708",
+                "title": "Cell non-autonomous signaling through the conserved C. elegans glycopeptide hormone receptor FSHR-1 regulates cholinergic neurotransmission.",
+                "text": "cell non-autonomous modulation of synaptic transmission. Inhibition of fshr-1 expression reduces muscle contraction and leads to synaptic vesicle accumulation in cholinergic motor neurons. The neuromuscular and locomotor defects in fshr-1 loss-of-function mutants are associated with an underlying accumulation of synaptic vesicles, build-up of the synaptic vesicle priming factor UNC-10/RIM, and decreased synaptic vesicle release from cholinergic motor neurons. Restoration of FSHR-1 to the intestine is sufficient to restore neuromuscular activity and synaptic vesicle localization to fshr-1- deficient animals. Intestine-specific knockdown",
+                "bm25_score": 17.425539535132433,
+                "initial_strength": 0.9485238183000662
+            }
+        ],
+        "graph_evidence": [
+            {
+                "type": "negative_correlate",
+                "source": "@GENE_FSHR_1",
+                "target": "@GENE_UNC_10",
+                "publications": 1,
+                "initial_strength": 1.0
+            }
+        ],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 1,
+        "relation": "inhibit",
+        "claim_id": "C3",
+        "claim": "MSTN (myostatin) primarily functions in muscle development and has been implicated in some aspects of skeletal growth.",
+        "text_evidence": [
+            {
+                "pmid": "35812316",
+                "title": "Myostatin and its Regulation: A Comprehensive Review of Myostatin Inhibiting Strategies.",
+                "text": "Myostatin (MSTN) is a well-reported negative regulator of muscle growth and a member of the transforming growth factor (TGF) family. MSTN has important functions in skeletal muscle (SM), and its crucial involvement in several disorders has made it an important therapeutic target. Several strategies based on the use of natural compounds to inhibitory peptides are being used to inhibit the activity of MSTN. This review delivers an overview of the current state of knowledge about SM and myogenesis with particular",
+                "bm25_score": 42.01125436937209,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35780124",
+                "title": "Myostatin: a multifunctional role in human female reproduction and fertility - a short review.",
+                "text": "Myostatin (MSTN) is member of the transforming growth factor beta (TGF-beta) superfamily and was originally identified in the musculoskeletal system as a negative regulator of skeletal muscle growth. The functional roles of MSTN outside of the musculoskeletal system have aroused researchers' interest in recent years, with an increasing number of studies being conducted in this area. Notably, the expression of MSTN and its potential activities in various reproductive organs, including the ovary, placenta, and uterus, have recently been examined. Numerous",
+                "bm25_score": 37.78902607455857,
+                "initial_strength": 0.8994976856037011
+            },
+            {
+                "pmid": "39982358",
+                "title": "CRISPR/Cas9-Targeted Myostatin Deletion Improves the Myogenic Differentiation Parameters for Muscle-Derived Stem Cells in Mice.",
+                "text": "Skeletal muscle plays a pivotal role in physical activity, protein storage and energy utilization. Skeletal muscle wasting due to immobilization, aging, muscular dystrophy and cancer cachexia has negative impacts on the quality of life. The deletion of myostatin, a growth and differentiation factor-8 (GDF-8) augments muscle mass through hyperplasia and hypertrophy of muscle fibers. The present study examines the impact of myostatin deletion using CRISPR/Cas9 editing on the myogenic differentiation (MD) of C2C12 muscle stem cells. A total of five",
+                "bm25_score": 34.42619433098572,
+                "initial_strength": 0.8194517123507699
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 24,
+        "relation": "stimulate",
+        "claim_id": "C5",
+        "claim": "It is possible that SLC6A13 could stimulate tumor growth or proliferation in HCC.",
+        "text_evidence": [
+            {
+                "pmid": "36755802",
+                "title": "Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression.",
+                "text": "high SLC6A13 was related to better HCC prognosis, and SLC6A13 was differentially expressed in HCC patients with clinical characteristics. Furthermore, cell experiments showed the mRNA expressions of ASCL1 and SLC6A13 were both reduced in HCC, and their overexpressions suppressed the growth, invasion, and migration of HCC cells. Besides, over-ASCL1 could upregulate SLC6A13 expression in HCC cells. Conclusion: This study identifies two suppressor genes in HCC progression, ASCL1 and SLC6A13, and the key transcription factor ASCL1 suppresses HCC progression by targeting",
+                "bm25_score": 24.496141364143593,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "38780447",
+                "title": "Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling.",
+                "text": "assays. In vitro experiments investigated the impact of ASCL1 and SLC6A13 overexpression on hepatocellular carcinoma (HCC) cell growth. Additionally, the effects of ethanol treatment and glycine modulation on the inflammatory response in HCC cell lines were evaluated. HCC samples showed reduced levels of SLC6A13, which correlates with a better prognosis for liver metastases. Elevated SLC6A13 expression correlated with improved overall survival (OS), progression-free survival (PFS), recurrence-free survival (RFS), and disease-specific survival (DSS). ASCL1 upregulated SLC6A13 and inhibited proliferation, migration, and",
+                "bm25_score": 22.041180102199267,
+                "initial_strength": 0.8997817155995926
+            },
+            {
+                "pmid": "38316768",
+                "title": "DDX3X interacts with SIRT7 to promote PD-L1 expression to facilitate PDAC progression.",
+                "text": "in the tumor tissue vs. normal tissue of PDAC patients. DDX3X knockdown markedly suppressed the proliferation, invasion and migration of PDAC cells in vitro and inhibited tumor growth in vivo. Conversely, overexpression of DDX3X induced the opposite effect. Further studies supported that the DDX3X protein can associate with sirtuin 7 (SIRT7) to stimulate PDAC carcinogenesis and progression. Furthermore, SIRT7 inhibition significantly impeded DDX3X-mediated tumor growth both ex vivo and in vivo. The results also revealed that programmed death ligand 1",
+                "bm25_score": 19.423159152283436,
+                "initial_strength": 0.7929068853560025
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 9,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "JAK2 positively correlates with TREM2.",
+        "text_evidence": [
+            {
+                "pmid": "40914218",
+                "title": "Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages.",
+                "text": "immune signaling beyond glycemic control. However, whether the effect of Exendin-4 mitigating AS and the relations with TREM2 and its downstream JAK2/STAT3 pathway are unknown. We aimed to investigate the role of the Exendin-4-TREM2-JAK2/STAT3 axis in foam cell formation and inflammation during AS progression. OxLDL was used to stimulate THP-1-derived macrophages, and ApoE-/- mice fed a high-fat diet were used to construct an in vivo AS model. TREM2 expression was manipulated using lentiviral vectors, and the role of JAK2 signaling",
+                "bm25_score": 13.655591704616974,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "40914218",
+                "title": "Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages.",
+                "text": "to construct an in vivo AS model. TREM2 expression was manipulated using lentiviral vectors, and the role of JAK2 signaling was assessed with a specific inhibitor. We evaluated the effects of Exendin-4 on TREM2 expression, foam cell formation and inflammation. We found that lipid stimulation increased TREM2 expression and activated the JAK2/STAT3 pathway in macrophages, leading to enhanced foam cell formation and pro-inflammatory cytokine production. Also, TREM2 overexpression caused increasing levels of inflammatory cytokines and foam cells. Exendin-4 could alleviate",
+                "bm25_score": 13.48379484520451,
+                "initial_strength": 0.9874193031595709
+            },
+            {
+                "pmid": "40914218",
+                "title": "Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages.",
+                "text": "formation and pro-inflammatory cytokine production. Also, TREM2 overexpression caused increasing levels of inflammatory cytokines and foam cells. Exendin-4 could alleviate AS progression under the anti-inflammatory and anti-foaming effects, with reducing TREM2 expressions. However, the inflammation and foam cell formation with JAK2/STAT3 pathway activation caused by TREM2 overexpression cannot be reversed by Exendin-4. All our findings indicate that Exendin-4 suppress foam cell formation and inflammatory responses, with inhibiting macrophage TREM2 expression up-regulation.",
+                "bm25_score": 12.996220418675023,
+                "initial_strength": 0.9517141915044943
+            }
+        ],
+        "graph_evidence": [
+            {
+                "type": "positive_correlate",
+                "source": "@GENE_JAK2",
+                "target": "@GENE_TREM2",
+                "publications": 1,
+                "initial_strength": 0.6309297535714574
+            },
+            {
+                "type": "negative_correlate",
+                "source": "@GENE_JAK2",
+                "target": "@GENE_TREM2",
+                "publications": 2,
+                "initial_strength": 1.0
+            },
+            {
+                "type": "associate",
+                "source": "@GENE_JAK2",
+                "target": "@GENE_TREM2",
+                "publications": 2,
+                "initial_strength": 1.0
+            }
+        ],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 8,
+        "relation": "positive_correlate",
+        "claim_id": "C6",
+        "claim": "The exact nature of this relationship remains uncertain.",
+        "text_evidence": [
+            {
+                "pmid": "39707615",
+                "title": "NPC1 promotes the progression of hepatocellular carcinoma by mediating the accumulation of neutrophils into the tumor microenvironment.",
+                "text": "Hepatocellular carcinoma remains a significant threat to human health. Recent studies have found that the intake of cellular cholesterol contributes to the development and progression of hepatocellular carcinoma, although the exact mechanisms remain unclear. Our analysis of transcriptomic and proteomic databases has identified increased mRNA and protein expression levels of NPC1, a cholesterol intracellular transporter protein, in hepatocellular carcinoma tissues. This increase is significantly associated with a worse prognosis for patients. To corroborate these findings, we performed immunohistochemical staining of",
+                "bm25_score": 14.322088181720165,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "39182265",
+                "title": "Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.",
+                "text": "Inflammatory bowel disease (IBD) is a chronic condition characterized by inflammation of the digestive tract, whose exact cause remains unknown, and its prevalence is on the rise. This study investigated the effects of a walnut-derived peptide LPLLR (LP-5) on intestinal inflammation and metabolism in IBD mice. Metabolomics revealed that LP-5 regulated the levels of metabolites, such as thalsimidine, fumagillin, and geniposide, and LP-5 could regulate several signaling pathways, such as protein digestion and absorption, aminoacyl-tRNA biosynthesis, and ABC transporters. Additionally,",
+                "bm25_score": 13.839870846293397,
+                "initial_strength": 0.9663305148447389
+            },
+            {
+                "pmid": "39699111",
+                "title": "Do-Nothing Prebiotic Chemistry: Chemical Kinetics as a Window into Prebiotic Plausibility.",
+                "text": "themselves uncertain about how to apply them. How can a bridge be built between the laboratory and the geochemical environment? A critical question to ask when seeking to apply new results in origins is: how can this chemistry occur without direct intervention from a chemist? We believe the first step toward answering this question lies in the determination of rate constants and the construction of chemical networks to describe prebiotic chemistry in geochemical environments.So far, our group has measured several",
+                "bm25_score": 12.169290666964791,
+                "initial_strength": 0.8496868970892755
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 8,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "celecoxib positively correlates with NLRP1.",
+        "text_evidence": [
+            {
+                "pmid": "39318060",
+                "title": "Clinical signature and associated immune metabolism of NLRP1 in pan-cancer.",
+                "text": "clinical significance, metabolic features, and immunological characteristics of NLRP1, employing various tools such as R, GEPIA, STRING and TISIDB. NLRP1 exhibited differential expression patterns across various cancers, with elevated expression correlating with a more favourable prognosis in lung adenocarcinoma (LUAD) and pancreatic adenocarcinoma (PAAD). Downregulation of NLRP1 reduced tumour metabolic activity in LUAD. Moreover, the mutational signature of NLRP1 was linked to a favourable prognosis. Interestingly, high NLRP1 expression inversely correlated with tumour stemness while positively correlating with tumour immune",
+                "bm25_score": 14.906954074731342,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "39318060",
+                "title": "Clinical signature and associated immune metabolism of NLRP1 in pan-cancer.",
+                "text": "linked to a favourable prognosis. Interestingly, high NLRP1 expression inversely correlated with tumour stemness while positively correlating with tumour immune infiltration in various cancers including LUAD and PAAD. Through extensive big data analysis, we delved into the role of NLRP1 across various tumour types, constructing a comprehensive role map of its involvement in pan-cancer scenarios. Our findings highlight the potential of NLRP1 as a promising therapeutic target specifically in LUAD and PAAD.",
+                "bm25_score": 13.622042775954775,
+                "initial_strength": 0.9138045711863694
+            },
+            {
+                "pmid": "38990306",
+                "title": "Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells.",
+                "text": "NLRP1 is predominantly overexpressed in breast cancer tissue, and the evaluated activation of NLRP1 inflammasome is associated with tumor growth, angiogenesis, and metastasis. Therefore, targeting NLRP1 activation could be a crucial strategy in anticancer therapy. In this study, we investigated the hypothesis that NLRP1 pathway may contribute to the cytotoxic effects of celecoxib and nimesulide in MDA-MB-231 cells. First of all, IC50 values and inhibitory effects on the colony-forming ability of drugs were evaluated in cells. Then, the alterations in",
+                "bm25_score": 13.188392454320958,
+                "initial_strength": 0.8847140997553952
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 5,
+        "relation": "negative_correlate",
+        "claim_id": "C1",
+        "claim": "2-acetyl-1-methylpyrrole negatively correlates with miR-4479.",
+        "text_evidence": [
+            {
+                "pmid": "37941793",
+                "title": "Plausible PEPPSI catalysts for direct C-H functionalization of five-membered heterocyclic bioactive motifs: synthesis, spectral, X-ray crystallographic characterizations and catalytic activity.",
+                "text": "membered heterocyclic compounds such as 2-acetyl furan, furfuryl acetate 2-acetylthiophene and N-methylpyrrole-2-carboxaldehyde were treated with numerous aryl bromides and arylchlorides under optimal catalytic reaction conditions. Interestingly, all the prepared catalysts possessed essential structural features that facilitated the formation of desired coupling products in quantitative yield with excellent selectivity. The arylation reaction of bromoacetophenone was highly catalytically active with only 1 mol% catalyst loading at 150 C for 2 hours. To check the efficiency of the synthesized complexes, three different five",
+                "bm25_score": 17.044091603901435,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "36591520",
+                "title": "Plasma exosomal miR-320d, miR-4479, and miR-6763-5p as diagnostic biomarkers in epithelial ovarian cancer.",
+                "text": "exosomal miR-320d, miR-4479, and miR-6763-5p were significantly down regulated in EOC patients compared with healthy controls and benign patients. More importantly, these three miRNAs could serve as circulating diagnostics biomarkers for EOC, possessing areas under the curve (AUC) of 0.6549, 0.7781, and 0.6834, respectively. Moreover, these three exosomal miRNAs levels were closely associated with lymph node metastasis, meanwhile exosomal miR-320d and miR-4479 expression was related to tumor stage. Conclusion: Exosomal miR-320d, miR-4479, and miR-6763-5p might serve as potential biomarkers for",
+                "bm25_score": 16.802810236905433,
+                "initial_strength": 0.9858436945421737
+            },
+            {
+                "pmid": "36591520",
+                "title": "Plasma exosomal miR-320d, miR-4479, and miR-6763-5p as diagnostic biomarkers in epithelial ovarian cancer.",
+                "text": "and miR-4479 expression was related to tumor stage. Conclusion: Exosomal miR-320d, miR-4479, and miR-6763-5p might serve as potential biomarkers for EOC.",
+                "bm25_score": 16.117842298647417,
+                "initial_strength": 0.9456556954292596
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 24,
+        "relation": "stimulate",
+        "claim_id": "C4",
+        "claim": "SLC6A13 could influence cellular processes relevant to hepatocellular carcinoma (HCC) through amino acid metabolism.",
+        "text_evidence": [
+            {
+                "pmid": "38780447",
+                "title": "Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling.",
+                "text": "and GSE67764 datasets, to identify the expression changes of SLC6A13 in liver cancer. The prognostic significance of SLC6A13 in LIHC was assessed through Kaplan-Meier survival curve analysis. Transcriptional regulation of SLC6A13 by ASCL1 was explored using the Joint Annotation of the Human Genome and other species by the Systematic Pipeline for the Annotation of Regulatory Regions (JASPAR) database and dual-luciferase assays. In vitro experiments investigated the impact of ASCL1 and SLC6A13 overexpression on hepatocellular carcinoma (HCC) cell growth. Additionally, the",
+                "bm25_score": 22.011104388104787,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "38250308",
+                "title": "Advances in Targeted Drug Resistance Associated with Dysregulation of Lipid Metabolism in Hepatocellular Carcinoma.",
+                "text": "hepatocellular carcinoma. The pathogenesis and advancement of hepatocellular carcinoma exhibit a close association with metabolic reprogramming, yet the attention given to lipid metabolism dysregulation in hepatocellular carcinoma development remains relatively restricted. This review summarizes the potential significance and research progress of lipid metabolism dysfunction in Sorafenib and Lenvatinib resistance in hepatocellular carcinoma. Targeting hepatocellular carcinoma lipid metabolism holds promising potential as an effective strategy to overcome hepatocellular carcinoma drug resistance in the future.",
+                "bm25_score": 21.303730992702818,
+                "initial_strength": 0.9678628848907623
+            },
+            {
+                "pmid": "38780447",
+                "title": "Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling.",
+                "text": "assays. In vitro experiments investigated the impact of ASCL1 and SLC6A13 overexpression on hepatocellular carcinoma (HCC) cell growth. Additionally, the effects of ethanol treatment and glycine modulation on the inflammatory response in HCC cell lines were evaluated. HCC samples showed reduced levels of SLC6A13, which correlates with a better prognosis for liver metastases. Elevated SLC6A13 expression correlated with improved overall survival (OS), progression-free survival (PFS), recurrence-free survival (RFS), and disease-specific survival (DSS). ASCL1 upregulated SLC6A13 and inhibited proliferation, migration, and",
+                "bm25_score": 20.732260584599945,
+                "initial_strength": 0.9419000618526006
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 4,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "FSHR-1 positively correlates with unc-10.",
+        "text_evidence": [
+            {
+                "pmid": "39662532",
+                "title": "UNC-10/SYD-2 links kinesin-3 to RAB-3-containing vesicles in the absence of the motor's PH domain.",
+                "text": "we hypothesize that other, more specific, interaction schemes exist. From the literature, it is evident that UNC-104 regulator SYD-2 interacts with UNC-10 and that UNC-10 itself interacts with RAB-3 bound to synaptic vesicles. RT-PCR and Western blot experiments expose genetic relationships between unc-10 and syd-2, but not between unc-10 and rab-3. Also, neither unc-10 nor rab-3 affects UNC-104 expression. However, co-immunoprecipitation and bimolecular fluorescence complementation (BiFC) assays reveal functional interactions between UNC-104, SYD-2, UNC-10 and RAB-3. Though both SNB-1 and",
+                "bm25_score": 17.718970393383522,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "38405708",
+                "title": "Cell non-autonomous signaling through the conserved C. elegans glycopeptide hormone receptor FSHR-1 regulates cholinergic neurotransmission.",
+                "text": "cell non-autonomous modulation of synaptic transmission. Inhibition of fshr-1 expression reduces muscle contraction and leads to synaptic vesicle accumulation in cholinergic motor neurons. The neuromuscular and locomotor defects in fshr-1 loss-of-function mutants are associated with an underlying accumulation of synaptic vesicles, build-up of the synaptic vesicle priming factor UNC-10/RIM, and decreased synaptic vesicle release from cholinergic motor neurons. Restoration of FSHR-1 to the intestine is sufficient to restore neuromuscular activity and synaptic vesicle localization to fshr-1- deficient animals. Intestine-specific knockdown",
+                "bm25_score": 17.425539535132433,
+                "initial_strength": 0.9834397342657867
+            },
+            {
+                "pmid": "39561202",
+                "title": "Cell non-autonomous signaling through the conserved C. elegans glycoprotein hormone receptor FSHR-1 regulates cholinergic neurotransmission.",
+                "text": "cell non-autonomous modulation of synaptic transmission. Inhibition of fshr-1 expression reduces muscle contraction and leads to synaptic vesicle accumulation in cholinergic motor neurons. The neuromuscular and locomotor defects in fshr-1 loss-of-function mutants are associated with an underlying accumulation of synaptic vesicles, build-up of the synaptic vesicle priming factor UNC-10/RIM, and decreased synaptic vesicle release from cholinergic motor neurons. Restoration of FSHR-1 to the intestine is sufficient to restore neuromuscular activity and synaptic vesicle localization to fshr-1-deficient animals. Intestine-specific knockdown of",
+                "bm25_score": 17.358720233442895,
+                "initial_strength": 0.9796686741981832
+            }
+        ],
+        "graph_evidence": [
+            {
+                "type": "negative_correlate",
+                "source": "@GENE_FSHR_1",
+                "target": "@GENE_UNC_10",
+                "publications": 1,
+                "initial_strength": 1.0
+            }
+        ],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 22,
+        "relation": "positive_correlate",
+        "claim_id": "C2",
+        "claim": "The ability of prebiotics to modulate gut microbiota might influence the expression of IL-17.",
+        "text_evidence": [
+            {
+                "pmid": "39596886",
+                "title": "Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, IL-6, IL-8, and IL-10 Cytokines.",
+                "text": "The interaction between gut microbiota and the host immune system is a complex and understudied field, with cytokines like TNFalpha, IL-6, IL-8, and IL-10 playing pivotal roles. Commensal bacteria, including lactobacilli, respond to these cytokines through adaptive mechanisms that support their survival and function within the gut. While the influence of cytokines on pathogenic bacteria is well documented, their impact on commensal bacteria, particularly lactobacilli, remains underexplored. This study investigates the transcriptional responses of Lacticaseibacillus rhamnosus strains K32 and R19-3",
+                "bm25_score": 29.83048435379915,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "33509277",
+                "title": "The pleiotropic effects of prebiotic galacto-oligosaccharides on the aging gut.",
+                "text": "response and non-response phenotypes observed in vivo suggesting that the composition and functionality of the microbiota are the main contributors to the phenotype. CONCLUSIONS: Dietary GOS modulated homeostasis of the aging gut by promoting changes in microbiome composition and host gene expression, which was translated into decreased intestinal permeability and increased mucus production. Age was a determining factor on how prebiotics impacted the microbiome and expression of intestinal epithelial cells, especially apparent from the induction of galectin-1 in young but",
+                "bm25_score": 27.91862066841657,
+                "initial_strength": 0.9359090632687267
+            },
+            {
+                "pmid": "42277386",
+                "title": "Modulating the Gut-Liver Axis: Anti-Inflammatory Mechanisms of Probiotics and Prebiotics in MASLD.",
+                "text": "inflammatory cytokines-including TNF-alpha, IL-6, IL-1beta, IL-10, IL-17, and TGF-beta-to ameliorate MASLD. The literature demonstrates that these interventions converge on the TLR4/NF-kappaB axis as the central mechanistic driver of cytokine dysregulation in MASLD. By restoring gut barrier integrity and reducing endotoxin (LPS) translocation, probiotics and prebiotics suppress TLR4/NF-kappaB activation, which secondarily inhibits the NLRP3 inflammasome (reducing IL-1beta/IL-18), downregulates pro-inflammatory cytokines (TNF-alpha, IL-6, IL-17), and enhances anti-inflammatory signals (IL-10) through crosstalk with PPAR-alpha, AMPK, and Nrf2 pathways. In animal models, probiotic strains",
+                "bm25_score": 26.86934236958222,
+                "initial_strength": 0.900734364581653
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 30,
+        "relation": "inhibit",
+        "claim_id": "C2",
+        "claim": "The gene CCL17 plays a role in inflammation and immune responses.",
+        "text_evidence": [
+            {
+                "pmid": "39043346",
+                "title": "Sleep-wake behavior and responses to sleep deprivation and immune challenge of protein kinase RNA-activated knockout mice.",
+                "text": "Protein Kinase RNA-activated (PKR) is an enzyme that plays a role in many systemic processes, including modulation of inflammation, and is implicated in neurodegenerative diseases, such as Alzheimer's disease (AD). PKR phosphorylation results in the production of several cytokines involved in the regulation / modulation of sleep, including interleukin-1beta, tumor necrosis factor-alpha and interferon-gamma. We hypothesized targeting PKR would alter spontaneous sleep of mice, attenuate responses to sleep deprivation, and inhibit responses to immune challenge. To test these hypotheses, we",
+                "bm25_score": 23.723190290444045,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "41266856",
+                "title": "SENP3 mediated DeSUMOylation of macrophage derived CCL17 accelerates atherosclerosis via regulation of Treg.",
+                "text": "BACKGROUND: Atherosclerosis (AS) is a cardiovascular problem, which is featured by the accumulation of lipids in the intimal layer of the arterial wall and inflammatory reaction of immune cells. CCL17 is an inflammatory mediator associated with promoting AS. Nevertheless, the specific role of CCL17 and its upstream regulatory mechanisms in macrophage mediated inflammation and AS remain unclear. METHODS: An AS mice model was established by subjecting ApoE-/- mice to a high-fat diet (HFD). Constructing an AS cell model by treating",
+                "bm25_score": 21.51245701099371,
+                "initial_strength": 0.9068112993073768
+            },
+            {
+                "pmid": "40070845",
+                "title": "PKR modulates sterile systemic inflammation-triggered neuroinflammation and brain glucose metabolism disturbances.",
+                "text": "Sterile systemic inflammation may contribute to neuroinflammation and accelerate the progression of neurodegenerative diseases. The double-stranded RNA-dependent protein kinase (PKR) is a key signaling molecule that regulates immune responses by regulating macrophage activation, various inflammatory pathways, and inflammasome formation. This study aims to study the role of PKR in regulating sterile systemic inflammation-triggered neuroinflammation and cognitive dysfunctions. Here, the laparotomy mouse model was used to study neuroimmune responses triggered by sterile systemic inflammation. Our study revealed that genetic deletion of",
+                "bm25_score": 21.362536957828517,
+                "initial_strength": 0.9004917423114704
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 28,
+        "relation": "stimulate",
+        "claim_id": "C3",
+        "claim": "ACSL5 can promote lipid metabolism",
+        "text_evidence": [
+            {
+                "pmid": "36816310",
+                "title": "Role of ACSL5 in fatty acid metabolism.",
+                "text": "acyl-CoAs are then used in lipid synthesis or beta-oxidation mediated pathways. ACSL5 plays a pleiotropic role in lipid metabolism depending on substrate preferences, subcellular localization and tissue specificity. Here, we review the role of ACSL5 in fatty acid metabolism in multiple metabolic tissues, including the liver, small intestine, adipose tissue, and skeletal muscle. Given the increasing number of studies suggesting the role of ACSL5 in glucose and lipid metabolism, we also summarized the effects of ACSL5 on circulating lipids and",
+                "bm25_score": 18.886911848682825,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "36816310",
+                "title": "Role of ACSL5 in fatty acid metabolism.",
+                "text": "the role of ACSL5 in glucose and lipid metabolism, we also summarized the effects of ACSL5 on circulating lipids and insulin resistance.",
+                "bm25_score": 17.924583271374814,
+                "initial_strength": 0.9490478599668414
+            },
+            {
+                "pmid": "36816310",
+                "title": "Role of ACSL5 in fatty acid metabolism.",
+                "text": "Free fatty acids (FFAs) are essential energy sources for most body tissues. A fatty acid must be converted to fatty acyl-CoA to oxidize or be incorporated into new lipids. Acyl-CoA synthetase long-chain family member 5 (ACSL5) is localized in the endoplasmic reticulum and mitochondrial outer membrane, where it catalyzes the formation of fatty acyl-CoAs from long-chain fatty acids (C16-C20). Fatty acyl-CoAs are then used in lipid synthesis or beta-oxidation mediated pathways. ACSL5 plays a pleiotropic role in lipid metabolism depending",
+                "bm25_score": 13.817045020652454,
+                "initial_strength": 0.7315671895623347
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 17,
+        "relation": "no_relation",
+        "claim_id": "C2",
+        "claim": "The lack of a direct biochemical pathway connecting Chemical 4,15-epoxy-8 \u03b2-hydroxyasterolide (MESH:C424803) and Gene Nacad (192950) suggests no established relationship.",
+        "text_evidence": [
+            {
+                "pmid": "11263255",
+                "title": "Antagonistic effects of 3 sesquiterpene lactones from Atractylodes macrocephala Koidz on rat uterine contraction in vitro.",
+                "text": "AIM: To study the effects of three sesquiterpene lactones: atractylenolide I (8,9-dehydroasterolide, B), 4,15-epoxy-8 beta-hydroxyasterolide (C), and atractylenolide III (8 beta-hydroasterolide, D) from Atractylodes macrocephala Koidz, on rat isolated uterus smooth muscle. METHODS: Rat isolated uteri bathed in De Jalon I solution were used; acetylcholine (ACh), CaCl2, and oxytocin (Oxy) were used to evoke the contraction of uterus. RESULTS: B, C, and D 28 or 56 mumol.L-1 inhibited the spontaneous movement of uterus, reducing their rest force, contractile force, and",
+                "bm25_score": 29.210479855383902,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "12571906",
+                "title": "[Gastrointestinal inhibitory effects of sesquiterpene lactones from Atractylodes macrocephala].",
+                "text": "Atractylenolide I (8,9-dehydroasterolide, B), 4,15-epoxy-8 beta-hydroxyasterolide (C) and atractylenolide III (8 beta-hydroasterolide, D) from Atractylodes macrocephala Koidz, 28.0, 56.0 mumol/L, inhibited the spontaneous movement of rat isolated ileum with contractile force decreased obviously (P < 0.001), but the rest force not affected (P > 0.05). B, C and D inhibited the spasm enhanced by Ach and His to rat ileum, rightly shifted the dose-response curves and reduced the maximal response (P < 0.05). Pretreatment with B, C or D 28.0,",
+                "bm25_score": 28.2343756936602,
+                "initial_strength": 0.966583768340807
+            },
+            {
+                "pmid": "36689998",
+                "title": "Combination of chemical profiling and network pharmacology analysis to investigate the potential mechanism of Li-Zhong-Xiao-Pi granules in the treatment of gastric precancerous lesions.",
+                "text": "were all proven. Through the network pharmacological analysis, six chemicals (quercetin, 4'-hydroxywogonin, sinensetin, 5, 7, 8, 3', 4'-pentamethoxyflavanone, 8-gingerdione and quercetin) were identified as the active ingredients, and five LZXP targets (AKT1, CYP1B1, PTGS2, MMP9 and EGFR) were found to be the crucial molecules in the treatment of GPL. This study provides a systematic and applicable method for the rapid screening and identification of the chemical constituents from LZXP, and an effective understanding the mechanism of LZXP in the treatment",
+                "bm25_score": 21.109146568813564,
+                "initial_strength": 0.7226566175332053
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 3,
+        "relation": "negative_correlate",
+        "claim_id": "C2",
+        "claim": "osocimab inhibits the expression or function of FXI",
+        "text_evidence": [
+            {
+                "pmid": "37422330",
+                "title": "Development of new anticoagulant in 2023: Prime time for anti-factor XI and XIa inhibitors.",
+                "text": "FXI and FXIa in hemostasis, provides evidence of initial success with FXI pathway inhibitors in clinical trials (such as IONIS-FXIRx, fesomersen, osocimab, abelacimab, milvexian, asundexian or xisomab 3G3) and highlights the opportunities and challenges for this next generation of anticoagulants.",
+                "bm25_score": 18.868550944614384,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35059554",
+                "title": "Analysis of 272 Genetic Variants in the Upgraded Interactive FXI Web Database Reveals New Insights into FXI Deficiency.",
+                "text": "activity (FXI:C) and FXI antigen levels (FXI:Ag), whereas Type II variants result in decreased FXI:C yet normal FXI:Ag. The database updates now highlight the predominance of Type I variants in FXI. Analysis in terms of a consensus Ap domain revealed the near-uniform distribution of 81 missense variants across the Ap domains. A further 66 missense variants were identified in the SP domain, showing that all regions of the FXI protein were important for function. The variants clarified the critical importance",
+                "bm25_score": 16.696464314295405,
+                "initial_strength": 0.8848832304772745
+            },
+            {
+                "pmid": "40406075",
+                "title": "Compassionate Use of Osocimab in Preventing Thrombotic Complications Without Incremental Bleeding: A Case Report.",
+                "text": "gastrointestinal bleeding. After the failure of all approved anticoagulant concepts, compassionate use access was granted to the investigational drug osocimab, a human monoclonal antibody inhibitor of factor XIa. Hereditary FXI deficiency as well as FXI inhibition in animal models have been shown to reduce arterial and venous thrombosis without increasing bleeding. Consistent with this, short-term osocimab treatment has shown clinical efficacy in preventing postoperative venous thromboembolism after knee replacement surgery and in reducing dialysis conduit clotting compared with placebo in",
+                "bm25_score": 15.89245168769793,
+                "initial_strength": 0.8422719759640093
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 19,
+        "relation": "negative_correlate",
+        "claim_id": "C3",
+        "claim": "inhibiting key inflammatory pathways potentially reduces the production or activity of IL-17",
+        "text_evidence": [
+            {
+                "pmid": "35790881",
+                "title": "IL-17 and IL-17-producing cells in protection versus pathology.",
+                "text": "neutrophil recruitment, antimicrobial peptide production and enhanced barrier function. IL-17-driven inflammation is normally controlled by regulatory T cells and the anti-inflammatory cytokines IL-10, TGFbeta and IL-35. However, if dysregulated, IL-17 responses can promote immunopathology in the context of infection or autoimmunity. Moreover, IL-17 has been implicated in the pathogenesis of many other disorders with an inflammatory basis, including cardiovascular and neurological diseases. Consequently, the IL-17 pathway is now a key drug target in many autoimmune and chronic inflammatory disorders; therapeutic",
+                "bm25_score": 27.416583896702196,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35790881",
+                "title": "IL-17 and IL-17-producing cells in protection versus pathology.",
+                "text": "neurological diseases. Consequently, the IL-17 pathway is now a key drug target in many autoimmune and chronic inflammatory disorders; therapeutic monoclonal antibodies targeting IL-17A, both IL-17A and IL-17F, the IL-17 receptor, or IL-23 are highly effective in some of these diseases. However, new approaches are needed to specifically regulate IL-17-mediated immunopathology in chronic inflammation and autoimmunity without compromising protective immunity to infection.",
+                "bm25_score": 22.515494861129067,
+                "initial_strength": 0.8212363344011412
+            },
+            {
+                "pmid": "37101633",
+                "title": "Punicalin attenuates LPS-induced acute lung injury by inhibiting inflammatory cytokine production and MAPK/NF-kappaB signaling in mice.",
+                "text": "vitro co-incubation with punicalin (50 mug/ml) inhibited the production of inflammatory cytokines and NET formation in LPS-treated neutrophils derived from mouse bone marrow. Conclusion: Punicalin reduces inflammatory cytokine production, prevents neutrophil recruitment and NET formation, and inhibits the activation of NF-kappaB and MAPK signaling pathways in LPS-induced ALI.",
+                "bm25_score": 21.6831146447243,
+                "initial_strength": 0.7908758701091295
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 14,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "metformin positively correlates with miR-151a.",
+        "text_evidence": [
+            {
+                "pmid": "38313262",
+                "title": "MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program.",
+                "text": "+- 11 years. Participants were obese, normotensive, prediabetic, and dyslipidemic. Change in 12 miR levels from baseline to 2 years was significantly different in the metformin group compared with placebo after adjusting for multiple comparisons: six (let-7c-5p, miR-151a-3p, miR-17-5p, miR-20b-5p, miR-29b-3p, and miR-93-5p) were significantly upregulated and six (miR-130b-3p, miR-22-3p, miR-222-3p, miR-320a-3p, miR-320c, miR-92a-3p) were significantly downregulated in the metformin group. These miRs help to explain how metformin is linked to T2D risk reduction, which may lead to novel biomarkers,",
+                "bm25_score": 19.465140414336094,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "38891870",
+                "title": "MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program.",
+                "text": "+- 11 years. Participants were obese, normotensive, prediabetic, and dyslipidemic. Change in 12 miR levels from baseline to 2 years was significantly different in the metformin group compared with placebo after adjusting for multiple comparisons: six (let-7c-5p, miR-151a-3p, miR-17-5p, miR-20b-5p, miR-29b-3p, and miR-93-5p) were significantly upregulated and six (miR-130b-3p, miR-22-3p, miR-222-3p, miR-320a-3p, miR-320c, miR-92a-3p) were significantly downregulated in the metformin group. These miRs help to explain how metformin is linked to T2D risk reduction, which may lead to novel biomarkers,",
+                "bm25_score": 19.465140414336094,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "41219999",
+                "title": "Upregulation of miR-151a-5p in high DFI sperm induces DNA damage and mitochondrial dysfunction by targeting INPP4B and VAMP1.",
+                "text": "targets of miR-151a-5p. Dual-luciferase assays confirmed that miR-151a-5p binds to their 3' untranslated regions, inhibiting their expression at both the messenger RNA and protein levels. Knockdown of INPP4B or VAMP1 partially reproduced the cellular changes observed with miR-151a-5p overexpression. In vivo, microinjection of miR-151a-5p mimics into mouse zygotes exerted only mild effects on embryo development, indicating a possible contribution of miR-151a-5p primarily through sperm dysfunction. CONCLUSIONS: miR-151a-5p may contributes to sperm dysfunction by targeting INPP4B and VAMP1, linking DNA fragmentation",
+                "bm25_score": 16.46575500152901,
+                "initial_strength": 0.8459099010352871
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 1,
+        "relation": "inhibit",
+        "claim_id": "C5",
+        "claim": "A potential inhibitory role might exist between MSTN and hypogenitalism due to shared signaling pathways or cross-regulation.",
+        "text_evidence": [
+            {
+                "pmid": "35780124",
+                "title": "Myostatin: a multifunctional role in human female reproduction and fertility - a short review.",
+                "text": "MSTN and its potential activities in various reproductive organs, including the ovary, placenta, and uterus, have recently been examined. Numerous studies published in the last few years demonstrate that MSTN plays a critical role in human reproduction and fertility, including the regulation of follicular development, ovarian steroidogenesis, granule-cell proliferation, and oocyte maturation regulation. Furthermore, findings from clinical samples suggest that MSTN may play a key role in the pathogenesis of several reproductive disorders such as uterine myoma, preeclampsia (PE), ovary",
+                "bm25_score": 20.837696174960033,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35780124",
+                "title": "Myostatin: a multifunctional role in human female reproduction and fertility - a short review.",
+                "text": "MSTN may play a key role in the pathogenesis of several reproductive disorders such as uterine myoma, preeclampsia (PE), ovary hyperstimulation syndrome (OHSS), and polycystic ovarian syndrome (PCOS). There is no comprehensive review regarding to MSTN related to the female reproductive system in the literature. This review serves as a summary of the genes in reproductive medicine and their potential influence. We summarized MSTN expression in different compartments of the female reproductive system. Subsequently, we discuss the role of MSTN",
+                "bm25_score": 18.971005028025548,
+                "initial_strength": 0.910417584973831
+            },
+            {
+                "pmid": "36793346",
+                "title": "Overexpression of PKMYT1 associated with poor prognosis and immune infiltration may serve as a target in triple-negative breast cancer.",
+                "text": "cancer-related pathways. Further research revealed that PKMYT1 expression was linked to immune cell infiltration in the tumor microenvironment. Additionally, loss-of-function experiments in vitro were performed to investigate the role of PKMYT1. TNBC cell lines' proliferation, migration, and invasion were inhibited when PKMYT1 expression was knock-down. Besides, the down-regulation of PKMYT1 induced apoptosis in vitro. As a result, PKMYT1 might be a biomarker for prognosis and a therapeutic target for TNBC.",
+                "bm25_score": 18.465041554415503,
+                "initial_strength": 0.8861364231140068
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 1,
+        "relation": "inhibit",
+        "claim_id": "C4",
+        "claim": "Direct involvement of MSTN in sexual organ development is uncertain.",
+        "text_evidence": [
+            {
+                "pmid": "35080910",
+                "title": "Functional Characterization of the GATA-Type Transcription Factor PaNsdD in the Filamentous Fungus Podospora anserina and Its Interplay with the Sterigmatocystin Pathway.",
+                "text": "The model ascomycete Podospora anserina, distinguished by its strict sexual development, is a prolific but yet unexploited reservoir of natural products. The GATA-type transcription factor NsdD has been characterized by the role in balancing asexual and sexual reproduction and governing secondary metabolism in filamentous fungi. In the present study, we functionally investigated the NsdD ortholog PaNsdD in P. anserina. Compared to the wild-type strain, vegetative growth, ageing processes, sexual reproduction, stress tolerance, and interspecific confrontations in the mutant were drastically",
+                "bm25_score": 16.933036014480876,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35812316",
+                "title": "Myostatin and its Regulation: A Comprehensive Review of Myostatin Inhibiting Strategies.",
+                "text": "Myostatin (MSTN) is a well-reported negative regulator of muscle growth and a member of the transforming growth factor (TGF) family. MSTN has important functions in skeletal muscle (SM), and its crucial involvement in several disorders has made it an important therapeutic target. Several strategies based on the use of natural compounds to inhibitory peptides are being used to inhibit the activity of MSTN. This review delivers an overview of the current state of knowledge about SM and myogenesis with particular",
+                "bm25_score": 16.67292000394294,
+                "initial_strength": 0.9846385485558828
+            },
+            {
+                "pmid": "39699111",
+                "title": "Do-Nothing Prebiotic Chemistry: Chemical Kinetics as a Window into Prebiotic Plausibility.",
+                "text": "themselves uncertain about how to apply them. How can a bridge be built between the laboratory and the geochemical environment? A critical question to ask when seeking to apply new results in origins is: how can this chemistry occur without direct intervention from a chemist? We believe the first step toward answering this question lies in the determination of rate constants and the construction of chemical networks to describe prebiotic chemistry in geochemical environments.So far, our group has measured several",
+                "bm25_score": 15.462140140674636,
+                "initial_strength": 0.9131345452434901
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 3,
+        "relation": "negative_correlate",
+        "claim_id": "C3",
+        "claim": "the lack of current evidence linking osocimab's mechanism of action directly with FXI's biological functions",
+        "text_evidence": [
+            {
+                "pmid": "39073551",
+                "title": "Therapeutic Potential of FXI Inhibitors: Hype or Hope?",
+                "text": "the aim of uncoupling hemostasis and thrombosis. Clinical evidence from patients with FXI deficiency further supports this concept. A number of compounds with different mechanisms of action have been developed to target FXI (i.e., asundexian, abelacimab, Ionis-FXIRx, milvexian, osocimab, and Xisomab 3G). To date, the majority of available trials have not gone beyond completion of phase 2 and results are conflictive making it difficult to appraise the clinical benefit of these compounds in the different clinical settings where they have",
+                "bm25_score": 27.79429950407634,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "37422330",
+                "title": "Development of new anticoagulant in 2023: Prime time for anti-factor XI and XIa inhibitors.",
+                "text": "FXI and FXIa in hemostasis, provides evidence of initial success with FXI pathway inhibitors in clinical trials (such as IONIS-FXIRx, fesomersen, osocimab, abelacimab, milvexian, asundexian or xisomab 3G3) and highlights the opportunities and challenges for this next generation of anticoagulants.",
+                "bm25_score": 25.083091264900094,
+                "initial_strength": 0.9024545216986448
+            },
+            {
+                "pmid": "41226260",
+                "title": "Advances in Naturally and Synthetically Derived Bioactive Sesquiterpenes and Their Derivatives: Applications in Targeting Cancer and Neurodegenerative Diseases.",
+                "text": "mechanisms, with potential applications in Alzheimer's, Parkinson's, and ALS diseases. Mechanistic insights into redox signaling modulation, NF-kappaB inhibition, ROS regulation, and disruption of aggregation underscore their multifaceted modes of action. This review highlights the translational promise of sesquiterpene derivatives as dual-action agents for potential drug development in a plethora of diseases that are caused by inflammation and free-radical damage. It provides a framework for future rational design of multifunctional drug candidates and therapeutics.",
+                "bm25_score": 21.782654060553668,
+                "initial_strength": 0.7837094098147357
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 7,
+        "relation": "no_relation",
+        "claim_id": "C1",
+        "claim": "No relationship exists between BsAb and GPRC5D.",
+        "text_evidence": [
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "GPRC5D bsAb monotherapy (GPRC5D-mono), and 15 GPRC5D bsAb combination therapy with daratumumab and/or pomalidomide (GPRC5D-combination). While the infection rate per 100 days was 0.57 for BCMA bsAb, it was 0.62 for GPRC5D bsAb-combination and 0.13 for GPRC5D bsAb-monotherapy; p=0.05. The proportion of infections that were >= grade 3 was higher in the BCMA bsAb group compared to the GPRC5D groups (58% vs 36% ; p=0.04). Grade 5 events were observed in 8% (n=8) of the patients, all treated with BCMA",
+                "bm25_score": 19.566775830086574,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "There is a paucity of granular data on infection risk with BCMA and GPRC5D bispecific antibodies (bsAb) in RRMM. The aim of our multi-institutional study was to characterize the incidence, etiologies, and risk-factors of infections from the start of therapy to the last follow-up or 90 days after study exit. A total of 66 patients received BCMA bsAb monotherapy, 15 GPRC5D bsAb monotherapy (GPRC5D-mono), and 15 GPRC5D bsAb combination therapy with daratumumab and/or pomalidomide (GPRC5D-combination). While the infection rate per",
+                "bm25_score": 18.53179276579492,
+                "initial_strength": 0.9471050788704684
+            },
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "highest in the BCMA group reaching 54% at 18 months, p = 0.06, Multivariate analysis showed that BCMA bsAb therapy or GPRC5D-combination therapy, history of previous infections, baseline lymphopenia, and baseline hypogammaglobulinemia were significantly associated with a higher risk of grade >=3 infections. Our results indicate that BCMA bsAb and GPRC5D BsAb-combination therapies in RRMM are associated with higher cumulative incidence of infection and >= grade 3 infection compared to GPRC5D bsAb-mono.",
+                "bm25_score": 17.853384927325997,
+                "initial_strength": 0.9124336621608347
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 8,
+        "relation": "positive_correlate",
+        "claim_id": "C3",
+        "claim": "Inhibition of COX-2 could potentially modulate inflammation.",
+        "text_evidence": [
+            {
+                "pmid": "36408833",
+                "title": "Towards safer anti-inflammatory therapy: synthesis of new thymol-pyrazole hybrids as dual COX-2/5-LOX inhibitors.",
+                "text": "elicited in vitro dual inhibition of COX-2/5-LOX higher than celecoxib and quercetin, in vivo potent anti-inflammatory activity higher than celecoxib and in vivo superior gastrointestinal safety profile (no ulceration) as celecoxib.",
+                "bm25_score": 13.305900679490996,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35889496",
+                "title": "Polyphenols from the Peels of Punica granatum L. and Their Bioactivity of Suppressing Lipopolysaccharide-Stimulated Inflammatory Cytokines and Mediators in RAW 264.7 Cells via Activating p38 MAPK and NF-kappaB Signaling Pathways.",
+                "text": "manner. The investigation of structure-activity relationships for tannins 6-8 and 12-20 suggested that HHDP, flavogallonyl and/or gallagyl were key groups for NO production inhibitory activity. Western blotting indicated that compounds 6-8 could down-regulate the phosphorylation levels of proteins p38 MAPK, IKKalpha/beta, IkappaBalpha and NF-kappaB p65 as well as inhibit the levels of inflammation-related cytokines and mediators, such as IL-6, TNF-alpha, iNOS and COX-2, at the concentration of 30 muM. In conclusion, polyphenols are proposed to be the potential anti-inflammatory active",
+                "bm25_score": 13.02576052976255,
+                "initial_strength": 0.9789461715913573
+            },
+            {
+                "pmid": "39182265",
+                "title": "Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.",
+                "text": "AMPK/mTOR/ULK1 pathway. These findings suggested that LP-5 activated autophagy in vivo to suppress inflammation and modulate metabolic substances, highlighting potential implications for gut health and the development of functional foods containing LP-5.",
+                "bm25_score": 11.896911426075215,
+                "initial_strength": 0.8941079384736788
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 16,
+        "relation": "inhibit",
+        "claim_id": "C2",
+        "claim": "BAP1 plays a crucial role in tumor suppression",
+        "text_evidence": [
+            {
+                "pmid": "39707615",
+                "title": "NPC1 promotes the progression of hepatocellular carcinoma by mediating the accumulation of neutrophils into the tumor microenvironment.",
+                "text": "vitro. However, it has a substantial inhibitory effect on the progression of hepatocellular carcinoma tumors when observed in vivo. Utilizing flow cytometry to monitor cellular changes within the tumor microenvironment has led us to discover that NPC1 plays a crucial role in the regulation of neutrophil recruitment within the tumor. Using further neutrophil depletion experiments, we determined that the role of NPC1 in advancing hepatocellular carcinoma progression truly relies on neutrophils. These observations are further reinforced by a comprehensive analysis",
+                "bm25_score": 18.786712424977953,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "37009801",
+                "title": "BAP1 as a guardian of genome stability: implications in human cancer.",
+                "text": "cell carcinoma. BAP1 cancer syndrome highlights that all carriers of inherited BAP1-inactivating mutations develop at least one and often multiple cancers with high penetrance during their lifetime. These findings, together with substantial evidence indicating the involvement of BAP1 in many cancer-related biological activities, strongly suggest that BAP1 functions as a tumor suppressor. Nonetheless, the mechanisms that account for the tumor suppressor function of BAP1 have only begun to be elucidated. Recently, the roles of BAP1 in genome stability and apoptosis",
+                "bm25_score": 15.945245953049772,
+                "initial_strength": 0.8487512659133326
+            },
+            {
+                "pmid": "41153349",
+                "title": "Dna2 Responds to Endogenous and Exogenous Replication Stress in Drosophila melanogaster.",
+                "text": "Background/Objectives: DNA2 is a conserved nuclease-helicase that plays a crucial role in DNA replication and repair by responding to replication stress. Previous studies have established the role of DNA2 in Okazaki fragment processing, the recovery of stalled replication forks, and double-strand break repair. This study investigates the role of Drosophila melanogaster Dna2 in response to exogenous DNA damage and replication stress as well as during developmental stages involving intensive DNA replication. Methods: We used the Drosophila mutant alleles, Dna2D1 and",
+                "bm25_score": 15.26017761469664,
+                "initial_strength": 0.8122856873248034
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 19,
+        "relation": "no_relation",
+        "claim_id": "C2",
+        "claim": "The lack of a direct relation between spesolimab and IL-17 suggests that spesolimab may not directly interact with or modulate the expression or activity of the IL-17 gene.",
+        "text_evidence": [
+            {
+                "pmid": "40260260",
+                "title": "Case Report: Spesolimab for pyoderma gangrenosum in an undifferentiated oligoarthritis patient receiving anti-IL-17 therapy.",
+                "text": "a predominant neutrophilic infiltrate with no signs of infection after extensive microbiology investigation. The patient was diagnosed with pyoderma gangrenosum (PG) and achieved remission after receiving three doses of 900 mg intravenous Spesolimab every 4 weeks, along with discontinuation of Ixekizumab. The case highlights the successful use of Spesolimab (anti-IL36R) in treating PG and explores the potential \"paradoxical phenomenon\" linked to anti-IL-17 therapy, providing novel insights into immune dysregulation and therapeutic strategies.",
+                "bm25_score": 46.23425954075232,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "37580108",
+                "title": "New biologic (Ab-IPL-IL-17) for IL-17-mediated diseases: identification of the bioactive sequence (nIL-17) for IL-17A/F function.",
+                "text": "is an urgent need to improve the coverage and efficacy of antibodies targeting IL-17A and/or IL-17F and IL-17A/F heterodimer. METHODS AND RESULTS: Here, we initially identified a bioactive 20 amino acid IL-17A/F-derived peptide (nIL-17) that mimics the pro-inflammatory actions of the full-length proteins. Subsequently, we generated a novel anti-IL-17 neutralising monoclonal antibody (Ab-IPL-IL-17) capable of effectively reversing the pro-inflammatory, pro-migratory actions of both nIL-17 and IL-17A/F. Importantly, we demonstrated that Ab-IPL-IL-17 has less off-target effects than the current gold-standard biologic,",
+                "bm25_score": 44.69188341345322,
+                "initial_strength": 0.9666399734175563
+            },
+            {
+                "pmid": "35790881",
+                "title": "IL-17 and IL-17-producing cells in protection versus pathology.",
+                "text": "neutrophil recruitment, antimicrobial peptide production and enhanced barrier function. IL-17-driven inflammation is normally controlled by regulatory T cells and the anti-inflammatory cytokines IL-10, TGFbeta and IL-35. However, if dysregulated, IL-17 responses can promote immunopathology in the context of infection or autoimmunity. Moreover, IL-17 has been implicated in the pathogenesis of many other disorders with an inflammatory basis, including cardiovascular and neurological diseases. Consequently, the IL-17 pathway is now a key drug target in many autoimmune and chronic inflammatory disorders; therapeutic",
+                "bm25_score": 43.86609220643625,
+                "initial_strength": 0.9487789496827846
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 30,
+        "relation": "inhibit",
+        "claim_id": "C3",
+        "claim": "CCL17 could inhibit certain processes related to ischemia by modulating inflammatory responses.",
+        "text_evidence": [
+            {
+                "pmid": "39272984",
+                "title": "Focal Cerebral Ischemia Induces Expression of Glutaminyl Cyclase along with Downstream Molecular and Cellular Inflammatory Responses.",
+                "text": "parallel, immunohistochemical signals for the QC substrate CCL2 increased from 24 to 72 h after ischemia induction without differences between genotypes analyzed. The increase in CCL2 was accompanied by morphological activation of Iba1-immunoreactive microglia and recruitment of MHC-II-positive cells at 72 h after ischemia. Among other chemokines quantified in the brain tissue, CCL17 showed higher concentrations at 72 h compared to 24 h after ischemia. Collectively, these data suggest a critical role for QC in inflammatory processes in the stroke-affected",
+                "bm25_score": 18.484256067727912,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "39272984",
+                "title": "Focal Cerebral Ischemia Induces Expression of Glutaminyl Cyclase along with Downstream Molecular and Cellular Inflammatory Responses.",
+                "text": "to 24 h after ischemia. Collectively, these data suggest a critical role for QC in inflammatory processes in the stroke-affected brain.",
+                "bm25_score": 16.567853967647153,
+                "initial_strength": 0.8963224652883569
+            },
+            {
+                "pmid": "39596886",
+                "title": "Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, IL-6, IL-8, and IL-10 Cytokines.",
+                "text": "significant downregulation of genes related to the phosphotransferase system, suggesting a reduction in metabolic activity in response to inflammatory signals. This study unveils a previously unexplored aspect of L. rhamnosus adaptation, highlighting its intricate response to cytokine signals. By modulating gene expression, L. rhamnosus may mitigate the adverse effects of inflammation and promote gut health. These insights could inform the development of targeted probiotic therapies for inflammatory bowel disease (IBD) and other conditions with altered cytokine levels. Our results suggest",
+                "bm25_score": 15.861556725145594,
+                "initial_strength": 0.8581117177249373
+            }
+        ],
+        "graph_evidence": [
+            {
+                "type": "stimulate",
+                "source": "@DISEASE_Ischemia",
+                "target": "@GENE_CCL17",
+                "publications": 1,
+                "initial_strength": 1.0
+            }
+        ],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 18,
+        "relation": "negative_correlate",
+        "claim_id": "C1",
+        "claim": "belzutifan negatively correlates with PD-1.",
+        "text_evidence": [
+            {
+                "pmid": "39248780",
+                "title": "FDA Approval Summary: Belzutifan for Patients with Advanced Renal Cell Carcinoma.",
+                "text": "trial of 746 patients with advanced RCC that progressed following both a PD-1/PD-L1 inhibitor and a VEGF-TKI. Patients were randomized (1:1) to receive belzutifan or everolimus. The primary endpoints were progression-free survival (PFS) assessed by blinded independent central review (BICR) and overall survival (OS). A statistically significant improvement in PFS was demonstrated for belzutifan compared with everolimus [hazard ratio (HR)=0.75 (95% CI: 0.63, 0.90); 1-sided p-value=0.0008]. Kaplan-Meier curves reflected non-proportional hazards with similar median PFS estimates of 5.6 months (95%",
+                "bm25_score": 14.952534867565111,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "42927855",
+                "title": "Final prespecified analysis of the phase 3 LITESPARK-011 study: belzutifan plus lenvatinib versus cabozantinib for advanced renal cell carcinoma after anti-PD-(L)1 therapy.",
+                "text": "BACKGROUND: The phase 3, randomized, open-label LITESPARK-011 trial (NCT04586231) investigated belzutifan plus lenvatinib versus cabozantinib in participants with advanced clear-cell renal-cell carcinoma (ccRCC) following anti-PD-(L)1 therapy. At earlier analyses, belzutifan plus lenvatinib significantly improved progression-free survival (PFS) and objective response rate (ORR) versus cabozantinib. Overall survival (OS) was tested but did not reach significance. We present the final analysis of LITESPARK-011. PARTICIPANTS AND METHODS: Adult participants with advanced ccRCC that progressed on or after anti-PD-(L)1 therapy were randomly assigned (1:1)",
+                "bm25_score": 14.800646077289347,
+                "initial_strength": 0.9898419370614383
+            },
+            {
+                "pmid": "39248780",
+                "title": "FDA Approval Summary: Belzutifan for Patients with Advanced Renal Cell Carcinoma.",
+                "text": "On December 14, 2023, the United States Food and Drug Administration (FDA) approved belzutifan (Welireg, Merck & Co., Inc.) for patients with advanced renal cell carcinoma (RCC) following a programmed death receptor-1 or programmed death-ligand 1 (PD-1/PD-L1) inhibitor and a vascular endothelial growth factor tyrosine kinase inhibitor (VEGF-TKI). FDA granted traditional approval based on LITESPARK-005 (NCT04195750), an open-label, randomized, head-to-head trial of 746 patients with advanced RCC that progressed following both a PD-1/PD-L1 inhibitor and a VEGF-TKI. Patients were randomized",
+                "bm25_score": 14.186550938428764,
+                "initial_strength": 0.9487723027619944
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 7,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "BsAb positively correlates with GPRC5D.",
+        "text_evidence": [
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "GPRC5D bsAb monotherapy (GPRC5D-mono), and 15 GPRC5D bsAb combination therapy with daratumumab and/or pomalidomide (GPRC5D-combination). While the infection rate per 100 days was 0.57 for BCMA bsAb, it was 0.62 for GPRC5D bsAb-combination and 0.13 for GPRC5D bsAb-monotherapy; p=0.05. The proportion of infections that were >= grade 3 was higher in the BCMA bsAb group compared to the GPRC5D groups (58% vs 36% ; p=0.04). Grade 5 events were observed in 8% (n=8) of the patients, all treated with BCMA",
+                "bm25_score": 19.205038056965428,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "There is a paucity of granular data on infection risk with BCMA and GPRC5D bispecific antibodies (bsAb) in RRMM. The aim of our multi-institutional study was to characterize the incidence, etiologies, and risk-factors of infections from the start of therapy to the last follow-up or 90 days after study exit. A total of 66 patients received BCMA bsAb monotherapy, 15 GPRC5D bsAb monotherapy (GPRC5D-mono), and 15 GPRC5D bsAb combination therapy with daratumumab and/or pomalidomide (GPRC5D-combination). While the infection rate per",
+                "bm25_score": 17.941856512312498,
+                "initial_strength": 0.9342265534227989
+            },
+            {
+                "pmid": "37646658",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma.",
+                "text": "highest in the BCMA group reaching 54% at 18 months, p = 0.06, Multivariate analysis showed that BCMA bsAb therapy or GPRC5D-combination therapy, history of previous infections, baseline lymphopenia, and baseline hypogammaglobulinemia were significantly associated with a higher risk of grade >=3 infections. Our results indicate that BCMA bsAb and GPRC5D BsAb-combination therapies in RRMM are associated with higher cumulative incidence of infection and >= grade 3 infection compared to GPRC5D bsAb-mono.",
+                "bm25_score": 17.503773946633807,
+                "initial_strength": 0.9114157386574616
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 23,
+        "relation": "no_relation",
+        "claim_id": "C1",
+        "claim": "No relationship exists between ascorbic acid and Klotho.",
+        "text_evidence": [
+            {
+                "pmid": "37020923",
+                "title": "Ascorbic Acid Content and Antioxidant Activities of White and Brown Teff [Eragrostic tef (Zucc.)Trotter] Grains and Injera.",
+                "text": "and their injera were found to have a higher content of ascorbic acid than commonly consumed grains and vegetables. No significant difference (alpha = 0.05) has been observed between the two varieties of teff grains with respect to the ascorbic acid content and antioxidant activities. However, there was a statistically significant difference (alpha = 0.05) in the ascorbic acid content and antioxidant activities between the teff grains and their injera samples. Therefore, this study indicated that teff grains and injera",
+                "bm25_score": 20.698579938364187,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35951355",
+                "title": "Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice.",
+                "text": "Aging affects salivary gland function and alters saliva production and excretion. This study aimed to investigate whether ascorbic acid can be used to treat salivary gland dysfunction in an extensive aging mouse model of SAMP1/Klotho-/- mice. In our previous study, we found that ascorbic acid biosynthesis was disrupted in the salivary glands of SAMP1/Klotho (-/-) mice subjected to metabolomic profiling analysis. In SAMP1/Klotho -/- mice, daily supplementation with ascorbic acid (100 mg/kg for 18 days) significantly increased saliva secretion compared",
+                "bm25_score": 20.105338677838976,
+                "initial_strength": 0.9713390357071957
+            },
+            {
+                "pmid": "35497970",
+                "title": "The application of ascorbic acid as a therapeutic feed additive to boost immunity and antioxidant activity of poultry in heat stress environment.",
+                "text": "and reduces the proportion of broken eggs. Ascorbic acid has a strong relationship with other vitamins such as vitamin E and other substances such as zinc, safflower oil, folic acid, and a fibrous diet. This review aims to synthesize all the information of ascorbic acid in the poultry's diet, thereby providing the general role of ascorbic acid for the poultry industry.",
+                "bm25_score": 19.80991830662254,
+                "initial_strength": 0.9570665410676535
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 21,
+        "relation": "negative_correlate",
+        "claim_id": "C1",
+        "claim": "dextran sulfate sodium negatively correlates with AMPK.",
+        "text_evidence": [
+            {
+                "pmid": "40840121",
+                "title": "Network pharmacology and experimental validation reveal clotrimazole alleviates dextran sulfate sodium-induced ulcerative colitis by inhibiting intestinal senescence.",
+                "text": "inhibitor of intestinal senescence, revealing its therapeutic potential for colitis. Experimental validation confirms that clotrimazole alleviates dextran sulfate sodium-induced colitis by targeting cellular senescence, highlighting antisenescence as a promising strategy for colitis treatment.",
+                "bm25_score": 18.11207386475879,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "33766052",
+                "title": "Graphene oxide exacerbates dextran sodium sulfate-induced colitis via ROS/AMPK/p53 signaling to mediate apoptosis.",
+                "text": "underlying mechanisms. RESULTS: Our findings indicated that oral gavage of GO worsened acute colitis induced by 2.5% dextran sodium sulfate (DSS) in mice. In vitro, GO exacerbated DSS-induced inflammation and apoptosis in the FHC cell line, an ideal model of intestinal epithelial cells (IECs). Further, the potential mechanism underlying GO aggravated mice colitis and cell inflammation was explored. Our results revealed that GO treatment triggered apoptosis in FHC cells through the activation of reactive oxygen species (ROS)/AMP-activated protein kinase (AMPK)/p53",
+                "bm25_score": 16.730583247654536,
+                "initial_strength": 0.9237254315867017
+            },
+            {
+                "pmid": "39182265",
+                "title": "Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.",
+                "text": "geniposide, and LP-5 could regulate several signaling pathways, such as protein digestion and absorption, aminoacyl-tRNA biosynthesis, and ABC transporters. Additionally, LP-5 alleviated dextran sulfate sodium (DSS)-induced colitis by modulating autophagy and inflammasome pathways. Western blotting demonstrated that LP-5 reduced the expressions of NLRP3, Caspase-1, ASC and IL-1beta, and increased the expressions of Beclin-1 and LC3-II/LC3-I, corresponding to activation of the AMPK/mTOR/ULK1 pathway. These findings suggested that LP-5 activated autophagy in vivo to suppress inflammation and modulate metabolic substances, highlighting potential",
+                "bm25_score": 15.932181003785072,
+                "initial_strength": 0.879644215386334
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    },
+    {
+        "example_id": 23,
+        "relation": "positive_correlate",
+        "claim_id": "C1",
+        "claim": "ascorbic acid positively correlates with Klotho.",
+        "text_evidence": [
+            {
+                "pmid": "35951355",
+                "title": "Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice.",
+                "text": "Aging affects salivary gland function and alters saliva production and excretion. This study aimed to investigate whether ascorbic acid can be used to treat salivary gland dysfunction in an extensive aging mouse model of SAMP1/Klotho-/- mice. In our previous study, we found that ascorbic acid biosynthesis was disrupted in the salivary glands of SAMP1/Klotho (-/-) mice subjected to metabolomic profiling analysis. In SAMP1/Klotho -/- mice, daily supplementation with ascorbic acid (100 mg/kg for 18 days) significantly increased saliva secretion compared",
+                "bm25_score": 19.471922002039953,
+                "initial_strength": 1.0
+            },
+            {
+                "pmid": "35951355",
+                "title": "Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice.",
+                "text": "analysis. In SAMP1/Klotho -/- mice, daily supplementation with ascorbic acid (100 mg/kg for 18 days) significantly increased saliva secretion compared with the control. The expression of salivary gland functional markers (alpha-amylase, ZO-1, and Aqua5) is upregulated. Additionally, acetylcholine and/or beta-adrenergic receptors (M1AchR, M3AchR, and Adrb1) were increased by ascorbic acid in the salivary glands of aging mice, and treatment with ascorbic acid upregulated the expression of acetylcholine receptors through the DNA demethylation protein TET2. These results suggest that ascorbic acid",
+                "bm25_score": 18.76834544700668,
+                "initial_strength": 0.9638671233913343
+            },
+            {
+                "pmid": "35497970",
+                "title": "The application of ascorbic acid as a therapeutic feed additive to boost immunity and antioxidant activity of poultry in heat stress environment.",
+                "text": "easily administered in drinking water and the diet. Poultry can synthesize ascorbic acid in the body. However, the performance of the animals can be improved by adding ascorbic acid to their diet. In addition, ascorbic acid is called an antioxidant and an anti-inflammatory. This increases their resistance to disease during the transition season. Ascorbic acid supplementation positively affects the stress response, especially during the dry season in tropical countries. Furthermore, supplementing ascorbic acid in the poultry's diet improves resistance to",
+                "bm25_score": 17.572977739255435,
+                "initial_strength": 0.9024778210088569
+            }
+        ],
+        "graph_evidence": [],
+        "manual_supported": null,
+        "manual_reason": ""
+    }
+]
