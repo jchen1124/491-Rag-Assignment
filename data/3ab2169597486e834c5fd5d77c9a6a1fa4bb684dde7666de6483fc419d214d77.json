@@ -1,0 +1,718 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=hepatocellular+carcinoma&page=1",
+    "retrieved_at": "2026-12-08T01:30:57.465355+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "40186059",
+                "pmid": 40186059,
+                "pmcid": "PMC11971119",
+                "title": "Prediction of potential targets of aloe-emodin in the treatment of hepatocellular carcinoma using network pharmacology combined with bioinformatics",
+                "journal": "Discov Oncol",
+                "authors": [
+                    "Wei J",
+                    "Chen H",
+                    "Xu M",
+                    "Zhang Z",
+                    "Wang J",
+                    "Jiang W",
+                    "Zhou W",
+                    "Xiong M"
+                ],
+                "date": "2025-04-04T00:00:00Z",
+                "doi": "10.1007/s12672-025-02215-w",
+                "meta_date_publication": "2025 Apr 4",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "464",
+                "score": 284.25333,
+                "text_hl": "Screening of differentially expressed genes in @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Wei J, Chen H, Xu M, Zhang Z, Wang J, Jiang W, Zhou W, Xiong M. Prediction of potential targets of aloe-emodin in the treatment of hepatocellular carcinoma using network pharmacology combined with bioinformatics Discov Oncol. 2025 Apr 4;16(1):464. PMID: 40186059",
+                    "BibTeX": "@article{40186059, title={Prediction of potential targets of aloe-emodin in the treatment of hepatocellular carcinoma using network pharmacology combined with bioinformatics}, author={Wei J and Chen H and Xu M and Zhang Z and Wang J and Jiang W and Zhou W and Xiong M}, journal={Discov Oncol}, volume={16}, number={1}, pages={464}}"
+                }
+            },
+            {
+                "_id": "38250308",
+                "pmid": 38250308,
+                "pmcid": "PMC10799627",
+                "title": "Advances in Targeted Drug Resistance Associated with Dysregulation of Lipid Metabolism in Hepatocellular Carcinoma",
+                "journal": "J Hepatocell Carcinoma",
+                "authors": [
+                    "Huang X",
+                    "Wang M",
+                    "Zhang D",
+                    "Zhang C",
+                    "Liu P"
+                ],
+                "date": "2024-01-16T00:00:00Z",
+                "doi": "10.2147/JHC.S447578",
+                "meta_date_publication": "2024",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "113-129",
+                "score": 283.81436,
+                "text_hl": "In @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@, the downregulation of @GENE_SLC27A5 @GENE_10998 @@@SLC27A5@@@ has been observed, which consequently facilitates the progression of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@. ",
+                "citations": {
+                    "NLM": "Huang X, Wang M, Zhang D, Zhang C, Liu P. Advances in Targeted Drug Resistance Associated with Dysregulation of Lipid Metabolism in Hepatocellular Carcinoma J Hepatocell Carcinoma. 2024;11():113-129. PMID: 38250308",
+                    "BibTeX": "@article{38250308, title={Advances in Targeted Drug Resistance Associated with Dysregulation of Lipid Metabolism in Hepatocellular Carcinoma}, author={Huang X and Wang M and Zhang D and Zhang C and Liu P}, journal={J Hepatocell Carcinoma}, volume={11}, pages={113-129}}"
+                }
+            },
+            {
+                "_id": "39707615",
+                "pmid": 39707615,
+                "pmcid": "PMC11961396",
+                "title": " NPC1 promotes the progression of hepatocellular carcinoma by mediating the accumulation of neutrophils into the tumor microenvironment",
+                "journal": "FEBS Open Bio",
+                "authors": [
+                    "Yang S",
+                    "Chen J",
+                    "Xie K",
+                    "Liu F"
+                ],
+                "date": "2024-12-20T00:00:00Z",
+                "doi": "10.1002/2211-5463.13951",
+                "meta_date_publication": "2024 Dec 20",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 282.71667,
+                "text_hl": "@DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@liver <m>hepatocellular</m> <m>carcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Yang S, Chen J, Xie K, Liu F.  NPC1 promotes the progression of hepatocellular carcinoma by mediating the accumulation of neutrophils into the tumor microenvironment FEBS Open Bio. 2024 Dec 20;():. PMID: 39707615",
+                    "BibTeX": "@article{39707615, title={ NPC1 promotes the progression of hepatocellular carcinoma by mediating the accumulation of neutrophils into the tumor microenvironment}, author={Yang S and Chen J and Xie K and Liu F}, journal={FEBS Open Bio}}"
+                }
+            },
+            {
+                "_id": "35078445",
+                "pmid": 35078445,
+                "pmcid": "PMC8788085",
+                "title": "Bioinformatics screening the novel and promising targets of curcumin in hepatocellular carcinoma chemotherapy and prognosis",
+                "journal": "BMC Complement Med Ther",
+                "authors": [
+                    "Yang T",
+                    "Chen Y",
+                    "Xu J",
+                    "Li J",
+                    "Liu H",
+                    "Liu N"
+                ],
+                "date": "2022-01-25T00:00:00Z",
+                "doi": "10.1186/s12906-021-03487-9",
+                "meta_date_publication": "2022 Jan 25",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "21",
+                "score": 282.0741,
+                "text_hl": "Clinical correlation of selected genes in @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Yang T, Chen Y, Xu J, Li J, Liu H, Liu N. Bioinformatics screening the novel and promising targets of curcumin in hepatocellular carcinoma chemotherapy and prognosis BMC Complement Med Ther. 2022 Jan 25;22(1):21. PMID: 35078445",
+                    "BibTeX": "@article{35078445, title={Bioinformatics screening the novel and promising targets of curcumin in hepatocellular carcinoma chemotherapy and prognosis}, author={Yang T and Chen Y and Xu J and Li J and Liu H and Liu N}, journal={BMC Complement Med Ther}, volume={22}, number={1}, pages={21}}"
+                }
+            },
+            {
+                "_id": "40394630",
+                "pmid": 40394630,
+                "pmcid": "PMC12093845",
+                "title": "CCDC110 promotes the progression of hepatocellular carcinoma by activating the TGF-beta/SMAD signaling pathway through targeted regulation of TGFBR1",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Shen H",
+                    "Li H",
+                    "Tang H"
+                ],
+                "date": "2025-05-20T00:00:00Z",
+                "doi": "10.1186/s12935-025-03803-0",
+                "meta_date_publication": "2025 May 20",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "183",
+                "score": 282.02405,
+                "text_hl": "Construction of a @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ tissue organoid model",
+                "citations": {
+                    "NLM": "Shen H, Li H, Tang H. CCDC110 promotes the progression of hepatocellular carcinoma by activating the TGF-beta/SMAD signaling pathway through targeted regulation of TGFBR1 Cancer Cell Int. 2025 May 20;25(1):183. PMID: 40394630",
+                    "BibTeX": "@article{40394630, title={CCDC110 promotes the progression of hepatocellular carcinoma by activating the TGF-beta/SMAD signaling pathway through targeted regulation of TGFBR1}, author={Shen H and Li H and Tang H}, journal={Cancer Cell Int}, volume={25}, number={1}, pages={183}}"
+                }
+            },
+            {
+                "_id": "34494510",
+                "pmid": 34494510,
+                "pmcid": "PMC8437464",
+                "title": "Pan-cancer analysis and single-cell analysis revealed the role of ABCC5 transporter in hepatocellular carcinoma",
+                "journal": "Channels (Austin)",
+                "authors": [
+                    "Chen L",
+                    "Yang Z",
+                    "Cao Y",
+                    "Hu Y",
+                    "Bao W",
+                    "Wu D",
+                    "Hu L",
+                    "Xie J",
+                    "Yu H"
+                ],
+                "date": "2021-12-01T00:00:00Z",
+                "doi": "10.1080/19336950.2021.1968592",
+                "meta_date_publication": "2021 Dec",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "541-554",
+                "score": 281.88766,
+                "text_hl": "For advanced @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@, immunotherapy and targeted therapy seem to be a promising direction. ",
+                "citations": {
+                    "NLM": "Chen L, Yang Z, Cao Y, Hu Y, Bao W, Wu D, Hu L, Xie J, Yu H. Pan-cancer analysis and single-cell analysis revealed the role of ABCC5 transporter in hepatocellular carcinoma Channels (Austin). 2021 Dec;15(1):541-554. PMID: 34494510",
+                    "BibTeX": "@article{34494510, title={Pan-cancer analysis and single-cell analysis revealed the role of ABCC5 transporter in hepatocellular carcinoma}, author={Chen L and Yang Z and Cao Y and Hu Y and Bao W and Wu D and Hu L and Xie J and Yu H}, journal={Channels (Austin)}, volume={15}, number={1}, pages={541-554}}"
+                }
+            },
+            {
+                "_id": "37909650",
+                "pmid": 37909650,
+                "pmcid": "PMC10586851",
+                "title": "Radiological characteristics of hepatocellular carcinoma that achieved complete response after chemoembolization with drug-eluting beads for liver transplantation planning",
+                "journal": "Einstein (Sao Paulo)",
+                "authors": [
+                    "Valle LGM",
+                    "Cunha MJS",
+                    "Schmid BP",
+                    "Falsarella PM",
+                    "Rezende MB",
+                    "Felga GEG",
+                    "Ogawa RE",
+                    "Garcia RG",
+                    "Affonso BB",
+                    "Nasser F",
+                    "Galastri FL"
+                ],
+                "date": "2023-10-27T00:00:00Z",
+                "doi": "10.31744/einstein_journal/2023AO0307",
+                "meta_date_publication": "2023",
+                "meta_volume": "21",
+                "meta_issue": "",
+                "meta_pages": "eAO0307",
+                "score": 281.8095,
+                "text_hl": "Once complete @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m> necrosis@@@ is achieved, the diameter of the @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ decreases significantly, regardless of its initial size.",
+                "citations": {
+                    "NLM": "Valle LGM, Cunha MJS, Schmid BP, Falsarella PM, Rezende MB, Felga GEG, Ogawa RE, Garcia RG, Affonso BB, Nasser F, Galastri FL. Radiological characteristics of hepatocellular carcinoma that achieved complete response after chemoembolization with drug-eluting beads for liver transplantation planning Einstein (Sao Paulo). 2023;21():eAO0307. PMID: 37909650",
+                    "BibTeX": "@article{37909650, title={Radiological characteristics of hepatocellular carcinoma that achieved complete response after chemoembolization with drug-eluting beads for liver transplantation planning}, author={Valle LGM and Cunha MJS and Schmid BP and Falsarella PM and Rezende MB and Felga GEG and Ogawa RE and Garcia RG and Affonso BB and Nasser F and Galastri FL}, journal={Einstein (Sao Paulo)}, volume={21}, pages={eAO0307}}"
+                }
+            },
+            {
+                "_id": "37041150",
+                "pmid": 37041150,
+                "pmcid": "PMC10090121",
+                "title": "USP1 modulates hepatocellular carcinoma progression via the Hippo/TAZ axis",
+                "journal": "Cell Death Dis",
+                "authors": [
+                    "Liu D",
+                    "Li Q",
+                    "Zang Y",
+                    "Li X",
+                    "Li Z",
+                    "Zhang P",
+                    "Feng C",
+                    "Yang P",
+                    "Cui J",
+                    "Sun Y",
+                    "Wei T",
+                    "Su P",
+                    "Zhao X",
+                    "Yang H",
+                    "Ding Y"
+                ],
+                "date": "2023-04-12T00:00:00Z",
+                "doi": "10.1038/s41419-023-05777-1",
+                "meta_date_publication": "2023 Apr 12",
+                "meta_volume": "14",
+                "meta_issue": "4",
+                "meta_pages": "264",
+                "score": 281.5911,
+                "text_hl": "@GENE_USP1 @GENE_7398 @@@USP1@@@ modulates @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ progression via the Hippo/@GENE_TAZ @GENE_6901 @@@TAZ@@@ axis",
+                "citations": {
+                    "NLM": "Liu D, Li Q, Zang Y, Li X, Li Z, Zhang P, Feng C, Yang P, Cui J, Sun Y, Wei T, Su P, Zhao X, Yang H, Ding Y. USP1 modulates hepatocellular carcinoma progression via the Hippo/TAZ axis Cell Death Dis. 2023 Apr 12;14(4):264. PMID: 37041150",
+                    "BibTeX": "@article{37041150, title={USP1 modulates hepatocellular carcinoma progression via the Hippo/TAZ axis}, author={Liu D and Li Q and Zang Y and Li X and Li Z and Zhang P and Feng C and Yang P and Cui J and Sun Y and Wei T and Su P and Zhao X and Yang H and Ding Y}, journal={Cell Death Dis}, volume={14}, number={4}, pages={264}}"
+                }
+            },
+            {
+                "_id": "37752917",
+                "pmid": 37752917,
+                "pmcid": "PMC10518826",
+                "title": "Migrasomes and tetraspanins in hepatocellular carcinoma: current status and future prospects",
+                "journal": "Future Sci OA",
+                "authors": [
+                    "Zhang Z",
+                    "Zhang T",
+                    "Zhang R",
+                    "Zhang Z",
+                    "Tan S"
+                ],
+                "date": "2023-08-08T00:00:00Z",
+                "doi": "10.2144/fsoa-2023-0086",
+                "meta_date_publication": "2023 Oct",
+                "meta_volume": "9",
+                "meta_issue": "9",
+                "meta_pages": "FSO890",
+                "score": 280.4441,
+                "text_hl": "TSPANs & @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@.",
+                "citations": {
+                    "NLM": "Zhang Z, Zhang T, Zhang R, Zhang Z, Tan S. Migrasomes and tetraspanins in hepatocellular carcinoma: current status and future prospects Future Sci OA. 2023 Oct;9(9):FSO890. PMID: 37752917",
+                    "BibTeX": "@article{37752917, title={Migrasomes and tetraspanins in hepatocellular carcinoma: current status and future prospects}, author={Zhang Z and Zhang T and Zhang R and Zhang Z and Tan S}, journal={Future Sci OA}, volume={9}, number={9}, pages={FSO890}}"
+                }
+            },
+            {
+                "_id": "34616672",
+                "pmid": 34616672,
+                "pmcid": "PMC8488301",
+                "title": "Identification, Verification and Pathway Enrichment Analysis of Prognosis-Related Immune Genes in Patients With Hepatocellular Carcinoma",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Zhu Z",
+                    "Song M",
+                    "Li W",
+                    "Li M",
+                    "Chen S",
+                    "Chen B"
+                ],
+                "date": "2021-09-20T00:00:00Z",
+                "doi": "10.3389/fonc.2021.695001",
+                "meta_date_publication": "2021",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "695001",
+                "score": 280.30847,
+                "text_hl": "Genes contained in the prognostic model of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@.",
+                "citations": {
+                    "NLM": "Zhu Z, Song M, Li W, Li M, Chen S, Chen B. Identification, Verification and Pathway Enrichment Analysis of Prognosis-Related Immune Genes in Patients With Hepatocellular Carcinoma Front Oncol. 2021;11():695001. PMID: 34616672",
+                    "BibTeX": "@article{34616672, title={Identification, Verification and Pathway Enrichment Analysis of Prognosis-Related Immune Genes in Patients With Hepatocellular Carcinoma}, author={Zhu Z and Song M and Li W and Li M and Chen S and Chen B}, journal={Front Oncol}, volume={11}, pages={695001}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 7255
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 6935
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 6864
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 6057
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 5643
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 293525
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 61352
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 3535
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 3512
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 3264
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 31978
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 29116
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 28990
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 23099
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 22835
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 22351
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 17799
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 14641
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 13961
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 11842
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 10886
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 10770
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 9118
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 7691
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6234
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4967
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 4028
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 3261
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 3027
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 2556
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 2276
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 2219
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 2055
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1803
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1578
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1545
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1363
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1188
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1173
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1045
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 1015
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 978
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 952
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 902
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 808
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 780
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 720
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 707
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 578
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 484
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 471
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 398
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 373
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 294
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 236
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 195
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 168
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 146
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 306135,
+        "total_pages": 30614
+    }
+}

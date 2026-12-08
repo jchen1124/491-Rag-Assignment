@@ -1,0 +1,353 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=spesolimab&page=1",
+    "retrieved_at": "2026-12-08T01:30:53.346426+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36418672",
+                "pmid": 36418672,
+                "pmcid": "PMC9744699",
+                "title": "Spesolimab: First Approval",
+                "journal": "Drugs",
+                "authors": [
+                    "Blair HA"
+                ],
+                "date": "2022-11-01T00:00:00Z",
+                "doi": "10.1007/s40265-022-01801-4",
+                "meta_date_publication": "2022 Nov",
+                "meta_volume": "82",
+                "meta_issue": "17",
+                "meta_pages": "1681-1686",
+                "score": 284.01593,
+                "text_hl": "<m>Spesolimab</m>: First Approval",
+                "citations": {
+                    "NLM": "Blair HA. Spesolimab: First Approval Drugs. 2022 Nov;82(17):1681-1686. PMID: 36418672",
+                    "BibTeX": "@article{36418672, title={Spesolimab: First Approval}, author={Blair HA}, journal={Drugs}, volume={82}, number={17}, pages={1681-1686}}"
+                }
+            },
+            {
+                "_id": "38505140",
+                "pmid": 38505140,
+                "pmcid": "PMC10950078",
+                "title": "Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date",
+                "journal": "Psoriasis (Auckl)",
+                "authors": [
+                    "Rega F",
+                    "Trovato F",
+                    "Bortone G",
+                    "Pellacani G",
+                    "Richetta AG",
+                    "Dattola A"
+                ],
+                "date": "2024-03-15T00:00:00Z",
+                "doi": "10.2147/PTT.S393978",
+                "meta_date_publication": "2024",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "23-27",
+                "score": 283.21283,
+                "text_hl": "Ninety-two were assigned to receive @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>spesolimab</m>@@@: 30 subjects received <m>spesolimab</m> SC 600 mg + <m>spesolimab</m> SC 300 mg every 4 weeks, 31 subjects received <m>spesolimab</m> SC 600 mg + <m>spesolimab</m> SC 300 mg every 12 weeks, and 31 subjects received <m>spesolimab</m> SC 300 mg + <m>spesolimab</m> SC 150 mg every 12 weeks. ",
+                "citations": {
+                    "NLM": "Rega F, Trovato F, Bortone G, Pellacani G, Richetta AG, Dattola A. Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date Psoriasis (Auckl). 2024;14():23-27. PMID: 38505140",
+                    "BibTeX": "@article{38505140, title={Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date}, author={Rega F and Trovato F and Bortone G and Pellacani G and Richetta AG and Dattola A}, journal={Psoriasis (Auckl)}, volume={14}, pages={23-27}}"
+                }
+            },
+            {
+                "_id": "36256853",
+                "pmid": 36256853,
+                "title": "Spesolimab-sbzo.",
+                "journal": "Am J Health Syst Pharm",
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1093/ajhp/zxac290",
+                "meta_date_publication": "2023 Jan 1",
+                "meta_volume": "80",
+                "meta_issue": "1",
+                "meta_pages": "e8-e9",
+                "score": 279.72736,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@-sbzo.",
+                "citations": {
+                    "NLM": "Spesolimab-sbzo. Am J Health Syst Pharm. 2023 Jan 1;80(1):e8-e9. PMID: 36256853",
+                    "BibTeX": "@article{36256853, title={Spesolimab-sbzo.}, journal={Am J Health Syst Pharm}, volume={80}, number={1}, pages={e8-e9}}"
+                }
+            },
+            {
+                "_id": "39928095",
+                "pmid": 39928095,
+                "pmcid": "PMC11832866",
+                "title": "Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions",
+                "journal": "Dermatol Ther (Heidelb)",
+                "authors": [
+                    "Gordon KB",
+                    "Tada Y",
+                    "Anadkat MJ",
+                    "Choon SE",
+                    "Elewski B",
+                    "Barker JN",
+                    "Mostaghimi A",
+                    "Eyerich K",
+                    "Tang M",
+                    "Haeufel T",
+                    "Thoma C",
+                    "Tha\u00e7i D"
+                ],
+                "date": "2025-02-10T00:00:00Z",
+                "doi": "10.1007/s13555-024-01325-7",
+                "meta_date_publication": "2025 Feb 10",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 278.20667,
+                "text_hl": "Analysis of Predefined Safety Events Across @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ Trials in Dermatological and Non-Dermatological Conditions",
+                "citations": {
+                    "NLM": "Gordon KB, Tada Y, Anadkat MJ, Choon SE, Elewski B, Barker JN, Mostaghimi A, Eyerich K, Tang M, Haeufel T, Thoma C, Tha\u00e7i D. Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions Dermatol Ther (Heidelb). 2025 Feb 10;():. PMID: 39928095",
+                    "BibTeX": "@article{39928095, title={Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions}, author={Gordon KB and Tada Y and Anadkat MJ and Choon SE and Elewski B and Barker JN and Mostaghimi A and Eyerich K and Tang M and Haeufel T and Thoma C and Tha\u00e7i D}, journal={Dermatol Ther (Heidelb)}}"
+                }
+            },
+            {
+                "_id": "36508117",
+                "pmid": 36508117,
+                "pmcid": "PMC9834336",
+                "title": "Correction to: Spesolimab: First Approval",
+                "journal": "Drugs",
+                "authors": [
+                    "Blair HA"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1007/s40265-022-01825-w",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "83",
+                "meta_issue": "1",
+                "meta_pages": "103",
+                "score": 278.16418,
+                "text_hl": "Correction to: <m>Spesolimab</m>: First Approval",
+                "citations": {
+                    "NLM": "Blair HA. Correction to: Spesolimab: First Approval Drugs. 2023 Jan;83(1):103. PMID: 36508117",
+                    "BibTeX": "@article{36508117, title={Correction to: Spesolimab: First Approval}, author={Blair HA}, journal={Drugs}, volume={83}, number={1}, pages={103}}"
+                }
+            },
+            {
+                "_id": "39073211",
+                "pmid": 39073211,
+                "title": "Treatment of Netherton syndrome with spesolimab.",
+                "journal": "J Eur Acad Dermatol Venereol",
+                "authors": [
+                    "Bai J",
+                    "Chen X",
+                    "Qiao J",
+                    "Fang H"
+                ],
+                "date": "2024-07-29T00:00:00Z",
+                "doi": "10.1111/jdv.20244",
+                "meta_date_publication": "2024 Jul 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 273.15973,
+                "text_hl": "Treatment of Netherton syndrome with @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>spesolimab</m>@@@.",
+                "citations": {
+                    "NLM": "Bai J, Chen X, Qiao J, Fang H. Treatment of Netherton syndrome with spesolimab. J Eur Acad Dermatol Venereol. 2024 Jul 29;():. PMID: 39073211",
+                    "BibTeX": "@article{39073211, title={Treatment of Netherton syndrome with spesolimab.}, author={Bai J and Chen X and Qiao J and Fang H}, journal={J Eur Acad Dermatol Venereol}}"
+                }
+            },
+            {
+                "_id": "39882245",
+                "pmid": 39882245,
+                "pmcid": "PMC11774742",
+                "title": "Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Zheng J",
+                    "Ding Y",
+                    "Shi Y",
+                    "Yi X"
+                ],
+                "date": "2025-01-15T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1440102",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1440102",
+                "score": 272.60437,
+                "text_hl": " (A-E) Clinical presentation and the mNAPSI score and PAIN VAS before and after treatment with <m>spesolimab</m>.",
+                "citations": {
+                    "NLM": "Zheng J, Ding Y, Shi Y, Yi X. Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations Front Immunol. 2024;15():1440102. PMID: 39882245",
+                    "BibTeX": "@article{39882245, title={Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations}, author={Zheng J and Ding Y and Shi Y and Yi X}, journal={Front Immunol}, volume={15}, pages={1440102}}"
+                }
+            },
+            {
+                "_id": "39906409",
+                "pmid": 39906409,
+                "pmcid": "PMC11790801",
+                "title": "Intralesional Spesolimab: A Novel and Effective Approach for Palmoplantar Pustulosis Treatment - A Case Report",
+                "journal": "Int Med Case Rep J",
+                "authors": [
+                    "Wang SN",
+                    "Lu YZ",
+                    "Zhao Y",
+                    "Cao W",
+                    "Zhang RL"
+                ],
+                "date": "2025-01-30T00:00:00Z",
+                "doi": "10.2147/IMCRJ.S503807",
+                "meta_date_publication": "2025",
+                "meta_volume": "18",
+                "meta_issue": "",
+                "meta_pages": "205-209",
+                "score": 269.2655,
+                "text_hl": "Intralesional @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@: A Novel and Effective Approach for @DISEASE_Psoriasis @DISEASE_MESH:D011565 @@@Palmoplantar Pustulosis@@@ Treatment - A Case Report",
+                "citations": {
+                    "NLM": "Wang SN, Lu YZ, Zhao Y, Cao W, Zhang RL. Intralesional Spesolimab: A Novel and Effective Approach for Palmoplantar Pustulosis Treatment - A Case Report Int Med Case Rep J. 2025;18():205-209. PMID: 39906409",
+                    "BibTeX": "@article{39906409, title={Intralesional Spesolimab: A Novel and Effective Approach for Palmoplantar Pustulosis Treatment - A Case Report}, author={Wang SN and Lu YZ and Zhao Y and Cao W and Zhang RL}, journal={Int Med Case Rep J}, volume={18}, pages={205-209}}"
+                }
+            },
+            {
+                "_id": "38464535",
+                "pmid": 38464535,
+                "pmcid": "PMC10920288",
+                "title": "Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Wen P",
+                    "Liu C",
+                    "Wang T",
+                    "Jiang X",
+                    "Wang P",
+                    "Wang S"
+                ],
+                "date": "2024-02-23T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1338285",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1338285",
+                "score": 268.552,
+                "text_hl": "Following the infusion of @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>spesolimab</m>@@@, pustules were significantly alleviated on the trunk and upper limbs. ",
+                "citations": {
+                    "NLM": "Wen P, Liu C, Wang T, Jiang X, Wang P, Wang S. Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report Front Immunol. 2024;15():1338285. PMID: 38464535",
+                    "BibTeX": "@article{38464535, title={Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report}, author={Wen P and Liu C and Wang T and Jiang X and Wang P and Wang S}, journal={Front Immunol}, volume={15}, pages={1338285}}"
+                }
+            },
+            {
+                "_id": "40568690",
+                "pmid": 40568690,
+                "title": "Spesolimab for generalised pustular psoriasis.",
+                "journal": "Aust Prescr",
+                "date": "2025-06-01T00:00:00Z",
+                "doi": "10.18773/austprescr.2025.025",
+                "meta_date_publication": "2025 Jun",
+                "meta_volume": "48",
+                "meta_issue": "3",
+                "meta_pages": "109-110",
+                "score": 268.10193,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ for generalised @DISEASE_Psoriasis @DISEASE_MESH:D011565 @@@pustular psoriasis@@@.",
+                "citations": {
+                    "NLM": "Spesolimab for generalised pustular psoriasis. Aust Prescr. 2025 Jun;48(3):109-110. PMID: 40568690",
+                    "BibTeX": "@article{40568690, title={Spesolimab for generalised pustular psoriasis.}, journal={Aust Prescr}, volume={48}, number={3}, pages={109-110}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Dermatol Ther (Heidelb)",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "Clin Cosmet Investig Dermatol",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "J Dermatol",
+                        "type": "int",
+                        "value": 17
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 382
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 175
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "Case Reports",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "Published Erratum",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 118
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 105
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 92
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 7
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 433,
+        "total_pages": 44
+    }
+}

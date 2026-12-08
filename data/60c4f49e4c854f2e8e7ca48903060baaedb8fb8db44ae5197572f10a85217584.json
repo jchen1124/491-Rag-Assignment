@@ -1,0 +1,98 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=4%2C15-epoxy-8+beta-hydroxyasterolide&page=1",
+    "retrieved_at": "2026-12-08T01:30:51.763192+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "11263255",
+                "pmid": 11263255,
+                "title": "Antagonistic effects of 3 sesquiterpene lactones from Atractylodes macrocephala Koidz on rat uterine contraction in vitro.",
+                "journal": "Acta Pharmacol Sin",
+                "authors": [
+                    "Zhang YQ",
+                    "Xu SB",
+                    "Lin YC",
+                    "Li Q",
+                    "Zhang X",
+                    "Lai YR"
+                ],
+                "date": "2000-01-01T00:00:00Z",
+                "meta_date_publication": "2000 Jan",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "91-6",
+                "score": 101.98432,
+                "text_hl": "AIM: To study the effects of three sesquiterpene lactones: @CHEMICAL_atractylenolide_I @CHEMICAL_MESH:C424804 @@@atractylenolide I@@@ (8,9-dehydroasterolide, B), @CHEMICAL_4_15_epoxy_8_hydroxyasterolide @CHEMICAL_MESH:C424803 @@@<m>4,15</m>-<m>epoxy</m>-<m>8</m> <m>beta</m>-<m>hydroxyasterolide</m>@@@ (@CHEMICAL_Carbon @CHEMICAL_MESH:D002244 @@@C@@@), and @CHEMICAL_atractylenolide_III @CHEMICAL_MESH:C424802 @@@atractylenolide III@@@ (<m>8</m> <m>beta</m>-hydroasterolide, D) from @SPECIES_265785 @@@Atractylodes macrocephala Koidz@@@, on @SPECIES_10116 @@@rat@@@ isolated uterus smooth muscle. ",
+                "citations": {
+                    "NLM": "Zhang YQ, Xu SB, Lin YC, Li Q, Zhang X, Lai YR. Antagonistic effects of 3 sesquiterpene lactones from Atractylodes macrocephala Koidz on rat uterine contraction in vitro. Acta Pharmacol Sin. 2000 Jan;21(1):91-6. PMID: 11263255",
+                    "BibTeX": "@article{11263255, title={Antagonistic effects of 3 sesquiterpene lactones from Atractylodes macrocephala Koidz on rat uterine contraction in vitro.}, author={Zhang YQ and Xu SB and Lin YC and Li Q and Zhang X and Lai YR}, journal={Acta Pharmacol Sin}, volume={21}, number={1}, pages={91-6}}"
+                }
+            },
+            {
+                "_id": "12571906",
+                "pmid": 12571906,
+                "title": "[Gastrointestinal inhibitory effects of sesquiterpene lactones from Atractylodes macrocephala].",
+                "journal": "Zhong Yao Cai",
+                "authors": [
+                    "Zhang Y",
+                    "Xu S",
+                    "Lin Y"
+                ],
+                "date": "1999-12-01T00:00:00Z",
+                "meta_date_publication": "1999 Dec",
+                "meta_volume": "22",
+                "meta_issue": "12",
+                "meta_pages": "636-40",
+                "score": 98.90623,
+                "text_hl": "@CHEMICAL_atractylenolide_I @CHEMICAL_MESH:C424804 @@@Atractylenolide I@@@ (8,9-dehydroasterolide, B), @CHEMICAL_4_15_epoxy_8_hydroxyasterolide @CHEMICAL_MESH:C424803 @@@<m>4,15</m>-<m>epoxy</m>-<m>8</m> <m>beta</m>-<m>hydroxyasterolide</m>@@@ (@CHEMICAL_Carbon @CHEMICAL_MESH:D002244 @@@C@@@) and @CHEMICAL_atractylenolide_III @CHEMICAL_MESH:C424802 @@@atractylenolide III@@@ (<m>8</m> <m>beta</m>-hydroasterolide, D) from @SPECIES_265785 @@@Atractylodes macrocephala@@@ Koidz, 28.0, 56.0 mumol/L, inhibited the spontaneous movement of @SPECIES_10116 @@@rat@@@ isolated ileum with contractile force decreased obviously (P < 0.001), but the rest force not affected (P > 0.05). ",
+                "citations": {
+                    "NLM": "Zhang Y, Xu S, Lin Y. [Gastrointestinal inhibitory effects of sesquiterpene lactones from Atractylodes macrocephala]. Zhong Yao Cai. 1999 Dec;22(12):636-40. PMID: 12571906",
+                    "BibTeX": "@article{12571906, title={[Gastrointestinal inhibitory effects of sesquiterpene lactones from Atractylodes macrocephala].}, author={Zhang Y and Xu S and Lin Y}, journal={Zhong Yao Cai}, volume={22}, number={12}, pages={636-40}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Acta Pharmacol Sin",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Zhong Yao Cai",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 2,
+        "total_pages": 1
+    }
+}

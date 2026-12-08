@@ -1,0 +1,798 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=SIN&page=1",
+    "retrieved_at": "2026-12-08T01:30:51.001724+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33974643",
+                "pmid": 33974643,
+                "pmcid": "PMC8112721",
+                "title": "Beyond the Sin-G family: The transformed Sin-G family",
+                "journal": "PLoS One",
+                "authors": [
+                    "Jamal F",
+                    "Chesneau C",
+                    "Bouali DL",
+                    "Ul Hassan M"
+                ],
+                "date": "2021-05-11T00:00:00Z",
+                "doi": "10.1371/journal.pone.0250790",
+                "meta_date_publication": "2021",
+                "meta_volume": "16",
+                "meta_issue": "5",
+                "meta_pages": "e0250790",
+                "score": 271.5581,
+                "text_hl": "Beyond the <m>Sin</m>-G family: The transformed <m>Sin</m>-G family",
+                "citations": {
+                    "NLM": "Jamal F, Chesneau C, Bouali DL, Ul Hassan M. Beyond the Sin-G family: The transformed Sin-G family PLoS One. 2021;16(5):e0250790. PMID: 33974643",
+                    "BibTeX": "@article{33974643, title={Beyond the Sin-G family: The transformed Sin-G family}, author={Jamal F and Chesneau C and Bouali DL and Ul Hassan M}, journal={PLoS One}, volume={16}, number={5}, pages={e0250790}}"
+                }
+            },
+            {
+                "_id": "34172173",
+                "pmid": 34172173,
+                "title": "The sins of the past.",
+                "journal": "Am J Orthod Dentofacial Orthop",
+                "authors": [
+                    "Jerrold L"
+                ],
+                "date": "2021-07-01T00:00:00Z",
+                "doi": "10.1016/j.ajodo.2021.04.003",
+                "meta_date_publication": "2021 Jul",
+                "meta_volume": "160",
+                "meta_issue": "1",
+                "meta_pages": "155-156",
+                "score": 269.75848,
+                "text_hl": "The <m>sins</m> of the past.",
+                "citations": {
+                    "NLM": "Jerrold L. The sins of the past. Am J Orthod Dentofacial Orthop. 2021 Jul;160(1):155-156. PMID: 34172173",
+                    "BibTeX": "@article{34172173, title={The sins of the past.}, author={Jerrold L}, journal={Am J Orthod Dentofacial Orthop}, volume={160}, number={1}, pages={155-156}}"
+                }
+            },
+            {
+                "_id": "33332908",
+                "pmid": 33332908,
+                "title": "Sin-Eaters.",
+                "journal": "Acad Med",
+                "authors": [
+                    "Naro GR"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.1097/ACM.0000000000003895",
+                "meta_date_publication": "2021 Mar 1",
+                "meta_volume": "96",
+                "meta_issue": "3",
+                "meta_pages": "472",
+                "score": 269.75848,
+                "text_hl": "<m>Sin</m>-Eaters.",
+                "citations": {
+                    "NLM": "Naro GR. Sin-Eaters. Acad Med. 2021 Mar 1;96(3):472. PMID: 33332908",
+                    "BibTeX": "@article{33332908, title={Sin-Eaters.}, author={Naro GR}, journal={Acad Med}, volume={96}, number={3}, pages={472}}"
+                }
+            },
+            {
+                "_id": "33864322",
+                "pmid": 33864322,
+                "title": "Optimal design of sin taxes in the presence of nontaxable sin goods.",
+                "journal": "Health Econ",
+                "authors": [
+                    "Arnabal LR"
+                ],
+                "date": "2021-07-01T00:00:00Z",
+                "doi": "10.1002/hec.4269",
+                "meta_date_publication": "2021 Jul",
+                "meta_volume": "30",
+                "meta_issue": "7",
+                "meta_pages": "1580-1599",
+                "score": 269.1183,
+                "text_hl": "Optimal design of <m>sin</m> taxes in the presence of nontaxable <m>sin</m> goods.",
+                "citations": {
+                    "NLM": "Arnabal LR. Optimal design of sin taxes in the presence of nontaxable sin goods. Health Econ. 2021 Jul;30(7):1580-1599. PMID: 33864322",
+                    "BibTeX": "@article{33864322, title={Optimal design of sin taxes in the presence of nontaxable sin goods.}, author={Arnabal LR}, journal={Health Econ}, volume={30}, number={7}, pages={1580-1599}}"
+                }
+            },
+            {
+                "_id": "41075176",
+                "pmid": 41075176,
+                "title": "The New Sins of Medicine.",
+                "journal": "QJM",
+                "authors": [
+                    "Schattner A"
+                ],
+                "date": "2025-10-11T00:00:00Z",
+                "doi": "10.1093/qjmed/hcaf229",
+                "meta_date_publication": "2025 Oct 11",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 265.4783,
+                "text_hl": "The New <m>Sins</m> of Medicine.",
+                "citations": {
+                    "NLM": "Schattner A. The New Sins of Medicine. QJM. 2025 Oct 11;():. PMID: 41075176",
+                    "BibTeX": "@article{41075176, title={The New Sins of Medicine.}, author={Schattner A}, journal={QJM}}"
+                }
+            },
+            {
+                "_id": "41700340",
+                "pmid": 41700340,
+                "title": "\"It's a sin against God\": understanding how Ghanaian adolescents frame suicide as sin, taboo, and crime.",
+                "journal": "Int J Adolesc Med Health",
+                "authors": [
+                    "Azasu EK",
+                    "Lateef A",
+                    "Zulu G",
+                    "Ali E",
+                    "Obeng YA",
+                    "Abubakar AT",
+                    "Kpeklu S",
+                    "Aidoo-Frimpong G"
+                ],
+                "date": "2026-02-16T00:00:00Z",
+                "doi": "10.1515/ijamh-2025-0202",
+                "meta_date_publication": "2026 Feb 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 265.27704,
+                "text_hl": "\"It's a <m>sin</m> against God\": understanding how Ghanaian adolescents frame suicide as <m>sin</m>, taboo, and crime.",
+                "citations": {
+                    "NLM": "Azasu EK, Lateef A, Zulu G, Ali E, Obeng YA, Abubakar AT, Kpeklu S, Aidoo-Frimpong G. \"It's a sin against God\": understanding how Ghanaian adolescents frame suicide as sin, taboo, and crime. Int J Adolesc Med Health. 2026 Feb 16;():. PMID: 41700340",
+                    "BibTeX": "@article{41700340, title={\"It's a sin against God\": understanding how Ghanaian adolescents frame suicide as sin, taboo, and crime.}, author={Azasu EK and Lateef A and Zulu G and Ali E and Obeng YA and Abubakar AT and Kpeklu S and Aidoo-Frimpong G}, journal={Int J Adolesc Med Health}}"
+                }
+            },
+            {
+                "_id": "33459149",
+                "pmid": 33459149,
+                "title": "The seven sins of memory: an update.",
+                "journal": "Memory",
+                "authors": [
+                    "Schacter DL"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1080/09658211.2021.1873391",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "30",
+                "meta_issue": "1",
+                "meta_pages": "37-42",
+                "score": 263.52917,
+                "text_hl": "The seven <m>sins</m> of memory: an update.",
+                "citations": {
+                    "NLM": "Schacter DL. The seven sins of memory: an update. Memory. 2022 Jan;30(1):37-42. PMID: 33459149",
+                    "BibTeX": "@article{33459149, title={The seven sins of memory: an update.}, author={Schacter DL}, journal={Memory}, volume={30}, number={1}, pages={37-42}}"
+                }
+            },
+            {
+                "_id": "37689584",
+                "pmid": 37689584,
+                "title": "Atencion farmaceutica sin fronteras.",
+                "journal": "Farm Hosp",
+                "authors": [
+                    "Morillo-Verdugo R",
+                    "Margusino Frami\u00f1an L"
+                ],
+                "date": "2023-09-07T00:00:00Z",
+                "doi": "10.1016/j.farma.2023.07.007",
+                "meta_date_publication": "2023 Sep 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 263.52917,
+                "text_hl": "Atencion farmaceutica <m>sin</m> fronteras.",
+                "citations": {
+                    "NLM": "Morillo-Verdugo R, Margusino Frami\u00f1an L. Atencion farmaceutica sin fronteras. Farm Hosp. 2023 Sep 7;():. PMID: 37689584",
+                    "BibTeX": "@article{37689584, title={Atencion farmaceutica sin fronteras.}, author={Morillo-Verdugo R and Margusino Frami\u00f1an L}, journal={Farm Hosp}}"
+                }
+            },
+            {
+                "_id": "40043897",
+                "pmid": 40043897,
+                "title": "Is Dialysis Nephrology's Original Sin?",
+                "journal": "Am J Kidney Dis",
+                "authors": [
+                    "Cohen AJ"
+                ],
+                "date": "2025-03-03T00:00:00Z",
+                "doi": "10.1053/j.ajkd.2025.01.008",
+                "meta_date_publication": "2025 Mar 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 263.52917,
+                "text_hl": "Is Dialysis Nephrology's Original <m>Sin</m>?",
+                "citations": {
+                    "NLM": "Cohen AJ. Is Dialysis Nephrology's Original Sin? Am J Kidney Dis. 2025 Mar 3;():. PMID: 40043897",
+                    "BibTeX": "@article{40043897, title={Is Dialysis Nephrology's Original Sin?}, author={Cohen AJ}, journal={Am J Kidney Dis}}"
+                }
+            },
+            {
+                "_id": "37296058",
+                "pmid": 37296058,
+                "title": "Original antigenic sin: not so sinful after all.",
+                "journal": "Trends Immunol",
+                "authors": [
+                    "Baumgarth N"
+                ],
+                "date": "2023-07-01T00:00:00Z",
+                "doi": "10.1016/j.it.2023.05.010",
+                "meta_date_publication": "2023 Jul",
+                "meta_volume": "44",
+                "meta_issue": "7",
+                "meta_pages": "487-489",
+                "score": 262.8781,
+                "text_hl": "Original antigenic <m>sin</m>: not so sinful after all.",
+                "citations": {
+                    "NLM": "Baumgarth N. Original antigenic sin: not so sinful after all. Trends Immunol. 2023 Jul;44(7):487-489. PMID: 37296058",
+                    "BibTeX": "@article{37296058, title={Original antigenic sin: not so sinful after all.}, author={Baumgarth N}, journal={Trends Immunol}, volume={44}, number={7}, pages={487-489}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Acta Crystallogr Sect E Struct Rep Online",
+                        "type": "int",
+                        "value": 3763
+                    },
+                    {
+                        "name": "Acta Crystallogr E Crystallogr Commun",
+                        "type": "int",
+                        "value": 3355
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2226
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1874
+                    },
+                    {
+                        "name": "Aten Primaria",
+                        "type": "int",
+                        "value": 1401
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 56718
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 4979
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 1068
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 807
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 425
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6340
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 5727
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5565
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4830
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4022
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3450
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3197
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3073
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2622
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2455
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2328
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1959
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1659
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1602
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1306
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1269
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1250
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1127
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1016
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 499
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 356
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 342
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 337
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 288
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 258
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 257
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 233
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 221
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 208
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 190
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 186
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 178
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 118
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1898",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1906",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1928",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1862",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1868",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1869",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1871",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1872",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1874",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1889",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1890",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1892",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1896",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1902",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1903",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1904",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1913",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1916",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1920",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1922",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 59604,
+        "total_pages": 5961
+    }
+}

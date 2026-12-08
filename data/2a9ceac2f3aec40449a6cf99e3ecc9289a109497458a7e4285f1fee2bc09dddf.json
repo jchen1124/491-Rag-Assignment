@@ -1,0 +1,396 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=PD0166285+AND+PKMYT1&page=1",
+    "retrieved_at": "2026-12-08T01:30:37.744148+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39272147",
+                "pmid": 39272147,
+                "title": "Wee1 inhibitor PD0166285 sensitized TP53 mutant lung squamous cell carcinoma to cisplatin via STAT1.",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Li Q",
+                    "Yang W",
+                    "Zhang Q",
+                    "Zhang D",
+                    "Deng J",
+                    "Chen B",
+                    "Li P",
+                    "Zhang H",
+                    "Jiang Y",
+                    "Li Y",
+                    "Zhang B",
+                    "Lin N"
+                ],
+                "date": "2024-09-13T00:00:00Z",
+                "doi": "10.1186/s12935-024-03489-w",
+                "meta_date_publication": "2024 Sep 13",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "315",
+                "score": 289.2293,
+                "text_hl": "@CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@ is the first reported drug with inhibitory activity against both @GENE_WEE1 @GENE_22390 @@@Wee1@@@ and @GENE_PKMYT1 @GENE_268930 @@@<m>PKMYT1</m>@@@. ",
+                "citations": {
+                    "NLM": "Li Q, Yang W, Zhang Q, Zhang D, Deng J, Chen B, Li P, Zhang H, Jiang Y, Li Y, Zhang B, Lin N. Wee1 inhibitor PD0166285 sensitized TP53 mutant lung squamous cell carcinoma to cisplatin via STAT1. Cancer Cell Int. 2024 Sep 13;24(1):315. PMID: 39272147",
+                    "BibTeX": "@article{39272147, title={Wee1 inhibitor PD0166285 sensitized TP53 mutant lung squamous cell carcinoma to cisplatin via STAT1.}, author={Li Q and Yang W and Zhang Q and Zhang D and Deng J and Chen B and Li P and Zhang H and Jiang Y and Li Y and Zhang B and Lin N}, journal={Cancer Cell Int}, volume={24}, number={1}, pages={315}}"
+                }
+            },
+            {
+                "_id": "38992067",
+                "pmid": 38992067,
+                "pmcid": "PMC11239683",
+                "title": "Synergistic induction of mitotic pyroptosis and tumor remission by inhibiting proteasome and WEE family kinases",
+                "journal": "Signal Transduct Target Ther",
+                "authors": [
+                    "Chen ZL",
+                    "Xie C",
+                    "Zeng W",
+                    "Huang RQ",
+                    "Yang JE",
+                    "Liu JY",
+                    "Chen YJ",
+                    "Zhuang SM"
+                ],
+                "date": "2024-07-12T00:00:00Z",
+                "doi": "10.1038/s41392-024-01896-z",
+                "meta_date_publication": "2024 Jul 12",
+                "meta_volume": "9",
+                "meta_issue": "1",
+                "meta_pages": "181",
+                "score": 278.56445,
+                "text_hl": "And @CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@, which can inhibit both @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ and @GENE_WEE1 @GENE_7465 @@@WEE1@@@, may be more powerful than @CHEMICAL_adavosertib @CHEMICAL_MESH:C549567 @@@MK-1775@@@ in the combination treatment. ",
+                "citations": {
+                    "NLM": "Chen ZL, Xie C, Zeng W, Huang RQ, Yang JE, Liu JY, Chen YJ, Zhuang SM. Synergistic induction of mitotic pyroptosis and tumor remission by inhibiting proteasome and WEE family kinases Signal Transduct Target Ther. 2024 Jul 12;9(1):181. PMID: 38992067",
+                    "BibTeX": "@article{38992067, title={Synergistic induction of mitotic pyroptosis and tumor remission by inhibiting proteasome and WEE family kinases}, author={Chen ZL and Xie C and Zeng W and Huang RQ and Yang JE and Liu JY and Chen YJ and Zhuang SM}, journal={Signal Transduct Target Ther}, volume={9}, number={1}, pages={181}}"
+                }
+            },
+            {
+                "_id": "40565165",
+                "pmid": 40565165,
+                "pmcid": "PMC12192920",
+                "title": "Targeting WEE1 Kinase for Breast Cancer Therapeutics: An Update",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Zhang Z",
+                    "Harish R",
+                    "Elahi N",
+                    "Saini S",
+                    "Telia A",
+                    "Kundlas M",
+                    "Koroleva A",
+                    "Umoh IN",
+                    "Lota M",
+                    "Bilkhu M",
+                    "Kawaiah A",
+                    "Allala MR",
+                    "Leukeu A",
+                    "Nebuwa E",
+                    "Sharifi N",
+                    "Ashton AW",
+                    "Jiao X",
+                    "Pestell RG"
+                ],
+                "date": "2025-06-13T00:00:00Z",
+                "doi": "10.3390/ijms26125701",
+                "meta_date_publication": "2025 Jun 13",
+                "meta_volume": "26",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 267.65332,
+                "text_hl": "@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ Upregulation",
+                "citations": {
+                    "NLM": "Zhang Z, Harish R, Elahi N, Saini S, Telia A, Kundlas M, Koroleva A, Umoh IN, Lota M, Bilkhu M, Kawaiah A, Allala MR, Leukeu A, Nebuwa E, Sharifi N, Ashton AW, Jiao X, Pestell RG. Targeting WEE1 Kinase for Breast Cancer Therapeutics: An Update Int J Mol Sci. 2025 Jun 13;26(12):. PMID: 40565165",
+                    "BibTeX": "@article{40565165, title={Targeting WEE1 Kinase for Breast Cancer Therapeutics: An Update}, author={Zhang Z and Harish R and Elahi N and Saini S and Telia A and Kundlas M and Koroleva A and Umoh IN and Lota M and Bilkhu M and Kawaiah A and Allala MR and Leukeu A and Nebuwa E and Sharifi N and Ashton AW and Jiao X and Pestell RG}, journal={Int J Mol Sci}, volume={26}, number={12}}"
+                }
+            },
+            {
+                "_id": "40279509",
+                "pmid": 40279509,
+                "pmcid": "PMC12140364",
+                "title": "Meisoindigo Acts as a Molecular Glue to Target PKMYT1 for Degradation in Chronic Myeloid Leukemia Therapy",
+                "journal": "Adv Sci (Weinh)",
+                "authors": [
+                    "Zhang ZX",
+                    "Li SY",
+                    "Li FF",
+                    "Shi QY",
+                    "Tan CY",
+                    "Wang XJ",
+                    "Li M",
+                    "Liu YB",
+                    "Jin J",
+                    "Li Y",
+                    "Yu SS"
+                ],
+                "date": "2025-04-25T00:00:00Z",
+                "doi": "10.1002/advs.202413676",
+                "meta_date_publication": "2025 Apr 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "e2413676",
+                "score": 255.05444,
+                "text_hl": "Since @CHEMICAL_N_methylisoindigotin @CHEMICAL_MESH:C047330 @@@Mei@@@ binds @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ outside its catalytic domain, it was unsurprising that neither @CHEMICAL_N_methylisoindigotin @CHEMICAL_MESH:C047330 @@@Mei@@@ nor MP inhibits @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@'s enzymatic activity, contrasting with the reference inhibitor @CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@, which had a half-maximal inhibitory concentration (IC50) of 16.42 nM in our test (Figure S5a, Supporting Information). ",
+                "citations": {
+                    "NLM": "Zhang ZX, Li SY, Li FF, Shi QY, Tan CY, Wang XJ, Li M, Liu YB, Jin J, Li Y, Yu SS. Meisoindigo Acts as a Molecular Glue to Target PKMYT1 for Degradation in Chronic Myeloid Leukemia Therapy Adv Sci (Weinh). 2025 Apr 25;():e2413676. PMID: 40279509",
+                    "BibTeX": "@article{40279509, title={Meisoindigo Acts as a Molecular Glue to Target PKMYT1 for Degradation in Chronic Myeloid Leukemia Therapy}, author={Zhang ZX and Li SY and Li FF and Shi QY and Tan CY and Wang XJ and Li M and Liu YB and Jin J and Li Y and Yu SS}, journal={Adv Sci (Weinh)}, pages={e2413676}}"
+                }
+            },
+            {
+                "_id": "35251998",
+                "pmid": 35251998,
+                "pmcid": "PMC8891215",
+                "title": "Targeting the DNA Damage Response for Cancer Therapy by Inhibiting the Kinase Wee1",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Bukhari AB",
+                    "Chan GK",
+                    "Gamper AM"
+                ],
+                "date": "2022-02-17T00:00:00Z",
+                "doi": "10.3389/fonc.2022.828684",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "828684",
+                "score": 254.4322,
+                "text_hl": "Studies with @CHEMICAL_adavosertib @CHEMICAL_MESH:C549567 @@@AZD1775@@@, which unlike @CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@ does not inhibit the related kinase @GENE_PKMYT1 @GENE_268930 @@@<m>PKMYT1</m>@@@ as well, confirmed that inhibition of @GENE_WEE1 @GENE_22390 @@@Wee1@@@ leads to radiosensitization of a variety of @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@ cells and increased radiation-induced @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ delay in @SPECIES_10090 @@@mouse@@@ models. ",
+                "citations": {
+                    "NLM": "Bukhari AB, Chan GK, Gamper AM. Targeting the DNA Damage Response for Cancer Therapy by Inhibiting the Kinase Wee1 Front Oncol. 2022;12():828684. PMID: 35251998",
+                    "BibTeX": "@article{35251998, title={Targeting the DNA Damage Response for Cancer Therapy by Inhibiting the Kinase Wee1}, author={Bukhari AB and Chan GK and Gamper AM}, journal={Front Oncol}, volume={12}, pages={828684}}"
+                }
+            },
+            {
+                "_id": "38264947",
+                "pmid": 38264947,
+                "pmcid": "PMC10807317",
+                "title": "Seize the engine: Emerging cell cycle targets in breast cancer",
+                "journal": "Clin Transl Med",
+                "authors": [
+                    "Fuentes-Antr\u00e1s J",
+                    "Bedard PL",
+                    "Cescon DW"
+                ],
+                "date": "2024-01-01T00:00:00Z",
+                "doi": "10.1002/ctm2.1544",
+                "meta_date_publication": "2024 Jan",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "e1544",
+                "score": 236.70348,
+                "text_hl": "...@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@",
+                "citations": {
+                    "NLM": "Fuentes-Antr\u00e1s J, Bedard PL, Cescon DW. Seize the engine: Emerging cell cycle targets in breast cancer Clin Transl Med. 2024 Jan;14(1):e1544. PMID: 38264947",
+                    "BibTeX": "@article{38264947, title={Seize the engine: Emerging cell cycle targets in breast cancer}, author={Fuentes-Antr\u00e1s J and Bedard PL and Cescon DW}, journal={Clin Transl Med}, volume={14}, number={1}, pages={e1544}}"
+                }
+            },
+            {
+                "_id": "34639030",
+                "pmid": 34639030,
+                "pmcid": "PMC8508993",
+                "title": "Wee1 Kinase: A Potential Target to Overcome Tumor Resistance to Therapy",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Esposito F",
+                    "Giuffrida R",
+                    "Raciti G",
+                    "Puglisi C",
+                    "Forte S"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.3390/ijms221910689",
+                "meta_date_publication": "2021 Oct 1",
+                "meta_volume": "22",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 210.87741,
+                "text_hl": "Due to its poor selectivity, @CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@'s clinical application is limited. Furthermore, starting from the @CHEMICAL_PD_0166285 @CHEMICAL_MESH:C440869 @@@<m>PD0166285</m>@@@ structure, several pyridopyrimidine derivates were synthesized while trying to increase the selectivity for @GENE_WEE1 @GENE_7465 @@@Wee1@@@, but most of them were found to preserve a potent inhibitory activity against @GENE_SRC @GENE_6714 @@@c-Src@@@.",
+                "citations": {
+                    "NLM": "Esposito F, Giuffrida R, Raciti G, Puglisi C, Forte S. Wee1 Kinase: A Potential Target to Overcome Tumor Resistance to Therapy Int J Mol Sci. 2021 Oct 1;22(19):. PMID: 34639030",
+                    "BibTeX": "@article{34639030, title={Wee1 Kinase: A Potential Target to Overcome Tumor Resistance to Therapy}, author={Esposito F and Giuffrida R and Raciti G and Puglisi C and Forte S}, journal={Int J Mol Sci}, volume={22}, number={19}}"
+                }
+            },
+            {
+                "_id": "38231277",
+                "pmid": 38231277,
+                "pmcid": "PMC10794259",
+                "title": "An update of predictive biomarkers related to WEE1 inhibition in cancer therapy",
+                "journal": "J Cancer Res Clin Oncol",
+                "authors": [
+                    "Wang Z",
+                    "Li W",
+                    "Li F",
+                    "Xiao R"
+                ],
+                "date": "2024-01-17T00:00:00Z",
+                "doi": "10.1007/s00432-023-05527-y",
+                "meta_date_publication": "2024 Jan 17",
+                "meta_volume": "150",
+                "meta_issue": "1",
+                "meta_pages": "13",
+                "score": 207.18622,
+                "text_hl": "Notably, independent studies consistently demonstrated a correlation between high expression of @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ and reduced sensitivity to @CHEMICAL_adavosertib @CHEMICAL_MESH:C549567 @@@AZD1775@@@ (Ghelli Luserna Di Rora et al.; Lewis et al.). ",
+                "citations": {
+                    "NLM": "Wang Z, Li W, Li F, Xiao R. An update of predictive biomarkers related to WEE1 inhibition in cancer therapy J Cancer Res Clin Oncol. 2024 Jan 17;150(1):13. PMID: 38231277",
+                    "BibTeX": "@article{38231277, title={An update of predictive biomarkers related to WEE1 inhibition in cancer therapy}, author={Wang Z and Li W and Li F and Xiao R}, journal={J Cancer Res Clin Oncol}, volume={150}, number={1}, pages={13}}"
+                }
+            },
+            {
+                "_id": "37323408",
+                "pmid": 37323408,
+                "pmcid": "PMC10268025",
+                "title": "Synthetic and Medicinal Chemistry Approaches Toward WEE1 Kinase Inhibitors and Its Degraders",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Alli VJ",
+                    "Yadav P",
+                    "Suresh V",
+                    "Jadav SS"
+                ],
+                "date": "2023-06-02T00:00:00Z",
+                "doi": "10.1021/acsomega.3c01558",
+                "meta_date_publication": "2023 Jun 13",
+                "meta_volume": "8",
+                "meta_issue": "23",
+                "meta_pages": "20196-20233",
+                "score": 204.25305,
+                "text_hl": "(A) Pyridopyrimidine analogues, (B) <m>PD0166285</m> (10) in @GENE_ATP8A2 @GENE_51761 @@@ATP@@@ binding pocket, and (C,D) <m>PD0166285</m> (10) interaction profile in 3D and 2D, respectively (PDB ID: 5VC5).",
+                "citations": {
+                    "NLM": "Alli VJ, Yadav P, Suresh V, Jadav SS. Synthetic and Medicinal Chemistry Approaches Toward WEE1 Kinase Inhibitors and Its Degraders ACS Omega. 2023 Jun 13;8(23):20196-20233. PMID: 37323408",
+                    "BibTeX": "@article{37323408, title={Synthetic and Medicinal Chemistry Approaches Toward WEE1 Kinase Inhibitors and Its Degraders}, author={Alli VJ and Yadav P and Suresh V and Jadav SS}, journal={ACS Omega}, volume={8}, number={23}, pages={20196-20233}}"
+                }
+            },
+            {
+                "_id": "38453961",
+                "pmid": 38453961,
+                "pmcid": "PMC10920785",
+                "title": "Comprehensive multi-omics analysis reveals WEE1 as a synergistic lethal target with hyperthermia through CDK1 super-activation",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Yang X",
+                    "Hu X",
+                    "Yin J",
+                    "Li W",
+                    "Fu Y",
+                    "Yang B",
+                    "Fan J",
+                    "Lu F",
+                    "Qin T",
+                    "Kang X",
+                    "Zhuang X",
+                    "Li F",
+                    "Xiao R",
+                    "Shi T",
+                    "Song K",
+                    "Li J",
+                    "Chen G",
+                    "Sun C"
+                ],
+                "date": "2024-03-07T00:00:00Z",
+                "doi": "10.1038/s41467-024-46358-w",
+                "meta_date_publication": "2024 Mar 7",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "2089",
+                "score": 202.32715,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Yang X, Hu X, Yin J, Li W, Fu Y, Yang B, Fan J, Lu F, Qin T, Kang X, Zhuang X, Li F, Xiao R, Shi T, Song K, Li J, Chen G, Sun C. Comprehensive multi-omics analysis reveals WEE1 as a synergistic lethal target with hyperthermia through CDK1 super-activation Nat Commun. 2024 Mar 7;15(1):2089. PMID: 38453961",
+                    "BibTeX": "@article{38453961, title={Comprehensive multi-omics analysis reveals WEE1 as a synergistic lethal target with hyperthermia through CDK1 super-activation}, author={Yang X and Hu X and Yin J and Li W and Fu Y and Yang B and Fan J and Lu F and Qin T and Kang X and Zhuang X and Li F and Xiao R and Shi T and Song K and Li J and Chen G and Sun C}, journal={Nat Commun}, volume={15}, number={1}, pages={2089}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "J Hematol Oncol",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Signal Transduct Target Ther",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "ACS Omega",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Adv Sci (Weinh)",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 9
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 15,
+        "total_pages": 2
+    }
+}

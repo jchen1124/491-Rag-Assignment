@@ -1,0 +1,425 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=social+isolation+AND+DR4&page=1",
+    "retrieved_at": "2026-12-08T01:30:46.918944+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41089308",
+                "pmid": 41089308,
+                "pmcid": "PMC12516180",
+                "title": "Evaluation of Salivary HLA-DR4 and MMP-8 Levels Along with Porphyromonas gingivalis in Periodontitis Patients with Rheumatoid Arthritis",
+                "journal": "F1000Res",
+                "authors": [
+                    "Nori SA",
+                    "Al-Ghurabi BH",
+                    "Abdullah NN"
+                ],
+                "date": "2025-10-30T00:00:00Z",
+                "doi": "10.12688/f1000research.164552.3",
+                "meta_date_publication": "2025",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "615",
+                "score": 240.44354,
+                "text_hl": "...HLA-<m>DR4</m> ELISA Kit = EK716715",
+                "citations": {
+                    "NLM": "Nori SA, Al-Ghurabi BH, Abdullah NN. Evaluation of Salivary HLA-DR4 and MMP-8 Levels Along with Porphyromonas gingivalis in Periodontitis Patients with Rheumatoid Arthritis F1000Res. 2025;14():615. PMID: 41089308",
+                    "BibTeX": "@article{41089308, title={Evaluation of Salivary HLA-DR4 and MMP-8 Levels Along with Porphyromonas gingivalis in Periodontitis Patients with Rheumatoid Arthritis}, author={Nori SA and Al-Ghurabi BH and Abdullah NN}, journal={F1000Res}, volume={14}, pages={615}}"
+                }
+            },
+            {
+                "_id": "33432077",
+                "pmid": 33432077,
+                "pmcid": "PMC7801521",
+                "title": "Therapeutic efficacy of repetitive transcranial magnetic stimulation in an animal model of Alzheimer's disease",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Choung JS",
+                    "Kim JM",
+                    "Ko MH",
+                    "Cho DS",
+                    "Kim M"
+                ],
+                "date": "2021-01-11T00:00:00Z",
+                "doi": "10.1038/s41598-020-80147-x",
+                "meta_date_publication": "2021 Jan 11",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "437",
+                "score": 227.36903,
+                "text_hl": "Densitometry analysis of RT-PCR (c) @GENE_DRD4 @GENE_13491 @@@<m>DR4</m>@@@, (d) @GENE_BDNF @GENE_12064 @@@BDNF@@@. Data are shown as the @GENE_DRD4 @GENE_13491 @@@<m>DR4</m>@@@ or @GENE_BDNF @GENE_12064 @@@BDNF@@@/18 s ratio. ",
+                "citations": {
+                    "NLM": "Choung JS, Kim JM, Ko MH, Cho DS, Kim M. Therapeutic efficacy of repetitive transcranial magnetic stimulation in an animal model of Alzheimer's disease Sci Rep. 2021 Jan 11;11(1):437. PMID: 33432077",
+                    "BibTeX": "@article{33432077, title={Therapeutic efficacy of repetitive transcranial magnetic stimulation in an animal model of Alzheimer's disease}, author={Choung JS and Kim JM and Ko MH and Cho DS and Kim M}, journal={Sci Rep}, volume={11}, number={1}, pages={437}}"
+                }
+            },
+            {
+                "_id": "41566999",
+                "pmid": 41566999,
+                "pmcid": "PMC12824528",
+                "title": "Can Environmental Enrichment Mitigate Cell Apoptosis in the Central Nervous System Under Adverse Health Conditions? A Systematic Review",
+                "journal": "Clin Transl Sci",
+                "authors": [
+                    "de Sousa Fernandes MS",
+                    "Ferreira DJS",
+                    "Yagin FH",
+                    "Badicu G",
+                    "Santos GCJ",
+                    "Guedes MCS",
+                    "Souto FO",
+                    "Ardig\u00f2 LP"
+                ],
+                "date": "2026-02-01T00:00:00Z",
+                "doi": "10.1111/cts.70478",
+                "meta_date_publication": "2026 Feb",
+                "meta_volume": "19",
+                "meta_issue": "2",
+                "meta_pages": "e70478",
+                "score": 224.38676,
+                "text_hl": "One study included in the review evaluated cleaved @GENE_CASP3 @GENE_25402 @@@caspase-3@@@ levels in the hippocampus and observed a decrease following environmental enrichment under conditions of <m>social</m> <m>isolation</m>.",
+                "citations": {
+                    "NLM": "de Sousa Fernandes MS, Ferreira DJS, Yagin FH, Badicu G, Santos GCJ, Guedes MCS, Souto FO, Ardig\u00f2 LP. Can Environmental Enrichment Mitigate Cell Apoptosis in the Central Nervous System Under Adverse Health Conditions? A Systematic Review Clin Transl Sci. 2026 Feb;19(2):e70478. PMID: 41566999",
+                    "BibTeX": "@article{41566999, title={Can Environmental Enrichment Mitigate Cell Apoptosis in the Central Nervous System Under Adverse Health Conditions? A Systematic Review}, author={de Sousa Fernandes MS and Ferreira DJS and Yagin FH and Badicu G and Santos GCJ and Guedes MCS and Souto FO and Ardig\u00f2 LP}, journal={Clin Transl Sci}, volume={19}, number={2}, pages={e70478}}"
+                }
+            },
+            {
+                "_id": "33800764",
+                "pmid": 33800764,
+                "pmcid": "PMC7967651",
+                "title": "Developing Pandemic Prevention and Control by ANP-QFD Approach: A Case Study on Urban Furniture Design in China Communities",
+                "journal": "Int J Environ Res Public Health",
+                "authors": [
+                    "Liu J",
+                    "Kamarudin KM",
+                    "Liu Y",
+                    "Zou J"
+                ],
+                "date": "2021-03-06T00:00:00Z",
+                "doi": "10.3390/ijerph18052653",
+                "meta_date_publication": "2021 Mar 6",
+                "meta_volume": "18",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 218.0971,
+                "text_hl": "This is a description of the <m>social</m> and cultural symbol (@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@). ",
+                "citations": {
+                    "NLM": "Liu J, Kamarudin KM, Liu Y, Zou J. Developing Pandemic Prevention and Control by ANP-QFD Approach: A Case Study on Urban Furniture Design in China Communities Int J Environ Res Public Health. 2021 Mar 6;18(5):. PMID: 33800764",
+                    "BibTeX": "@article{33800764, title={Developing Pandemic Prevention and Control by ANP-QFD Approach: A Case Study on Urban Furniture Design in China Communities}, author={Liu J and Kamarudin KM and Liu Y and Zou J}, journal={Int J Environ Res Public Health}, volume={18}, number={5}}"
+                }
+            },
+            {
+                "_id": "37381004",
+                "pmid": 37381004,
+                "pmcid": "PMC10308762",
+                "title": "A qualitative descriptive study exploring clinicians' perspectives of the management of older trauma care in rural Australia",
+                "journal": "BMC Health Serv Res",
+                "authors": [
+                    "Ferrah N",
+                    "Parker C",
+                    "Ibrahim J",
+                    "Gabbe B",
+                    "Cameron P"
+                ],
+                "date": "2023-06-28T00:00:00Z",
+                "doi": "10.1186/s12913-023-09545-x",
+                "meta_date_publication": "2023 Jun 28",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "704",
+                "score": 214.59227,
+                "text_hl": "@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@\t \t",
+                "citations": {
+                    "NLM": "Ferrah N, Parker C, Ibrahim J, Gabbe B, Cameron P. A qualitative descriptive study exploring clinicians' perspectives of the management of older trauma care in rural Australia BMC Health Serv Res. 2023 Jun 28;23(1):704. PMID: 37381004",
+                    "BibTeX": "@article{37381004, title={A qualitative descriptive study exploring clinicians' perspectives of the management of older trauma care in rural Australia}, author={Ferrah N and Parker C and Ibrahim J and Gabbe B and Cameron P}, journal={BMC Health Serv Res}, volume={23}, number={1}, pages={704}}"
+                }
+            },
+            {
+                "_id": "38069294",
+                "pmid": 38069294,
+                "pmcid": "PMC10706944",
+                "title": "Pyrrolizidine Alkaloids:Pros and Cons for Pharmaceutical and Medical Applications",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Jayawickreme K",
+                    "\u015awistak D",
+                    "Ozimek E",
+                    "Reszczy\u0144ska E",
+                    "Rysiak A",
+                    "Makuch-Kocka A",
+                    "Hanaka A"
+                ],
+                "date": "2023-11-30T00:00:00Z",
+                "doi": "10.3390/ijms242316972",
+                "meta_date_publication": "2023 Nov 30",
+                "meta_volume": "24",
+                "meta_issue": "23",
+                "meta_pages": "",
+                "score": 213.65341,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Jayawickreme K, \u015awistak D, Ozimek E, Reszczy\u0144ska E, Rysiak A, Makuch-Kocka A, Hanaka A. Pyrrolizidine Alkaloids:Pros and Cons for Pharmaceutical and Medical Applications Int J Mol Sci. 2023 Nov 30;24(23):. PMID: 38069294",
+                    "BibTeX": "@article{38069294, title={Pyrrolizidine Alkaloids:Pros and Cons for Pharmaceutical and Medical Applications}, author={Jayawickreme K and \u015awistak D and Ozimek E and Reszczy\u0144ska E and Rysiak A and Makuch-Kocka A and Hanaka A}, journal={Int J Mol Sci}, volume={24}, number={23}}"
+                }
+            },
+            {
+                "_id": "39594107",
+                "pmid": 39594107,
+                "pmcid": "PMC11593652",
+                "title": "Will Food Safety Incidents Stimulate the Public's Desire for Food Safety Governance?",
+                "journal": "Foods",
+                "authors": [
+                    "Mao X",
+                    "Hao C"
+                ],
+                "date": "2024-11-20T00:00:00Z",
+                "doi": "10.3390/foods13223693",
+                "meta_date_publication": "2024 Nov 20",
+                "meta_volume": "13",
+                "meta_issue": "22",
+                "meta_pages": "",
+                "score": 212.78339,
+                "text_hl": "In the face of repeated government and market failures in food safety supervision, <m>social</m> co-governance is seen as the key path to achieving modernization of food safety governance, emphasizing the collaborative participation of the government, enterprises, <m>social</m> organizations, and the public. ",
+                "citations": {
+                    "NLM": "Mao X, Hao C. Will Food Safety Incidents Stimulate the Public's Desire for Food Safety Governance? Foods. 2024 Nov 20;13(22):. PMID: 39594107",
+                    "BibTeX": "@article{39594107, title={Will Food Safety Incidents Stimulate the Public's Desire for Food Safety Governance?}, author={Mao X and Hao C}, journal={Foods}, volume={13}, number={22}}"
+                }
+            },
+            {
+                "_id": "40534879",
+                "pmid": 40534879,
+                "pmcid": "PMC12174397",
+                "title": "Mechanism of cell death and its application in the repair of inflammatory bowel disease by mesenchymal stem cells",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Akanyibah FA",
+                    "He C",
+                    "Cai P",
+                    "Wang X",
+                    "Wang Y",
+                    "Mao F"
+                ],
+                "date": "2025-06-04T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1597462",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1597462",
+                "score": 211.30127,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Akanyibah FA, He C, Cai P, Wang X, Wang Y, Mao F. Mechanism of cell death and its application in the repair of inflammatory bowel disease by mesenchymal stem cells Front Immunol. 2025;16():1597462. PMID: 40534879",
+                    "BibTeX": "@article{40534879, title={Mechanism of cell death and its application in the repair of inflammatory bowel disease by mesenchymal stem cells}, author={Akanyibah FA and He C and Cai P and Wang X and Wang Y and Mao F}, journal={Front Immunol}, volume={16}, pages={1597462}}"
+                }
+            },
+            {
+                "_id": "35803661",
+                "pmid": 35803661,
+                "pmcid": "PMC9067914",
+                "title": "PhD student perspectives on maintaining and formalizing peer mentorship during the COVID-19 pandemic",
+                "journal": "J Prof Nurs",
+                "authors": [
+                    "Schlegel EC",
+                    "Kalvas LB",
+                    "Sherman JP",
+                    "Holod AF",
+                    "Ko E",
+                    "Cistone N",
+                    "Miller E",
+                    "Sealschott SD",
+                    "Nowak AL"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.1016/j.profnurs.2022.04.010",
+                "meta_date_publication": "2022 Jul-Aug",
+                "meta_volume": "41",
+                "meta_issue": "",
+                "meta_pages": "65-74",
+                "score": 210.8337,
+                "text_hl": "However, pandemic-related limitations on in-person contact forced an unexpected virtual conversion of the PhD program and thrust all PhD students into compounded <m>isolation</m>. This left first-year students, who had no existing peer networks and little or no institutional knowledge, and dissertating students, who had limited recurring classroom interactions, most susceptible to <m>isolation</m>. ",
+                "citations": {
+                    "NLM": "Schlegel EC, Kalvas LB, Sherman JP, Holod AF, Ko E, Cistone N, Miller E, Sealschott SD, Nowak AL. PhD student perspectives on maintaining and formalizing peer mentorship during the COVID-19 pandemic J Prof Nurs. 2022 Jul-Aug;41():65-74. PMID: 35803661",
+                    "BibTeX": "@article{35803661, title={PhD student perspectives on maintaining and formalizing peer mentorship during the COVID-19 pandemic}, author={Schlegel EC and Kalvas LB and Sherman JP and Holod AF and Ko E and Cistone N and Miller E and Sealschott SD and Nowak AL}, journal={J Prof Nurs}, volume={41}, pages={65-74}}"
+                }
+            },
+            {
+                "_id": "39860389",
+                "pmid": 39860389,
+                "pmcid": "PMC11765808",
+                "title": "Pre-Type 1 Diabetes in Adolescents and Teens: Screening, Nutritional Interventions, Beta-Cell Preservation, and Psychosocial Impacts",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Sundheim B",
+                    "Hirani K",
+                    "Blaschke M",
+                    "Lemos JRN",
+                    "Mittal R"
+                ],
+                "date": "2025-01-09T00:00:00Z",
+                "doi": "10.3390/jcm14020383",
+                "meta_date_publication": "2025 Jan 9",
+                "meta_volume": "14",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 210.37053,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Sundheim B, Hirani K, Blaschke M, Lemos JRN, Mittal R. Pre-Type 1 Diabetes in Adolescents and Teens: Screening, Nutritional Interventions, Beta-Cell Preservation, and Psychosocial Impacts J Clin Med. 2025 Jan 9;14(2):. PMID: 39860389",
+                    "BibTeX": "@article{39860389, title={Pre-Type 1 Diabetes in Adolescents and Teens: Screening, Nutritional Interventions, Beta-Cell Preservation, and Psychosocial Impacts}, author={Sundheim B and Hirani K and Blaschke M and Lemos JRN and Mittal R}, journal={J Clin Med}, volume={14}, number={2}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Autoimmune Dis",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Front Genet",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "J Clin Med",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "News",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 93,
+        "total_pages": 10
+    }
+}

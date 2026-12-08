@@ -1,0 +1,514 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BAP1&page=1",
+    "retrieved_at": "2026-12-08T01:30:51.346680+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "37009801",
+                "pmid": 37009801,
+                "pmcid": "PMC10167335",
+                "title": "BAP1 as a guardian of genome stability: implications in human cancer",
+                "journal": "Exp Mol Med",
+                "authors": [
+                    "Kwon J",
+                    "Lee D",
+                    "Lee SA"
+                ],
+                "date": "2023-04-03T00:00:00Z",
+                "doi": "10.1038/s12276-023-00979-1",
+                "meta_date_publication": "2023 Apr 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 269.01715,
+                "text_hl": "The role of @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ in NER",
+                "citations": {
+                    "NLM": "Kwon J, Lee D, Lee SA. BAP1 as a guardian of genome stability: implications in human cancer Exp Mol Med. 2023 Apr 3;():. PMID: 37009801",
+                    "BibTeX": "@article{37009801, title={BAP1 as a guardian of genome stability: implications in human cancer}, author={Kwon J and Lee D and Lee SA}, journal={Exp Mol Med}}"
+                }
+            },
+            {
+                "_id": "36148247",
+                "pmid": 36148247,
+                "pmcid": "PMC9489403",
+                "title": "BAP1 Tumour Predisposition Syndrome Due to Whole BAP1 Gene Deletion",
+                "journal": "Case Rep Genet",
+                "authors": [
+                    "Pandithan D",
+                    "Klebe S",
+                    "McKavanagh G",
+                    "Rawlings L",
+                    "Yu S",
+                    "Nicholl J",
+                    "Poplawski N"
+                ],
+                "date": "2022-09-13T00:00:00Z",
+                "doi": "10.1155/2022/5503505",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "5503505",
+                "score": 268.87805,
+                "text_hl": "<m>BAP1</m> Tumour Predisposition Syndrome Due to Whole @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ Gene Deletion",
+                "citations": {
+                    "NLM": "Pandithan D, Klebe S, McKavanagh G, Rawlings L, Yu S, Nicholl J, Poplawski N. BAP1 Tumour Predisposition Syndrome Due to Whole BAP1 Gene Deletion Case Rep Genet. 2022;2022():5503505. PMID: 36148247",
+                    "BibTeX": "@article{36148247, title={BAP1 Tumour Predisposition Syndrome Due to Whole BAP1 Gene Deletion}, author={Pandithan D and Klebe S and McKavanagh G and Rawlings L and Yu S and Nicholl J and Poplawski N}, journal={Case Rep Genet}, volume={2022}, pages={5503505}}"
+                }
+            },
+            {
+                "_id": "41712014",
+                "pmid": 41712014,
+                "pmcid": "PMC12920776",
+                "title": "Splenic hamartoma in two related patients with BAP1 tumour predisposition syndrome caused by a novel germline BAP1 p.(Gly128Arg) missense variant",
+                "journal": "Fam Cancer",
+                "authors": [
+                    "Ragnarsson KA",
+                    "Garcia G",
+                    "Jonasson JG",
+                    "Arnadottir GA",
+                    "Reykdal SE",
+                    "Arngrimsson R",
+                    "Haraldsdottir S",
+                    "Jonsson JJ"
+                ],
+                "date": "2026-02-19T00:00:00Z",
+                "doi": "10.1007/s10689-026-00538-3",
+                "meta_date_publication": "2026 Feb 19",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "23",
+                "score": 266.98853,
+                "text_hl": "...@GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ IHC",
+                "citations": {
+                    "NLM": "Ragnarsson KA, Garcia G, Jonasson JG, Arnadottir GA, Reykdal SE, Arngrimsson R, Haraldsdottir S, Jonsson JJ. Splenic hamartoma in two related patients with BAP1 tumour predisposition syndrome caused by a novel germline BAP1 p.(Gly128Arg) missense variant Fam Cancer. 2026 Feb 19;25(1):23. PMID: 41712014",
+                    "BibTeX": "@article{41712014, title={Splenic hamartoma in two related patients with BAP1 tumour predisposition syndrome caused by a novel germline BAP1 p.(Gly128Arg) missense variant}, author={Ragnarsson KA and Garcia G and Jonasson JG and Arnadottir GA and Reykdal SE and Arngrimsson R and Haraldsdottir S and Jonsson JJ}, journal={Fam Cancer}, volume={25}, number={1}, pages={23}}"
+                }
+            },
+            {
+                "_id": "38468887",
+                "pmid": 38468887,
+                "pmcid": "PMC10926557",
+                "title": "The Honey Bee Gene Bee Antiviral Protein-1 Is a Taxonomically Restricted Antiviral Immune Gene",
+                "journal": "Front Insect Sci",
+                "authors": [
+                    "McMenamin AJ",
+                    "Brutscher LM",
+                    "Daughenbaugh KF",
+                    "Flenniken ML"
+                ],
+                "date": "2021-10-20T00:00:00Z",
+                "doi": "10.3389/finsc.2021.749781",
+                "meta_date_publication": "2021",
+                "meta_volume": "1",
+                "meta_issue": "",
+                "meta_pages": "749781",
+                "score": 266.9316,
+                "text_hl": "Virus-Limiting Role of Honey Bee <m>bap1</m> (GenBank: MF116383) Confirmed",
+                "citations": {
+                    "NLM": "McMenamin AJ, Brutscher LM, Daughenbaugh KF, Flenniken ML. The Honey Bee Gene Bee Antiviral Protein-1 Is a Taxonomically Restricted Antiviral Immune Gene Front Insect Sci. 2021;1():749781. PMID: 38468887",
+                    "BibTeX": "@article{38468887, title={The Honey Bee Gene Bee Antiviral Protein-1 Is a Taxonomically Restricted Antiviral Immune Gene}, author={McMenamin AJ and Brutscher LM and Daughenbaugh KF and Flenniken ML}, journal={Front Insect Sci}, volume={1}, pages={749781}}"
+                }
+            },
+            {
+                "_id": "33483476",
+                "pmid": 33483476,
+                "pmcid": "PMC7822832",
+                "title": "Emerging multifaceted roles of BAP1 complexes in biological processes",
+                "journal": "Cell Death Discov",
+                "authors": [
+                    "Szczepanski AP",
+                    "Wang L"
+                ],
+                "date": "2021-01-22T00:00:00Z",
+                "doi": "10.1038/s41420-021-00406-2",
+                "meta_date_publication": "2021 Jan 22",
+                "meta_volume": "7",
+                "meta_issue": "1",
+                "meta_pages": "20",
+                "score": 266.25604,
+                "text_hl": "Emerging multifaceted roles of @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ complexes in biological processes",
+                "citations": {
+                    "NLM": "Szczepanski AP, Wang L. Emerging multifaceted roles of BAP1 complexes in biological processes Cell Death Discov. 2021 Jan 22;7(1):20. PMID: 33483476",
+                    "BibTeX": "@article{33483476, title={Emerging multifaceted roles of BAP1 complexes in biological processes}, author={Szczepanski AP and Wang L}, journal={Cell Death Discov}, volume={7}, number={1}, pages={20}}"
+                }
+            },
+            {
+                "_id": "36614056",
+                "pmid": 36614056,
+                "pmcid": "PMC9820173",
+                "title": "Targeting Lysosomes in Colorectal Cancer: Exploring the Anticancer Activity of a New Benzo[a]phenoxazine Derivative",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Ferreira JCC",
+                    "Granja S",
+                    "Almeida AF",
+                    "Baltazar F",
+                    "Gon\u00e7alves MST",
+                    "Preto A",
+                    "Sousa MJ"
+                ],
+                "date": "2022-12-29T00:00:00Z",
+                "doi": "10.3390/ijms24010614",
+                "meta_date_publication": "2022 Dec 29",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 265.6254,
+                "text_hl": "After proving the antiproliferative effect of @GENE_BAP1 @GENE_8314 @@@<m>BaP1</m>@@@, we next assessed the effect of @GENE_BAP1 @GENE_8314 @@@<m>BaP1</m>@@@ on cell survival by colony formation assay. ",
+                "citations": {
+                    "NLM": "Ferreira JCC, Granja S, Almeida AF, Baltazar F, Gon\u00e7alves MST, Preto A, Sousa MJ. Targeting Lysosomes in Colorectal Cancer: Exploring the Anticancer Activity of a New Benzo[a]phenoxazine Derivative Int J Mol Sci. 2022 Dec 29;24(1):. PMID: 36614056",
+                    "BibTeX": "@article{36614056, title={Targeting Lysosomes in Colorectal Cancer: Exploring the Anticancer Activity of a New Benzo[a]phenoxazine Derivative}, author={Ferreira JCC and Granja S and Almeida AF and Baltazar F and Gon\u00e7alves MST and Preto A and Sousa MJ}, journal={Int J Mol Sci}, volume={24}, number={1}}"
+                }
+            },
+            {
+                "_id": "41670784",
+                "pmid": 41670784,
+                "pmcid": "PMC12894157",
+                "title": "High frequency and unique subtypes of meningioma in patients with BAP1 tumor predisposition syndrome",
+                "journal": "J Neurooncol",
+                "authors": [
+                    "Ramsey KA",
+                    "Byrne L",
+                    "Taylor OB",
+                    "Soliman A",
+                    "Schreiner E",
+                    "Gray I",
+                    "Latham A",
+                    "Sheikh R",
+                    "Ahmadian SS",
+                    "Lonser RR",
+                    "Palmer JD",
+                    "Carlo MI",
+                    "Cebulla CM",
+                    "Abdel-Rahman MH"
+                ],
+                "date": "2026-02-11T00:00:00Z",
+                "doi": "10.1007/s11060-026-05445-2",
+                "meta_date_publication": "2026 Feb 11",
+                "meta_volume": "176",
+                "meta_issue": "3",
+                "meta_pages": "207",
+                "score": 265.52563,
+                "text_hl": "Screening recommendations for @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@-TPDS patients",
+                "citations": {
+                    "NLM": "Ramsey KA, Byrne L, Taylor OB, Soliman A, Schreiner E, Gray I, Latham A, Sheikh R, Ahmadian SS, Lonser RR, Palmer JD, Carlo MI, Cebulla CM, Abdel-Rahman MH. High frequency and unique subtypes of meningioma in patients with BAP1 tumor predisposition syndrome J Neurooncol. 2026 Feb 11;176(3):207. PMID: 41670784",
+                    "BibTeX": "@article{41670784, title={High frequency and unique subtypes of meningioma in patients with BAP1 tumor predisposition syndrome}, author={Ramsey KA and Byrne L and Taylor OB and Soliman A and Schreiner E and Gray I and Latham A and Sheikh R and Ahmadian SS and Lonser RR and Palmer JD and Carlo MI and Cebulla CM and Abdel-Rahman MH}, journal={J Neurooncol}, volume={176}, number={3}, pages={207}}"
+                }
+            },
+            {
+                "_id": "42492940",
+                "pmid": 42492940,
+                "title": "Morphologic and Molecular Differences of BAP1 Melanocytomas and BAP1 Inactivated Melanomas.",
+                "journal": "Am J Dermatopathol",
+                "authors": [
+                    "Gerami P",
+                    "Braat J",
+                    "Holic LJ",
+                    "Trichy NS",
+                    "Olivares S",
+                    "Busam KJ"
+                ],
+                "date": "2026-07-23T00:00:00Z",
+                "doi": "10.1097/DAD.0000000000003390",
+                "meta_date_publication": "2026 Jul 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 265.4713,
+                "text_hl": "Morphologic and Molecular Differences of @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ Melanocytomas and @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@ Inactivated @DISEASE_Melanoma @DISEASE_MESH:D008545 @@@Melanomas@@@.",
+                "citations": {
+                    "NLM": "Gerami P, Braat J, Holic LJ, Trichy NS, Olivares S, Busam KJ. Morphologic and Molecular Differences of BAP1 Melanocytomas and BAP1 Inactivated Melanomas. Am J Dermatopathol. 2026 Jul 23;():. PMID: 42492940",
+                    "BibTeX": "@article{42492940, title={Morphologic and Molecular Differences of BAP1 Melanocytomas and BAP1 Inactivated Melanomas.}, author={Gerami P and Braat J and Holic LJ and Trichy NS and Olivares S and Busam KJ}, journal={Am J Dermatopathol}}"
+                }
+            },
+            {
+                "_id": "41577882",
+                "pmid": 41577882,
+                "title": "Regulation of ferroptosis by BAP1.",
+                "journal": "Cell Death Differ",
+                "authors": [
+                    "Ali Boubacar K",
+                    "Kahalerras H",
+                    "Affar EB"
+                ],
+                "date": "2026-01-23T00:00:00Z",
+                "doi": "10.1038/s41418-026-01661-5",
+                "meta_date_publication": "2026 Jan 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 265.42078,
+                "text_hl": "Regulation of ferroptosis by @GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@.",
+                "citations": {
+                    "NLM": "Ali Boubacar K, Kahalerras H, Affar EB. Regulation of ferroptosis by BAP1. Cell Death Differ. 2026 Jan 23;():. PMID: 41577882",
+                    "BibTeX": "@article{41577882, title={Regulation of ferroptosis by BAP1.}, author={Ali Boubacar K and Kahalerras H and Affar EB}, journal={Cell Death Differ}}"
+                }
+            },
+            {
+                "_id": "35381901",
+                "pmid": 35381901,
+                "pmcid": "PMC9385750",
+                "title": "BAP1-defficient breast cancer in a patient with BAP1 cancer syndrome",
+                "journal": "Breast Cancer",
+                "authors": [
+                    "Blatnik A",
+                    "Ribnikar D",
+                    "\u0160etraj\u010di\u010d Drago\u0161 V",
+                    "Novakovi\u0107 S",
+                    "Stegel V",
+                    "Gr\u010dar Kuzmanov B",
+                    "Boc N",
+                    "Peri\u0107 B",
+                    "\u0160kerl P",
+                    "Klan\u010dar G",
+                    "Krajc M"
+                ],
+                "date": "2022-09-01T00:00:00Z",
+                "doi": "10.1007/s12282-022-01354-0",
+                "meta_date_publication": "2022 Sep",
+                "meta_volume": "29",
+                "meta_issue": "5",
+                "meta_pages": "921-927",
+                "score": 265.04117,
+                "text_hl": "@GENE_BAP1 @GENE_8314 @@@<m>BAP1</m>@@@-defficient @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast cancer@@@ in a @SPECIES_9606 @@@patient@@@ with @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@<m>BAP1</m> cancer syndrome@@@",
+                "citations": {
+                    "NLM": "Blatnik A, Ribnikar D, \u0160etraj\u010di\u010d Drago\u0161 V, Novakovi\u0107 S, Stegel V, Gr\u010dar Kuzmanov B, Boc N, Peri\u0107 B, \u0160kerl P, Klan\u010dar G, Krajc M. BAP1-defficient breast cancer in a patient with BAP1 cancer syndrome Breast Cancer. 2022 Sep;29(5):921-927. PMID: 35381901",
+                    "BibTeX": "@article{35381901, title={BAP1-defficient breast cancer in a patient with BAP1 cancer syndrome}, author={Blatnik A and Ribnikar D and \u0160etraj\u010di\u010d Drago\u0161 V and Novakovi\u0107 S and Stegel V and Gr\u010dar Kuzmanov B and Boc N and Peri\u0107 B and \u0160kerl P and Klan\u010dar G and Krajc M}, journal={Breast Cancer}, volume={29}, number={5}, pages={921-927}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 513
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 297
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 285
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 191
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 173
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 7623
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2172
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 77
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 66
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1166
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1103
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 960
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 795
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 749
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 733
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 476
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 409
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 367
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 328
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 268
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 213
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 143
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 8030,
+        "total_pages": 803
+    }
+}

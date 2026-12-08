@@ -1,0 +1,431 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=DDX3X+AND+PD-L1&page=1",
+    "retrieved_at": "2026-12-08T01:30:48.478574+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38316768",
+                "pmid": 38316768,
+                "pmcid": "PMC10844636",
+                "title": "DDX3X interacts with SIRT7 to promote PD-L1 expression to facilitate PDAC progression",
+                "journal": "Oncogenesis",
+                "authors": [
+                    "Zhao T",
+                    "Zhu H",
+                    "Zou T",
+                    "Zhao S",
+                    "Zhou L",
+                    "Ni M",
+                    "Liu F",
+                    "Zhu H",
+                    "Dou X",
+                    "Di J",
+                    "Xu B",
+                    "Wang L",
+                    "Zou X"
+                ],
+                "date": "2024-02-05T00:00:00Z",
+                "doi": "10.1038/s41389-024-00509-2",
+                "meta_date_publication": "2024 Feb 5",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "8",
+                "score": 326.83987,
+                "text_hl": "@GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ interacts with @GENE_SIRT7 @GENE_51547 @@@SIRT7@@@ to promote @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ expression to facilitate @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@PDAC@@@ progression",
+                "citations": {
+                    "NLM": "Zhao T, Zhu H, Zou T, Zhao S, Zhou L, Ni M, Liu F, Zhu H, Dou X, Di J, Xu B, Wang L, Zou X. DDX3X interacts with SIRT7 to promote PD-L1 expression to facilitate PDAC progression Oncogenesis. 2024 Feb 5;13(1):8. PMID: 38316768",
+                    "BibTeX": "@article{38316768, title={DDX3X interacts with SIRT7 to promote PD-L1 expression to facilitate PDAC progression}, author={Zhao T and Zhu H and Zou T and Zhao S and Zhou L and Ni M and Liu F and Zhu H and Dou X and Di J and Xu B and Wang L and Zou X}, journal={Oncogenesis}, volume={13}, number={1}, pages={8}}"
+                }
+            },
+            {
+                "_id": "38718296",
+                "pmid": 38718296,
+                "pmcid": "PMC11247325",
+                "title": "The Circadian Clock Component RORA Increases Immunosurveillance in Melanoma by Inhibiting PD-L1 Expression",
+                "journal": "Cancer Res",
+                "authors": [
+                    "Liu D",
+                    "Wei B",
+                    "Liang L",
+                    "Sheng Y",
+                    "Sun S",
+                    "Sun X",
+                    "Li M",
+                    "Li H",
+                    "Yang C",
+                    "Peng Y",
+                    "Xie Y",
+                    "Wen C",
+                    "Chen L",
+                    "Liu X",
+                    "Chen X",
+                    "Liu H",
+                    "Liu J"
+                ],
+                "date": "2024-05-08T00:00:00Z",
+                "doi": "10.1158/0008-5472.CAN-23-3942",
+                "meta_date_publication": "2024 May 8",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 289.44424,
+                "text_hl": "@GENE_RORA @GENE_6095 @@@RORA@@@ bound to the @GENE_CD274 @GENE_29126 @@@CD274@@@ promoter and formed an inhibitory complex with @GENE_HDAC3 @GENE_8841 @@@HDAC3@@@ to suppress @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ expression. In contrast, the DEAD-box helicase family member @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ competed with @GENE_HDAC3 @GENE_8841 @@@HDAC3@@@ for binding to @GENE_RORA @GENE_6095 @@@RORA@@@, and @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ overexpression promoted @GENE_RORA @GENE_6095 @@@RORA@@@ release from the suppressive complex and thereby increased @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ expression to generate an inhibitory immune environment. ",
+                "citations": {
+                    "NLM": "Liu D, Wei B, Liang L, Sheng Y, Sun S, Sun X, Li M, Li H, Yang C, Peng Y, Xie Y, Wen C, Chen L, Liu X, Chen X, Liu H, Liu J. The Circadian Clock Component RORA Increases Immunosurveillance in Melanoma by Inhibiting PD-L1 Expression Cancer Res. 2024 May 8;():. PMID: 38718296",
+                    "BibTeX": "@article{38718296, title={The Circadian Clock Component RORA Increases Immunosurveillance in Melanoma by Inhibiting PD-L1 Expression}, author={Liu D and Wei B and Liang L and Sheng Y and Sun S and Sun X and Li M and Li H and Yang C and Peng Y and Xie Y and Wen C and Chen L and Liu X and Chen X and Liu H and Liu J}, journal={Cancer Res}}"
+                }
+            },
+            {
+                "_id": "34046285",
+                "pmid": 34046285,
+                "pmcid": "PMC8141688",
+                "title": "Extra-Nodal, Nasal, Natural Killer T-Cell Lymphoma Treated With a Checkpoint Inhibitor: A Case Report of a Sustained Complete Response",
+                "journal": "Cureus",
+                "authors": [
+                    "Diab R",
+                    "Kamran S",
+                    "Adcock B",
+                    "Choucair K",
+                    "Truong QV"
+                ],
+                "date": "2021-04-23T00:00:00Z",
+                "doi": "10.7759/cureus.14654",
+                "meta_date_publication": "2021 Apr 23",
+                "meta_volume": "13",
+                "meta_issue": "4",
+                "meta_pages": "e14654",
+                "score": 267.5761,
+                "text_hl": "While higher expression of @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ favors prognosis, strong expression of @GENE_CD38 @GENE_952 @@@CD38@@@, alteration in @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ gene and @GENE_STAT3 @GENE_6774 @@@STAT3@@@ mutations have been associated with poor outcomes. ",
+                "citations": {
+                    "NLM": "Diab R, Kamran S, Adcock B, Choucair K, Truong QV. Extra-Nodal, Nasal, Natural Killer T-Cell Lymphoma Treated With a Checkpoint Inhibitor: A Case Report of a Sustained Complete Response Cureus. 2021 Apr 23;13(4):e14654. PMID: 34046285",
+                    "BibTeX": "@article{34046285, title={Extra-Nodal, Nasal, Natural Killer T-Cell Lymphoma Treated With a Checkpoint Inhibitor: A Case Report of a Sustained Complete Response}, author={Diab R and Kamran S and Adcock B and Choucair K and Truong QV}, journal={Cureus}, volume={13}, number={4}, pages={e14654}}"
+                }
+            },
+            {
+                "_id": "36825002",
+                "pmid": 36825002,
+                "pmcid": "PMC9941192",
+                "title": "Treatment of extranodal NK/T-cell lymphoma: From past to future",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Yan Z",
+                    "Yao S",
+                    "Wang Z",
+                    "Zhou W",
+                    "Yao Z",
+                    "Liu Y"
+                ],
+                "date": "2023-02-07T00:00:00Z",
+                "doi": "10.3389/fimmu.2023.1088685",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1088685",
+                "score": 256.29095,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Yan Z, Yao S, Wang Z, Zhou W, Yao Z, Liu Y. Treatment of extranodal NK/T-cell lymphoma: From past to future Front Immunol. 2023;14():1088685. PMID: 36825002",
+                    "BibTeX": "@article{36825002, title={Treatment of extranodal NK/T-cell lymphoma: From past to future}, author={Yan Z and Yao S and Wang Z and Zhou W and Yao Z and Liu Y}, journal={Front Immunol}, volume={14}, pages={1088685}}"
+                }
+            },
+            {
+                "_id": "41813156",
+                "pmid": 41813156,
+                "pmcid": "PMC13050632",
+                "title": "Molecular pathogenesis and evolving treatment landscape of extranodal NK/T-cell lymphoma",
+                "journal": "Proc Jpn Acad Ser B Phys Biol Sci",
+                "authors": [
+                    "Koya J",
+                    "Kataoka K"
+                ],
+                "date": "2026-01-01T00:00:00Z",
+                "doi": "10.2183/pjab.102.008",
+                "meta_date_publication": "2026",
+                "meta_volume": "102",
+                "meta_issue": "3",
+                "meta_pages": "105-113",
+                "score": 252.27255,
+                "text_hl": "Frequently altered genes include @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@, @GENE_TP53 @GENE_7157 @@@TP53@@@, @GENE_STAT3 @GENE_733648 @@@STAT3@@@, @GENE_KMT2D @GENE_8085 @@@KMT2D@@@, @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@, @GENE_MSN @GENE_4478 @@@MSN@@@, and @GENE_BCOR @GENE_54880 @@@BCOR@@@. ",
+                "citations": {
+                    "NLM": "Koya J, Kataoka K. Molecular pathogenesis and evolving treatment landscape of extranodal NK/T-cell lymphoma Proc Jpn Acad Ser B Phys Biol Sci. 2026;102(3):105-113. PMID: 41813156",
+                    "BibTeX": "@article{41813156, title={Molecular pathogenesis and evolving treatment landscape of extranodal NK/T-cell lymphoma}, author={Koya J and Kataoka K}, journal={Proc Jpn Acad Ser B Phys Biol Sci}, volume={102}, number={3}, pages={105-113}}"
+                }
+            },
+            {
+                "_id": "34051805",
+                "pmid": 34051805,
+                "pmcid": "PMC8164269",
+                "title": "GM-CSF mediates immune evasion via upregulation of PD-L1 expression in extranodal natural killer/T cell lymphoma",
+                "journal": "Mol Cancer",
+                "authors": [
+                    "Rong QX",
+                    "Wang F",
+                    "Guo ZX",
+                    "Hu Y",
+                    "An SN",
+                    "Luo M",
+                    "Zhang H",
+                    "Wu SC",
+                    "Huang HQ",
+                    "Fu LW"
+                ],
+                "date": "2021-05-29T00:00:00Z",
+                "doi": "10.1186/s12943-021-01374-y",
+                "meta_date_publication": "2021 May 29",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "80",
+                "score": 252.26036,
+                "text_hl": "@SPECIES_9606 @@@Patients@@@ with low @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ levels had longer OS than those with high @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ levels (median OS 46.2 days vs. 24.5 days; P = 0.005) (Fig. 6G). ",
+                "citations": {
+                    "NLM": "Rong QX, Wang F, Guo ZX, Hu Y, An SN, Luo M, Zhang H, Wu SC, Huang HQ, Fu LW. GM-CSF mediates immune evasion via upregulation of PD-L1 expression in extranodal natural killer/T cell lymphoma Mol Cancer. 2021 May 29;20(1):80. PMID: 34051805",
+                    "BibTeX": "@article{34051805, title={GM-CSF mediates immune evasion via upregulation of PD-L1 expression in extranodal natural killer/T cell lymphoma}, author={Rong QX and Wang F and Guo ZX and Hu Y and An SN and Luo M and Zhang H and Wu SC and Huang HQ and Fu LW}, journal={Mol Cancer}, volume={20}, number={1}, pages={80}}"
+                }
+            },
+            {
+                "_id": "38199780",
+                "pmid": 38199780,
+                "pmcid": "PMC10815288",
+                "title": "PD-L1+ diffuse large B-cell lymphoma with extremely high mutational burden and microsatellite instability due to acquired PMS2 mutation",
+                "journal": "Cold Spring Harb Mol Case Stud",
+                "authors": [
+                    "Allbee AW",
+                    "Gerson J",
+                    "Yang G",
+                    "Bagg A"
+                ],
+                "date": "2024-01-10T00:00:00Z",
+                "doi": "10.1101/mcs.a006318",
+                "meta_date_publication": "2023 Dec",
+                "meta_volume": "9",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 250.75894,
+                "text_hl": "Of note, @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ positivity was independently verified by NeoGenomics Laboratories using antibody ZR3 (images not shown).",
+                "citations": {
+                    "NLM": "Allbee AW, Gerson J, Yang G, Bagg A. PD-L1+ diffuse large B-cell lymphoma with extremely high mutational burden and microsatellite instability due to acquired PMS2 mutation Cold Spring Harb Mol Case Stud. 2023 Dec;9(4):. PMID: 38199780",
+                    "BibTeX": "@article{38199780, title={PD-L1+ diffuse large B-cell lymphoma with extremely high mutational burden and microsatellite instability due to acquired PMS2 mutation}, author={Allbee AW and Gerson J and Yang G and Bagg A}, journal={Cold Spring Harb Mol Case Stud}, volume={9}, number={4}}"
+                }
+            },
+            {
+                "_id": "35081690",
+                "pmid": 35081690,
+                "pmcid": "PMC9335100",
+                "title": "Programmed cell death ligand 1 expression in aggressive pediatric non-Hodgkin lymphomas: frequency, genetic mechanisms, and clinical significance",
+                "journal": "Haematologica",
+                "authors": [
+                    "Fisher KE",
+                    "Ferguson LS",
+                    "Coffey AM",
+                    "Merritt BY",
+                    "Curry JL",
+                    "Marcogliese AN",
+                    "Major AM",
+                    "Kamdar KY",
+                    "Lopez-Terrada DH",
+                    "Curry CV"
+                ],
+                "date": "2022-08-01T00:00:00Z",
+                "doi": "10.3324/haematol.2021.280342",
+                "meta_date_publication": "2022 Aug 1",
+                "meta_volume": "107",
+                "meta_issue": "8",
+                "meta_pages": "1880-1890",
+                "score": 249.27011,
+                "text_hl": "...<m>PD</m>-<m>L1</m> -Tu m",
+                "citations": {
+                    "NLM": "Fisher KE, Ferguson LS, Coffey AM, Merritt BY, Curry JL, Marcogliese AN, Major AM, Kamdar KY, Lopez-Terrada DH, Curry CV. Programmed cell death ligand 1 expression in aggressive pediatric non-Hodgkin lymphomas: frequency, genetic mechanisms, and clinical significance Haematologica. 2022 Aug 1;107(8):1880-1890. PMID: 35081690",
+                    "BibTeX": "@article{35081690, title={Programmed cell death ligand 1 expression in aggressive pediatric non-Hodgkin lymphomas: frequency, genetic mechanisms, and clinical significance}, author={Fisher KE and Ferguson LS and Coffey AM and Merritt BY and Curry JL and Marcogliese AN and Major AM and Kamdar KY and Lopez-Terrada DH and Curry CV}, journal={Haematologica}, volume={107}, number={8}, pages={1880-1890}}"
+                }
+            },
+            {
+                "_id": "36555876",
+                "pmid": 36555876,
+                "pmcid": "PMC9781632",
+                "title": "Genomic Immune Evasion: Diagnostic and Therapeutic Opportunities in Head and Neck Squamous Cell Carcinomas",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Kirtane K",
+                    "St John M",
+                    "Fuentes-Bayne H",
+                    "Patel SP",
+                    "Mardiros A",
+                    "Xu H",
+                    "Ng EW",
+                    "Go WY",
+                    "Wong DJ",
+                    "Sunwoo JB",
+                    "Welch JS"
+                ],
+                "date": "2022-12-07T00:00:00Z",
+                "doi": "10.3390/jcm11247259",
+                "meta_date_publication": "2022 Dec 7",
+                "meta_volume": "11",
+                "meta_issue": "24",
+                "meta_pages": "",
+                "score": 249.17787,
+                "text_hl": "Resistance may emerge through the upregulated expression of alternative immune checkpoints. For example, inhibiting the <m>PD</m>/@GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ axis through a <m>PD</m>-1 or a @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ inhibitor results in upregulation of the @GENE_HAVCR2 @GENE_84868 @@@T-cell immunoglobulin mucin-3@@@ (@GENE_HAVCR2 @GENE_84868 @@@TIM-3@@@) in <m>PD</m>-1 antibody-bound T-cells, and demonstrates a survival advantage with the addition of a @GENE_HAVCR2 @GENE_84868 @@@TIM-3@@@ blocking antibody. ",
+                "citations": {
+                    "NLM": "Kirtane K, St John M, Fuentes-Bayne H, Patel SP, Mardiros A, Xu H, Ng EW, Go WY, Wong DJ, Sunwoo JB, Welch JS. Genomic Immune Evasion: Diagnostic and Therapeutic Opportunities in Head and Neck Squamous Cell Carcinomas J Clin Med. 2022 Dec 7;11(24):. PMID: 36555876",
+                    "BibTeX": "@article{36555876, title={Genomic Immune Evasion: Diagnostic and Therapeutic Opportunities in Head and Neck Squamous Cell Carcinomas}, author={Kirtane K and St John M and Fuentes-Bayne H and Patel SP and Mardiros A and Xu H and Ng EW and Go WY and Wong DJ and Sunwoo JB and Welch JS}, journal={J Clin Med}, volume={11}, number={24}}"
+                }
+            },
+            {
+                "_id": "40416001",
+                "pmid": 40416001,
+                "title": "Biological and Clinical Relevance of Genetic Alterations in Peripheral T-cell Lymphomas.",
+                "journal": "JMA J",
+                "authors": [
+                    "Ito Y",
+                    "Kogure Y",
+                    "Kataoka K"
+                ],
+                "date": "2025-04-28T00:00:00Z",
+                "doi": "10.31662/jmaj.2024-0405",
+                "meta_date_publication": "2025 Apr 28",
+                "meta_volume": "8",
+                "meta_issue": "2",
+                "meta_pages": "345-353",
+                "score": 248.90369,
+                "text_hl": "Additionally, several genetic alterations may have the potential to predict a response to a specific molecularly targeted agent, such as <i>@GENE_ALK @GENE_238 @@@ALK@@@</i> fusions for @GENE_ALK @GENE_238 @@@ALK@@@ inhibitors, <i>@GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@</i> SVs for immune checkpoint inhibitors (including anti-@GENE_PDCD1 @GENE_5133 @@@<m>PD</m>-1@@@ antibodies), and mutations in epigenetic regulators for histone deacetylase inhibitors and hypomethylating agents. ",
+                "citations": {
+                    "NLM": "Ito Y, Kogure Y, Kataoka K. Biological and Clinical Relevance of Genetic Alterations in Peripheral T-cell Lymphomas. JMA J. 2025 Apr 28;8(2):345-353. PMID: 40416001",
+                    "BibTeX": "@article{40416001, title={Biological and Clinical Relevance of Genetic Alterations in Peripheral T-cell Lymphomas.}, author={Ito Y and Kogure Y and Kataoka K}, journal={JMA J}, volume={8}, number={2}, pages={345-353}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Virchows Arch",
+                        "type": "int",
+                        "value": 8
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 291
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 181
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Historical Article",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 300,
+        "total_pages": 30
+    }
+}

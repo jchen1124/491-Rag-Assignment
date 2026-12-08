@@ -1,0 +1,485 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=adiponectin&page=1",
+    "retrieved_at": "2026-12-08T01:31:00.478392+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39106421",
+                "pmid": 39106421,
+                "title": "Adiponectin and Adiponectin Receptors in Atherosclerosis.",
+                "journal": "Endocr Rev",
+                "authors": [
+                    "Gianopoulos I",
+                    "Mantzoros CS",
+                    "Daskalopoulou SS"
+                ],
+                "date": "2024-08-06T00:00:00Z",
+                "doi": "10.1210/endrev/bnae021",
+                "meta_date_publication": "2024 Aug 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 261.2329,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ and <m>Adiponectin</m> Receptors in Atherosclerosis.",
+                "citations": {
+                    "NLM": "Gianopoulos I, Mantzoros CS, Daskalopoulou SS. Adiponectin and Adiponectin Receptors in Atherosclerosis. Endocr Rev. 2024 Aug 6;():. PMID: 39106421",
+                    "BibTeX": "@article{39106421, title={Adiponectin and Adiponectin Receptors in Atherosclerosis.}, author={Gianopoulos I and Mantzoros CS and Daskalopoulou SS}, journal={Endocr Rev}}"
+                }
+            },
+            {
+                "_id": "38981443",
+                "pmid": 38981443,
+                "title": "Adiponectin.",
+                "journal": "Trends Endocrinol Metab",
+                "authors": [
+                    "Li Y",
+                    "Onodera T",
+                    "Scherer PE"
+                ],
+                "date": "2024-07-01T00:00:00Z",
+                "doi": "10.1016/j.tem.2024.05.004",
+                "meta_date_publication": "2024 Jul",
+                "meta_volume": "35",
+                "meta_issue": "7",
+                "meta_pages": "674-675",
+                "score": 254.8498,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@.",
+                "citations": {
+                    "NLM": "Li Y, Onodera T, Scherer PE. Adiponectin. Trends Endocrinol Metab. 2024 Jul;35(7):674-675. PMID: 38981443",
+                    "BibTeX": "@article{38981443, title={Adiponectin.}, author={Li Y and Onodera T and Scherer PE}, journal={Trends Endocrinol Metab}, volume={35}, number={7}, pages={674-675}}"
+                }
+            },
+            {
+                "_id": "36527105",
+                "pmid": 36527105,
+                "pmcid": "PMC9756783",
+                "title": "Circulating adiponectin levels, expression of adiponectin receptors, and methylation of adiponectin gene promoter in relation to Alzheimer's disease",
+                "journal": "BMC Med Genomics",
+                "authors": [
+                    "Kaiyrlykyzy A",
+                    "Umbayev B",
+                    "Masoud AR",
+                    "Baibulatova A",
+                    "Tsoy A",
+                    "Olzhayev F",
+                    "Alzhanova D",
+                    "Zholdasbekova G",
+                    "Davletov K",
+                    "Akilzhanova A",
+                    "Askarova S"
+                ],
+                "date": "2022-12-16T00:00:00Z",
+                "doi": "10.1186/s12920-022-01420-8",
+                "meta_date_publication": "2022 Dec 16",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "262",
+                "score": 253.89119,
+                "text_hl": "Circulating @GENE_ADIPOQ @GENE_9370 @@@<m>adiponectin</m>@@@ levels, expression of <m>adiponectin</m> receptors, and methylation of @GENE_ADIPOQ @GENE_9370 @@@<m>adiponectin</m>@@@ gene promoter in relation to @DISEASE_Alzheimer_Disease @DISEASE_MESH:D000544 @@@Alzheimer's disease@@@",
+                "citations": {
+                    "NLM": "Kaiyrlykyzy A, Umbayev B, Masoud AR, Baibulatova A, Tsoy A, Olzhayev F, Alzhanova D, Zholdasbekova G, Davletov K, Akilzhanova A, Askarova S. Circulating adiponectin levels, expression of adiponectin receptors, and methylation of adiponectin gene promoter in relation to Alzheimer's disease BMC Med Genomics. 2022 Dec 16;15(1):262. PMID: 36527105",
+                    "BibTeX": "@article{36527105, title={Circulating adiponectin levels, expression of adiponectin receptors, and methylation of adiponectin gene promoter in relation to Alzheimer's disease}, author={Kaiyrlykyzy A and Umbayev B and Masoud AR and Baibulatova A and Tsoy A and Olzhayev F and Alzhanova D and Zholdasbekova G and Davletov K and Akilzhanova A and Askarova S}, journal={BMC Med Genomics}, volume={15}, number={1}, pages={262}}"
+                }
+            },
+            {
+                "_id": "35366291",
+                "pmid": 35366291,
+                "pmcid": "PMC8956057",
+                "title": "Polymorphism in Adiponectin and Adiponectin Receptor Genes in Diabetes Mellitus Pathogenesis",
+                "journal": "Pathophysiology",
+                "authors": [
+                    "Shramko I",
+                    "Ageeva E",
+                    "Krutikov E",
+                    "Maliy K",
+                    "Repinskaya I",
+                    "Fomochkina I",
+                    "Kubishkin A",
+                    "Gurtovaya A",
+                    "Tarimov C",
+                    "Shekhar S"
+                ],
+                "date": "2022-02-28T00:00:00Z",
+                "doi": "10.3390/pathophysiology29010008",
+                "meta_date_publication": "2022 Feb 28",
+                "meta_volume": "29",
+                "meta_issue": "1",
+                "meta_pages": "81-91",
+                "score": 252.68674,
+                "text_hl": "Polymorphism in @GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ and <m>Adiponectin</m> Receptor Genes in @DISEASE_Diabetes_Mellitus @DISEASE_MESH:D003920 @@@Diabetes Mellitus@@@ Pathogenesis",
+                "citations": {
+                    "NLM": "Shramko I, Ageeva E, Krutikov E, Maliy K, Repinskaya I, Fomochkina I, Kubishkin A, Gurtovaya A, Tarimov C, Shekhar S. Polymorphism in Adiponectin and Adiponectin Receptor Genes in Diabetes Mellitus Pathogenesis Pathophysiology. 2022 Feb 28;29(1):81-91. PMID: 35366291",
+                    "BibTeX": "@article{35366291, title={Polymorphism in Adiponectin and Adiponectin Receptor Genes in Diabetes Mellitus Pathogenesis}, author={Shramko I and Ageeva E and Krutikov E and Maliy K and Repinskaya I and Fomochkina I and Kubishkin A and Gurtovaya A and Tarimov C and Shekhar S}, journal={Pathophysiology}, volume={29}, number={1}, pages={81-91}}"
+                }
+            },
+            {
+                "_id": "34684387",
+                "pmid": 34684387,
+                "pmcid": "PMC8539471",
+                "title": "The Controversial Role of Adiponectin in Appetite Regulation of Animals",
+                "journal": "Nutrients",
+                "authors": [
+                    "Tang N",
+                    "Zhang X",
+                    "Chen D",
+                    "Li Z"
+                ],
+                "date": "2021-09-26T00:00:00Z",
+                "doi": "10.3390/nu13103387",
+                "meta_date_publication": "2021 Sep 26",
+                "meta_volume": "13",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 252.54507,
+                "text_hl": "The Controversial Role of @GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ in Appetite Regulation of Animals",
+                "citations": {
+                    "NLM": "Tang N, Zhang X, Chen D, Li Z. The Controversial Role of Adiponectin in Appetite Regulation of Animals Nutrients. 2021 Sep 26;13(10):. PMID: 34684387",
+                    "BibTeX": "@article{34684387, title={The Controversial Role of Adiponectin in Appetite Regulation of Animals}, author={Tang N and Zhang X and Chen D and Li Z}, journal={Nutrients}, volume={13}, number={10}}"
+                }
+            },
+            {
+                "_id": "37724325",
+                "pmid": 37724325,
+                "pmcid": "PMC10388816",
+                "title": "Adiponectin: friend or foe in obesity and inflammation",
+                "journal": "Med Rev (Berl)",
+                "authors": [
+                    "Luo L",
+                    "Liu M"
+                ],
+                "date": "2022-07-01T00:00:00Z",
+                "doi": "10.1515/mr-2022-0002",
+                "meta_date_publication": "2022 Aug",
+                "meta_volume": "2",
+                "meta_issue": "4",
+                "meta_pages": "349-362",
+                "score": 252.31267,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ and @GENE_ADIPOQ @GENE_9370 @@@<m>adiponectin</m>@@@ signaling",
+                "citations": {
+                    "NLM": "Luo L, Liu M. Adiponectin: friend or foe in obesity and inflammation Med Rev (Berl). 2022 Aug;2(4):349-362. PMID: 37724325",
+                    "BibTeX": "@article{37724325, title={Adiponectin: friend or foe in obesity and inflammation}, author={Luo L and Liu M}, journal={Med Rev (Berl)}, volume={2}, number={4}, pages={349-362}}"
+                }
+            },
+            {
+                "_id": "33920997",
+                "pmid": 33920997,
+                "pmcid": "PMC8071452",
+                "title": "Adiponectin Deregulation in Systemic Autoimmune Rheumatic Diseases",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Brezovec N",
+                    "Perdan-Pirkmajer K",
+                    "\u010cu\u010dnik S",
+                    "Sodin-\u0160emrl S",
+                    "Varga J",
+                    "Lakota K"
+                ],
+                "date": "2021-04-15T00:00:00Z",
+                "doi": "10.3390/ijms22084095",
+                "meta_date_publication": "2021 Apr 15",
+                "meta_volume": "22",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 252.1049,
+                "text_hl": "The @GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ Paradox",
+                "citations": {
+                    "NLM": "Brezovec N, Perdan-Pirkmajer K, \u010cu\u010dnik S, Sodin-\u0160emrl S, Varga J, Lakota K. Adiponectin Deregulation in Systemic Autoimmune Rheumatic Diseases Int J Mol Sci. 2021 Apr 15;22(8):. PMID: 33920997",
+                    "BibTeX": "@article{33920997, title={Adiponectin Deregulation in Systemic Autoimmune Rheumatic Diseases}, author={Brezovec N and Perdan-Pirkmajer K and \u010cu\u010dnik S and Sodin-\u0160emrl S and Varga J and Lakota K}, journal={Int J Mol Sci}, volume={22}, number={8}}"
+                }
+            },
+            {
+                "_id": "34754376",
+                "pmid": 34754376,
+                "pmcid": "PMC8554371",
+                "title": "Metabolic and inflammatory functions of cannabinoid receptor type 1 are differentially modulated by adiponectin",
+                "journal": "World J Diabetes",
+                "authors": [
+                    "Wei Q",
+                    "Lee JH",
+                    "Wu CS",
+                    "Zang QS",
+                    "Guo S",
+                    "Lu HC",
+                    "Sun Y"
+                ],
+                "date": "2021-10-15T00:00:00Z",
+                "doi": "10.4239/wjd.v12.i10.1750",
+                "meta_date_publication": "2021 Oct 15",
+                "meta_volume": "12",
+                "meta_issue": "10",
+                "meta_pages": "1750-1764",
+                "score": 251.88776,
+                "text_hl": "@CHEMICAL_Cannabinoids @CHEMICAL_MESH:D002186 @@@Cannabinoids@@@ decrease @GENE_ADIPOQ @GENE_11450 @@@<m>adiponectin</m>@@@, and CB1 blocker increase @GENE_ADIPOQ @GENE_11450 @@@<m>adiponectin</m>@@@. ",
+                "citations": {
+                    "NLM": "Wei Q, Lee JH, Wu CS, Zang QS, Guo S, Lu HC, Sun Y. Metabolic and inflammatory functions of cannabinoid receptor type 1 are differentially modulated by adiponectin World J Diabetes. 2021 Oct 15;12(10):1750-1764. PMID: 34754376",
+                    "BibTeX": "@article{34754376, title={Metabolic and inflammatory functions of cannabinoid receptor type 1 are differentially modulated by adiponectin}, author={Wei Q and Lee JH and Wu CS and Zang QS and Guo S and Lu HC and Sun Y}, journal={World J Diabetes}, volume={12}, number={10}, pages={1750-1764}}"
+                }
+            },
+            {
+                "_id": "34700095",
+                "pmid": 34700095,
+                "pmcid": "PMC8554277",
+                "title": "Adiponectin/adiponectin receptors mRNA expression profiles in chickens and their response to feed restriction",
+                "journal": "Poult Sci",
+                "authors": [
+                    "Cai J",
+                    "Hu Q",
+                    "Lin H",
+                    "Zhao J",
+                    "Jiao H",
+                    "Wang X"
+                ],
+                "date": "2021-12-01T00:00:00Z",
+                "doi": "10.1016/j.psj.2021.101480",
+                "meta_date_publication": "2021 Dec",
+                "meta_volume": "100",
+                "meta_issue": "12",
+                "meta_pages": "101480",
+                "score": 251.8431,
+                "text_hl": "@GENE_ADIPOQ @GENE_404536 @@@<m>Adiponectin</m>@@@/<m>adiponectin</m> receptors mRNA expression profiles in @SPECIES_9031 @@@chickens@@@ and their response to feed restriction",
+                "citations": {
+                    "NLM": "Cai J, Hu Q, Lin H, Zhao J, Jiao H, Wang X. Adiponectin/adiponectin receptors mRNA expression profiles in chickens and their response to feed restriction Poult Sci. 2021 Dec;100(12):101480. PMID: 34700095",
+                    "BibTeX": "@article{34700095, title={Adiponectin/adiponectin receptors mRNA expression profiles in chickens and their response to feed restriction}, author={Cai J and Hu Q and Lin H and Zhao J and Jiao H and Wang X}, journal={Poult Sci}, volume={100}, number={12}, pages={101480}}"
+                }
+            },
+            {
+                "_id": "37397515",
+                "pmid": 37397515,
+                "pmcid": "PMC10311114",
+                "title": "Adiponectin and metabolic cardiovascular diseases: Therapeutic opportunities and challenges",
+                "journal": "Genes Dis",
+                "authors": [
+                    "Lei X",
+                    "Qiu S",
+                    "Yang G",
+                    "Wu Q"
+                ],
+                "date": "2022-11-17T00:00:00Z",
+                "doi": "10.1016/j.gendis.2022.10.018",
+                "meta_date_publication": "2023 Jul",
+                "meta_volume": "10",
+                "meta_issue": "4",
+                "meta_pages": "1525-1536",
+                "score": 251.68105,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ and autophagy",
+                "citations": {
+                    "NLM": "Lei X, Qiu S, Yang G, Wu Q. Adiponectin and metabolic cardiovascular diseases: Therapeutic opportunities and challenges Genes Dis. 2023 Jul;10(4):1525-1536. PMID: 37397515",
+                    "BibTeX": "@article{37397515, title={Adiponectin and metabolic cardiovascular diseases: Therapeutic opportunities and challenges}, author={Lei X and Qiu S and Yang G and Wu Q}, journal={Genes Dis}, volume={10}, number={4}, pages={1525-1536}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2269
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2102
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 1895
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1487
+                    },
+                    {
+                        "name": "Front Endocrinol (Lausanne)",
+                        "type": "int",
+                        "value": 1165
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 60517
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15628
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 2261
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 870
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 684
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5903
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 5439
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5407
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4406
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 3773
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3475
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3429
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3137
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3073
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2811
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2710
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2622
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2565
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2267
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1924
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1700
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1498
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1230
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1227
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1083
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 841
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 585
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 391
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 61818,
+        "total_pages": 6182
+    }
+}

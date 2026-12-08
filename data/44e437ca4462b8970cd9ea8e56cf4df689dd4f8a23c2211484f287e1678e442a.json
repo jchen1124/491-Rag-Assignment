@@ -1,0 +1,651 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=dextran+sulfate+sodium&page=1",
+    "retrieved_at": "2026-12-08T01:30:55.295987+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41265158",
+                "pmid": 41265158,
+                "title": "Rapid purification of DNA samples from dextran sodium sulfate (DSS) contaminants.",
+                "journal": "Anal Biochem",
+                "authors": [
+                    "Yeh A",
+                    "Saliba J",
+                    "Blank V"
+                ],
+                "date": "2025-11-19T00:00:00Z",
+                "doi": "10.1016/j.ab.2025.116015",
+                "meta_date_publication": "2025 Nov 19",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "116015",
+                "score": 307.8562,
+                "text_hl": "Rapid purification of DNA samples from <m>dextran</m> <m>sodium</m> <m>sulfate</m> (DSS) contaminants.",
+                "citations": {
+                    "NLM": "Yeh A, Saliba J, Blank V. Rapid purification of DNA samples from dextran sodium sulfate (DSS) contaminants. Anal Biochem. 2025 Nov 19;():116015. PMID: 41265158",
+                    "BibTeX": "@article{41265158, title={Rapid purification of DNA samples from dextran sodium sulfate (DSS) contaminants.}, author={Yeh A and Saliba J and Blank V}, journal={Anal Biochem}, pages={116015}}"
+                }
+            },
+            {
+                "_id": "38280217",
+                "pmid": 38280217,
+                "title": "Unveiling Colitis: A Journey through the Dextran Sodium Sulfate-induced Model.",
+                "journal": "Inflamm Bowel Dis",
+                "authors": [
+                    "Yang C",
+                    "Merlin D"
+                ],
+                "date": "2024-01-27T00:00:00Z",
+                "doi": "10.1093/ibd/izad312",
+                "meta_date_publication": "2024 Jan 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 304.27463,
+                "text_hl": "Unveiling @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@: A Journey through the <m>Dextran</m> <m>Sodium</m> <m>Sulfate</m>-induced Model.",
+                "citations": {
+                    "NLM": "Yang C, Merlin D. Unveiling Colitis: A Journey through the Dextran Sodium Sulfate-induced Model. Inflamm Bowel Dis. 2024 Jan 27;():. PMID: 38280217",
+                    "BibTeX": "@article{38280217, title={Unveiling Colitis: A Journey through the Dextran Sodium Sulfate-induced Model.}, author={Yang C and Merlin D}, journal={Inflamm Bowel Dis}}"
+                }
+            },
+            {
+                "_id": "36560599",
+                "pmid": 36560599,
+                "pmcid": "PMC9781000",
+                "title": "Impact of Dextran-Sodium-Sulfate-Induced Enteritis on Murine Cytomegalovirus Reactivation",
+                "journal": "Viruses",
+                "authors": [
+                    "Jentzer A",
+                    "Fauteux-Daniel S",
+                    "Verhoeven P",
+                    "Cantais A",
+                    "Novoa MY",
+                    "Jospin F",
+                    "Chanut B",
+                    "Rochereau N",
+                    "Bourlet T",
+                    "Roblin X",
+                    "Pozzetto B",
+                    "Pillet S"
+                ],
+                "date": "2022-11-22T00:00:00Z",
+                "doi": "10.3390/v14122595",
+                "meta_date_publication": "2022 Nov 22",
+                "meta_volume": "14",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 297.40366,
+                "text_hl": "Impact of <m>Dextran</m>-<m>Sodium</m>-<m>Sulfate</m>-Induced @DISEASE_Enteritis @DISEASE_MESH:D004751 @@@Enteritis@@@ on @SPECIES_10090 @@@Murine@@@ Cytomegalovirus Reactivation",
+                "citations": {
+                    "NLM": "Jentzer A, Fauteux-Daniel S, Verhoeven P, Cantais A, Novoa MY, Jospin F, Chanut B, Rochereau N, Bourlet T, Roblin X, Pozzetto B, Pillet S. Impact of Dextran-Sodium-Sulfate-Induced Enteritis on Murine Cytomegalovirus Reactivation Viruses. 2022 Nov 22;14(12):. PMID: 36560599",
+                    "BibTeX": "@article{36560599, title={Impact of Dextran-Sodium-Sulfate-Induced Enteritis on Murine Cytomegalovirus Reactivation}, author={Jentzer A and Fauteux-Daniel S and Verhoeven P and Cantais A and Novoa MY and Jospin F and Chanut B and Rochereau N and Bourlet T and Roblin X and Pozzetto B and Pillet S}, journal={Viruses}, volume={14}, number={12}}"
+                }
+            },
+            {
+                "_id": "36275361",
+                "pmid": 36275361,
+                "title": "Dextran sodium sulfate alters antioxidant status in the gut affecting the survival of Drosophila melanogaster.",
+                "journal": "3 Biotech",
+                "authors": [
+                    "Keshav N",
+                    "Ammankallu R",
+                    "Shashidhar",
+                    "Paithankar JG",
+                    "Baliga MS",
+                    "Patil RK",
+                    "Kudva AK",
+                    "Raghu SV"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1007/s13205-022-03349-2",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "12",
+                "meta_issue": "10",
+                "meta_pages": "280",
+                "score": 296.95093,
+                "text_hl": "<m>Dextran</m> <m>sodium</m> <m>sulfate</m> alters antioxidant status in the gut affecting the survival of @SPECIES_7227 @@@Drosophila melanogaster@@@.",
+                "citations": {
+                    "NLM": "Keshav N, Ammankallu R, Shashidhar, Paithankar JG, Baliga MS, Patil RK, Kudva AK, Raghu SV. Dextran sodium sulfate alters antioxidant status in the gut affecting the survival of Drosophila melanogaster. 3 Biotech. 2022 Oct;12(10):280. PMID: 36275361",
+                    "BibTeX": "@article{36275361, title={Dextran sodium sulfate alters antioxidant status in the gut affecting the survival of Drosophila melanogaster.}, author={Keshav N and Ammankallu R and Shashidhar and Paithankar JG and Baliga MS and Patil RK and Kudva AK and Raghu SV}, journal={3 Biotech}, volume={12}, number={10}, pages={280}}"
+                }
+            },
+            {
+                "_id": "39963925",
+                "pmid": 39963925,
+                "title": "Dextran sodium sulfate-induced colitis-like gut permeability and dysbiosis in honeybees.",
+                "journal": "Insect Sci",
+                "authors": [
+                    "Li Y",
+                    "Chen J",
+                    "Mu X",
+                    "Wang X",
+                    "Liu Y",
+                    "Chen H",
+                    "Zheng L",
+                    "Zhai Y",
+                    "Zheng H",
+                    "Li Y"
+                ],
+                "date": "2025-02-18T00:00:00Z",
+                "doi": "10.1111/1744-7917.13508",
+                "meta_date_publication": "2025 Feb 18",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 296.95093,
+                "text_hl": "<m>Dextran</m> <m>sodium</m> <m>sulfate</m>-induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@colitis@@@-like gut permeability and dysbiosis in @SPECIES_7460 @@@honeybees@@@.",
+                "citations": {
+                    "NLM": "Li Y, Chen J, Mu X, Wang X, Liu Y, Chen H, Zheng L, Zhai Y, Zheng H, Li Y. Dextran sodium sulfate-induced colitis-like gut permeability and dysbiosis in honeybees. Insect Sci. 2025 Feb 18;():. PMID: 39963925",
+                    "BibTeX": "@article{39963925, title={Dextran sodium sulfate-induced colitis-like gut permeability and dysbiosis in honeybees.}, author={Li Y and Chen J and Mu X and Wang X and Liu Y and Chen H and Zheng L and Zhai Y and Zheng H and Li Y}, journal={Insect Sci}}"
+                }
+            },
+            {
+                "_id": "38156815",
+                "pmid": 38156815,
+                "title": "Effects of Huzhangoside C on Dextran Sodium Sulfate-Stimulated Colitis in Mice.",
+                "journal": "J Med Food",
+                "authors": [
+                    "Shen J",
+                    "Wu Y",
+                    "Cao F",
+                    "Huang H",
+                    "Ma X",
+                    "Zhang Y",
+                    "Chen L"
+                ],
+                "date": "2023-12-29T00:00:00Z",
+                "doi": "10.1089/jmf.2023.K.0154",
+                "meta_date_publication": "2023 Dec 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 296.88593,
+                "text_hl": "Effects of Huzhangoside C on <m>Dextran</m> <m>Sodium</m> <m>Sulfate</m>-Stimulated @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@ in @SPECIES_10090 @@@Mice@@@.",
+                "citations": {
+                    "NLM": "Shen J, Wu Y, Cao F, Huang H, Ma X, Zhang Y, Chen L. Effects of Huzhangoside C on Dextran Sodium Sulfate-Stimulated Colitis in Mice. J Med Food. 2023 Dec 29;():. PMID: 38156815",
+                    "BibTeX": "@article{38156815, title={Effects of Huzhangoside C on Dextran Sodium Sulfate-Stimulated Colitis in Mice.}, author={Shen J and Wu Y and Cao F and Huang H and Ma X and Zhang Y and Chen L}, journal={J Med Food}}"
+                }
+            },
+            {
+                "_id": "42190407",
+                "pmid": 42190407,
+                "title": "Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers.",
+                "journal": "Mol Immunol",
+                "authors": [
+                    "Bai X",
+                    "Li R",
+                    "Quan T",
+                    "Chen Y",
+                    "Gao T"
+                ],
+                "date": "2026-05-26T00:00:00Z",
+                "doi": "10.1016/j.molimm.2026.04.017",
+                "meta_date_publication": "2026 May 26",
+                "meta_volume": "195",
+                "meta_issue": "",
+                "meta_pages": "209-220",
+                "score": 296.88593,
+                "text_hl": "@CHEMICAL_Butyrates @CHEMICAL_MESH:D002087 @@@Butyrate@@@ improves @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>dextran</m> <m>sulfate</m> <m>sodium</m>@@@-induced enterotoxicity in broilers.",
+                "citations": {
+                    "NLM": "Bai X, Li R, Quan T, Chen Y, Gao T. Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers. Mol Immunol. 2026 May 26;195():209-220. PMID: 42190407",
+                    "BibTeX": "@article{42190407, title={Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers.}, author={Bai X and Li R and Quan T and Chen Y and Gao T}, journal={Mol Immunol}, volume={195}, pages={209-220}}"
+                }
+            },
+            {
+                "_id": "33972626",
+                "pmid": 33972626,
+                "pmcid": "PMC8110975",
+                "title": "Formulation and evaluation of injectable dextran sulfate sodium nanoparticles as a potent antibacterial agent",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Madkhali OA",
+                    "Sivagurunathan Moni S",
+                    "Sultan MH",
+                    "Bukhary HA",
+                    "Ghazwani M",
+                    "Alhakamy NA",
+                    "Meraya AM",
+                    "Alshahrani S",
+                    "Alqahtani SS",
+                    "Bakkari MA",
+                    "Alam MI",
+                    "Elmobark ME"
+                ],
+                "date": "2021-05-10T00:00:00Z",
+                "doi": "10.1038/s41598-021-89330-0",
+                "meta_date_publication": "2021 May 10",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "9914",
+                "score": 296.88593,
+                "text_hl": "The purpose of this study was to develop a novel nano antibacterial formulation of <m>dextran</m> <m>sulfate</m> <m>sodium</m> polymer. The @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>dextran</m> <m>sulfate</m> <m>sodium</m>@@@ (@CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@DSS@@@) nanoparticles were formulated with gelation technique. ",
+                "citations": {
+                    "NLM": "Madkhali OA, Sivagurunathan Moni S, Sultan MH, Bukhary HA, Ghazwani M, Alhakamy NA, Meraya AM, Alshahrani S, Alqahtani SS, Bakkari MA, Alam MI, Elmobark ME. Formulation and evaluation of injectable dextran sulfate sodium nanoparticles as a potent antibacterial agent Sci Rep. 2021 May 10;11(1):9914. PMID: 33972626",
+                    "BibTeX": "@article{33972626, title={Formulation and evaluation of injectable dextran sulfate sodium nanoparticles as a potent antibacterial agent}, author={Madkhali OA and Sivagurunathan Moni S and Sultan MH and Bukhary HA and Ghazwani M and Alhakamy NA and Meraya AM and Alshahrani S and Alqahtani SS and Bakkari MA and Alam MI and Elmobark ME}, journal={Sci Rep}, volume={11}, number={1}, pages={9914}}"
+                }
+            },
+            {
+                "_id": "40653455",
+                "pmid": 40653455,
+                "pmcid": "PMC12255980",
+                "title": "Functional humanization of 15-lipoxygenase-1 (Alox15) protects mice from dextran sodium sulfate induced intestinal inflammation",
+                "journal": "Cell Mol Biol Lett",
+                "authors": [
+                    "Reisch F",
+                    "Sch\u00e4fer M",
+                    "Labuz D",
+                    "Machelska H",
+                    "Stehling S",
+                    "P\u00fcschel GP",
+                    "Rothe M",
+                    "Heydeck D",
+                    "Kuhn H"
+                ],
+                "date": "2025-07-13T00:00:00Z",
+                "doi": "10.1186/s11658-025-00756-0",
+                "meta_date_publication": "2025 Jul 13",
+                "meta_volume": "30",
+                "meta_issue": "1",
+                "meta_pages": "81",
+                "score": 295.91553,
+                "text_hl": "Functional humanization of 15-lipoxygenase-1 (@GENE_ALOX15 @GENE_11687 @@@Alox15@@@) protects @SPECIES_10090 @@@mice@@@ from <m>dextran</m> <m>sodium</m> <m>sulfate</m> induced @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@intestinal inflammation@@@",
+                "citations": {
+                    "NLM": "Reisch F, Sch\u00e4fer M, Labuz D, Machelska H, Stehling S, P\u00fcschel GP, Rothe M, Heydeck D, Kuhn H. Functional humanization of 15-lipoxygenase-1 (Alox15) protects mice from dextran sodium sulfate induced intestinal inflammation Cell Mol Biol Lett. 2025 Jul 13;30(1):81. PMID: 40653455",
+                    "BibTeX": "@article{40653455, title={Functional humanization of 15-lipoxygenase-1 (Alox15) protects mice from dextran sodium sulfate induced intestinal inflammation}, author={Reisch F and Sch\u00e4fer M and Labuz D and Machelska H and Stehling S and P\u00fcschel GP and Rothe M and Heydeck D and Kuhn H}, journal={Cell Mol Biol Lett}, volume={30}, number={1}, pages={81}}"
+                }
+            },
+            {
+                "_id": "34451919",
+                "pmid": 34451919,
+                "pmcid": "PMC8399719",
+                "title": "Melatonin Attenuates Dextran Sodium Sulfate Induced Colitis in Obese Mice",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Pan S",
+                    "Hong F",
+                    "Li L",
+                    "Guo Y",
+                    "Qiao X",
+                    "Zhang J",
+                    "Xu P",
+                    "Zhai Y"
+                ],
+                "date": "2021-08-21T00:00:00Z",
+                "doi": "10.3390/ph14080822",
+                "meta_date_publication": "2021 Aug 21",
+                "meta_volume": "14",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 294.14243,
+                "text_hl": "@CHEMICAL_Melatonin @CHEMICAL_MESH:D008550 @@@Melatonin@@@ Attenuates <m>Dextran</m> <m>Sodium</m> <m>Sulfate</m> Induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@ in Obese Mice",
+                "citations": {
+                    "NLM": "Pan S, Hong F, Li L, Guo Y, Qiao X, Zhang J, Xu P, Zhai Y. Melatonin Attenuates Dextran Sodium Sulfate Induced Colitis in Obese Mice Pharmaceuticals (Basel). 2021 Aug 21;14(8):. PMID: 34451919",
+                    "BibTeX": "@article{34451919, title={Melatonin Attenuates Dextran Sodium Sulfate Induced Colitis in Obese Mice}, author={Pan S and Hong F and Li L and Guo Y and Qiao X and Zhang J and Xu P and Zhai Y}, journal={Pharmaceuticals (Basel)}, volume={14}, number={8}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1234
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1083
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1035
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 871
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 738
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 33257
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 7343
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 52
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 4077
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 4072
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3536
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3048
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 3044
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2492
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1964
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1606
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1424
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1421
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1179
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1038
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 864
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 754
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 626
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 483
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 366
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 282
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 228
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 188
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 111
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 33612,
+        "total_pages": 3362
+    }
+}

@@ -1,0 +1,446 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=punicalin+AND+IL-6&page=1",
+    "retrieved_at": "2026-12-08T01:30:45.580607+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36431972",
+                "pmid": 36431972,
+                "pmcid": "PMC9695876",
+                "title": "Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract",
+                "journal": "Molecules",
+                "authors": [
+                    "\u010coli\u0107 M",
+                    "Mihajlovi\u0107 D",
+                    "Beki\u0107 M",
+                    "Markovi\u0107 M",
+                    "Dragi\u0161i\u0107 B",
+                    "Tomi\u0107 S",
+                    "Milju\u0161 N",
+                    "\u0160avikin K",
+                    "\u0160krbi\u0107 R"
+                ],
+                "date": "2022-11-15T00:00:00Z",
+                "doi": "10.3390/molecules27227871",
+                "meta_date_publication": "2022 Nov 15",
+                "meta_volume": "27",
+                "meta_issue": "22",
+                "meta_pages": "",
+                "score": 283.87357,
+                "text_hl": "However, synergistic inhibition was seen only with combination 2, as was observed with @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@.",
+                "citations": {
+                    "NLM": "\u010coli\u0107 M, Mihajlovi\u0107 D, Beki\u0107 M, Markovi\u0107 M, Dragi\u0161i\u0107 B, Tomi\u0107 S, Milju\u0161 N, \u0160avikin K, \u0160krbi\u0107 R. Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract Molecules. 2022 Nov 15;27(22):. PMID: 36431972",
+                    "BibTeX": "@article{36431972, title={Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract}, author={\u010coli\u0107 M and Mihajlovi\u0107 D and Beki\u0107 M and Markovi\u0107 M and Dragi\u0161i\u0107 B and Tomi\u0107 S and Milju\u0161 N and \u0160avikin K and \u0160krbi\u0107 R}, journal={Molecules}, volume={27}, number={22}}"
+                }
+            },
+            {
+                "_id": "35889496",
+                "pmid": 35889496,
+                "pmcid": "PMC9318460",
+                "title": "Polyphenols from the Peels of Punica granatum L. and Their Bioactivity of Suppressing Lipopolysaccharide-Stimulated Inflammatory Cytokines and Mediators in RAW 264.7 Cells via Activating p38 MAPK and NF-kappaB Signaling Pathways",
+                "journal": "Molecules",
+                "authors": [
+                    "Li HM",
+                    "Kouye O",
+                    "Yang DS",
+                    "Zhang YQ",
+                    "Ruan JY",
+                    "Han LF",
+                    "Zhang Y",
+                    "Wang T"
+                ],
+                "date": "2022-07-20T00:00:00Z",
+                "doi": "10.3390/molecules27144622",
+                "meta_date_publication": "2022 Jul 20",
+                "meta_volume": "27",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 276.15604,
+                "text_hl": "As described in the literature, corilagin (16) could restrict M1 macrophage activation by regulating the MAPK, @GENE_NFKB1 @GENE_18033 @@@NF-kappaB@@@ and interferon regulatory factor signaling pathways, resulting in a reduction in the expression of pro-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokines, such as @GENE_IL6 @GENE_16193 @@@<m>IL</m>-<m>6</m>@@@, <m>IL</m>-12 and @GENE_NOS2 @GENE_18126 @@@iNOS@@@. In addition, @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>punicalin</m>@@@ (18) reduced the release of @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ factors, including @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1beta@@@ and @GENE_IL18 @GENE_16173 @@@<m>IL</m>-18@@@, via the ROS/@GENE_NLRP3 @GENE_216799 @@@NLRP3@@@ pathway to exert anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ function. ",
+                "citations": {
+                    "NLM": "Li HM, Kouye O, Yang DS, Zhang YQ, Ruan JY, Han LF, Zhang Y, Wang T. Polyphenols from the Peels of Punica granatum L. and Their Bioactivity of Suppressing Lipopolysaccharide-Stimulated Inflammatory Cytokines and Mediators in RAW 264.7 Cells via Activating p38 MAPK and NF-kappaB Signaling Pathways Molecules. 2022 Jul 20;27(14):. PMID: 35889496",
+                    "BibTeX": "@article{35889496, title={Polyphenols from the Peels of Punica granatum L. and Their Bioactivity of Suppressing Lipopolysaccharide-Stimulated Inflammatory Cytokines and Mediators in RAW 264.7 Cells via Activating p38 MAPK and NF-kappaB Signaling Pathways}, author={Li HM and Kouye O and Yang DS and Zhang YQ and Ruan JY and Han LF and Zhang Y and Wang T}, journal={Molecules}, volume={27}, number={14}}"
+                }
+            },
+            {
+                "_id": "37101633",
+                "pmid": 37101633,
+                "title": "Punicalin attenuates LPS-induced acute lung injury by inhibiting inflammatory cytokine production and MAPK/NF-kappaB signaling in mice.",
+                "journal": "Heliyon",
+                "authors": [
+                    "Ji W",
+                    "Zhang X",
+                    "Sang C",
+                    "Wang H",
+                    "Zhou K",
+                    "Zhang Y",
+                    "Bo L"
+                ],
+                "date": "2023-04-10T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2023.e15434",
+                "meta_date_publication": "2023 Apr",
+                "meta_volume": "9",
+                "meta_issue": "4",
+                "meta_pages": "e15434",
+                "score": 269.08142,
+                "text_hl": "Increased secretion of @GENE_TNF @GENE_21926 @@@TNF-alpha@@@, @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1beta@@@, and @GENE_IL6 @GENE_16193 @@@<m>IL</m>-<m>6</m>@@@ in the BALF and the lungs of @DISEASE_Acute_Lung_Injury @DISEASE_MESH:D055371 @@@ALI@@@ @SPECIES_10090 @@@mice@@@ was reversed by @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>punicalin</m>@@@, whereas @GENE_IL10 @GENE_16153 @@@<m>IL</m>-10@@@ was upregulated. ",
+                "citations": {
+                    "NLM": "Ji W, Zhang X, Sang C, Wang H, Zhou K, Zhang Y, Bo L. Punicalin attenuates LPS-induced acute lung injury by inhibiting inflammatory cytokine production and MAPK/NF-kappaB signaling in mice. Heliyon. 2023 Apr;9(4):e15434. PMID: 37101633",
+                    "BibTeX": "@article{37101633, title={Punicalin attenuates LPS-induced acute lung injury by inhibiting inflammatory cytokine production and MAPK/NF-kappaB signaling in mice.}, author={Ji W and Zhang X and Sang C and Wang H and Zhou K and Zhang Y and Bo L}, journal={Heliyon}, volume={9}, number={4}, pages={e15434}}"
+                }
+            },
+            {
+                "_id": "38695373",
+                "pmid": 38695373,
+                "title": "Pomegranate polyphenol punicalin ameliorates lipopolysaccharide-induced memory impairment, behavioral disorders, oxidative stress, and neuroinflammation via inhibition of TLR4-NF-kB pathway.",
+                "journal": "Phytother Res",
+                "authors": [
+                    "Chen P",
+                    "Guo Z",
+                    "Lei J",
+                    "Wang Y"
+                ],
+                "date": "2024-05-02T00:00:00Z",
+                "doi": "10.1002/ptr.8219",
+                "meta_date_publication": "2024 May 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 267.80884,
+                "text_hl": "The in vitro results demonstrated that @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@PUN@@@ inhibited the @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@-induced inflammatory cytokine (@GENE_IL18 @GENE_16173 @@@<m>IL</m>-18@@@, @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1beta@@@, @GENE_TNF @GENE_21926 @@@TNF-alpha@@@, and @GENE_IL6 @GENE_16193 @@@<m>IL</m>-<m>6</m>@@@) production in BV2 cells and protected N2a cells from synaptic damage mediated by BV2 microglia-induced neuroinflammation. ",
+                "citations": {
+                    "NLM": "Chen P, Guo Z, Lei J, Wang Y. Pomegranate polyphenol punicalin ameliorates lipopolysaccharide-induced memory impairment, behavioral disorders, oxidative stress, and neuroinflammation via inhibition of TLR4-NF-kB pathway. Phytother Res. 2024 May 2;():. PMID: 38695373",
+                    "BibTeX": "@article{38695373, title={Pomegranate polyphenol punicalin ameliorates lipopolysaccharide-induced memory impairment, behavioral disorders, oxidative stress, and neuroinflammation via inhibition of TLR4-NF-kB pathway.}, author={Chen P and Guo Z and Lei J and Wang Y}, journal={Phytother Res}}"
+                }
+            },
+            {
+                "_id": "39313488",
+                "pmid": 39313488,
+                "title": "Ellagitannin Component Punicalin Ameliorates Cognitive Dysfunction, Oxidative Stress, and Neuroinflammation via the Inhibition of cGAS-STING Signaling in the Brain of an Aging Mouse Model.",
+                "journal": "Phytother Res",
+                "authors": [
+                    "Chen P",
+                    "Zhang Z",
+                    "Lei J",
+                    "Zhu J",
+                    "Liu G"
+                ],
+                "date": "2024-09-23T00:00:00Z",
+                "doi": "10.1002/ptr.8343",
+                "meta_date_publication": "2024 Sep 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 262.82474,
+                "text_hl": "The in vivo findings revealed that @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@PUN@@@ considerably improved @DISEASE_Learning_Disabilities @DISEASE_MESH:D007859 @@@memory and learning deficits@@@, reduced @CHEMICAL_3_4_Methylenedioxyamphetamine @CHEMICAL_MESH:D015104 @@@MDA@@@ levels, enhanced GSH-Px, @GENE_CAT @GENE_12359 @@@CAT@@@, and SOD activities, and modulated the expression of @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ proteins such as @GENE_NOS2 @GENE_18126 @@@iNOS@@@, @GENE_COX2 @GENE_17709 @@@COX-2@@@, @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1beta@@@, @GENE_IL2 @GENE_16183 @@@<m>IL</m>-2@@@, @GENE_IL6 @GENE_16193 @@@<m>IL</m>-<m>6</m>@@@, and @GENE_TNF @GENE_21926 @@@TNF-alpha@@@. ",
+                "citations": {
+                    "NLM": "Chen P, Zhang Z, Lei J, Zhu J, Liu G. Ellagitannin Component Punicalin Ameliorates Cognitive Dysfunction, Oxidative Stress, and Neuroinflammation via the Inhibition of cGAS-STING Signaling in the Brain of an Aging Mouse Model. Phytother Res. 2024 Sep 23;():. PMID: 39313488",
+                    "BibTeX": "@article{39313488, title={Ellagitannin Component Punicalin Ameliorates Cognitive Dysfunction, Oxidative Stress, and Neuroinflammation via the Inhibition of cGAS-STING Signaling in the Brain of an Aging Mouse Model.}, author={Chen P and Zhang Z and Lei J and Zhu J and Liu G}, journal={Phytother Res}}"
+                }
+            },
+            {
+                "_id": "38400007",
+                "pmid": 38400007,
+                "pmcid": "PMC10892935",
+                "title": "Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1",
+                "journal": "Viruses",
+                "authors": [
+                    "Liu B",
+                    "Jiao XQ",
+                    "Dong XF",
+                    "Guo P",
+                    "Wang SB",
+                    "Qin ZH"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.3390/v16020231",
+                "meta_date_publication": "2024 Feb 1",
+                "meta_volume": "16",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 255.6753,
+                "text_hl": "Additionally, it possesses the ability to inhibit the expression of various @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ factors, such as @GENE_TNF @GENE_7124 @@@TNF-a@@@, @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@, and NF-kB. @CHEMICAL_saikosaponin_D @CHEMICAL_MESH:C025759 @@@Saikosaponin B2@@@ is widely utilized in the treatment of @DISEASE_Lung_Diseases @DISEASE_MESH:D008171 @@@lung diseases@@@ and demonstrates no adverse effects on animal health or body weight when administered through injection. ",
+                "citations": {
+                    "NLM": "Liu B, Jiao XQ, Dong XF, Guo P, Wang SB, Qin ZH. Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1 Viruses. 2024 Feb 1;16(2):. PMID: 38400007",
+                    "BibTeX": "@article{38400007, title={Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1}, author={Liu B and Jiao XQ and Dong XF and Guo P and Wang SB and Qin ZH}, journal={Viruses}, volume={16}, number={2}}"
+                }
+            },
+            {
+                "_id": "39252640",
+                "pmid": 39252640,
+                "pmcid": "PMC11540620",
+                "title": "Validation of Active Compound of Terminalia catappa L. Extract and Its Anti-Inflammatory and Antioxidant Properties by Regulating Mitochondrial Dysfunction and Cellular Signaling Pathways",
+                "journal": "J Microbiol Biotechnol",
+                "authors": [
+                    "Paik SJ",
+                    "Kim DS",
+                    "Son JE",
+                    "Bach TT",
+                    "Hai DV",
+                    "Paik JH",
+                    "Jo S",
+                    "Kim DJ",
+                    "Jung SK"
+                ],
+                "date": "2024-08-02T00:00:00Z",
+                "doi": "10.4014/jmb.2407.07044",
+                "meta_date_publication": "2024 Aug 2",
+                "meta_volume": "34",
+                "meta_issue": "10",
+                "meta_pages": "1-14",
+                "score": 252.98401,
+                "text_hl": "The nucleic acid sequences of the primers (interleukin[<m>IL</m>]-<m>6</m>, @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1beta@@@, and @GENE_GAPDH @GENE_14433 @@@GAPDH@@@) are presented in Table 1.",
+                "citations": {
+                    "NLM": "Paik SJ, Kim DS, Son JE, Bach TT, Hai DV, Paik JH, Jo S, Kim DJ, Jung SK. Validation of Active Compound of Terminalia catappa L. Extract and Its Anti-Inflammatory and Antioxidant Properties by Regulating Mitochondrial Dysfunction and Cellular Signaling Pathways J Microbiol Biotechnol. 2024 Aug 2;34(10):1-14. PMID: 39252640",
+                    "BibTeX": "@article{39252640, title={Validation of Active Compound of Terminalia catappa L. Extract and Its Anti-Inflammatory and Antioxidant Properties by Regulating Mitochondrial Dysfunction and Cellular Signaling Pathways}, author={Paik SJ and Kim DS and Son JE and Bach TT and Hai DV and Paik JH and Jo S and Kim DJ and Jung SK}, journal={J Microbiol Biotechnol}, volume={34}, number={10}, pages={1-14}}"
+                }
+            },
+            {
+                "_id": "33707964",
+                "pmid": 33707964,
+                "pmcid": "PMC7943540",
+                "title": "Punicalin Ameliorates Cell Pyroptosis Induced by LPS/ATP Through Suppression of ROS/NLRP3 Pathway",
+                "journal": "J Inflamm Res",
+                "authors": [
+                    "Shen R",
+                    "Yin P",
+                    "Yao H",
+                    "Chen L",
+                    "Chang X",
+                    "Li H",
+                    "Hou X"
+                ],
+                "date": "2021-03-05T00:00:00Z",
+                "doi": "10.2147/JIR.S299163",
+                "meta_date_publication": "2021",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "711-718",
+                "score": 252.51437,
+                "text_hl": "@CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>Punicalin</m>@@@ significantly blocked the production of endogenous @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@, reduced @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@/@CHEMICAL_Adenosine_Triphosphate @CHEMICAL_MESH:D000255 @@@ATP@@@-induced activation of @GENE_NLRP3 @GENE_216799 @@@NLRP3@@@, @GENE_CASP1 @GENE_12362 @@@caspase 1@@@, @GENE_PYCARD @GENE_66824 @@@ASC@@@ and @DISEASE_Vitamin_D_Deficiency @DISEASE_MESH:D014808 @@@GSDMD-N@@@, @GENE_IL1B @GENE_16176 @@@<m>IL</m>-1b@@@ and @GENE_IL18 @GENE_16173 @@@<m>IL</m>-18@@@ protein levels. ",
+                "citations": {
+                    "NLM": "Shen R, Yin P, Yao H, Chen L, Chang X, Li H, Hou X. Punicalin Ameliorates Cell Pyroptosis Induced by LPS/ATP Through Suppression of ROS/NLRP3 Pathway J Inflamm Res. 2021;14():711-718. PMID: 33707964",
+                    "BibTeX": "@article{33707964, title={Punicalin Ameliorates Cell Pyroptosis Induced by LPS/ATP Through Suppression of ROS/NLRP3 Pathway}, author={Shen R and Yin P and Yao H and Chen L and Chang X and Li H and Hou X}, journal={J Inflamm Res}, volume={14}, pages={711-718}}"
+                }
+            },
+            {
+                "_id": "36421448",
+                "pmid": 36421448,
+                "pmcid": "PMC9687128",
+                "title": "Comparative Chemical Analysis of Eight Punica granatum L. Peel Cultivars and Their Antioxidant and Anti-Inflammatory Activities",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Parisi V",
+                    "Santoro V",
+                    "Donadio G",
+                    "Bellone ML",
+                    "Diretto G",
+                    "Sandri C",
+                    "Mensitieri F",
+                    "De Tommasi N",
+                    "Dal Piaz F",
+                    "Braca A"
+                ],
+                "date": "2022-11-16T00:00:00Z",
+                "doi": "10.3390/antiox11112262",
+                "meta_date_publication": "2022 Nov 16",
+                "meta_volume": "11",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 243.56982,
+                "text_hl": "@SPECIES_9606 @@@Human@@@ @GENE_IL1B @GENE_3553 @@@<m>IL</m>-1beta@@@, @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@, @GENE_TNF @GENE_7124 @@@TNF-alpha@@@, and ELISA Kits were purchased from Diaclone (Besancon Cedex, France).",
+                "citations": {
+                    "NLM": "Parisi V, Santoro V, Donadio G, Bellone ML, Diretto G, Sandri C, Mensitieri F, De Tommasi N, Dal Piaz F, Braca A. Comparative Chemical Analysis of Eight Punica granatum L. Peel Cultivars and Their Antioxidant and Anti-Inflammatory Activities Antioxidants (Basel). 2022 Nov 16;11(11):. PMID: 36421448",
+                    "BibTeX": "@article{36421448, title={Comparative Chemical Analysis of Eight Punica granatum L. Peel Cultivars and Their Antioxidant and Anti-Inflammatory Activities}, author={Parisi V and Santoro V and Donadio G and Bellone ML and Diretto G and Sandri C and Mensitieri F and De Tommasi N and Dal Piaz F and Braca A}, journal={Antioxidants (Basel)}, volume={11}, number={11}}"
+                }
+            },
+            {
+                "_id": "40227287",
+                "pmid": 40227287,
+                "title": "A Proprietary Punica granatum pericarp Extract, Its Antioxidant Properties Using Multi-Radical Assays and Protection Against UVA-Induced Damages in a Reconstructed Human Skin Model.",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Pannakal ST",
+                    "Durand S",
+                    "Gizard J",
+                    "Sextius P",
+                    "Planel E",
+                    "Warrick E",
+                    "Lelievre D",
+                    "Lelievre C",
+                    "Eilstein J",
+                    "Beaumard F",
+                    "Prasad A",
+                    "Shetty S",
+                    "Duraisamy A",
+                    "Gaurav K",
+                    "John S",
+                    "Benazzouz A",
+                    "Fastinger X",
+                    "Roy D",
+                    "Sharma V"
+                ],
+                "date": "2025-02-28T00:00:00Z",
+                "doi": "10.3390/antiox14030301",
+                "meta_date_publication": "2025 Feb 28",
+                "meta_volume": "14",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 241.95139,
+                "text_hl": "The protection offered by POMAOX was further validated in a 3D in vitro reconstructed T-SkinTM model, by analyzing tissue viability/morphology and measuring the release of Matrix Metallopeptidase 1 (MMP-1) & pro-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ mediators (<m>IL</m>-1alpha, <m>IL</m>-1ra, <m>IL</m>-<m>6</m>, <m>IL</m>-8, GM-CSF, and TNF-alpha) after UVA1 exposure. ",
+                "citations": {
+                    "NLM": "Pannakal ST, Durand S, Gizard J, Sextius P, Planel E, Warrick E, Lelievre D, Lelievre C, Eilstein J, Beaumard F, Prasad A, Shetty S, Duraisamy A, Gaurav K, John S, Benazzouz A, Fastinger X, Roy D, Sharma V. A Proprietary Punica granatum pericarp Extract, Its Antioxidant Properties Using Multi-Radical Assays and Protection Against UVA-Induced Damages in a Reconstructed Human Skin Model. Antioxidants (Basel). 2025 Feb 28;14(3):. PMID: 40227287",
+                    "BibTeX": "@article{40227287, title={A Proprietary Punica granatum pericarp Extract, Its Antioxidant Properties Using Multi-Radical Assays and Protection Against UVA-Induced Damages in a Reconstructed Human Skin Model.}, author={Pannakal ST and Durand S and Gizard J and Sextius P and Planel E and Warrick E and Lelievre D and Lelievre C and Eilstein J and Beaumard F and Prasad A and Shetty S and Duraisamy A and Gaurav K and John S and Benazzouz A and Fastinger X and Roy D and Sharma V}, journal={Antioxidants (Basel)}, volume={14}, number={3}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Evid Based Complement Alternat Med",
+                        "type": "int",
+                        "value": 9
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 225
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Comparative Study",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 225,
+        "total_pages": 23
+    }
+}

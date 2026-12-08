@@ -1,0 +1,557 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=FXI&page=1",
+    "retrieved_at": "2026-12-08T01:30:38.981566+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38534886",
+                "pmid": 38534886,
+                "pmcid": "PMC10970023",
+                "title": "Drug-Drug Interactions of FXI Inhibitors: Clinical Relevance",
+                "journal": "Hematol Rep",
+                "authors": [
+                    "Ferri N",
+                    "Colombo E",
+                    "Corsini A"
+                ],
+                "date": "2024-03-21T00:00:00Z",
+                "doi": "10.3390/hematolrep16010016",
+                "meta_date_publication": "2024 Mar 21",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "151-163",
+                "score": 278.73523,
+                "text_hl": "Drug-Drug Interactions of <m>FXI</m> Inhibitors: Clinical Relevance",
+                "citations": {
+                    "NLM": "Ferri N, Colombo E, Corsini A. Drug-Drug Interactions of FXI Inhibitors: Clinical Relevance Hematol Rep. 2024 Mar 21;16(1):151-163. PMID: 38534886",
+                    "BibTeX": "@article{38534886, title={Drug-Drug Interactions of FXI Inhibitors: Clinical Relevance}, author={Ferri N and Colombo E and Corsini A}, journal={Hematol Rep}, volume={16}, number={1}, pages={151-163}}"
+                }
+            },
+            {
+                "_id": "42888464",
+                "pmid": 42888464,
+                "title": "FXI and FXII in experimental stroke and FXI in clinical stroke trials.",
+                "journal": "Neurol Res Pract",
+                "authors": [
+                    "Mencl S",
+                    "Langhauser F",
+                    "K\u00fchne Escol\u00e0 J",
+                    "Frank B",
+                    "K\u00f6hrmann M",
+                    "Kleinschnitz C"
+                ],
+                "date": "2026-10-16T00:00:00Z",
+                "doi": "10.1186/s42466-026-00540-1",
+                "meta_date_publication": "2026 Oct 16",
+                "meta_volume": "8",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 273.603,
+                "text_hl": "@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ and @GENE_F12 @GENE_2161 @@@FXII@@@ in experimental @DISEASE_Stroke @DISEASE_MESH:D020521 @@@stroke@@@ and @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ in clinical @DISEASE_Stroke @DISEASE_MESH:D020521 @@@stroke@@@ trials.",
+                "citations": {
+                    "NLM": "Mencl S, Langhauser F, K\u00fchne Escol\u00e0 J, Frank B, K\u00f6hrmann M, Kleinschnitz C. FXI and FXII in experimental stroke and FXI in clinical stroke trials. Neurol Res Pract. 2026 Oct 16;8(1):. PMID: 42888464",
+                    "BibTeX": "@article{42888464, title={FXI and FXII in experimental stroke and FXI in clinical stroke trials.}, author={Mencl S and Langhauser F and K\u00fchne Escol\u00e0 J and Frank B and K\u00f6hrmann M and Kleinschnitz C}, journal={Neurol Res Pract}, volume={8}, number={1}}"
+                }
+            },
+            {
+                "_id": "34555861",
+                "pmid": 34555861,
+                "pmcid": "PMC9197592",
+                "title": "The Association between Factor XI Deficiency and the Risk of Bleeding, Cardiovascular, and Venous Thromboembolic Events",
+                "journal": "Thromb Haemost",
+                "authors": [
+                    "Sharman Moser S",
+                    "Chodick G",
+                    "Ni YG",
+                    "Chalothorn D",
+                    "Wang MD",
+                    "Shuldiner AR",
+                    "Morton L",
+                    "Salomon O",
+                    "Jalbert JJ"
+                ],
+                "date": "2022-05-01T00:00:00Z",
+                "doi": "10.1055/s-0041-1735971",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "122",
+                "meta_issue": "5",
+                "meta_pages": "808-817",
+                "score": 273.4571,
+                "text_hl": "...@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ Activity Levels",
+                "citations": {
+                    "NLM": "Sharman Moser S, Chodick G, Ni YG, Chalothorn D, Wang MD, Shuldiner AR, Morton L, Salomon O, Jalbert JJ. The Association between Factor XI Deficiency and the Risk of Bleeding, Cardiovascular, and Venous Thromboembolic Events Thromb Haemost. 2022 May;122(5):808-817. PMID: 34555861",
+                    "BibTeX": "@article{34555861, title={The Association between Factor XI Deficiency and the Risk of Bleeding, Cardiovascular, and Venous Thromboembolic Events}, author={Sharman Moser S and Chodick G and Ni YG and Chalothorn D and Wang MD and Shuldiner AR and Morton L and Salomon O and Jalbert JJ}, journal={Thromb Haemost}, volume={122}, number={5}, pages={808-817}}"
+                }
+            },
+            {
+                "_id": "36271466",
+                "pmid": 36271466,
+                "pmcid": "PMC9589922",
+                "title": "HK is the apple of FXI's eye",
+                "journal": "J Thromb Haemost",
+                "authors": [
+                    "Moellmer SA",
+                    "Puy C",
+                    "McCarty OJT"
+                ],
+                "date": "2022-11-01T00:00:00Z",
+                "doi": "10.1111/jth.15842",
+                "meta_date_publication": "2022 Nov",
+                "meta_volume": "20",
+                "meta_issue": "11",
+                "meta_pages": "2485-2487",
+                "score": 272.81305,
+                "text_hl": "HK is the apple of @DISEASE_Factor_XI_Deficiency @DISEASE_MESH:D005173 @@@<m>FXI's</m>@@@ eye",
+                "citations": {
+                    "NLM": "Moellmer SA, Puy C, McCarty OJT. HK is the apple of FXI's eye J Thromb Haemost. 2022 Nov;20(11):2485-2487. PMID: 36271466",
+                    "BibTeX": "@article{36271466, title={HK is the apple of FXI's eye}, author={Moellmer SA and Puy C and McCarty OJT}, journal={J Thromb Haemost}, volume={20}, number={11}, pages={2485-2487}}"
+                }
+            },
+            {
+                "_id": "35059554",
+                "pmid": 35059554,
+                "pmcid": "PMC8763576",
+                "title": "Analysis of 272 Genetic Variants in the Upgraded Interactive FXI Web Database Reveals New Insights into FXI Deficiency",
+                "journal": "TH Open",
+                "authors": [
+                    "Harris VA",
+                    "Lin W",
+                    "Perkins SJ"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1055/a-1683-8605",
+                "meta_date_publication": "2021 Oct",
+                "meta_volume": "5",
+                "meta_issue": "4",
+                "meta_pages": "e543-e556",
+                "score": 271.41486,
+                "text_hl": "Type I variants involve the simultaneous reduction of @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ coagulant activity (@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@:C) and @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ antigen levels (@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@:Ag), whereas Type II variants result in decreased @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@:C yet normal @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@:Ag. ",
+                "citations": {
+                    "NLM": "Harris VA, Lin W, Perkins SJ. Analysis of 272 Genetic Variants in the Upgraded Interactive FXI Web Database Reveals New Insights into FXI Deficiency TH Open. 2021 Oct;5(4):e543-e556. PMID: 35059554",
+                    "BibTeX": "@article{35059554, title={Analysis of 272 Genetic Variants in the Upgraded Interactive FXI Web Database Reveals New Insights into FXI Deficiency}, author={Harris VA and Lin W and Perkins SJ}, journal={TH Open}, volume={5}, number={4}, pages={e543-e556}}"
+                }
+            },
+            {
+                "_id": "41926142",
+                "pmid": 41926142,
+                "title": "When estrogen sparks clotting: the lactoferrin-FXI link.",
+                "journal": "Blood",
+                "authors": [
+                    "Chen D"
+                ],
+                "date": "2026-04-02T00:00:00Z",
+                "doi": "10.1182/blood.2025032335",
+                "meta_date_publication": "2026 Apr 2",
+                "meta_volume": "147",
+                "meta_issue": "14",
+                "meta_pages": "1518-1519",
+                "score": 270.81802,
+                "text_hl": "When estrogen sparks clotting: the lactoferrin-@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ link.",
+                "citations": {
+                    "NLM": "Chen D. When estrogen sparks clotting: the lactoferrin-FXI link. Blood. 2026 Apr 2;147(14):1518-1519. PMID: 41926142",
+                    "BibTeX": "@article{41926142, title={When estrogen sparks clotting: the lactoferrin-FXI link.}, author={Chen D}, journal={Blood}, volume={147}, number={14}, pages={1518-1519}}"
+                }
+            },
+            {
+                "_id": "38835089",
+                "pmid": 38835089,
+                "pmcid": "PMC11151491",
+                "title": "The spectrum of factor XI deficiency in Southeast China: four recurrent variants can explain most of the deficiencies",
+                "journal": "Orphanet J Rare Dis",
+                "authors": [
+                    "Zhang K",
+                    "Qin L",
+                    "Xu F",
+                    "Ye L",
+                    "Wen M",
+                    "Pan J",
+                    "Yang L",
+                    "Wang M",
+                    "Xie H"
+                ],
+                "date": "2024-06-04T00:00:00Z",
+                "doi": "10.1186/s13023-024-03235-5",
+                "meta_date_publication": "2024 Jun 4",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "224",
+                "score": 269.757,
+                "text_hl": "@DISEASE_Factor_XI_Deficiency @DISEASE_MESH:D005173 @@@Factor XI (<m>FXI</m>) deficiency@@@ is an @DISEASE_Hemorrhagic_Disorders @DISEASE_MESH:D006474 @@@autosomal hemorrhagic disorder@@@ characterized by reduced plasma @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ levels. ",
+                "citations": {
+                    "NLM": "Zhang K, Qin L, Xu F, Ye L, Wen M, Pan J, Yang L, Wang M, Xie H. The spectrum of factor XI deficiency in Southeast China: four recurrent variants can explain most of the deficiencies Orphanet J Rare Dis. 2024 Jun 4;19(1):224. PMID: 38835089",
+                    "BibTeX": "@article{38835089, title={The spectrum of factor XI deficiency in Southeast China: four recurrent variants can explain most of the deficiencies}, author={Zhang K and Qin L and Xu F and Ye L and Wen M and Pan J and Yang L and Wang M and Xie H}, journal={Orphanet J Rare Dis}, volume={19}, number={1}, pages={224}}"
+                }
+            },
+            {
+                "_id": "34351069",
+                "pmid": 34351069,
+                "pmcid": "PMC9290014",
+                "title": "Associations of coagulation factor X and XI with incident acute coronary syndrome and stroke: A nested case-control study",
+                "journal": "J Thromb Haemost",
+                "authors": [
+                    "Chen H",
+                    "Shen M",
+                    "Niu R",
+                    "Mu X",
+                    "Jiang Q",
+                    "Peng R",
+                    "Yuan Y",
+                    "Wang H",
+                    "Wang Q",
+                    "Yang H",
+                    "Guo H",
+                    "He M",
+                    "Zhang X",
+                    "Wu T"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1111/jth.15486",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "19",
+                "meta_issue": "11",
+                "meta_pages": "2781-2790",
+                "score": 269.42685,
+                "text_hl": "Plasma FX and @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ measurements",
+                "citations": {
+                    "NLM": "Chen H, Shen M, Niu R, Mu X, Jiang Q, Peng R, Yuan Y, Wang H, Wang Q, Yang H, Guo H, He M, Zhang X, Wu T. Associations of coagulation factor X and XI with incident acute coronary syndrome and stroke: A nested case-control study J Thromb Haemost. 2021 Nov;19(11):2781-2790. PMID: 34351069",
+                    "BibTeX": "@article{34351069, title={Associations of coagulation factor X and XI with incident acute coronary syndrome and stroke: A nested case-control study}, author={Chen H and Shen M and Niu R and Mu X and Jiang Q and Peng R and Yuan Y and Wang H and Wang Q and Yang H and Guo H and He M and Zhang X and Wu T}, journal={J Thromb Haemost}, volume={19}, number={11}, pages={2781-2790}}"
+                }
+            },
+            {
+                "_id": "36547434",
+                "pmid": 36547434,
+                "pmcid": "PMC9781521",
+                "title": "Factor XI/XIa Inhibition: The Arsenal in Development for a New Therapeutic Target in Cardio- and Cerebrovascular Disease",
+                "journal": "J Cardiovasc Dev Dis",
+                "authors": [
+                    "Badimon JJ",
+                    "Escolar G",
+                    "Zafar MU"
+                ],
+                "date": "2022-12-06T00:00:00Z",
+                "doi": "10.3390/jcdd9120437",
+                "meta_date_publication": "2022 Dec 6",
+                "meta_volume": "9",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 269.20312,
+                "text_hl": "IONIS-@GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@-LRx.",
+                "citations": {
+                    "NLM": "Badimon JJ, Escolar G, Zafar MU. Factor XI/XIa Inhibition: The Arsenal in Development for a New Therapeutic Target in Cardio- and Cerebrovascular Disease J Cardiovasc Dev Dis. 2022 Dec 6;9(12):. PMID: 36547434",
+                    "BibTeX": "@article{36547434, title={Factor XI/XIa Inhibition: The Arsenal in Development for a New Therapeutic Target in Cardio- and Cerebrovascular Disease}, author={Badimon JJ and Escolar G and Zafar MU}, journal={J Cardiovasc Dev Dis}, volume={9}, number={12}}"
+                }
+            },
+            {
+                "_id": "39980789",
+                "pmid": 39980789,
+                "pmcid": "PMC11836674",
+                "title": "Over 10 years of non-vitamin K antagonist oral anticoagulants: highlights, challenges, and future developments",
+                "journal": "Eur Heart J Suppl",
+                "authors": [
+                    "De Caterina R",
+                    "Chiusolo S"
+                ],
+                "date": "2025-02-19T00:00:00Z",
+                "doi": "10.1093/eurheartjsupp/suae087",
+                "meta_date_publication": "2025 Feb",
+                "meta_volume": "27",
+                "meta_issue": "Suppl 1",
+                "meta_pages": "i6-i11",
+                "score": 268.29327,
+                "text_hl": "The concept of targeting @GENE_F11 @GENE_2160 @@@<m>FXI</m>@@@ emerged from observations in both animal studies and clinical experiences with @SPECIES_9606 @@@patients@@@ who have congenital @DISEASE_Immunologic_Deficiency_Syndromes @DISEASE_MESH:D007153 @@@<m>FXI</m> deficiency@@@. ",
+                "citations": {
+                    "NLM": "De Caterina R, Chiusolo S. Over 10 years of non-vitamin K antagonist oral anticoagulants: highlights, challenges, and future developments Eur Heart J Suppl. 2025 Feb;27(Suppl 1):i6-i11. PMID: 39980789",
+                    "BibTeX": "@article{39980789, title={Over 10 years of non-vitamin K antagonist oral anticoagulants: highlights, challenges, and future developments}, author={De Caterina R and Chiusolo S}, journal={Eur Heart J Suppl}, volume={27}, number={Suppl 1}, pages={i6-i11}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "J Thromb Haemost",
+                        "type": "int",
+                        "value": 156
+                    },
+                    {
+                        "name": "Res Pract Thromb Haemost",
+                        "type": "int",
+                        "value": 89
+                    },
+                    {
+                        "name": "Haemophilia",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 62
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2467
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 650
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 23
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 301
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 287
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 225
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 216
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 207
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 166
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 108
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 102
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 92
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 71
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 2579,
+        "total_pages": 258
+    }
+}

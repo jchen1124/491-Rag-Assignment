@@ -1,0 +1,405 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=hepatocellular+carcinoma+AND+SLC6A13&page=1",
+    "retrieved_at": "2026-12-08T01:30:57.175385+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38780447",
+                "pmid": 38780447,
+                "pmcid": "PMC11496862",
+                "title": "Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling",
+                "journal": "Biomol Biomed",
+                "authors": [
+                    "Zhang H",
+                    "Zong R",
+                    "Wu H",
+                    "Jiang J",
+                    "Liu C",
+                    "Liu S"
+                ],
+                "date": "2024-05-21T00:00:00Z",
+                "doi": "10.17305/bb.2024.10328",
+                "meta_date_publication": "2024 May 21",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 318.21478,
+                "text_hl": "Transcription factor @GENE_ASCL1 @GENE_429 @@@ASCL1@@@ targets @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@ to inhibit the progression of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ via the @CHEMICAL_Glycine @CHEMICAL_MESH:D005998 @@@glycine@@@-inflammasome signaling",
+                "citations": {
+                    "NLM": "Zhang H, Zong R, Wu H, Jiang J, Liu C, Liu S. Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling Biomol Biomed. 2024 May 21;():. PMID: 38780447",
+                    "BibTeX": "@article{38780447, title={Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling}, author={Zhang H and Zong R and Wu H and Jiang J and Liu C and Liu S}, journal={Biomol Biomed}}"
+                }
+            },
+            {
+                "_id": "36755802",
+                "pmid": 36755802,
+                "pmcid": "PMC9902118",
+                "title": "Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression",
+                "journal": "Dis Markers",
+                "authors": [
+                    "Zhang HY",
+                    "Zong RQ",
+                    "Wu FX",
+                    "Li YR"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.1155/2023/3560340",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "3560340",
+                "score": 314.43918,
+                "text_hl": "@DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>Hepatocellular</m> <m>carcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Zhang HY, Zong RQ, Wu FX, Li YR. Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression Dis Markers. 2023;2023():3560340. PMID: 36755802",
+                    "BibTeX": "@article{36755802, title={Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression}, author={Zhang HY and Zong RQ and Wu FX and Li YR}, journal={Dis Markers}, volume={2023}, pages={3560340}}"
+                }
+            },
+            {
+                "_id": "37138656",
+                "pmid": 37138656,
+                "pmcid": "PMC10150769",
+                "title": "NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing",
+                "journal": "Pharmgenomics Pers Med",
+                "authors": [
+                    "Zhang X",
+                    "Zhen D",
+                    "Li X",
+                    "Yi F",
+                    "Zhang Z",
+                    "Yang W",
+                    "Li X",
+                    "Sheng Y",
+                    "Liu X",
+                    "Jin T",
+                    "He Y"
+                ],
+                "date": "2023-04-27T00:00:00Z",
+                "doi": "10.2147/PGPM.S404438",
+                "meta_date_publication": "2023",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "389-400",
+                "score": 264.94818,
+                "text_hl": "The abnormal expression of @GENE_ATIC @GENE_471 @@@ATIC@@@ is closely related to the prognosis of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ @SPECIES_9606 @@@patients@@@ and can cause significant changes in the proliferation and migration of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ cells. ",
+                "citations": {
+                    "NLM": "Zhang X, Zhen D, Li X, Yi F, Zhang Z, Yang W, Li X, Sheng Y, Liu X, Jin T, He Y. NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing Pharmgenomics Pers Med. 2023;16():389-400. PMID: 37138656",
+                    "BibTeX": "@article{37138656, title={NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing}, author={Zhang X and Zhen D and Li X and Yi F and Zhang Z and Yang W and Li X and Sheng Y and Liu X and Jin T and He Y}, journal={Pharmgenomics Pers Med}, volume={16}, pages={389-400}}"
+                }
+            },
+            {
+                "_id": "36158075",
+                "pmid": 36158075,
+                "pmcid": "PMC9489786",
+                "title": "Analysis of the role of m6A and lncRNAs in prognosis and immunotherapy of hepatocellular carcinoma",
+                "journal": "Heliyon",
+                "authors": [
+                    "Xu Y",
+                    "Liu R"
+                ],
+                "date": "2022-09-14T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2022.e10612",
+                "meta_date_publication": "2022 Sep",
+                "meta_volume": "8",
+                "meta_issue": "9",
+                "meta_pages": "e10612",
+                "score": 248.67468,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Xu Y, Liu R. Analysis of the role of m6A and lncRNAs in prognosis and immunotherapy of hepatocellular carcinoma Heliyon. 2022 Sep;8(9):e10612. PMID: 36158075",
+                    "BibTeX": "@article{36158075, title={Analysis of the role of m6A and lncRNAs in prognosis and immunotherapy of hepatocellular carcinoma}, author={Xu Y and Liu R}, journal={Heliyon}, volume={8}, number={9}, pages={e10612}}"
+                }
+            },
+            {
+                "_id": "36212461",
+                "pmid": 36212461,
+                "pmcid": "PMC9539435",
+                "title": "Construction and validation of a prognostic model with RNA binding protein-related mRNAs for the HBV-related hepatocellular carcinoma patients",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Xu S",
+                    "Liu H",
+                    "Tian R",
+                    "Xie J",
+                    "Chen S",
+                    "Luo J",
+                    "Zhu H",
+                    "Wang Y",
+                    "Li Z"
+                ],
+                "date": "2022-09-23T00:00:00Z",
+                "doi": "10.3389/fonc.2022.970613",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "970613",
+                "score": 246.07753,
+                "text_hl": "Construction and validation of a prognostic model with @GENE_RBMS3 @GENE_27303 @@@RNA binding protein@@@-related mRNAs for the @SPECIES_10407 @@@HBV@@@-related @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ patients",
+                "citations": {
+                    "NLM": "Xu S, Liu H, Tian R, Xie J, Chen S, Luo J, Zhu H, Wang Y, Li Z. Construction and validation of a prognostic model with RNA binding protein-related mRNAs for the HBV-related hepatocellular carcinoma patients Front Oncol. 2022;12():970613. PMID: 36212461",
+                    "BibTeX": "@article{36212461, title={Construction and validation of a prognostic model with RNA binding protein-related mRNAs for the HBV-related hepatocellular carcinoma patients}, author={Xu S and Liu H and Tian R and Xie J and Chen S and Luo J and Zhu H and Wang Y and Li Z}, journal={Front Oncol}, volume={12}, pages={970613}}"
+                }
+            },
+            {
+                "_id": "36835201",
+                "pmid": 36835201,
+                "pmcid": "PMC9964810",
+                "title": "Taurine and Creatine Transporters as Potential Drug Targets in Cancer Therapy",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Stary D",
+                    "Bajda M"
+                ],
+                "date": "2023-02-14T00:00:00Z",
+                "doi": "10.3390/ijms24043788",
+                "meta_date_publication": "2023 Feb 14",
+                "meta_volume": "24",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 221.49301,
+                "text_hl": "Analysis of literature data showed that an elevated level of @GENE_SLC6A8 @GENE_6535 @@@SLC6A8@@@ was noticed in @DISEASE_Breast_Neoplasms @DISEASE_MESH:D001943 @@@breast, non-small cell lung or <m>hepatocellular</m> cancers@@@. In clinical trials, inhibition of CT-1 is tested for the treatment of @DISEASE_Colorectal_Neoplasms @DISEASE_MESH:D015179 @@@colorectal <m>carcinoma</m>@@@. ",
+                "citations": {
+                    "NLM": "Stary D, Bajda M. Taurine and Creatine Transporters as Potential Drug Targets in Cancer Therapy Int J Mol Sci. 2023 Feb 14;24(4):. PMID: 36835201",
+                    "BibTeX": "@article{36835201, title={Taurine and Creatine Transporters as Potential Drug Targets in Cancer Therapy}, author={Stary D and Bajda M}, journal={Int J Mol Sci}, volume={24}, number={4}}"
+                }
+            },
+            {
+                "_id": "34192533",
+                "pmid": 34192533,
+                "pmcid": "PMC8341405",
+                "title": "Hepatocyte membrane potential regulates serum insulin and insulin sensitivity by altering hepatic GABA release",
+                "journal": "Cell Rep",
+                "authors": [
+                    "Geisler CE",
+                    "Ghimire S",
+                    "Hepler C",
+                    "Miller KE",
+                    "Bruggink SM",
+                    "Kentch KP",
+                    "Higgins MR",
+                    "Banek CT",
+                    "Yoshino J",
+                    "Klein S",
+                    "Renquist BJ"
+                ],
+                "date": "2021-06-29T00:00:00Z",
+                "doi": "10.1016/j.celrep.2021.109298",
+                "meta_date_publication": "2021 Jun 29",
+                "meta_volume": "35",
+                "meta_issue": "13",
+                "meta_pages": "109298",
+                "score": 217.80417,
+                "text_hl": "@DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>Hepatocellular</m> <m>carcinoma</m>@@@ is characterized by hepatocyte depolarization and increased GABAergic signaling, while increasing hepatocyte polarization protects against @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ proliferation. ",
+                "citations": {
+                    "NLM": "Geisler CE, Ghimire S, Hepler C, Miller KE, Bruggink SM, Kentch KP, Higgins MR, Banek CT, Yoshino J, Klein S, Renquist BJ. Hepatocyte membrane potential regulates serum insulin and insulin sensitivity by altering hepatic GABA release Cell Rep. 2021 Jun 29;35(13):109298. PMID: 34192533",
+                    "BibTeX": "@article{34192533, title={Hepatocyte membrane potential regulates serum insulin and insulin sensitivity by altering hepatic GABA release}, author={Geisler CE and Ghimire S and Hepler C and Miller KE and Bruggink SM and Kentch KP and Higgins MR and Banek CT and Yoshino J and Klein S and Renquist BJ}, journal={Cell Rep}, volume={35}, number={13}, pages={109298}}"
+                }
+            },
+            {
+                "_id": "36968996",
+                "pmid": 36968996,
+                "pmcid": "PMC10036845",
+                "title": "Editorial: RNA and RNA modification in the pathogenesis, diagnosis and treatment of cancers, Volume II",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Lu Q",
+                    "Wang L",
+                    "Zhang JY",
+                    "Yang DH"
+                ],
+                "date": "2023-03-10T00:00:00Z",
+                "doi": "10.3389/fonc.2023.1164399",
+                "meta_date_publication": "2023",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "1164399",
+                "score": 208.17809,
+                "text_hl": "@DISEASE_Hepatitis_B_Chronic @DISEASE_MESH:D019694 @@@Chronic hepatitis B virus (HBV) infection@@@ remains the leading cause of @DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@<m>hepatocellular</m> <m>carcinoma</m>@@@ (@DISEASE_Carcinoma_Hepatocellular @DISEASE_MESH:D006528 @@@HCC@@@), which is another common @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@malignancy@@@ with poor outcomes worldwide. ",
+                "citations": {
+                    "NLM": "Lu Q, Wang L, Zhang JY, Yang DH. Editorial: RNA and RNA modification in the pathogenesis, diagnosis and treatment of cancers, Volume II Front Oncol. 2023;13():1164399. PMID: 36968996",
+                    "BibTeX": "@article{36968996, title={Editorial: RNA and RNA modification in the pathogenesis, diagnosis and treatment of cancers, Volume II}, author={Lu Q and Wang L and Zhang JY and Yang DH}, journal={Front Oncol}, volume={13}, pages={1164399}}"
+                }
+            },
+            {
+                "_id": "41291897",
+                "pmid": 41291897,
+                "pmcid": "PMC12751675",
+                "title": "Inflammasomes and pyroptosis in cancer: mechanisms and therapeutic advances",
+                "journal": "J Hematol Oncol",
+                "authors": [
+                    "Seo W",
+                    "Jung B",
+                    "Roh T",
+                    "Shin HJ",
+                    "Song IC",
+                    "Chung C",
+                    "Jo EK"
+                ],
+                "date": "2025-11-25T00:00:00Z",
+                "doi": "10.1186/s13045-025-01763-6",
+                "meta_date_publication": "2025 Nov 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 205.8795,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Seo W, Jung B, Roh T, Shin HJ, Song IC, Chung C, Jo EK. Inflammasomes and pyroptosis in cancer: mechanisms and therapeutic advances J Hematol Oncol. 2025 Nov 25;():. PMID: 41291897",
+                    "BibTeX": "@article{41291897, title={Inflammasomes and pyroptosis in cancer: mechanisms and therapeutic advances}, author={Seo W and Jung B and Roh T and Shin HJ and Song IC and Chung C and Jo EK}, journal={J Hematol Oncol}}"
+                }
+            },
+            {
+                "_id": "34803491",
+                "pmid": 34803491,
+                "pmcid": "PMC8579464",
+                "title": "Cullin3 deficiency shapes tumor microenvironment and promotes cholangiocarcinoma in liver-specific Smad4/Pten mutant mice",
+                "journal": "Int J Biol Sci",
+                "authors": [
+                    "Zhao M",
+                    "Quan Y",
+                    "Zeng J",
+                    "Lyu X",
+                    "Wang H",
+                    "Lei JH",
+                    "Feng Y",
+                    "Xu J",
+                    "Chen Q",
+                    "Sun H",
+                    "Xu X",
+                    "Lu L",
+                    "Deng CX"
+                ],
+                "date": "2021-10-11T00:00:00Z",
+                "doi": "10.7150/ijbs.67379",
+                "meta_date_publication": "2021",
+                "meta_volume": "17",
+                "meta_issue": "15",
+                "meta_pages": "4176-4191",
+                "score": 203.48895,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Zhao M, Quan Y, Zeng J, Lyu X, Wang H, Lei JH, Feng Y, Xu J, Chen Q, Sun H, Xu X, Lu L, Deng CX. Cullin3 deficiency shapes tumor microenvironment and promotes cholangiocarcinoma in liver-specific Smad4/Pten mutant mice Int J Biol Sci. 2021;17(15):4176-4191. PMID: 34803491",
+                    "BibTeX": "@article{34803491, title={Cullin3 deficiency shapes tumor microenvironment and promotes cholangiocarcinoma in liver-specific Smad4/Pten mutant mice}, author={Zhao M and Quan Y and Zeng J and Lyu X and Wang H and Lei JH and Feng Y and Xu J and Chen Q and Sun H and Xu X and Lu L and Deng CX}, journal={Int J Biol Sci}, volume={17}, number={15}, pages={4176-4191}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "BMC Genomics",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "BMC Med Genet",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Biomol Biomed",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 33,
+        "total_pages": 4
+    }
+}

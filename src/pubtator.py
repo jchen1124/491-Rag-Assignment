@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 import hashlib
+import time
 
 BASE_URL = "https://www.ncbi.nlm.nih.gov/research/pubtator3-api"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -22,7 +23,29 @@ def get_cached_response(url, params):
             return cached["response"]
 
     # Otherwise, make an API request
-    response = requests.get(url, params=params, timeout=60)
+    # response = requests.get(url, params=params, timeout=60)
+    # response.raise_for_status()
+    max_retries = 5
+
+    for attempt in range(max_retries):
+        time.sleep(1)
+
+        response = requests.get(url, params=params, timeout=60)
+
+        if response.status_code == 429:
+            if attempt == max_retries - 1:
+                response.raise_for_status()
+
+            wait_time = 30 * (2 ** attempt)
+
+            print(f"Rate limit reached. Retrying in {wait_time} seconds...")
+
+            time.sleep(wait_time)
+            continue
+
+        response.raise_for_status()
+        break
+
     response.raise_for_status()
     data = response.json()
 

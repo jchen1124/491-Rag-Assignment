@@ -1,0 +1,420 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=pancreatic+ductal+adenocarcinoma+AND+ACSL5&page=1",
+    "retrieved_at": "2026-12-08T01:31:00.663747+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39348994",
+                "pmid": 39348994,
+                "title": "Identification of New Potential Targets for Pancreatic Ductal Adenocarcinoma by Integrated Bioinformatic Analysis.",
+                "journal": "Anticancer Res",
+                "authors": [
+                    "Li R",
+                    "Yang T",
+                    "Ren KE",
+                    "Li J",
+                    "Nagakawa Y",
+                    "Zeng Y",
+                    "Natsuyama Y",
+                    "Yi SQ"
+                ],
+                "date": "2024-10-01T00:00:00Z",
+                "doi": "10.21873/anticanres.17254",
+                "meta_date_publication": "2024 Oct",
+                "meta_volume": "44",
+                "meta_issue": "10",
+                "meta_pages": "4233-4250",
+                "score": 328.65094,
+                "text_hl": "Identification of New Potential Targets for @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>Pancreatic</m> <m>Ductal</m> <m>Adenocarcinoma</m>@@@ by Integrated Bioinformatic Analysis.",
+                "citations": {
+                    "NLM": "Li R, Yang T, Ren KE, Li J, Nagakawa Y, Zeng Y, Natsuyama Y, Yi SQ. Identification of New Potential Targets for Pancreatic Ductal Adenocarcinoma by Integrated Bioinformatic Analysis. Anticancer Res. 2024 Oct;44(10):4233-4250. PMID: 39348994",
+                    "BibTeX": "@article{39348994, title={Identification of New Potential Targets for Pancreatic Ductal Adenocarcinoma by Integrated Bioinformatic Analysis.}, author={Li R and Yang T and Ren KE and Li J and Nagakawa Y and Zeng Y and Natsuyama Y and Yi SQ}, journal={Anticancer Res}, volume={44}, number={10}, pages={4233-4250}}"
+                }
+            },
+            {
+                "_id": "38753153",
+                "pmid": 38753153,
+                "title": "Deciphering fatty acid biosynthesis-driven molecular subtypes in pancreatic ductal adenocarcinoma with prognostic insights.",
+                "journal": "Cell Oncol (Dordr)",
+                "authors": [
+                    "Xu J",
+                    "Liu M",
+                    "Xue J",
+                    "Lu P"
+                ],
+                "date": "2024-05-16T00:00:00Z",
+                "doi": "10.1007/s13402-024-00953-7",
+                "meta_date_publication": "2024 May 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 316.172,
+                "text_hl": "...PURPOSE: <m>Pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m> (PDAC) poses a significant challenge due to its high heterogeneity and aggressiveness. ",
+                "citations": {
+                    "NLM": "Xu J, Liu M, Xue J, Lu P. Deciphering fatty acid biosynthesis-driven molecular subtypes in pancreatic ductal adenocarcinoma with prognostic insights. Cell Oncol (Dordr). 2024 May 16;():. PMID: 38753153",
+                    "BibTeX": "@article{38753153, title={Deciphering fatty acid biosynthesis-driven molecular subtypes in pancreatic ductal adenocarcinoma with prognostic insights.}, author={Xu J and Liu M and Xue J and Lu P}, journal={Cell Oncol (Dordr)}}"
+                }
+            },
+            {
+                "_id": "42692137",
+                "pmid": 42692137,
+                "title": "ACSL5 drives pancreatic ductal adenocarcinoma by suppressing mitophagy and enhancing ferroptosis resistance via the JAK1-STAT1-OASL axis.",
+                "journal": "Cancer Lett",
+                "authors": [
+                    "Dong J",
+                    "Dai M",
+                    "Zhou Y",
+                    "Wu M",
+                    "Wu W",
+                    "Zhou L",
+                    "Ji Z",
+                    "Ye T",
+                    "Qin J",
+                    "Luo J",
+                    "Yu C",
+                    "Xu M"
+                ],
+                "date": "2026-09-03T00:00:00Z",
+                "doi": "10.1016/j.canlet.2026.218809",
+                "meta_date_publication": "2026 Sep 3",
+                "meta_volume": "660",
+                "meta_issue": "",
+                "meta_pages": "218809",
+                "score": 312.4367,
+                "text_hl": "@GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ drives @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ by suppressing mitophagy and enhancing ferroptosis resistance via the @GENE_JAK1 @GENE_3716 @@@JAK1@@@-@GENE_STAT1 @GENE_6772 @@@STAT1@@@-@GENE_OASL @GENE_8638 @@@OASL@@@ axis.",
+                "citations": {
+                    "NLM": "Dong J, Dai M, Zhou Y, Wu M, Wu W, Zhou L, Ji Z, Ye T, Qin J, Luo J, Yu C, Xu M. ACSL5 drives pancreatic ductal adenocarcinoma by suppressing mitophagy and enhancing ferroptosis resistance via the JAK1-STAT1-OASL axis. Cancer Lett. 2026 Sep 3;660():218809. PMID: 42692137",
+                    "BibTeX": "@article{42692137, title={ACSL5 drives pancreatic ductal adenocarcinoma by suppressing mitophagy and enhancing ferroptosis resistance via the JAK1-STAT1-OASL axis.}, author={Dong J and Dai M and Zhou Y and Wu M and Wu W and Zhou L and Ji Z and Ye T and Qin J and Luo J and Yu C and Xu M}, journal={Cancer Lett}, volume={660}, pages={218809}}"
+                }
+            },
+            {
+                "_id": "34057028",
+                "pmid": 34057028,
+                "pmcid": "PMC8993068",
+                "title": "Interrelationship between miRNA and splicing factors in pancreatic ductal adenocarcinoma",
+                "journal": "Epigenetics",
+                "authors": [
+                    "Supadmanaba IGP",
+                    "Mantini G",
+                    "Randazzo O",
+                    "Capula M",
+                    "Muller IB",
+                    "Cascioferro S",
+                    "Diana P",
+                    "Peters GJ",
+                    "Giovannetti E"
+                ],
+                "date": "2022-04-01T00:00:00Z",
+                "doi": "10.1080/15592294.2021.1916697",
+                "meta_date_publication": "2022 Apr",
+                "meta_volume": "17",
+                "meta_issue": "4",
+                "meta_pages": "381-404",
+                "score": 295.47586,
+                "text_hl": "Interrelationship between miRNA and splicing factors in @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Supadmanaba IGP, Mantini G, Randazzo O, Capula M, Muller IB, Cascioferro S, Diana P, Peters GJ, Giovannetti E. Interrelationship between miRNA and splicing factors in pancreatic ductal adenocarcinoma Epigenetics. 2022 Apr;17(4):381-404. PMID: 34057028",
+                    "BibTeX": "@article{34057028, title={Interrelationship between miRNA and splicing factors in pancreatic ductal adenocarcinoma}, author={Supadmanaba IGP and Mantini G and Randazzo O and Capula M and Muller IB and Cascioferro S and Diana P and Peters GJ and Giovannetti E}, journal={Epigenetics}, volume={17}, number={4}, pages={381-404}}"
+                }
+            },
+            {
+                "_id": "39817147",
+                "pmid": 39817147,
+                "pmcid": "PMC11664611",
+                "title": "Dysregulation of genes involved in the long-chain fatty acid transport in pancreatic ductal adenocarcinoma",
+                "journal": "World J Gastrointest Oncol",
+                "authors": [
+                    "Poenaru RC",
+                    "Milanesi E",
+                    "Niculae AM",
+                    "Dobre AM",
+                    "Vladut C",
+                    "Cioc\u00eerlan M",
+                    "Balaban DV",
+                    "Herlea V",
+                    "Dobre M",
+                    "Hinescu ME"
+                ],
+                "date": "2025-01-15T00:00:00Z",
+                "doi": "10.4251/wjgo.v17.i1.98409",
+                "meta_date_publication": "2025 Jan 15",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "98409",
+                "score": 284.69385,
+                "text_hl": "Dysregulation of genes involved in the long-chain fatty acid transport in @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@",
+                "citations": {
+                    "NLM": "Poenaru RC, Milanesi E, Niculae AM, Dobre AM, Vladut C, Cioc\u00eerlan M, Balaban DV, Herlea V, Dobre M, Hinescu ME. Dysregulation of genes involved in the long-chain fatty acid transport in pancreatic ductal adenocarcinoma World J Gastrointest Oncol. 2025 Jan 15;17(1):98409. PMID: 39817147",
+                    "BibTeX": "@article{39817147, title={Dysregulation of genes involved in the long-chain fatty acid transport in pancreatic ductal adenocarcinoma}, author={Poenaru RC and Milanesi E and Niculae AM and Dobre AM and Vladut C and Cioc\u00eerlan M and Balaban DV and Herlea V and Dobre M and Hinescu ME}, journal={World J Gastrointest Oncol}, volume={17}, number={1}, pages={98409}}"
+                }
+            },
+            {
+                "_id": "43035458",
+                "pmid": 43035458,
+                "title": "ACSL5 suppresses pancreatic cancer progression and gemcitabine resistance by regulating n-6 docosapentaenoic acid metabolism.",
+                "journal": "Cell Death Dis",
+                "authors": [
+                    "Chen Y",
+                    "Wang Z",
+                    "Zhang K",
+                    "Ge X",
+                    "Zhu J",
+                    "Wang P",
+                    "Li Z",
+                    "Wang X",
+                    "Bai D",
+                    "Xu P",
+                    "Yao J"
+                ],
+                "date": "2026-08-19T00:00:00Z",
+                "doi": "10.1038/s41419-026-09197-9",
+                "meta_date_publication": "2026 Aug 19",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 284.1022,
+                "text_hl": "@CHEMICAL_Gemcitabine @CHEMICAL_MESH:D000093542 @@@Gemcitabine@@@ (@CHEMICAL_Gemcitabine @CHEMICAL_MESH:D000093542 @@@GEM@@@) resistance remains a major challenge in @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ (@DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@PDAC@@@) treatment. ",
+                "citations": {
+                    "NLM": "Chen Y, Wang Z, Zhang K, Ge X, Zhu J, Wang P, Li Z, Wang X, Bai D, Xu P, Yao J. ACSL5 suppresses pancreatic cancer progression and gemcitabine resistance by regulating n-6 docosapentaenoic acid metabolism. Cell Death Dis. 2026 Aug 19;17(1):. PMID: 43035458",
+                    "BibTeX": "@article{43035458, title={ACSL5 suppresses pancreatic cancer progression and gemcitabine resistance by regulating n-6 docosapentaenoic acid metabolism.}, author={Chen Y and Wang Z and Zhang K and Ge X and Zhu J and Wang P and Li Z and Wang X and Bai D and Xu P and Yao J}, journal={Cell Death Dis}, volume={17}, number={1}}"
+                }
+            },
+            {
+                "_id": "36167975",
+                "pmid": 36167975,
+                "pmcid": "PMC9515086",
+                "title": "Identification and verification of CCNB1 as a potential prognostic biomarker by comprehensive analysis",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Zeng Y",
+                    "Fan R"
+                ],
+                "date": "2022-09-27T00:00:00Z",
+                "doi": "10.1038/s41598-022-20615-8",
+                "meta_date_publication": "2022 Sep 27",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "16153",
+                "score": 249.83209,
+                "text_hl": "In the present study, we selected three GEO datasets which covered 65 @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ tissues and 50 normal <m>pancreatic</m> tissues. ",
+                "citations": {
+                    "NLM": "Zeng Y, Fan R. Identification and verification of CCNB1 as a potential prognostic biomarker by comprehensive analysis Sci Rep. 2022 Sep 27;12(1):16153. PMID: 36167975",
+                    "BibTeX": "@article{36167975, title={Identification and verification of CCNB1 as a potential prognostic biomarker by comprehensive analysis}, author={Zeng Y and Fan R}, journal={Sci Rep}, volume={12}, number={1}, pages={16153}}"
+                }
+            },
+            {
+                "_id": "40216916",
+                "pmid": 40216916,
+                "pmcid": "PMC11992124",
+                "title": "Identifying and validating PLAU as a potential prognostic biomarker for PDAC",
+                "journal": "Sci Rep",
+                "authors": [
+                    "An P",
+                    "Wang J",
+                    "Fan R"
+                ],
+                "date": "2025-04-11T00:00:00Z",
+                "doi": "10.1038/s41598-025-97629-5",
+                "meta_date_publication": "2025 Apr 11",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "12515",
+                "score": 245.94055,
+                "text_hl": "@DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>Pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@",
+                "citations": {
+                    "NLM": "An P, Wang J, Fan R. Identifying and validating PLAU as a potential prognostic biomarker for PDAC Sci Rep. 2025 Apr 11;15(1):12515. PMID: 40216916",
+                    "BibTeX": "@article{40216916, title={Identifying and validating PLAU as a potential prognostic biomarker for PDAC}, author={An P and Wang J and Fan R}, journal={Sci Rep}, volume={15}, number={1}, pages={12515}}"
+                }
+            },
+            {
+                "_id": "38532888",
+                "pmid": 38532888,
+                "pmcid": "PMC10963232",
+                "title": "Whole-genome bisulfite sequencing identifies stage- and subtype-specific DNA methylation signatures in pancreatic cancer",
+                "journal": "iScience",
+                "authors": [
+                    "Wang SS",
+                    "Hall ML",
+                    "Lee E",
+                    "Kim SC",
+                    "Ramesh N",
+                    "Lee SH",
+                    "Jang JY",
+                    "Bold RJ",
+                    "Ku JL",
+                    "Hwang CI"
+                ],
+                "date": "2024-03-04T00:00:00Z",
+                "doi": "10.1016/j.isci.2024.109414",
+                "meta_date_publication": "2024 Apr 19",
+                "meta_volume": "27",
+                "meta_issue": "4",
+                "meta_pages": "109414",
+                "score": 238.20494,
+                "text_hl": "@DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>Pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ (@DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@PDAC@@@) accounts for over 90% of @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@<m>pancreatic</m> cancer@@@ cases and is the 3rd-leading cause of @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@-related deaths in the United States. ",
+                "citations": {
+                    "NLM": "Wang SS, Hall ML, Lee E, Kim SC, Ramesh N, Lee SH, Jang JY, Bold RJ, Ku JL, Hwang CI. Whole-genome bisulfite sequencing identifies stage- and subtype-specific DNA methylation signatures in pancreatic cancer iScience. 2024 Apr 19;27(4):109414. PMID: 38532888",
+                    "BibTeX": "@article{38532888, title={Whole-genome bisulfite sequencing identifies stage- and subtype-specific DNA methylation signatures in pancreatic cancer}, author={Wang SS and Hall ML and Lee E and Kim SC and Ramesh N and Lee SH and Jang JY and Bold RJ and Ku JL and Hwang CI}, journal={iScience}, volume={27}, number={4}, pages={109414}}"
+                }
+            },
+            {
+                "_id": "40501563",
+                "pmid": 40501563,
+                "pmcid": "PMC12157458",
+                "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Bhalerao N",
+                    "Ogoti Y",
+                    "Peura J",
+                    "Johnson C",
+                    "Chen Q",
+                    "Korobkina ED",
+                    "Keller FN",
+                    "Wengyn M",
+                    "Norgard RJ",
+                    "Shamber C",
+                    "Klute K",
+                    "DiMaio D",
+                    "Sellin K",
+                    "Grandgenett PM",
+                    "Li R",
+                    "Hollingsworth MA",
+                    "Guilherme A",
+                    "Czech MP",
+                    "Kremer R",
+                    "Zhu LJ",
+                    "Watson EV",
+                    "Ruscetti M",
+                    "Guertin DA",
+                    "Pitarresi JR"
+                ],
+                "date": "2025-06-07T00:00:00Z",
+                "doi": "10.1101/2025.06.03.657464",
+                "meta_date_publication": "2025 Jun 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 237.71298,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Bhalerao N, Ogoti Y, Peura J, Johnson C, Chen Q, Korobkina ED, Keller FN, Wengyn M, Norgard RJ, Shamber C, Klute K, DiMaio D, Sellin K, Grandgenett PM, Li R, Hollingsworth MA, Guilherme A, Czech MP, Kremer R, Zhu LJ, Watson EV, Ruscetti M, Guertin DA, Pitarresi JR. Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis bioRxiv. 2025 Jun 7;():. PMID: 40501563",
+                    "BibTeX": "@article{40501563, title={Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis}, author={Bhalerao N and Ogoti Y and Peura J and Johnson C and Chen Q and Korobkina ED and Keller FN and Wengyn M and Norgard RJ and Shamber C and Klute K and DiMaio D and Sellin K and Grandgenett PM and Li R and Hollingsworth MA and Guilherme A and Czech MP and Kremer R and Zhu LJ and Watson EV and Ruscetti M and Guertin DA and Pitarresi JR}, journal={bioRxiv}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Cell Death Dis",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 24
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 56,
+        "total_pages": 6
+    }
+}

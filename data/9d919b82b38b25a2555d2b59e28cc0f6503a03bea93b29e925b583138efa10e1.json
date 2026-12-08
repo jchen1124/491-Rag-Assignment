@@ -1,0 +1,474 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ozone+AND+adiponectin&page=1",
+    "retrieved_at": "2026-12-08T01:30:59.980497+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38631890",
+                "pmid": 38631890,
+                "pmcid": "PMC11023814",
+                "title": "Inconsequential role for chemerin-like receptor 1 in the manifestation of ozone-induced lung pathophysiology in male mice",
+                "journal": "Physiol Rep",
+                "authors": [
+                    "Johnston RA",
+                    "Pilkington AW 4th",
+                    "Atkins CL",
+                    "Boots TE",
+                    "Brown PL",
+                    "Jackson WT",
+                    "Spencer CY",
+                    "Siddiqui SR",
+                    "Haque IU"
+                ],
+                "date": "2024-04-01T00:00:00Z",
+                "doi": "10.14814/phy2.16008",
+                "meta_date_publication": "2024 Apr",
+                "meta_volume": "12",
+                "meta_issue": "8",
+                "meta_pages": "e16008",
+                "score": 255.73282,
+                "text_hl": "Inconsequential role for chemerin-like receptor 1 in the manifestation of @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@-induced lung pathophysiology in male mice",
+                "citations": {
+                    "NLM": "Johnston RA, Pilkington AW 4th, Atkins CL, Boots TE, Brown PL, Jackson WT, Spencer CY, Siddiqui SR, Haque IU. Inconsequential role for chemerin-like receptor 1 in the manifestation of ozone-induced lung pathophysiology in male mice Physiol Rep. 2024 Apr;12(8):e16008. PMID: 38631890",
+                    "BibTeX": "@article{38631890, title={Inconsequential role for chemerin-like receptor 1 in the manifestation of ozone-induced lung pathophysiology in male mice}, author={Johnston RA and Pilkington AW 4th and Atkins CL and Boots TE and Brown PL and Jackson WT and Spencer CY and Siddiqui SR and Haque IU}, journal={Physiol Rep}, volume={12}, number={8}, pages={e16008}}"
+                }
+            },
+            {
+                "_id": "34445677",
+                "pmid": 34445677,
+                "pmcid": "PMC8396527",
+                "title": "Adiponectin and Asthma: Knowns, Unknowns and Controversies",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Otelea MR",
+                    "Arghir OC",
+                    "Zugravu C",
+                    "Rascu A"
+                ],
+                "date": "2021-08-20T00:00:00Z",
+                "doi": "10.3390/ijms22168971",
+                "meta_date_publication": "2021 Aug 20",
+                "meta_volume": "22",
+                "meta_issue": "16",
+                "meta_pages": "",
+                "score": 244.4658,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ and @DISEASE_Asthma @DISEASE_MESH:D001249 @@@Asthma@@@: Knowns, Unknowns and Controversies",
+                "citations": {
+                    "NLM": "Otelea MR, Arghir OC, Zugravu C, Rascu A. Adiponectin and Asthma: Knowns, Unknowns and Controversies Int J Mol Sci. 2021 Aug 20;22(16):. PMID: 34445677",
+                    "BibTeX": "@article{34445677, title={Adiponectin and Asthma: Knowns, Unknowns and Controversies}, author={Otelea MR and Arghir OC and Zugravu C and Rascu A}, journal={Int J Mol Sci}, volume={22}, number={16}}"
+                }
+            },
+            {
+                "_id": "39488293",
+                "pmid": 39488293,
+                "title": "Exposure to air pollution is associated with adipokines in midlife women: The Study of Women's Health Across the Nation.",
+                "journal": "Sci Total Environ",
+                "authors": [
+                    "Wang X",
+                    "Karvonen-Gutierrez CA",
+                    "Mancuso P",
+                    "Gold EB",
+                    "Derby CA",
+                    "Kravitz HM",
+                    "Greendale G",
+                    "Wu X",
+                    "Ebisu K",
+                    "Schwartz J",
+                    "Park SK"
+                ],
+                "date": "2024-11-05T00:00:00Z",
+                "doi": "10.1016/j.scitotenv.2024.177334",
+                "meta_date_publication": "2024 Nov 5",
+                "meta_volume": "956",
+                "meta_issue": "",
+                "meta_pages": "177334",
+                "score": 243.11548,
+                "text_hl": "This study examined the associations between ambient air pollution exposure, including fine particulate matter (PM2.5), @CHEMICAL_Nitrogen_Dioxide @CHEMICAL_MESH:D009585 @@@nitrogen dioxide@@@ (@CHEMICAL_Nitrogen_Dioxide @CHEMICAL_MESH:D009585 @@@NO2@@@), and @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ (@CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@O3@@@), with serum levels of high molecular weight (HMW) @GENE_ADIPOQ @GENE_9370 @@@<m>adiponectin</m>@@@, @GENE_LEP @GENE_3952 @@@leptin@@@, and soluble leptin receptors (sOB-R) in midlife @SPECIES_9606 @@@women@@@. ",
+                "citations": {
+                    "NLM": "Wang X, Karvonen-Gutierrez CA, Mancuso P, Gold EB, Derby CA, Kravitz HM, Greendale G, Wu X, Ebisu K, Schwartz J, Park SK. Exposure to air pollution is associated with adipokines in midlife women: The Study of Women's Health Across the Nation. Sci Total Environ. 2024 Nov 5;956():177334. PMID: 39488293",
+                    "BibTeX": "@article{39488293, title={Exposure to air pollution is associated with adipokines in midlife women: The Study of Women's Health Across the Nation.}, author={Wang X and Karvonen-Gutierrez CA and Mancuso P and Gold EB and Derby CA and Kravitz HM and Greendale G and Wu X and Ebisu K and Schwartz J and Park SK}, journal={Sci Total Environ}, volume={956}, pages={177334}}"
+                }
+            },
+            {
+                "_id": "36283092",
+                "pmid": 36283092,
+                "title": "Interleukin-11 receptor subunit alpha-1 is required for maximal airway responsiveness to methacholine after acute exposure to ozone.",
+                "journal": "Am J Physiol Regul Integr Comp Physiol",
+                "authors": [
+                    "Johnston RA",
+                    "Atkins CL",
+                    "Siddiqui SR",
+                    "Jackson WT",
+                    "Mitchell NC",
+                    "Spencer CY",
+                    "Pilkington AW 4th",
+                    "Kashon ML",
+                    "Haque IU"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.1152/ajpregu.00213.2022",
+                "meta_date_publication": "2022 Dec 1",
+                "meta_volume": "323",
+                "meta_issue": "6",
+                "meta_pages": "R921-R934",
+                "score": 242.72545,
+                "text_hl": "@GENE_IL11RA1 @GENE_16157 @@@Interleukin-11 receptor subunit alpha-1@@@ is required for maximal airway responsiveness to @CHEMICAL_Methacholine_Chloride @CHEMICAL_MESH:D016210 @@@methacholine@@@ after acute exposure to @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@.",
+                "citations": {
+                    "NLM": "Johnston RA, Atkins CL, Siddiqui SR, Jackson WT, Mitchell NC, Spencer CY, Pilkington AW 4th, Kashon ML, Haque IU. Interleukin-11 receptor subunit alpha-1 is required for maximal airway responsiveness to methacholine after acute exposure to ozone. Am J Physiol Regul Integr Comp Physiol. 2022 Dec 1;323(6):R921-R934. PMID: 36283092",
+                    "BibTeX": "@article{36283092, title={Interleukin-11 receptor subunit alpha-1 is required for maximal airway responsiveness to methacholine after acute exposure to ozone.}, author={Johnston RA and Atkins CL and Siddiqui SR and Jackson WT and Mitchell NC and Spencer CY and Pilkington AW 4th and Kashon ML and Haque IU}, journal={Am J Physiol Regul Integr Comp Physiol}, volume={323}, number={6}, pages={R921-R934}}"
+                }
+            },
+            {
+                "_id": "38123091",
+                "pmid": 38123091,
+                "title": "Long-term exposure to ambient air pollution and inflammatory response in the KORA study.",
+                "journal": "Sci Total Environ",
+                "authors": [
+                    "Vogli M",
+                    "Peters A",
+                    "Wolf K",
+                    "Thorand B",
+                    "Herder C",
+                    "Koenig W",
+                    "Cyrys J",
+                    "Maestri E",
+                    "Marmiroli N",
+                    "Karrasch S",
+                    "Zhang S",
+                    "Pickford R"
+                ],
+                "date": "2024-02-20T00:00:00Z",
+                "doi": "10.1016/j.scitotenv.2023.169416",
+                "meta_date_publication": "2024 Feb 20",
+                "meta_volume": "912",
+                "meta_issue": "",
+                "meta_pages": "169416",
+                "score": 235.90549,
+                "text_hl": "@GENE_ADIPOQ @GENE_9370 @@@<m>Adiponectin</m>@@@ decreased by -2.53 % (-4.78; -0.24) per 1 IQR (1.4 mug/m3) increase of PM2.5. ",
+                "citations": {
+                    "NLM": "Vogli M, Peters A, Wolf K, Thorand B, Herder C, Koenig W, Cyrys J, Maestri E, Marmiroli N, Karrasch S, Zhang S, Pickford R. Long-term exposure to ambient air pollution and inflammatory response in the KORA study. Sci Total Environ. 2024 Feb 20;912():169416. PMID: 38123091",
+                    "BibTeX": "@article{38123091, title={Long-term exposure to ambient air pollution and inflammatory response in the KORA study.}, author={Vogli M and Peters A and Wolf K and Thorand B and Herder C and Koenig W and Cyrys J and Maestri E and Marmiroli N and Karrasch S and Zhang S and Pickford R}, journal={Sci Total Environ}, volume={912}, pages={169416}}"
+                }
+            },
+            {
+                "_id": "39471666",
+                "pmid": 39471666,
+                "title": "Exercise in ozone-polluted air evokes pathological cardiac hypertrophy via up-regulation of nuclear lncRNA EYA4-au1 and recruiting Med11 to activating EYA4/p27kip1/CK2alpha/HDAC2 cascade.",
+                "journal": "Ecotoxicol Environ Saf",
+                "authors": [
+                    "Zhao J",
+                    "Gong F",
+                    "Yang Q",
+                    "Yang R",
+                    "Yan Z",
+                    "Xi Z",
+                    "Li K",
+                    "Lai W",
+                    "Shi Y",
+                    "Lin B",
+                    "Yan J",
+                    "Liu X"
+                ],
+                "date": "2024-10-28T00:00:00Z",
+                "doi": "10.1016/j.ecoenv.2024.117264",
+                "meta_date_publication": "2024 Oct 28",
+                "meta_volume": "287",
+                "meta_issue": "",
+                "meta_pages": "117264",
+                "score": 235.46129,
+                "text_hl": "Exercise in @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@-polluted air evokes pathological @DISEASE_Cardiomegaly @DISEASE_MESH:D006332 @@@cardiac hypertrophy@@@ via up-regulation of nuclear lncRNA EYA4-au1 and recruiting @GENE_MED11 @GENE_400569 @@@Med11@@@ to activating @GENE_EYA4 @GENE_2070 @@@EYA4@@@/@GENE_CDKN1B @GENE_1027 @@@p27kip1@@@/@GENE_CSNK2A2 @GENE_1459 @@@CK2alpha@@@/@GENE_HDAC2 @GENE_3066 @@@HDAC2@@@ cascade.",
+                "citations": {
+                    "NLM": "Zhao J, Gong F, Yang Q, Yang R, Yan Z, Xi Z, Li K, Lai W, Shi Y, Lin B, Yan J, Liu X. Exercise in ozone-polluted air evokes pathological cardiac hypertrophy via up-regulation of nuclear lncRNA EYA4-au1 and recruiting Med11 to activating EYA4/p27kip1/CK2alpha/HDAC2 cascade. Ecotoxicol Environ Saf. 2024 Oct 28;287():117264. PMID: 39471666",
+                    "BibTeX": "@article{39471666, title={Exercise in ozone-polluted air evokes pathological cardiac hypertrophy via up-regulation of nuclear lncRNA EYA4-au1 and recruiting Med11 to activating EYA4/p27kip1/CK2alpha/HDAC2 cascade.}, author={Zhao J and Gong F and Yang Q and Yang R and Yan Z and Xi Z and Li K and Lai W and Shi Y and Lin B and Yan J and Liu X}, journal={Ecotoxicol Environ Saf}, volume={287}, pages={117264}}"
+                }
+            },
+            {
+                "_id": "35207557",
+                "pmid": 35207557,
+                "pmcid": "PMC8877211",
+                "title": "The Potential Role of Nutrition in Lung Cancer Establishment and Progression",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Porro C",
+                    "La Torre ME",
+                    "Tartaglia N",
+                    "Benameur T",
+                    "Santini M",
+                    "Ambrosi A",
+                    "Messina G",
+                    "Cibelli G",
+                    "Fiorelli A",
+                    "Polito R",
+                    "Messina G"
+                ],
+                "date": "2022-02-12T00:00:00Z",
+                "doi": "10.3390/life12020270",
+                "meta_date_publication": "2022 Feb 12",
+                "meta_volume": "12",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 234.12012,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Porro C, La Torre ME, Tartaglia N, Benameur T, Santini M, Ambrosi A, Messina G, Cibelli G, Fiorelli A, Polito R, Messina G. The Potential Role of Nutrition in Lung Cancer Establishment and Progression Life (Basel). 2022 Feb 12;12(2):. PMID: 35207557",
+                    "BibTeX": "@article{35207557, title={The Potential Role of Nutrition in Lung Cancer Establishment and Progression}, author={Porro C and La Torre ME and Tartaglia N and Benameur T and Santini M and Ambrosi A and Messina G and Cibelli G and Fiorelli A and Polito R and Messina G}, journal={Life (Basel)}, volume={12}, number={2}}"
+                }
+            },
+            {
+                "_id": "35305663",
+                "pmid": 35305663,
+                "pmcid": "PMC8933931",
+                "title": "Near-roadway air pollution, immune cells and adipokines among obese young adults",
+                "journal": "Environ Health",
+                "authors": [
+                    "Rahman MM",
+                    "Liu FF",
+                    "Eckel SP",
+                    "Sankaranarayanan I",
+                    "Shafiei-Jahani P",
+                    "Howard E",
+                    "Baronikian L",
+                    "Sattler F",
+                    "Lurmann FW",
+                    "Allayee H",
+                    "Akbari O",
+                    "McConnell R"
+                ],
+                "date": "2022-03-19T00:00:00Z",
+                "doi": "10.1186/s12940-022-00842-2",
+                "meta_date_publication": "2022 Mar 19",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "36",
+                "score": 228.09909,
+                "text_hl": "@GENE_LEP @GENE_3952 @@@Leptin@@@ and <m>adiponectin</m>",
+                "citations": {
+                    "NLM": "Rahman MM, Liu FF, Eckel SP, Sankaranarayanan I, Shafiei-Jahani P, Howard E, Baronikian L, Sattler F, Lurmann FW, Allayee H, Akbari O, McConnell R. Near-roadway air pollution, immune cells and adipokines among obese young adults Environ Health. 2022 Mar 19;21(1):36. PMID: 35305663",
+                    "BibTeX": "@article{35305663, title={Near-roadway air pollution, immune cells and adipokines among obese young adults}, author={Rahman MM and Liu FF and Eckel SP and Sankaranarayanan I and Shafiei-Jahani P and Howard E and Baronikian L and Sattler F and Lurmann FW and Allayee H and Akbari O and McConnell R}, journal={Environ Health}, volume={21}, number={1}, pages={36}}"
+                }
+            },
+            {
+                "_id": "37170229",
+                "pmid": 37170229,
+                "pmcid": "PMC10176779",
+                "title": "Research efficacy of gaseous ozone therapy as an adjuvant to periodontal treatment on oxidative stress mediators in patients with type 2 diabetes: a randomized clinical trial",
+                "journal": "BMC Oral Health",
+                "authors": [
+                    "Rapone B",
+                    "Ferrara E",
+                    "Qorri E",
+                    "Inchingolo F",
+                    "Isola G",
+                    "Dongiovanni P",
+                    "Tartaglia GM",
+                    "Scarano A"
+                ],
+                "date": "2023-05-11T00:00:00Z",
+                "doi": "10.1186/s12903-023-02985-1",
+                "meta_date_publication": "2023 May 11",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "278",
+                "score": 227.96664,
+                "text_hl": "Some studies have demonstrated the antioxidant effect of @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ application in topical form (subgingival @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ irrigation, topical gaseous @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ application) in delaying the progress of @DISEASE_Periodontitis @DISEASE_MESH:D010518 @@@periodontitis@@@ reporting mixed results, but periodontal use is still poor investigated. ",
+                "citations": {
+                    "NLM": "Rapone B, Ferrara E, Qorri E, Inchingolo F, Isola G, Dongiovanni P, Tartaglia GM, Scarano A. Research efficacy of gaseous ozone therapy as an adjuvant to periodontal treatment on oxidative stress mediators in patients with type 2 diabetes: a randomized clinical trial BMC Oral Health. 2023 May 11;23(1):278. PMID: 37170229",
+                    "BibTeX": "@article{37170229, title={Research efficacy of gaseous ozone therapy as an adjuvant to periodontal treatment on oxidative stress mediators in patients with type 2 diabetes: a randomized clinical trial}, author={Rapone B and Ferrara E and Qorri E and Inchingolo F and Isola G and Dongiovanni P and Tartaglia GM and Scarano A}, journal={BMC Oral Health}, volume={23}, number={1}, pages={278}}"
+                }
+            },
+            {
+                "_id": "34948451",
+                "pmid": 34948451,
+                "pmcid": "PMC8707337",
+                "title": "Regulatory Peptides in Asthma",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Kaczy\u0144ska K",
+                    "Zaj\u0105c D",
+                    "Wojciechowski P",
+                    "Jampolska M"
+                ],
+                "date": "2021-12-20T00:00:00Z",
+                "doi": "10.3390/ijms222413656",
+                "meta_date_publication": "2021 Dec 20",
+                "meta_volume": "22",
+                "meta_issue": "24",
+                "meta_pages": "",
+                "score": 227.22067,
+                "text_hl": "...3.1. <m>Adiponectin</m>",
+                "citations": {
+                    "NLM": "Kaczy\u0144ska K, Zaj\u0105c D, Wojciechowski P, Jampolska M. Regulatory Peptides in Asthma Int J Mol Sci. 2021 Dec 20;22(24):. PMID: 34948451",
+                    "BibTeX": "@article{34948451, title={Regulatory Peptides in Asthma}, author={Kaczy\u0144ska K and Zaj\u0105c D and Wojciechowski P and Jampolska M}, journal={Int J Mol Sci}, volume={22}, number={24}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Front Endocrinol (Lausanne)",
+                        "type": "int",
+                        "value": 6
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 231
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 235,
+        "total_pages": 24
+    }
+}

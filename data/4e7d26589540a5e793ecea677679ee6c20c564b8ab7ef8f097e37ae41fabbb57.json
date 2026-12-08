@@ -1,0 +1,400 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=metformin+AND+miR-151a&page=1",
+    "retrieved_at": "2026-12-08T01:30:49.287158+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38891870",
+                "pmid": 38891870,
+                "title": "MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program.",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Lewis KA",
+                    "Stroebel BM",
+                    "Zhang L",
+                    "Aouizerat B",
+                    "Mattis AN",
+                    "Flowers E"
+                ],
+                "date": "2024-05-23T00:00:00Z",
+                "doi": "10.3390/ijms25115684",
+                "meta_date_publication": "2024 May 23",
+                "meta_volume": "25",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 290.4845,
+                "text_hl": "Participants were obese, normotensive, prediabetic, and dyslipidemic. Change in 12 <m>miR</m> levels from baseline to 2 years was significantly different in the @CHEMICAL_Metformin @CHEMICAL_MESH:D008687 @@@<m>metformin</m>@@@ group compared with placebo after adjusting for multiple comparisons: six (let-7c-5p, @GENE_MIR151A @GENE_442893 @@@<m>miR</m>-<m>151a</m>@@@-3p, @GENE_MIR17 @GENE_406952 @@@<m>miR</m>-17-@@@5p, @GENE_MIR20B @GENE_574032 @@@<m>miR</m>-20b@@@-5p, @GENE_MIR29B1 @GENE_407024 @@@<m>miR</m>-29b-@@@3p, and @GENE_MIR935 @GENE_100126325 @@@<m>miR</m>-93-5p@@@) were significantly upregulated and six (@GENE_MIR130B @GENE_406920 @@@<m>miR</m>-130b-@@@3p, @GENE_MIR22 @GENE_407004 @@@<m>miR</m>-22-@@@3p, @GENE_MIR222 @GENE_407007 @@@<m>miR</m>-222-@@@3p, @GENE_MIR320A @GENE_407037 @@@<m>miR</m>-320a-@@@3p, <m>miR</m>-320c, <m>miR</m>-92a-3p) were significantly downregulated in the @CHEMICAL_Metformin @CHEMICAL_MESH:D008687 @@@<m>metformin</m>@@@ group. ",
+                "citations": {
+                    "NLM": "Lewis KA, Stroebel BM, Zhang L, Aouizerat B, Mattis AN, Flowers E. MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program. Int J Mol Sci. 2024 May 23;25(11):. PMID: 38891870",
+                    "BibTeX": "@article{38891870, title={MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program.}, author={Lewis KA and Stroebel BM and Zhang L and Aouizerat B and Mattis AN and Flowers E}, journal={Int J Mol Sci}, volume={25}, number={11}}"
+                }
+            },
+            {
+                "_id": "38313262",
+                "pmid": 38313262,
+                "pmcid": "PMC10836103",
+                "title": " MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program ",
+                "journal": "Res Sq",
+                "authors": [
+                    "Lewis KA",
+                    "Stroebel B",
+                    "Zhang L",
+                    "Aouizerat B",
+                    "Mattis A",
+                    "Flowers E"
+                ],
+                "date": "2024-01-16T00:00:00Z",
+                "doi": "10.21203/rs.3.rs-3846347/v1",
+                "meta_date_publication": "2024 Jan 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 287.38608,
+                "text_hl": "Participants were @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obese@@@, normotensive, prediabetic, and dyslipidemic. Change in 12 <m>miR</m> levels from baseline to 2 years was significantly different in the @CHEMICAL_Metformin @CHEMICAL_MESH:D008687 @@@<m>metformin</m>@@@ group compared with placebo after adjusting for multiple comparisons: six (let-7c-5p, @GENE_MIR151A @GENE_442893 @@@<m>miR</m>-<m>151a</m>@@@-3p, @GENE_MIR17 @GENE_406952 @@@<m>miR</m>-17-@@@5p, @GENE_MIR20B @GENE_574032 @@@<m>miR</m>-20b@@@-5p, @GENE_MIR29B1 @GENE_407024 @@@<m>miR</m>-29b-@@@3p, and @GENE_MIR935 @GENE_100126325 @@@<m>miR</m>-93-5p@@@) were significantly upregulated and six (@GENE_MIR130B @GENE_406920 @@@<m>miR</m>-130b-@@@3p, @GENE_MIR22 @GENE_407004 @@@<m>miR</m>-22-@@@3p, @GENE_MIR222 @GENE_407007 @@@<m>miR</m>-222-@@@3p, @GENE_MIR320A @GENE_407037 @@@<m>miR</m>-320a-@@@3p, <m>miR</m>-320c, <m>miR</m>-92a-3p) were significantly downregulated in the @CHEMICAL_Metformin @CHEMICAL_MESH:D008687 @@@<m>metformin</m>@@@ group. ",
+                "citations": {
+                    "NLM": "Lewis KA, Stroebel B, Zhang L, Aouizerat B, Mattis A, Flowers E.  MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program  Res Sq. 2024 Jan 16;():. PMID: 38313262",
+                    "BibTeX": "@article{38313262, title={ MicroRNAs Associated with Metformin Treatment in the Diabetes Prevention Program }, author={Lewis KA and Stroebel B and Zhang L and Aouizerat B and Mattis A and Flowers E}, journal={Res Sq}}"
+                }
+            },
+            {
+                "_id": "38541714",
+                "pmid": 38541714,
+                "pmcid": "PMC10971939",
+                "title": "Lifestyle-Driven Variations in Nutrimiromic MicroRNA Expression Patterns across and beyond Genders",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Pointner A",
+                    "Krammer UDB",
+                    "Tomeva E",
+                    "Magnet U",
+                    "Hippe B",
+                    "Jacob U",
+                    "Haslberger AG"
+                ],
+                "date": "2024-03-15T00:00:00Z",
+                "doi": "10.3390/life14030390",
+                "meta_date_publication": "2024 Mar 15",
+                "meta_volume": "14",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 251.57283,
+                "text_hl": "However, only @GENE_MIR151A @GENE_442893 @@@<m>miR</m>-<m>151a</m>@@@ showed a significant positive bias towards females (p = 0.002). ",
+                "citations": {
+                    "NLM": "Pointner A, Krammer UDB, Tomeva E, Magnet U, Hippe B, Jacob U, Haslberger AG. Lifestyle-Driven Variations in Nutrimiromic MicroRNA Expression Patterns across and beyond Genders Life (Basel). 2024 Mar 15;14(3):. PMID: 38541714",
+                    "BibTeX": "@article{38541714, title={Lifestyle-Driven Variations in Nutrimiromic MicroRNA Expression Patterns across and beyond Genders}, author={Pointner A and Krammer UDB and Tomeva E and Magnet U and Hippe B and Jacob U and Haslberger AG}, journal={Life (Basel)}, volume={14}, number={3}}"
+                }
+            },
+            {
+                "_id": "37511248",
+                "pmid": 37511248,
+                "pmcid": "PMC10380838",
+                "title": "The Role of miRNAs in the Development, Proliferation, and Progression of Endometrial Cancer",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Bogaczyk A",
+                    "Zawlik I",
+                    "Zuzak T",
+                    "Kluz M",
+                    "Potocka N",
+                    "Kluz T"
+                ],
+                "date": "2023-07-15T00:00:00Z",
+                "doi": "10.3390/ijms241411489",
+                "meta_date_publication": "2023 Jul 15",
+                "meta_volume": "24",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 233.66219,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Bogaczyk A, Zawlik I, Zuzak T, Kluz M, Potocka N, Kluz T. The Role of miRNAs in the Development, Proliferation, and Progression of Endometrial Cancer Int J Mol Sci. 2023 Jul 15;24(14):. PMID: 37511248",
+                    "BibTeX": "@article{37511248, title={The Role of miRNAs in the Development, Proliferation, and Progression of Endometrial Cancer}, author={Bogaczyk A and Zawlik I and Zuzak T and Kluz M and Potocka N and Kluz T}, journal={Int J Mol Sci}, volume={24}, number={14}}"
+                }
+            },
+            {
+                "_id": "38336726",
+                "pmid": 38336726,
+                "pmcid": "PMC10858495",
+                "title": "Circulating exosomal mir-16-2-3p is associated with coronary microvascular dysfunction in diabetes through regulating the fatty acid degradation of endothelial cells",
+                "journal": "Cardiovasc Diabetol",
+                "authors": [
+                    "Liu Y",
+                    "Zhong C",
+                    "Chen S",
+                    "Xue Y",
+                    "Wei Z",
+                    "Dong L",
+                    "Kang L"
+                ],
+                "date": "2024-02-09T00:00:00Z",
+                "doi": "10.1186/s12933-024-02142-0",
+                "meta_date_publication": "2024 Feb 9",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "60",
+                "score": 209.53172,
+                "text_hl": "DM\tDM-CMD\tDM-CAD\t \tRank\tmiRNAs\tAverage\tRank\tmiRNAs\tAverage\tRank\tmiRNAs\tAverage\t \t1\thsa-let-7b-5p\t13892.72\t1\thsa-let-7b-5p\t12190.69\t1\thsa-let-7b-5p\t13206.47\t \t2\thsa-<m>miR</m>-<m>151a</m>-3p\t8926.46\t2\thsa-<m>miR</m>-<m>151a</m>-3p\t7696.053\t2\thsa-<m>miR</m>-486-5p\t8661.416\t \t3\thsa-let-7a-5p\t6584.443\t3\thsa-<m>miR</m>-486-5p\t6684.649\t3\thsa-<m>miR</m>-<m>151a</m>-3p\t7963.141\t \t4\thsa-<m>miR</m>-486-5p\t6175.946\t4\thsa-<m>miR</m>-423-5p\t3654.069\t4\thsa-<m>miR</m>-423-5p\t4528.686\t \t5\thsa-<m>miR</m>-423-5p\t3260.354\t5\thsa-<m>miR</m>-10b-5p\t1959.278\t5\thsa-let-7a-5p\t2199.651\t \t6\thsa-let-7f-5p\t1876.894\t6\thsa-let-7a-5p\t1545.363\t6\thsa-<m>miR</m>-122-5p\t1886.831\t \t7\thsa-<m>miR</m>-148a-3p\t1819.63\t7\thsa-<m>miR</m>-148a-3p\t1279.185\t7\thsa-<m>miR</m>-10b-5p\t1620.325\t \t8\thsa-<m>miR</m>-451a\t991.2441\t8\thsa-<m>miR</m>-10a-5p\t1098.301\t8\thsa-<m>miR</m>-148a-3p\t1298.461\t \t9\thsa-<m>miR</m>-10b-5p\t986.6856\t9\thsa-<m>miR</m>-122-5p\t736.9085\t9\thsa-<m>miR</m>-92a-3p\t760.4896\t \t10\thsa-<m>miR</m>-10a-5p\t507.1821\t10\thsa-<m>miR</m>-92a-3p\t630.8218\t10\thsa-<m>miR</m>-10a-5p\t580.172\t \t",
+                "citations": {
+                    "NLM": "Liu Y, Zhong C, Chen S, Xue Y, Wei Z, Dong L, Kang L. Circulating exosomal mir-16-2-3p is associated with coronary microvascular dysfunction in diabetes through regulating the fatty acid degradation of endothelial cells Cardiovasc Diabetol. 2024 Feb 9;23(1):60. PMID: 38336726",
+                    "BibTeX": "@article{38336726, title={Circulating exosomal mir-16-2-3p is associated with coronary microvascular dysfunction in diabetes through regulating the fatty acid degradation of endothelial cells}, author={Liu Y and Zhong C and Chen S and Xue Y and Wei Z and Dong L and Kang L}, journal={Cardiovasc Diabetol}, volume={23}, number={1}, pages={60}}"
+                }
+            },
+            {
+                "_id": "37510186",
+                "pmid": 37510186,
+                "pmcid": "PMC10377827",
+                "title": "From Euglycemia to Recent Onset of Type 2 Diabetes Mellitus: A Proof-of-Concept Study on Circulating microRNA Profiling Reveals Distinct, and Early microRNA Signatures",
+                "journal": "Diagnostics (Basel)",
+                "authors": [
+                    "Greco M",
+                    "Mirabelli M",
+                    "Salatino A",
+                    "Accattato F",
+                    "Aiello V",
+                    "Brunetti FS",
+                    "Chiefari E",
+                    "Pullano SA",
+                    "Fiorillo AS",
+                    "Foti DP",
+                    "Brunetti A"
+                ],
+                "date": "2023-07-21T00:00:00Z",
+                "doi": "10.3390/diagnostics13142443",
+                "meta_date_publication": "2023 Jul 21",
+                "meta_volume": "13",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 209.29413,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Greco M, Mirabelli M, Salatino A, Accattato F, Aiello V, Brunetti FS, Chiefari E, Pullano SA, Fiorillo AS, Foti DP, Brunetti A. From Euglycemia to Recent Onset of Type 2 Diabetes Mellitus: A Proof-of-Concept Study on Circulating microRNA Profiling Reveals Distinct, and Early microRNA Signatures Diagnostics (Basel). 2023 Jul 21;13(14):. PMID: 37510186",
+                    "BibTeX": "@article{37510186, title={From Euglycemia to Recent Onset of Type 2 Diabetes Mellitus: A Proof-of-Concept Study on Circulating microRNA Profiling Reveals Distinct, and Early microRNA Signatures}, author={Greco M and Mirabelli M and Salatino A and Accattato F and Aiello V and Brunetti FS and Chiefari E and Pullano SA and Fiorillo AS and Foti DP and Brunetti A}, journal={Diagnostics (Basel)}, volume={13}, number={14}}"
+                }
+            },
+            {
+                "_id": "39802949",
+                "pmid": 39802949,
+                "pmcid": "PMC11724354",
+                "title": "Overcoming drug resistance through extracellular vesicle-based drug delivery system in cancer treatment",
+                "journal": "Cancer Drug Resist",
+                "authors": [
+                    "Zheng L",
+                    "Chang R",
+                    "Liang B",
+                    "Wang Y",
+                    "Zhu Y",
+                    "Jia Z",
+                    "Fan J",
+                    "Zhang Z",
+                    "Du B",
+                    "Kong D"
+                ],
+                "date": "2024-12-12T00:00:00Z",
+                "doi": "10.20517/cdr.2024.107",
+                "meta_date_publication": "2024",
+                "meta_volume": "7",
+                "meta_issue": "",
+                "meta_pages": "50",
+                "score": 208.87024,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Zheng L, Chang R, Liang B, Wang Y, Zhu Y, Jia Z, Fan J, Zhang Z, Du B, Kong D. Overcoming drug resistance through extracellular vesicle-based drug delivery system in cancer treatment Cancer Drug Resist. 2024;7():50. PMID: 39802949",
+                    "BibTeX": "@article{39802949, title={Overcoming drug resistance through extracellular vesicle-based drug delivery system in cancer treatment}, author={Zheng L and Chang R and Liang B and Wang Y and Zhu Y and Jia Z and Fan J and Zhang Z and Du B and Kong D}, journal={Cancer Drug Resist}, volume={7}, pages={50}}"
+                }
+            },
+            {
+                "_id": "34620234",
+                "pmid": 34620234,
+                "pmcid": "PMC8499475",
+                "title": "Therapeutic effects of mesenchymal stem cells-derived extracellular vesicles' miRNAs on retinal regeneration: a review",
+                "journal": "Stem Cell Res Ther",
+                "authors": [
+                    "Rajool Dezfuly A",
+                    "Safaee A",
+                    "Salehi H"
+                ],
+                "date": "2021-10-07T00:00:00Z",
+                "doi": "10.1186/s13287-021-02588-z",
+                "meta_date_publication": "2021 Oct 7",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "530",
+                "score": 208.33142,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Rajool Dezfuly A, Safaee A, Salehi H. Therapeutic effects of mesenchymal stem cells-derived extracellular vesicles' miRNAs on retinal regeneration: a review Stem Cell Res Ther. 2021 Oct 7;12(1):530. PMID: 34620234",
+                    "BibTeX": "@article{34620234, title={Therapeutic effects of mesenchymal stem cells-derived extracellular vesicles' miRNAs on retinal regeneration: a review}, author={Rajool Dezfuly A and Safaee A and Salehi H}, journal={Stem Cell Res Ther}, volume={12}, number={1}, pages={530}}"
+                }
+            },
+            {
+                "_id": "38566996",
+                "pmid": 38566996,
+                "pmcid": "PMC10985148",
+                "title": "Exploring the role of exosomal MicroRNAs as potential biomarkers in preeclampsia",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Shan Y",
+                    "Hou B",
+                    "Wang J",
+                    "Chen A",
+                    "Liu S"
+                ],
+                "date": "2024-03-19T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1385950",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1385950",
+                "score": 207.86632,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Shan Y, Hou B, Wang J, Chen A, Liu S. Exploring the role of exosomal MicroRNAs as potential biomarkers in preeclampsia Front Immunol. 2024;15():1385950. PMID: 38566996",
+                    "BibTeX": "@article{38566996, title={Exploring the role of exosomal MicroRNAs as potential biomarkers in preeclampsia}, author={Shan Y and Hou B and Wang J and Chen A and Liu S}, journal={Front Immunol}, volume={15}, pages={1385950}}"
+                }
+            },
+            {
+                "_id": "34692698",
+                "pmid": 34692698,
+                "pmcid": "PMC8529124",
+                "title": "The Role of MicroRNAs in Therapeutic Resistance of Malignant Primary Brain Tumors",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Gareev I",
+                    "Beylerli O",
+                    "Liang Y",
+                    "Xiang H",
+                    "Liu C",
+                    "Xu X",
+                    "Yuan C",
+                    "Ahmad A",
+                    "Yang G"
+                ],
+                "date": "2021-10-07T00:00:00Z",
+                "doi": "10.3389/fcell.2021.740303",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "740303",
+                "score": 207.8358,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Gareev I, Beylerli O, Liang Y, Xiang H, Liu C, Xu X, Yuan C, Ahmad A, Yang G. The Role of MicroRNAs in Therapeutic Resistance of Malignant Primary Brain Tumors Front Cell Dev Biol. 2021;9():740303. PMID: 34692698",
+                    "BibTeX": "@article{34692698, title={The Role of MicroRNAs in Therapeutic Resistance of Malignant Primary Brain Tumors}, author={Gareev I and Beylerli O and Liang Y and Xiang H and Liu C and Xu X and Yuan C and Ahmad A and Yang G}, journal={Front Cell Dev Biol}, volume={9}, pages={740303}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Pharmaceutics",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Adv Sci (Weinh)",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 36,
+        "total_pages": 4
+    }
+}

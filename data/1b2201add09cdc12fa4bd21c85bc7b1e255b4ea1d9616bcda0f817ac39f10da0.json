@@ -1,0 +1,483 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=DDX3X&page=1",
+    "retrieved_at": "2026-12-08T01:30:48.739554+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35874614",
+                "pmid": 35874614,
+                "pmcid": "PMC9299366",
+                "title": "A Dual Role of DDX3X in dsRNA-Derived Innate Immune Signaling",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Kwon J",
+                    "Choi H",
+                    "Han C"
+                ],
+                "date": "2022-07-06T00:00:00Z",
+                "doi": "10.3389/fmolb.2022.912727",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "912727",
+                "score": 278.51752,
+                "text_hl": "A Dual Role of @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ in dsRNA-Derived Innate Immune Signaling",
+                "citations": {
+                    "NLM": "Kwon J, Choi H, Han C. A Dual Role of DDX3X in dsRNA-Derived Innate Immune Signaling Front Mol Biosci. 2022;9():912727. PMID: 35874614",
+                    "BibTeX": "@article{35874614, title={A Dual Role of DDX3X in dsRNA-Derived Innate Immune Signaling}, author={Kwon J and Choi H and Han C}, journal={Front Mol Biosci}, volume={9}, pages={912727}}"
+                }
+            },
+            {
+                "_id": "36393867",
+                "pmid": 36393867,
+                "pmcid": "PMC9642913",
+                "title": "The human DEAD-box helicase DDX3X as a regulator of mRNA translation",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Ryan CS",
+                    "Schr\u00f6der M"
+                ],
+                "date": "2022-10-25T00:00:00Z",
+                "doi": "10.3389/fcell.2022.1033684",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "1033684",
+                "score": 277.4325,
+                "text_hl": "The @SPECIES_9606 @@@human@@@ DEAD-box helicase @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ as a regulator of mRNA translation",
+                "citations": {
+                    "NLM": "Ryan CS, Schr\u00f6der M. The human DEAD-box helicase DDX3X as a regulator of mRNA translation Front Cell Dev Biol. 2022;10():1033684. PMID: 36393867",
+                    "BibTeX": "@article{36393867, title={The human DEAD-box helicase DDX3X as a regulator of mRNA translation}, author={Ryan CS and Schr\u00f6der M}, journal={Front Cell Dev Biol}, volume={10}, pages={1033684}}"
+                }
+            },
+            {
+                "_id": "38539466",
+                "pmid": 38539466,
+                "pmcid": "PMC10968774",
+                "title": "DDX3X and Stress Granules: Emerging Players in Cancer and Drug Resistance",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Zhang H",
+                    "Ma\u00f1\u00e1n-Mej\u00edas PM",
+                    "Miles HN",
+                    "Putnam AA",
+                    "MacGillivray LR",
+                    "Ricke WA"
+                ],
+                "date": "2024-03-12T00:00:00Z",
+                "doi": "10.3390/cancers16061131",
+                "meta_date_publication": "2024 Mar 12",
+                "meta_volume": "16",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 277.14938,
+                "text_hl": "Overview of @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@",
+                "citations": {
+                    "NLM": "Zhang H, Ma\u00f1\u00e1n-Mej\u00edas PM, Miles HN, Putnam AA, MacGillivray LR, Ricke WA. DDX3X and Stress Granules: Emerging Players in Cancer and Drug Resistance Cancers (Basel). 2024 Mar 12;16(6):. PMID: 38539466",
+                    "BibTeX": "@article{38539466, title={DDX3X and Stress Granules: Emerging Players in Cancer and Drug Resistance}, author={Zhang H and Ma\u00f1\u00e1n-Mej\u00edas PM and Miles HN and Putnam AA and MacGillivray LR and Ricke WA}, journal={Cancers (Basel)}, volume={16}, number={6}}"
+                }
+            },
+            {
+                "_id": "33627125",
+                "pmid": 33627125,
+                "pmcid": "PMC7903766",
+                "title": "DDX3X: structure, physiologic functions and cancer",
+                "journal": "Mol Cancer",
+                "authors": [
+                    "Mo J",
+                    "Liang H",
+                    "Su C",
+                    "Li P",
+                    "Chen J",
+                    "Zhang B"
+                ],
+                "date": "2021-02-24T00:00:00Z",
+                "doi": "10.1186/s12943-021-01325-7",
+                "meta_date_publication": "2021 Feb 24",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "38",
+                "score": 276.81018,
+                "text_hl": "...Overview of <m>DDX3X</m>",
+                "citations": {
+                    "NLM": "Mo J, Liang H, Su C, Li P, Chen J, Zhang B. DDX3X: structure, physiologic functions and cancer Mol Cancer. 2021 Feb 24;20(1):38. PMID: 33627125",
+                    "BibTeX": "@article{33627125, title={DDX3X: structure, physiologic functions and cancer}, author={Mo J and Liang H and Su C and Li P and Chen J and Zhang B}, journal={Mol Cancer}, volume={20}, number={1}, pages={38}}"
+                }
+            },
+            {
+                "_id": "35647523",
+                "pmid": 35647523,
+                "pmcid": "PMC9133689",
+                "title": "DDX3X structural analysis: Implications in the pharmacology and innate immunity",
+                "journal": "Curr Res Immunol",
+                "authors": [
+                    "De Colibus L",
+                    "Stunnenberg M",
+                    "Geijtenbeek TBH"
+                ],
+                "date": "2022-05-24T00:00:00Z",
+                "doi": "10.1016/j.crimmu.2022.05.002",
+                "meta_date_publication": "2022",
+                "meta_volume": "3",
+                "meta_issue": "",
+                "meta_pages": "100-109",
+                "score": 274.4768,
+                "text_hl": "...@GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ roles",
+                "citations": {
+                    "NLM": "De Colibus L, Stunnenberg M, Geijtenbeek TBH. DDX3X structural analysis: Implications in the pharmacology and innate immunity Curr Res Immunol. 2022;3():100-109. PMID: 35647523",
+                    "BibTeX": "@article{35647523, title={DDX3X structural analysis: Implications in the pharmacology and innate immunity}, author={De Colibus L and Stunnenberg M and Geijtenbeek TBH}, journal={Curr Res Immunol}, volume={3}, pages={100-109}}"
+                }
+            },
+            {
+                "_id": "39062517",
+                "pmid": 39062517,
+                "pmcid": "PMC11274571",
+                "title": "The Role of the RNA Helicase DDX3X in Medulloblastoma Progression",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Swarup A",
+                    "Bolger TA"
+                ],
+                "date": "2024-07-06T00:00:00Z",
+                "doi": "10.3390/biom14070803",
+                "meta_date_publication": "2024 Jul 6",
+                "meta_volume": "14",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 273.8855,
+                "text_hl": "Introduction to @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@",
+                "citations": {
+                    "NLM": "Swarup A, Bolger TA. The Role of the RNA Helicase DDX3X in Medulloblastoma Progression Biomolecules. 2024 Jul 6;14(7):. PMID: 39062517",
+                    "BibTeX": "@article{39062517, title={The Role of the RNA Helicase DDX3X in Medulloblastoma Progression}, author={Swarup A and Bolger TA}, journal={Biomolecules}, volume={14}, number={7}}"
+                }
+            },
+            {
+                "_id": "41912502",
+                "pmid": 41912502,
+                "pmcid": "PMC13039147",
+                "title": "Knockdown of Ddx3x in mPFC induces autistic-like phenotype in mice via altered synaptic plasticity",
+                "journal": "Transl Psychiatry",
+                "authors": [
+                    "Zhuang H",
+                    "Cao X",
+                    "Tang X",
+                    "Liang Z",
+                    "Wang H",
+                    "Liu Q",
+                    "Yan X",
+                    "Lin X",
+                    "Su X",
+                    "Wang M",
+                    "Huang Y",
+                    "Lu D",
+                    "Wang Y",
+                    "Chen H",
+                    "Shen L"
+                ],
+                "date": "2026-03-30T00:00:00Z",
+                "doi": "10.1038/s41398-026-03945-3",
+                "meta_date_publication": "2026 Mar 30",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 273.36646,
+                "text_hl": "E The representative image of @GENE_DDX3X @GENE_13205 @@@<m>DDX3X</m>@@@ in cell between sh-@GENE_DDX3X @GENE_13205 @@@<m>DDX3X</m>@@@ and control group. ",
+                "citations": {
+                    "NLM": "Zhuang H, Cao X, Tang X, Liang Z, Wang H, Liu Q, Yan X, Lin X, Su X, Wang M, Huang Y, Lu D, Wang Y, Chen H, Shen L. Knockdown of Ddx3x in mPFC induces autistic-like phenotype in mice via altered synaptic plasticity Transl Psychiatry. 2026 Mar 30;16(1):. PMID: 41912502",
+                    "BibTeX": "@article{41912502, title={Knockdown of Ddx3x in mPFC induces autistic-like phenotype in mice via altered synaptic plasticity}, author={Zhuang H and Cao X and Tang X and Liang Z and Wang H and Liu Q and Yan X and Lin X and Su X and Wang M and Huang Y and Lu D and Wang Y and Chen H and Shen L}, journal={Transl Psychiatry}, volume={16}, number={1}}"
+                }
+            },
+            {
+                "_id": "41876452",
+                "pmid": 41876452,
+                "pmcid": "PMC13039504",
+                "title": "Arginine dependency in omental metastasis of epithelial ovarian cancer reveals a therapeutic vulnerability",
+                "journal": "Cell Death Dis",
+                "authors": [
+                    "Tian J",
+                    "Lei T",
+                    "Du Y",
+                    "Wang D",
+                    "Liang H",
+                    "Yan Z",
+                    "Xu J",
+                    "Xue W",
+                    "Wang S",
+                    "Bi X",
+                    "Wang D",
+                    "Li J",
+                    "Wang Y",
+                    "Liang X",
+                    "Yang Y"
+                ],
+                "date": "2026-03-24T00:00:00Z",
+                "doi": "10.1038/s41419-026-08606-3",
+                "meta_date_publication": "2026 Mar 24",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 273.21783,
+                "text_hl": "SPR analysis was performed on a Cytiva Biacore 1 K instrument to evaluate the binding affinity of @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@ to @CHEMICAL_Arginine @CHEMICAL_MESH:D001120 @@@arginine@@@. ",
+                "citations": {
+                    "NLM": "Tian J, Lei T, Du Y, Wang D, Liang H, Yan Z, Xu J, Xue W, Wang S, Bi X, Wang D, Li J, Wang Y, Liang X, Yang Y. Arginine dependency in omental metastasis of epithelial ovarian cancer reveals a therapeutic vulnerability Cell Death Dis. 2026 Mar 24;17(1):. PMID: 41876452",
+                    "BibTeX": "@article{41876452, title={Arginine dependency in omental metastasis of epithelial ovarian cancer reveals a therapeutic vulnerability}, author={Tian J and Lei T and Du Y and Wang D and Liang H and Yan Z and Xu J and Xue W and Wang S and Bi X and Wang D and Li J and Wang Y and Liang X and Yang Y}, journal={Cell Death Dis}, volume={17}, number={1}}"
+                }
+            },
+            {
+                "_id": "40564907",
+                "pmid": 40564907,
+                "pmcid": "PMC12193238",
+                "title": "Repurposing Biomolecules from Aerva javanica Against DDX3X in LAML: A Computer-Aided Therapeutic Approach",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Asiri A",
+                    "Alrehaily A",
+                    "Al Ali A",
+                    "Abu-Alghayth MH",
+                    "Tasleem M"
+                ],
+                "date": "2025-06-06T00:00:00Z",
+                "doi": "10.3390/ijms26125445",
+                "meta_date_publication": "2025 Jun 6",
+                "meta_volume": "26",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 272.92133,
+                "text_hl": "Survival Analysis of @GENE_DDX3X @GENE_1654 @@@<m>DDX3X</m>@@@",
+                "citations": {
+                    "NLM": "Asiri A, Alrehaily A, Al Ali A, Abu-Alghayth MH, Tasleem M. Repurposing Biomolecules from Aerva javanica Against DDX3X in LAML: A Computer-Aided Therapeutic Approach Int J Mol Sci. 2025 Jun 6;26(12):. PMID: 40564907",
+                    "BibTeX": "@article{40564907, title={Repurposing Biomolecules from Aerva javanica Against DDX3X in LAML: A Computer-Aided Therapeutic Approach}, author={Asiri A and Alrehaily A and Al Ali A and Abu-Alghayth MH and Tasleem M}, journal={Int J Mol Sci}, volume={26}, number={12}}"
+                }
+            },
+            {
+                "_id": "33993884",
+                "pmid": 33993884,
+                "pmcid": "PMC8127248",
+                "title": "Prospective and detailed behavioral phenotyping in DDX3X syndrome",
+                "journal": "Mol Autism",
+                "authors": [
+                    "Tang L",
+                    "Levy T",
+                    "Guillory S",
+                    "Halpern D",
+                    "Zweifach J",
+                    "Giserman-Kiss I",
+                    "Foss-Feig JH",
+                    "Frank Y",
+                    "Lozano R",
+                    "Belani P",
+                    "Layton C",
+                    "Lerman B",
+                    "Frowner E",
+                    "Breen MS",
+                    "De Rubeis S",
+                    "Kostic A",
+                    "Kolevzon A",
+                    "Buxbaum JD",
+                    "Siper PM",
+                    "Grice DE"
+                ],
+                "date": "2021-05-16T00:00:00Z",
+                "doi": "10.1186/s13229-021-00431-z",
+                "meta_date_publication": "2021 May 16",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "36",
+                "score": 271.86282,
+                "text_hl": "Prospective and detailed behavioral phenotyping in @DISEASE_Syndrome @DISEASE_MESH:D013577 @@@<m>DDX3X</m> syndrome@@@",
+                "citations": {
+                    "NLM": "Tang L, Levy T, Guillory S, Halpern D, Zweifach J, Giserman-Kiss I, Foss-Feig JH, Frank Y, Lozano R, Belani P, Layton C, Lerman B, Frowner E, Breen MS, De Rubeis S, Kostic A, Kolevzon A, Buxbaum JD, Siper PM, Grice DE. Prospective and detailed behavioral phenotyping in DDX3X syndrome Mol Autism. 2021 May 16;12(1):36. PMID: 33993884",
+                    "BibTeX": "@article{33993884, title={Prospective and detailed behavioral phenotyping in DDX3X syndrome}, author={Tang L and Levy T and Guillory S and Halpern D and Zweifach J and Giserman-Kiss I and Foss-Feig JH and Frank Y and Lozano R and Belani P and Layton C and Lerman B and Frowner E and Breen MS and De Rubeis S and Kostic A and Kolevzon A and Buxbaum JD and Siper PM and Grice DE}, journal={Mol Autism}, volume={12}, number={1}, pages={36}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 106
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 91
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 84
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3115
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 774
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 14
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 475
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 439
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 366
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 352
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 335
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 271
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 183
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 144
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3221,
+        "total_pages": 323
+    }
+}

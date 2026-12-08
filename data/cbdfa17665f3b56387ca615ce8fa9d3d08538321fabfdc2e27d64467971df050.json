@@ -1,0 +1,489 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=PKMYT1&page=1",
+    "retrieved_at": "2026-12-08T01:30:38.236217+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36793346",
+                "pmid": 36793346,
+                "pmcid": "PMC9922894",
+                "title": "Overexpression of PKMYT1 associated with poor prognosis and immune infiltration may serve as a target in triple-negative breast cancer",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Li H",
+                    "Wang L",
+                    "Zhang W",
+                    "Dong Y",
+                    "Cai Y",
+                    "Huang X",
+                    "Dong X"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.3389/fonc.2022.1002186",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "1002186",
+                "score": 285.93588,
+                "text_hl": "...@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ and drug response",
+                "citations": {
+                    "NLM": "Li H, Wang L, Zhang W, Dong Y, Cai Y, Huang X, Dong X. Overexpression of PKMYT1 associated with poor prognosis and immune infiltration may serve as a target in triple-negative breast cancer Front Oncol. 2022;12():1002186. PMID: 36793346",
+                    "BibTeX": "@article{36793346, title={Overexpression of PKMYT1 associated with poor prognosis and immune infiltration may serve as a target in triple-negative breast cancer}, author={Li H and Wang L and Zhang W and Dong Y and Cai Y and Huang X and Dong X}, journal={Front Oncol}, volume={12}, pages={1002186}}"
+                }
+            },
+            {
+                "_id": "41390597",
+                "pmid": 41390597,
+                "pmcid": "PMC12820241",
+                "title": "E2F1-mediated PKMYT1 upregulation promotes prostate cancer progression by inhibiting the PPAR signaling pathway",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Kou Z",
+                    "Wang Y",
+                    "Zhu J",
+                    "Zhu S",
+                    "Si Z",
+                    "Zhu H"
+                ],
+                "date": "2025-12-13T00:00:00Z",
+                "doi": "10.1038/s41598-025-32218-0",
+                "meta_date_publication": "2025 Dec 13",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 279.2601,
+                "text_hl": "Survival analysis of @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@",
+                "citations": {
+                    "NLM": "Kou Z, Wang Y, Zhu J, Zhu S, Si Z, Zhu H. E2F1-mediated PKMYT1 upregulation promotes prostate cancer progression by inhibiting the PPAR signaling pathway Sci Rep. 2025 Dec 13;():. PMID: 41390597",
+                    "BibTeX": "@article{41390597, title={E2F1-mediated PKMYT1 upregulation promotes prostate cancer progression by inhibiting the PPAR signaling pathway}, author={Kou Z and Wang Y and Zhu J and Zhu S and Si Z and Zhu H}, journal={Sci Rep}}"
+                }
+            },
+            {
+                "_id": "41006713",
+                "pmid": 41006713,
+                "pmcid": "PMC12475396",
+                "title": "Exploring PKMYT1 as a potential marker for colorectal cancer progression through bioinformatics analyses and experimental validation",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Zhang Y",
+                    "Chang Y",
+                    "Hu Y",
+                    "Ding Z",
+                    "Zhang Z",
+                    "Wei Y",
+                    "Liu B",
+                    "Yang M",
+                    "Chen W"
+                ],
+                "date": "2025-09-26T00:00:00Z",
+                "doi": "10.1038/s41598-025-18430-y",
+                "meta_date_publication": "2025 Sep 26",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "33016",
+                "score": 276.49884,
+                "text_hl": "Therefore, we selected @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ as the hub gene for the follow-up study.",
+                "citations": {
+                    "NLM": "Zhang Y, Chang Y, Hu Y, Ding Z, Zhang Z, Wei Y, Liu B, Yang M, Chen W. Exploring PKMYT1 as a potential marker for colorectal cancer progression through bioinformatics analyses and experimental validation Sci Rep. 2025 Sep 26;15(1):33016. PMID: 41006713",
+                    "BibTeX": "@article{41006713, title={Exploring PKMYT1 as a potential marker for colorectal cancer progression through bioinformatics analyses and experimental validation}, author={Zhang Y and Chang Y and Hu Y and Ding Z and Zhang Z and Wei Y and Liu B and Yang M and Chen W}, journal={Sci Rep}, volume={15}, number={1}, pages={33016}}"
+                }
+            },
+            {
+                "_id": "34856993",
+                "pmid": 34856993,
+                "pmcid": "PMC8638142",
+                "title": "LncRNA PKMYT1AR promotes cancer stem cell maintenance in non-small cell lung cancer via activating Wnt signaling pathway",
+                "journal": "Mol Cancer",
+                "authors": [
+                    "He Y",
+                    "Jiang X",
+                    "Duan L",
+                    "Xiong Q",
+                    "Yuan Y",
+                    "Liu P",
+                    "Jiang L",
+                    "Shen Q",
+                    "Zhao S",
+                    "Yang C",
+                    "Chen Y"
+                ],
+                "date": "2021-12-02T00:00:00Z",
+                "doi": "10.1186/s12943-021-01469-6",
+                "meta_date_publication": "2021 Dec 2",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "156",
+                "score": 275.37466,
+                "text_hl": "Furthermore, we show that PKMYT1AR upregulates @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ expression by sponging miR-485-5p to abrogate its inhibitory role on @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@. ",
+                "citations": {
+                    "NLM": "He Y, Jiang X, Duan L, Xiong Q, Yuan Y, Liu P, Jiang L, Shen Q, Zhao S, Yang C, Chen Y. LncRNA PKMYT1AR promotes cancer stem cell maintenance in non-small cell lung cancer via activating Wnt signaling pathway Mol Cancer. 2021 Dec 2;20(1):156. PMID: 34856993",
+                    "BibTeX": "@article{34856993, title={LncRNA PKMYT1AR promotes cancer stem cell maintenance in non-small cell lung cancer via activating Wnt signaling pathway}, author={He Y and Jiang X and Duan L and Xiong Q and Yuan Y and Liu P and Jiang L and Shen Q and Zhao S and Yang C and Chen Y}, journal={Mol Cancer}, volume={20}, number={1}, pages={156}}"
+                }
+            },
+            {
+                "_id": "41617394",
+                "pmid": 41617394,
+                "pmcid": "PMC12863350",
+                "title": "Targeting PKMYT1 enhances antitumor immune responses to PD-L1 blockade in castration-resistant prostate cancer",
+                "journal": "J Immunother Cancer",
+                "authors": [
+                    "Gao L",
+                    "Wang B",
+                    "Liu H",
+                    "Liu P",
+                    "Liu L",
+                    "Han J",
+                    "Wang X",
+                    "Dou B",
+                    "Sun F",
+                    "Liu W",
+                    "Wang X",
+                    "Feng T",
+                    "Zhao R",
+                    "Yang X",
+                    "Chen W",
+                    "Hu J",
+                    "Han B"
+                ],
+                "date": "2026-01-30T00:00:00Z",
+                "doi": "10.1136/jitc-2025-013247",
+                "meta_date_publication": "2026 Jan 30",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 273.78522,
+                "text_hl": "...@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ represents a novel therapeutic target in immuno-oncology. ",
+                "citations": {
+                    "NLM": "Gao L, Wang B, Liu H, Liu P, Liu L, Han J, Wang X, Dou B, Sun F, Liu W, Wang X, Feng T, Zhao R, Yang X, Chen W, Hu J, Han B. Targeting PKMYT1 enhances antitumor immune responses to PD-L1 blockade in castration-resistant prostate cancer J Immunother Cancer. 2026 Jan 30;14(1):. PMID: 41617394",
+                    "BibTeX": "@article{41617394, title={Targeting PKMYT1 enhances antitumor immune responses to PD-L1 blockade in castration-resistant prostate cancer}, author={Gao L and Wang B and Liu H and Liu P and Liu L and Han J and Wang X and Dou B and Sun F and Liu W and Wang X and Feng T and Zhao R and Yang X and Chen W and Hu J and Han B}, journal={J Immunother Cancer}, volume={14}, number={1}}"
+                }
+            },
+            {
+                "_id": "40606600",
+                "pmid": 40606600,
+                "pmcid": "PMC12215701",
+                "title": "Structure-based discovery and experimental validation of HIT101481851 as a potential PKMYT1 inhibitor for pancreatic cancer",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Wang T",
+                    "Wang J",
+                    "Yao G",
+                    "Zhang H",
+                    "Song C",
+                    "Ao X"
+                ],
+                "date": "2025-06-18T00:00:00Z",
+                "doi": "10.3389/fphar.2025.1605741",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1605741",
+                "score": 272.1684,
+                "text_hl": "These properties render @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ an attractive and selective therapeutic target.",
+                "citations": {
+                    "NLM": "Wang T, Wang J, Yao G, Zhang H, Song C, Ao X. Structure-based discovery and experimental validation of HIT101481851 as a potential PKMYT1 inhibitor for pancreatic cancer Front Pharmacol. 2025;16():1605741. PMID: 40606600",
+                    "BibTeX": "@article{40606600, title={Structure-based discovery and experimental validation of HIT101481851 as a potential PKMYT1 inhibitor for pancreatic cancer}, author={Wang T and Wang J and Yao G and Zhang H and Song C and Ao X}, journal={Front Pharmacol}, volume={16}, pages={1605741}}"
+                }
+            },
+            {
+                "_id": "40702552",
+                "pmid": 40702552,
+                "pmcid": "PMC12288264",
+                "title": "Unraveling resistance mechanisms to the novel nucleoside analog RX-3117 in lung cancer: insights into DNA repair, cell cycle dysregulation and targeting PKMYT1 for improved therapy",
+                "journal": "J Exp Clin Cancer Res",
+                "authors": [
+                    "Vahabi M",
+                    "Xu G",
+                    "Sarkisjan D",
+                    "Hassouni BE",
+                    "Mantini G",
+                    "Donati V",
+                    "Wang B",
+                    "Lencioni G",
+                    "Honeywell RJ",
+                    "Deng D",
+                    "Strano S",
+                    "Peters GJ",
+                    "Blandino G",
+                    "Giovannetti E"
+                ],
+                "date": "2025-07-24T00:00:00Z",
+                "doi": "10.1186/s13046-025-03470-z",
+                "meta_date_publication": "2025 Jul 24",
+                "meta_volume": "44",
+                "meta_issue": "1",
+                "meta_pages": "217",
+                "score": 271.81757,
+                "text_hl": "Analysis of @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ by immunohistochemistry (IHC)",
+                "citations": {
+                    "NLM": "Vahabi M, Xu G, Sarkisjan D, Hassouni BE, Mantini G, Donati V, Wang B, Lencioni G, Honeywell RJ, Deng D, Strano S, Peters GJ, Blandino G, Giovannetti E. Unraveling resistance mechanisms to the novel nucleoside analog RX-3117 in lung cancer: insights into DNA repair, cell cycle dysregulation and targeting PKMYT1 for improved therapy J Exp Clin Cancer Res. 2025 Jul 24;44(1):217. PMID: 40702552",
+                    "BibTeX": "@article{40702552, title={Unraveling resistance mechanisms to the novel nucleoside analog RX-3117 in lung cancer: insights into DNA repair, cell cycle dysregulation and targeting PKMYT1 for improved therapy}, author={Vahabi M and Xu G and Sarkisjan D and Hassouni BE and Mantini G and Donati V and Wang B and Lencioni G and Honeywell RJ and Deng D and Strano S and Peters GJ and Blandino G and Giovannetti E}, journal={J Exp Clin Cancer Res}, volume={44}, number={1}, pages={217}}"
+                }
+            },
+            {
+                "_id": "35114989",
+                "pmid": 35114989,
+                "pmcid": "PMC8812266",
+                "title": "Demethylase ALKBH5 suppresses invasion of gastric cancer via PKMYT1 m6A modification",
+                "journal": "Mol Cancer",
+                "authors": [
+                    "Hu Y",
+                    "Gong C",
+                    "Li Z",
+                    "Liu J",
+                    "Chen Y",
+                    "Huang Y",
+                    "Luo Q",
+                    "Wang S",
+                    "Hou Y",
+                    "Yang S",
+                    "Xiao Y"
+                ],
+                "date": "2022-02-03T00:00:00Z",
+                "doi": "10.1186/s12943-022-01522-y",
+                "meta_date_publication": "2022 Feb 3",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "34",
+                "score": 266.6848,
+                "text_hl": "...@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ was identified as a downstream target of ALKBH5",
+                "citations": {
+                    "NLM": "Hu Y, Gong C, Li Z, Liu J, Chen Y, Huang Y, Luo Q, Wang S, Hou Y, Yang S, Xiao Y. Demethylase ALKBH5 suppresses invasion of gastric cancer via PKMYT1 m6A modification Mol Cancer. 2022 Feb 3;21(1):34. PMID: 35114989",
+                    "BibTeX": "@article{35114989, title={Demethylase ALKBH5 suppresses invasion of gastric cancer via PKMYT1 m6A modification}, author={Hu Y and Gong C and Li Z and Liu J and Chen Y and Huang Y and Luo Q and Wang S and Hou Y and Yang S and Xiao Y}, journal={Mol Cancer}, volume={21}, number={1}, pages={34}}"
+                }
+            },
+            {
+                "_id": "34113128",
+                "pmid": 34113128,
+                "pmcid": "PMC8187107",
+                "title": "Identification of Susceptible Genes for Chronic Obstructive Pulmonary Disease with Lung Adenocarcinoma by Weighted Gene Co-Expression Network Analysis",
+                "journal": "Onco Targets Ther",
+                "authors": [
+                    "Li P",
+                    "Wang Y",
+                    "Wang X",
+                    "Liu L",
+                    "Chen L"
+                ],
+                "date": "2021-06-04T00:00:00Z",
+                "doi": "10.2147/OTT.S303544",
+                "meta_date_publication": "2021",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "3625-3634",
+                "score": 266.42358,
+                "text_hl": "Expression of @GENE_MTA1 @GENE_9112 @@@MTA1@@@, @GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ and @GENE_FZR1 @GENE_51343 @@@FZR1@@@ in Lung Tissues",
+                "citations": {
+                    "NLM": "Li P, Wang Y, Wang X, Liu L, Chen L. Identification of Susceptible Genes for Chronic Obstructive Pulmonary Disease with Lung Adenocarcinoma by Weighted Gene Co-Expression Network Analysis Onco Targets Ther. 2021;14():3625-3634. PMID: 34113128",
+                    "BibTeX": "@article{34113128, title={Identification of Susceptible Genes for Chronic Obstructive Pulmonary Disease with Lung Adenocarcinoma by Weighted Gene Co-Expression Network Analysis}, author={Li P and Wang Y and Wang X and Liu L and Chen L}, journal={Onco Targets Ther}, volume={14}, pages={3625-3634}}"
+                }
+            },
+            {
+                "_id": "42243523",
+                "pmid": 42243523,
+                "title": "PKMYT1 has an important role in the timing and fidelity of chromosome segregation.",
+                "journal": "EMBO Rep",
+                "authors": [
+                    "Belbelazi A",
+                    "Hendry AH",
+                    "Trotter EW",
+                    "Greenaway-Wells C",
+                    "Edwards Z",
+                    "Dawson K",
+                    "Pines J",
+                    "Hagan I"
+                ],
+                "date": "2026-06-05T00:00:00Z",
+                "doi": "10.1038/s44319-026-00809-1",
+                "meta_date_publication": "2026 Jun 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 265.73523,
+                "text_hl": "@GENE_PKMYT1 @GENE_9088 @@@<m>PKMYT1</m>@@@ has an important role in the timing and fidelity of chromosome segregation.",
+                "citations": {
+                    "NLM": "Belbelazi A, Hendry AH, Trotter EW, Greenaway-Wells C, Edwards Z, Dawson K, Pines J, Hagan I. PKMYT1 has an important role in the timing and fidelity of chromosome segregation. EMBO Rep. 2026 Jun 5;():. PMID: 42243523",
+                    "BibTeX": "@article{42243523, title={PKMYT1 has an important role in the timing and fidelity of chromosome segregation.}, author={Belbelazi A and Hendry AH and Trotter EW and Greenaway-Wells C and Edwards Z and Dawson K and Pines J and Hagan I}, journal={EMBO Rep}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "Oncotarget",
+                        "type": "int",
+                        "value": 19
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 826
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 122
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 110
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 845,
+        "total_pages": 85
+    }
+}

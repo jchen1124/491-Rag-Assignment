@@ -1,0 +1,366 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=osocimab&page=1",
+    "retrieved_at": "2026-12-08T01:30:38.630268+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "40406075",
+                "pmid": 40406075,
+                "pmcid": "PMC12096935",
+                "title": "Compassionate Use of Osocimab in Preventing Thrombotic Complications Without Incremental Bleeding: A Case Report",
+                "journal": "TH Open",
+                "authors": [
+                    "Beyer-Westendorf J",
+                    "Weber K",
+                    "Eckart F",
+                    "Laass MW",
+                    "Kn\u00f6fler R",
+                    "Benson K",
+                    "Tank\u00f3 LB",
+                    "Bornh\u00e4user M"
+                ],
+                "date": "2025-05-06T00:00:00Z",
+                "doi": "10.1055/a-2577-4474",
+                "meta_date_publication": "2025",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "a25774474",
+                "score": 266.41864,
+                "text_hl": "Age, y\tWeight, kg\tHeight, cm\t\t \tBody mass index, kg/m\t \t2\tDevelopmental percentile\tTreatment notes\t \t16\t41.8\t146.5\t19.5\t30th\tEnoxaparin\t \t17\t42.3\t147\t19.6\t29th\tEnoxaparin\t \t17\t40.8\t148\t18.6\t15th\tEnoxaparin\t \t17\t42\t149.5\t18.8\t16th\tReturn to enoxaparin after 4-wks trial of rivaroxaban\t \t18\t42.2\t150.3\t18.7\t14th\tBefore <m>osocimab</m> dosing\t \t18\t45.0\t151\t19.7\tNA\t2 mo of <m>osocimab</m>\t \t18\t44.7\t153\t19.1\tNA\t6 mo of <m>osocimab</m>\t \t19\t46.7\t153\t19.9\tNA\t10 mo of <m>osocimab</m>\t \t19\t47.2\t154\t19.9\tNA\t12 mo of <m>osocimab</m>\t \t19\t46.2\t153\t19.7\tNA\t19 mo of <m>osocimab</m>\t \t19\t46.5\t154\t19.6\tNA\t20 mo of <m>osocimab</m>\t \t19\t45.3\t154\t19.1\tNA\t22 mo of <m>osocimab</m>\t \t20\t47.5\t154\t20\tNA\t30 mo of <m>osocimab</m>\t \t",
+                "citations": {
+                    "NLM": "Beyer-Westendorf J, Weber K, Eckart F, Laass MW, Kn\u00f6fler R, Benson K, Tank\u00f3 LB, Bornh\u00e4user M. Compassionate Use of Osocimab in Preventing Thrombotic Complications Without Incremental Bleeding: A Case Report TH Open. 2025;9():a25774474. PMID: 40406075",
+                    "BibTeX": "@article{40406075, title={Compassionate Use of Osocimab in Preventing Thrombotic Complications Without Incremental Bleeding: A Case Report}, author={Beyer-Westendorf J and Weber K and Eckart F and Laass MW and Kn\u00f6fler R and Benson K and Tank\u00f3 LB and Bornh\u00e4user M}, journal={TH Open}, volume={9}, pages={a25774474}}"
+                }
+            },
+            {
+                "_id": "39308062",
+                "pmid": 39308062,
+                "pmcid": "PMC11417140",
+                "title": "Pharmacokinetics and pharmacodynamics of the factor XIa-inhibiting antibody osocimab in healthy male East Asian volunteers: Results from two phase 1 studies",
+                "journal": "Pharmacol Res Perspect",
+                "authors": [
+                    "Dong Z",
+                    "Hashizume K",
+                    "Friedrichs F",
+                    "Liu P",
+                    "Tanaka T",
+                    "Liao Y"
+                ],
+                "date": "2024-10-01T00:00:00Z",
+                "doi": "10.1002/prp2.70012",
+                "meta_date_publication": "2024 Oct",
+                "meta_volume": "12",
+                "meta_issue": "5",
+                "meta_pages": "e70012",
+                "score": 263.41992,
+                "text_hl": "@CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>Osocimab</m>@@@ was generally well tolerated.",
+                "citations": {
+                    "NLM": "Dong Z, Hashizume K, Friedrichs F, Liu P, Tanaka T, Liao Y. Pharmacokinetics and pharmacodynamics of the factor XIa-inhibiting antibody osocimab in healthy male East Asian volunteers: Results from two phase 1 studies Pharmacol Res Perspect. 2024 Oct;12(5):e70012. PMID: 39308062",
+                    "BibTeX": "@article{39308062, title={Pharmacokinetics and pharmacodynamics of the factor XIa-inhibiting antibody osocimab in healthy male East Asian volunteers: Results from two phase 1 studies}, author={Dong Z and Hashizume K and Friedrichs F and Liu P and Tanaka T and Liao Y}, journal={Pharmacol Res Perspect}, volume={12}, number={5}, pages={e70012}}"
+                }
+            },
+            {
+                "_id": "38365952",
+                "pmid": 38365952,
+                "pmcid": "PMC10878964",
+                "title": "Anticoagulation with osocimab in patients with kidney failure undergoing hemodialysis: a randomized phase 2 trial",
+                "journal": "Nat Med",
+                "authors": [
+                    "Weitz JI",
+                    "Tank\u00f3 LB",
+                    "Floege J",
+                    "Fox KAA",
+                    "Bhatt DL",
+                    "Thadhani R",
+                    "Hung J",
+                    "Pap \u00c1F",
+                    "Kubitza D",
+                    "Winkelmayer WC",
+                    "CONVERT Investigators"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.1038/s41591-023-02794-7",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "30",
+                "meta_issue": "2",
+                "meta_pages": "435-442",
+                "score": 260.59705,
+                "text_hl": "For the composite adverse event endpoint, incidences were 51%, 47% and 43% in the lower-dose @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@, higher-dose @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@ and placebo groups, respectively. ",
+                "citations": {
+                    "NLM": "Weitz JI, Tank\u00f3 LB, Floege J, Fox KAA, Bhatt DL, Thadhani R, Hung J, Pap \u00c1F, Kubitza D, Winkelmayer WC, CONVERT Investigators. Anticoagulation with osocimab in patients with kidney failure undergoing hemodialysis: a randomized phase 2 trial Nat Med. 2024 Feb;30(2):435-442. PMID: 38365952",
+                    "BibTeX": "@article{38365952, title={Anticoagulation with osocimab in patients with kidney failure undergoing hemodialysis: a randomized phase 2 trial}, author={Weitz JI and Tank\u00f3 LB and Floege J and Fox KAA and Bhatt DL and Thadhani R and Hung J and Pap \u00c1F and Kubitza D and Winkelmayer WC and CONVERT Investigators}, journal={Nat Med}, volume={30}, number={2}, pages={435-442}}"
+                }
+            },
+            {
+                "_id": "40687384",
+                "pmid": 40687384,
+                "title": "The factor XIa antibody osocimab strongly inhibits clotting in extracorporeal circuits with human blood and in baboons.",
+                "journal": "Res Pract Thromb Haemost",
+                "authors": [
+                    "Samaha E",
+                    "Schwameis M",
+                    "Schranz S",
+                    "Kovacevic KD",
+                    "Watschinger B",
+                    "Stoiber M",
+                    "Wolf C",
+                    "Wallisch M",
+                    "Gruber A",
+                    "Tucker EI",
+                    "Buchm\u00fcller A",
+                    "Jilma B"
+                ],
+                "date": "2025-06-14T00:00:00Z",
+                "doi": "10.1016/j.rpth.2025.102932",
+                "meta_date_publication": "2025 May",
+                "meta_volume": "9",
+                "meta_issue": "4",
+                "meta_pages": "102932",
+                "score": 260.49725,
+                "text_hl": "The factor XIa antibody @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@ strongly inhibits clotting in extracorporeal circuits with @SPECIES_9606 @@@human@@@ blood and in @SPECIES_9557 @@@baboons@@@.",
+                "citations": {
+                    "NLM": "Samaha E, Schwameis M, Schranz S, Kovacevic KD, Watschinger B, Stoiber M, Wolf C, Wallisch M, Gruber A, Tucker EI, Buchm\u00fcller A, Jilma B. The factor XIa antibody osocimab strongly inhibits clotting in extracorporeal circuits with human blood and in baboons. Res Pract Thromb Haemost. 2025 May;9(4):102932. PMID: 40687384",
+                    "BibTeX": "@article{40687384, title={The factor XIa antibody osocimab strongly inhibits clotting in extracorporeal circuits with human blood and in baboons.}, author={Samaha E and Schwameis M and Schranz S and Kovacevic KD and Watschinger B and Stoiber M and Wolf C and Wallisch M and Gruber A and Tucker EI and Buchm\u00fcller A and Jilma B}, journal={Res Pract Thromb Haemost}, volume={9}, number={4}, pages={102932}}"
+                }
+            },
+            {
+                "_id": "32994051",
+                "pmid": 32994051,
+                "title": "Turning Up to Eleven: Factor XI Inhibitors as Novel Agents to Maximize Safety and Maintain Efficacy in Thromboembolic Disease.",
+                "journal": "Curr Probl Cardiol",
+                "authors": [
+                    "Cave BE",
+                    "Shah SP"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.1016/j.cpcardiol.2020.100696",
+                "meta_date_publication": "2021 Mar",
+                "meta_volume": "46",
+                "meta_issue": "3",
+                "meta_pages": "100696",
+                "score": 239.33261,
+                "text_hl": "Several classes of factor XI inhibitors including antisense @CHEMICAL_Oligonucleotides @CHEMICAL_MESH:D009841 @@@oligonucleotides@@@, monoclonal antibodies, and small molecule inhibitors have undergone preclinical studies and clinical trials in @SPECIES_9606 @@@humans@@@. Both <m>osocimab</m> and IONIS-FXI have been evaluated in @SPECIES_9606 @@@patients@@@ undergoing orthopedic surgery and demonstrated superiority to @CHEMICAL_Enoxaparin @CHEMICAL_MESH:D017984 @@@enoxaparin@@@ without increasing major @DISEASE_Hemorrhage @DISEASE_MESH:D006470 @@@bleeding@@@. ",
+                "citations": {
+                    "NLM": "Cave BE, Shah SP. Turning Up to Eleven: Factor XI Inhibitors as Novel Agents to Maximize Safety and Maintain Efficacy in Thromboembolic Disease. Curr Probl Cardiol. 2021 Mar;46(3):100696. PMID: 32994051",
+                    "BibTeX": "@article{32994051, title={Turning Up to Eleven: Factor XI Inhibitors as Novel Agents to Maximize Safety and Maintain Efficacy in Thromboembolic Disease.}, author={Cave BE and Shah SP}, journal={Curr Probl Cardiol}, volume={46}, number={3}, pages={100696}}"
+                }
+            },
+            {
+                "_id": "37422330",
+                "pmid": 37422330,
+                "title": "Development of new anticoagulant in 2023: Prime time for anti-factor XI and XIa inhibitors.",
+                "journal": "J Med Vasc",
+                "authors": [
+                    "Bentounes NK",
+                    "Melicine S",
+                    "Martin AC",
+                    "Smadja DM",
+                    "Gendron N"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.1016/j.jdmv.2023.04.002",
+                "meta_date_publication": "2023 Apr",
+                "meta_volume": "48",
+                "meta_issue": "2",
+                "meta_pages": "69-80",
+                "score": 237.17151,
+                "text_hl": "This review summaries the role of FXI and FXIa in hemostasis, provides evidence of initial success with FXI pathway inhibitors in clinical trials (such as IONIS-FXIRx, fesomersen, <m>osocimab</m>, abelacimab, milvexian, asundexian or xisomab 3G3) and highlights the opportunities and challenges for this next generation of anticoagulants.",
+                "citations": {
+                    "NLM": "Bentounes NK, Melicine S, Martin AC, Smadja DM, Gendron N. Development of new anticoagulant in 2023: Prime time for anti-factor XI and XIa inhibitors. J Med Vasc. 2023 Apr;48(2):69-80. PMID: 37422330",
+                    "BibTeX": "@article{37422330, title={Development of new anticoagulant in 2023: Prime time for anti-factor XI and XIa inhibitors.}, author={Bentounes NK and Melicine S and Martin AC and Smadja DM and Gendron N}, journal={J Med Vasc}, volume={48}, number={2}, pages={69-80}}"
+                }
+            },
+            {
+                "_id": "40439401",
+                "pmid": 40439401,
+                "title": "Anticoagulation in Atrial Fibrillation: Is a Paradigm Shift From Xa to XIa Inhibitors on the Horizon?",
+                "journal": "Cardiol Rev",
+                "authors": [
+                    "Zaman MA"
+                ],
+                "date": "2025-05-29T00:00:00Z",
+                "doi": "10.1097/CRD.0000000000000950",
+                "meta_date_publication": "2025 May 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 235.8292,
+                "text_hl": "Several factor XI inhibitors, including @CHEMICAL_abelacimab @CHEMICAL_MESH:C000718976 @@@abelacimab@@@, asundexian, @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@, gruticibart, @CHEMICAL_milvexian @CHEMICAL_MESH:C000720754 @@@milvexian@@@, and fesomersen, are currently undergoing clinical trials for similar therapeutic purposes. ",
+                "citations": {
+                    "NLM": "Zaman MA. Anticoagulation in Atrial Fibrillation: Is a Paradigm Shift From Xa to XIa Inhibitors on the Horizon? Cardiol Rev. 2025 May 29;():. PMID: 40439401",
+                    "BibTeX": "@article{40439401, title={Anticoagulation in Atrial Fibrillation: Is a Paradigm Shift From Xa to XIa Inhibitors on the Horizon?}, author={Zaman MA}, journal={Cardiol Rev}}"
+                }
+            },
+            {
+                "_id": "36398362",
+                "pmid": 36398362,
+                "title": "Pharmacotherapy for stroke prevention in nonvalvular atrial fibrillation: current strategies and future directions.",
+                "journal": "Expert Opin Pharmacother",
+                "authors": [
+                    "G\u00f3mez-Outes A",
+                    "Su\u00e1rez-Gea ML",
+                    "P\u00e9rez-Cabeza AI",
+                    "Garc\u00eda-Pinilla JM"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.1080/14656566.2022.2149323",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "23",
+                "meta_issue": "17",
+                "meta_pages": "1941-1955",
+                "score": 235.69525,
+                "text_hl": "Several oral (asundexian, @CHEMICAL_milvexian @CHEMICAL_MESH:C000720754 @@@milvexian@@@) and parenteral (@CHEMICAL_abelacimab @CHEMICAL_MESH:C000718976 @@@abelacimab@@@, @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@, xisomab, IONIS-FXIRX, fesomersen) factor XIa inhibitors are under development. ",
+                "citations": {
+                    "NLM": "G\u00f3mez-Outes A, Su\u00e1rez-Gea ML, P\u00e9rez-Cabeza AI, Garc\u00eda-Pinilla JM. Pharmacotherapy for stroke prevention in nonvalvular atrial fibrillation: current strategies and future directions. Expert Opin Pharmacother. 2022 Dec;23(17):1941-1955. PMID: 36398362",
+                    "BibTeX": "@article{36398362, title={Pharmacotherapy for stroke prevention in nonvalvular atrial fibrillation: current strategies and future directions.}, author={G\u00f3mez-Outes A and Su\u00e1rez-Gea ML and P\u00e9rez-Cabeza AI and Garc\u00eda-Pinilla JM}, journal={Expert Opin Pharmacother}, volume={23}, number={17}, pages={1941-1955}}"
+                }
+            },
+            {
+                "_id": "39936428",
+                "pmid": 39936428,
+                "title": "Potential New Treatments for Chronic Kidney Diseases: A Concise Review.",
+                "journal": "Curr Pharm Des",
+                "authors": [
+                    "Al-Horani RA"
+                ],
+                "date": "2025-02-06T00:00:00Z",
+                "doi": "10.2174/0113816128360091250117040009",
+                "meta_date_publication": "2025 Feb 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 235.13669,
+                "text_hl": "This concise review will shed light on the clinical trials of @CHEMICAL_BAY_1101042 @CHEMICAL_MESH:C000722786 @@@runcaciguat@@@, @CHEMICAL_cotadutide @CHEMICAL_MESH:C000624433 @@@cotadutide@@@, @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@, and Endothelin Receptor Antagonists (ERAs) in @SPECIES_9606 @@@patients@@@ with @DISEASE_Renal_Insufficiency_Chronic @DISEASE_MESH:D051436 @@@CKD@@@ and/or @DISEASE_Kidney_Failure_Chronic @DISEASE_MESH:D007676 @@@ESKD@@@. ",
+                "citations": {
+                    "NLM": "Al-Horani RA. Potential New Treatments for Chronic Kidney Diseases: A Concise Review. Curr Pharm Des. 2025 Feb 6;():. PMID: 39936428",
+                    "BibTeX": "@article{39936428, title={Potential New Treatments for Chronic Kidney Diseases: A Concise Review.}, author={Al-Horani RA}, journal={Curr Pharm Des}}"
+                }
+            },
+            {
+                "_id": "37116752",
+                "pmid": 37116752,
+                "title": "News at XI: moving beyond factor Xa inhibitors.",
+                "journal": "J Thromb Haemost",
+                "authors": [
+                    "Fredenburgh JC",
+                    "Weitz JI"
+                ],
+                "date": "2023-07-01T00:00:00Z",
+                "doi": "10.1016/j.jtha.2023.04.021",
+                "meta_date_publication": "2023 Jul",
+                "meta_volume": "21",
+                "meta_issue": "7",
+                "meta_pages": "1692-1702",
+                "score": 234.79337,
+                "text_hl": "These include fesomersen, an antisense @CHEMICAL_Oligonucleotides @CHEMICAL_MESH:D009841 @@@oligonucleotide@@@ that reduces the hepatic synthesis of @GENE_F11 @GENE_2160 @@@FXI@@@; @CHEMICAL_abelacimab @CHEMICAL_MESH:C000718976 @@@abelacimab@@@, an antibody that binds to @GENE_F11 @GENE_2160 @@@FXI@@@ and blocks its activation; and @CHEMICAL_osocimab @CHEMICAL_MESH:C000657125 @@@<m>osocimab</m>@@@, an FXIa inhibitory antibody. Focusing on these new agents, this article describes the unmet needs in oral anticoagulation therapy, explains why @GENE_F11 @GENE_2160 @@@FXI@@@ is a promising target for new oral anticoagulants, reviews phase 2 clinical data on new agents, describes ongoing phase 3 trials, and provides a perspective on the opportunities and challenges for @GENE_F11 @GENE_2160 @@@FXI@@@ inhibitors.",
+                "citations": {
+                    "NLM": "Fredenburgh JC, Weitz JI. News at XI: moving beyond factor Xa inhibitors. J Thromb Haemost. 2023 Jul;21(7):1692-1702. PMID: 37116752",
+                    "BibTeX": "@article{37116752, title={News at XI: moving beyond factor Xa inhibitors.}, author={Fredenburgh JC and Weitz JI}, journal={J Thromb Haemost}, volume={21}, number={7}, pages={1692-1702}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "J Clin Med",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "J Thromb Haemost",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Res Pract Thromb Haemost",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Front Cardiovasc Med",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "J Thromb Thrombolysis",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 83
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 89,
+        "total_pages": 9
+    }
+}

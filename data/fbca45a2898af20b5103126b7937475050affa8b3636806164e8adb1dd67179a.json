@@ -1,0 +1,533 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=CCL17&page=1",
+    "retrieved_at": "2026-12-08T01:31:02.577990+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33664865",
+                "pmid": 33664865,
+                "pmcid": "PMC7914368",
+                "title": "Lactate-induced M2 polarization of tumor-associated macrophages promotes the invasion of pituitary adenoma by secreting CCL17",
+                "journal": "Theranostics",
+                "authors": [
+                    "Zhang A",
+                    "Xu Y",
+                    "Xu H",
+                    "Ren J",
+                    "Meng T",
+                    "Ni Y",
+                    "Zhu Q",
+                    "Zhang WB",
+                    "Pan YB",
+                    "Jin J",
+                    "Bi Y",
+                    "Wu ZB",
+                    "Lin S",
+                    "Lou M"
+                ],
+                "date": "2021-02-06T00:00:00Z",
+                "doi": "10.7150/thno.53749",
+                "meta_date_publication": "2021",
+                "meta_volume": "11",
+                "meta_issue": "8",
+                "meta_pages": "3839-3852",
+                "score": 274.09152,
+                "text_hl": "To further investigate the clinical value of @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ in @SPECIES_9606 @@@human@@@ @DISEASE_Pituitary_Neoplasms @DISEASE_MESH:D010911 @@@PAs@@@, we divided 64 @SPECIES_9606 @@@patients@@@ into a high @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ expression group and a low @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ expression group according to @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ mRNA levels. ",
+                "citations": {
+                    "NLM": "Zhang A, Xu Y, Xu H, Ren J, Meng T, Ni Y, Zhu Q, Zhang WB, Pan YB, Jin J, Bi Y, Wu ZB, Lin S, Lou M. Lactate-induced M2 polarization of tumor-associated macrophages promotes the invasion of pituitary adenoma by secreting CCL17 Theranostics. 2021;11(8):3839-3852. PMID: 33664865",
+                    "BibTeX": "@article{33664865, title={Lactate-induced M2 polarization of tumor-associated macrophages promotes the invasion of pituitary adenoma by secreting CCL17}, author={Zhang A and Xu Y and Xu H and Ren J and Meng T and Ni Y and Zhu Q and Zhang WB and Pan YB and Jin J and Bi Y and Wu ZB and Lin S and Lou M}, journal={Theranostics}, volume={11}, number={8}, pages={3839-3852}}"
+                }
+            },
+            {
+                "_id": "39231772",
+                "pmid": 39231772,
+                "pmcid": "PMC11388129",
+                "title": "CCL17 CCL22 CCR4                   ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Xiao ZF",
+                    "Zou SS",
+                    "Yi CF",
+                    "Zhao Y",
+                    "Wu LS",
+                    "Feng YH"
+                ],
+                "date": "2024-07-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20231230-00349",
+                "meta_date_publication": "2024 Jul 14",
+                "meta_volume": "45",
+                "meta_issue": "7",
+                "meta_pages": "672-677",
+                "score": 270.287,
+                "text_hl": "<m>CCL17</m> CCL22 @GENE_CCR4 @GENE_1233 @@@CCR4@@@                   ",
+                "citations": {
+                    "NLM": "Xiao ZF, Zou SS, Yi CF, Zhao Y, Wu LS, Feng YH. CCL17 CCL22 CCR4                    Zhonghua Xue Ye Xue Za Zhi. 2024 Jul 14;45(7):672-677. PMID: 39231772",
+                    "BibTeX": "@article{39231772, title={CCL17 CCL22 CCR4                   }, author={Xiao ZF and Zou SS and Yi CF and Zhao Y and Wu LS and Feng YH}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={45}, number={7}, pages={672-677}}"
+                }
+            },
+            {
+                "_id": "35321241",
+                "pmid": 35321241,
+                "pmcid": "PMC8936957",
+                "title": "Chemokine CCL17 Affects Local Immune Infiltration Characteristics and Early Prognosis Value of Lung Adenocarcinoma",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Ye T",
+                    "Zhang X",
+                    "Dong Y",
+                    "Liu J",
+                    "Zhang W",
+                    "Wu F",
+                    "Bo H",
+                    "Shao H",
+                    "Zhang R",
+                    "Shen H"
+                ],
+                "date": "2022-03-07T00:00:00Z",
+                "doi": "10.3389/fcell.2022.816927",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "816927",
+                "score": 270.1933,
+                "text_hl": " (A-C) CFSE staining of @GENE_CCR4 @GENE_1233 @@@CCR4@@@-positive lymphocytes in the lower chamber under different concentrations of @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ chemotaxis. (A) 100 ng/ml @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@, (B) 10 ng/ml @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@, and (C) blank. ",
+                "citations": {
+                    "NLM": "Ye T, Zhang X, Dong Y, Liu J, Zhang W, Wu F, Bo H, Shao H, Zhang R, Shen H. Chemokine CCL17 Affects Local Immune Infiltration Characteristics and Early Prognosis Value of Lung Adenocarcinoma Front Cell Dev Biol. 2022;10():816927. PMID: 35321241",
+                    "BibTeX": "@article{35321241, title={Chemokine CCL17 Affects Local Immune Infiltration Characteristics and Early Prognosis Value of Lung Adenocarcinoma}, author={Ye T and Zhang X and Dong Y and Liu J and Zhang W and Wu F and Bo H and Shao H and Zhang R and Shen H}, journal={Front Cell Dev Biol}, volume={10}, pages={816927}}"
+                }
+            },
+            {
+                "_id": "40269953",
+                "pmid": 40269953,
+                "pmcid": "PMC12020124",
+                "title": "Serum C-C motif chemokine ligand 17 as a predictive biomarker for the progression of non-idiopathic pulmonary fibrosis interstitial lung disease",
+                "journal": "Respir Res",
+                "authors": [
+                    "Enomoto T",
+                    "Takeda Y",
+                    "Shirai Y",
+                    "Hasegawa T",
+                    "Zhao F",
+                    "Lunding H",
+                    "Pohl M",
+                    "Edahiro R",
+                    "Shichino S",
+                    "Kawasaki T",
+                    "Yoshimura H",
+                    "Hara R",
+                    "Amiya S",
+                    "Yamamoto M",
+                    "Nakatsubo D",
+                    "Tanizaki S",
+                    "Nakayama M",
+                    "Noda Y",
+                    "Niitsu T",
+                    "Adachi Y",
+                    "Tone M",
+                    "Abe Y",
+                    "Naito M",
+                    "Masuhiro K",
+                    "Naito Y",
+                    "Shiroyama T",
+                    "Miyake K",
+                    "Koyama S",
+                    "Fukushima K",
+                    "Iwahori K",
+                    "Hirata H",
+                    "Nagatomo I",
+                    "Nojima S",
+                    "Yanagawa M",
+                    "Inoue Y",
+                    "Kumanogoh A"
+                ],
+                "date": "2025-04-23T00:00:00Z",
+                "doi": "10.1186/s12931-025-03237-2",
+                "meta_date_publication": "2025 Apr 23",
+                "meta_volume": "26",
+                "meta_issue": "1",
+                "meta_pages": "157",
+                "score": 270.1933,
+                "text_hl": "They were positively correlated with @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ levels in the serum, suggesting that the increased serum @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ levels could reflect an increase in @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ levels in lung tissues. ",
+                "citations": {
+                    "NLM": "Enomoto T, Takeda Y, Shirai Y, Hasegawa T, Zhao F, Lunding H, Pohl M, Edahiro R, Shichino S, Kawasaki T, Yoshimura H, Hara R, Amiya S, Yamamoto M, Nakatsubo D, Tanizaki S, Nakayama M, Noda Y, Niitsu T, Adachi Y, Tone M, Abe Y, Naito M, Masuhiro K, Naito Y, Shiroyama T, Miyake K, Koyama S, Fukushima K, Iwahori K, Hirata H, Nagatomo I, Nojima S, Yanagawa M, Inoue Y, Kumanogoh A. Serum C-C motif chemokine ligand 17 as a predictive biomarker for the progression of non-idiopathic pulmonary fibrosis interstitial lung disease Respir Res. 2025 Apr 23;26(1):157. PMID: 40269953",
+                    "BibTeX": "@article{40269953, title={Serum C-C motif chemokine ligand 17 as a predictive biomarker for the progression of non-idiopathic pulmonary fibrosis interstitial lung disease}, author={Enomoto T and Takeda Y and Shirai Y and Hasegawa T and Zhao F and Lunding H and Pohl M and Edahiro R and Shichino S and Kawasaki T and Yoshimura H and Hara R and Amiya S and Yamamoto M and Nakatsubo D and Tanizaki S and Nakayama M and Noda Y and Niitsu T and Adachi Y and Tone M and Abe Y and Naito M and Masuhiro K and Naito Y and Shiroyama T and Miyake K and Koyama S and Fukushima K and Iwahori K and Hirata H and Nagatomo I and Nojima S and Yanagawa M and Inoue Y and Kumanogoh A}, journal={Respir Res}, volume={26}, number={1}, pages={157}}"
+                }
+            },
+            {
+                "_id": "41266856",
+                "pmid": 41266856,
+                "pmcid": "PMC12634754",
+                "title": "SENP3 mediated DeSUMOylation of macrophage derived CCL17 accelerates atherosclerosis via regulation of Treg",
+                "journal": "Cell Biol Toxicol",
+                "authors": [
+                    "Zhao X",
+                    "Zhang F",
+                    "Du J",
+                    "Ding Y",
+                    "Zhang Y",
+                    "Zeng Y",
+                    "Ye Y"
+                ],
+                "date": "2025-11-21T00:00:00Z",
+                "doi": "10.1007/s10565-025-10099-3",
+                "meta_date_publication": "2025 Nov 21",
+                "meta_volume": "41",
+                "meta_issue": "1",
+                "meta_pages": "151",
+                "score": 268.26743,
+                "text_hl": "This study showed that @GENE_SENP3 @GENE_80886 @@@SENP3@@@ mediated deSUMOylation of @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@, increase @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@ expression in macrophage. ",
+                "citations": {
+                    "NLM": "Zhao X, Zhang F, Du J, Ding Y, Zhang Y, Zeng Y, Ye Y. SENP3 mediated DeSUMOylation of macrophage derived CCL17 accelerates atherosclerosis via regulation of Treg Cell Biol Toxicol. 2025 Nov 21;41(1):151. PMID: 41266856",
+                    "BibTeX": "@article{41266856, title={SENP3 mediated DeSUMOylation of macrophage derived CCL17 accelerates atherosclerosis via regulation of Treg}, author={Zhao X and Zhang F and Du J and Ding Y and Zhang Y and Zeng Y and Ye Y}, journal={Cell Biol Toxicol}, volume={41}, number={1}, pages={151}}"
+                }
+            },
+            {
+                "_id": "39473097",
+                "pmid": 39473097,
+                "pmcid": "PMC12824856",
+                "title": "M2-like Macrophages-derived CCL17 Promotes Esophageal Squamous Cell Carcinoma Metastasis and Stemness via Activating CCR4-mediated ERK/PD-L1 Pathway",
+                "journal": "Curr Mol Med",
+                "authors": [
+                    "Jin C",
+                    "Lu L",
+                    "Gao J",
+                    "Chen L"
+                ],
+                "date": "2024-10-25T00:00:00Z",
+                "doi": "10.2174/0115665240312877241010123403",
+                "meta_date_publication": "2024 Oct 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 267.05048,
+                "text_hl": "...@GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@",
+                "citations": {
+                    "NLM": "Jin C, Lu L, Gao J, Chen L. M2-like Macrophages-derived CCL17 Promotes Esophageal Squamous Cell Carcinoma Metastasis and Stemness via Activating CCR4-mediated ERK/PD-L1 Pathway Curr Mol Med. 2024 Oct 25;():. PMID: 39473097",
+                    "BibTeX": "@article{39473097, title={M2-like Macrophages-derived CCL17 Promotes Esophageal Squamous Cell Carcinoma Metastasis and Stemness via Activating CCR4-mediated ERK/PD-L1 Pathway}, author={Jin C and Lu L and Gao J and Chen L}, journal={Curr Mol Med}}"
+                }
+            },
+            {
+                "_id": "36752267",
+                "pmid": 36752267,
+                "pmcid": "PMC10111487",
+                "title": " CCL17 Protects Against Viral Myocarditis by Suppressing the Recruitment of Regulatory T Cells",
+                "journal": "J Am Heart Assoc",
+                "authors": [
+                    "Feng G",
+                    "Zhu C",
+                    "Lin CY",
+                    "Bredemeyer A",
+                    "F\u00f6rster I",
+                    "Kreisel D",
+                    "Lavine KJ"
+                ],
+                "date": "2023-02-21T00:00:00Z",
+                "doi": "10.1161/JAHA.122.028442",
+                "meta_date_publication": "2023 Feb 21",
+                "meta_volume": "12",
+                "meta_issue": "4",
+                "meta_pages": "e028442",
+                "score": 266.0252,
+                "text_hl": "To delineate the functional requirement for @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@ during @DISEASE_Myocarditis @DISEASE_MESH:D009205 @@@myocarditis@@@, we infected wild-type (@GENE_CCL17 @GENE_20295 @@@<m>Ccl17</m>@@@  +/+ ) control @SPECIES_10090 @@@mice@@@ and @GENE_CCL17 @GENE_20295 @@@<m>Ccl17</m>@@@-deficient (@GENE_CCL17 @GENE_6361 @@@<m>Ccl17</m>@@@  Gfp/Gfp , abbreviated as @GENE_CCL17 @GENE_20295 @@@<m>Ccl17</m>@@@  G/G ) @SPECIES_10090 @@@mice@@@ with 104 pfu EMCV. ",
+                "citations": {
+                    "NLM": "Feng G, Zhu C, Lin CY, Bredemeyer A, F\u00f6rster I, Kreisel D, Lavine KJ.  CCL17 Protects Against Viral Myocarditis by Suppressing the Recruitment of Regulatory T Cells J Am Heart Assoc. 2023 Feb 21;12(4):e028442. PMID: 36752267",
+                    "BibTeX": "@article{36752267, title={ CCL17 Protects Against Viral Myocarditis by Suppressing the Recruitment of Regulatory T Cells}, author={Feng G and Zhu C and Lin CY and Bredemeyer A and F\u00f6rster I and Kreisel D and Lavine KJ}, journal={J Am Heart Assoc}, volume={12}, number={4}, pages={e028442}}"
+                }
+            },
+            {
+                "_id": "33945673",
+                "pmid": 33945673,
+                "pmcid": "PMC8342217",
+                "title": "CCL17-expressing dendritic cells in the intestine are preferentially infected by Salmonella but CCL17 plays a redundant role in systemic dissemination",
+                "journal": "Immun Inflamm Dis",
+                "authors": [
+                    "Erazo AB",
+                    "Wang N",
+                    "Standke L",
+                    "Semeniuk AD",
+                    "F\u00fclle L",
+                    "Cengiz SC",
+                    "Thiem M",
+                    "Weighardt H",
+                    "Strugnell RA",
+                    "F\u00f6rster I"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1002/iid3.445",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "9",
+                "meta_issue": "3",
+                "meta_pages": "891-904",
+                "score": 263.88806,
+                "text_hl": "@GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@-expressing dendritic cells in the intestine are preferentially infected by @SPECIES_28901 @@@Salmonella@@@ but @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@ plays a redundant role in systemic dissemination",
+                "citations": {
+                    "NLM": "Erazo AB, Wang N, Standke L, Semeniuk AD, F\u00fclle L, Cengiz SC, Thiem M, Weighardt H, Strugnell RA, F\u00f6rster I. CCL17-expressing dendritic cells in the intestine are preferentially infected by Salmonella but CCL17 plays a redundant role in systemic dissemination Immun Inflamm Dis. 2021 Sep;9(3):891-904. PMID: 33945673",
+                    "BibTeX": "@article{33945673, title={CCL17-expressing dendritic cells in the intestine are preferentially infected by Salmonella but CCL17 plays a redundant role in systemic dissemination}, author={Erazo AB and Wang N and Standke L and Semeniuk AD and F\u00fclle L and Cengiz SC and Thiem M and Weighardt H and Strugnell RA and F\u00f6rster I}, journal={Immun Inflamm Dis}, volume={9}, number={3}, pages={891-904}}"
+                }
+            },
+            {
+                "_id": "41291326",
+                "pmid": 41291326,
+                "pmcid": "PMC12647308",
+                "title": "The CCL17/CCL22-CCR4 Axis in Pain Pathogenesis: A Comprehensive Review of Immune-Mediated Mechanisms and Therapeutic Opportunities",
+                "journal": "Mol Neurobiol",
+                "authors": [
+                    "Hasheminia A",
+                    "Mann S",
+                    "Liblik K",
+                    "El-Diasty M"
+                ],
+                "date": "2025-11-26T00:00:00Z",
+                "doi": "10.1007/s12035-025-05550-9",
+                "meta_date_publication": "2025 Nov 26",
+                "meta_volume": "63",
+                "meta_issue": "1",
+                "meta_pages": "174",
+                "score": 263.87247,
+                "text_hl": "The C-C motif chemokine ligands (CCL) @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ and @GENE_CCL22 @GENE_6367 @@@CCL22@@@ are of particular interest, referred to together as <m>CCL17</m>/22. ",
+                "citations": {
+                    "NLM": "Hasheminia A, Mann S, Liblik K, El-Diasty M. The CCL17/CCL22-CCR4 Axis in Pain Pathogenesis: A Comprehensive Review of Immune-Mediated Mechanisms and Therapeutic Opportunities Mol Neurobiol. 2025 Nov 26;63(1):174. PMID: 41291326",
+                    "BibTeX": "@article{41291326, title={The CCL17/CCL22-CCR4 Axis in Pain Pathogenesis: A Comprehensive Review of Immune-Mediated Mechanisms and Therapeutic Opportunities}, author={Hasheminia A and Mann S and Liblik K and El-Diasty M}, journal={Mol Neurobiol}, volume={63}, number={1}, pages={174}}"
+                }
+            },
+            {
+                "_id": "35887379",
+                "pmid": 35887379,
+                "pmcid": "PMC9323853",
+                "title": "Different Roles of Dendritic Cells for Chronic Rhinosinusitis Treatment According to Phenotype",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Tai J",
+                    "Kwak J",
+                    "Han M",
+                    "Kim TH"
+                ],
+                "date": "2022-07-21T00:00:00Z",
+                "doi": "10.3390/ijms23148032",
+                "meta_date_publication": "2022 Jul 21",
+                "meta_volume": "23",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 263.05508,
+                "text_hl": "The results showed that the production of @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ and @GENE_CCL22 @GENE_6367 @@@CCL22@@@ in the LC of @SPECIES_9606 @@@patients@@@ in the experimental group was significantly higher than that in the control group, and the antagonist significantly inhibited the production of @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ and @GENE_CCL22 @GENE_6367 @@@CCL22@@@ in the LC. ",
+                "citations": {
+                    "NLM": "Tai J, Kwak J, Han M, Kim TH. Different Roles of Dendritic Cells for Chronic Rhinosinusitis Treatment According to Phenotype Int J Mol Sci. 2022 Jul 21;23(14):. PMID: 35887379",
+                    "BibTeX": "@article{35887379, title={Different Roles of Dendritic Cells for Chronic Rhinosinusitis Treatment According to Phenotype}, author={Tai J and Kwak J and Han M and Kim TH}, journal={Int J Mol Sci}, volume={23}, number={14}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 796
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 427
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 275
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 230
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 178
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 8366
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2788
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 73
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 48
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1107
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1060
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 995
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 767
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 701
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 668
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 448
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 384
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 357
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 278
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 249
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 237
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 216
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 206
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 194
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 102
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 8517,
+        "total_pages": 852
+    }
+}

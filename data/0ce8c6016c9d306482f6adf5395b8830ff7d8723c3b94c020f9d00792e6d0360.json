@@ -1,0 +1,439 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=belzutifan+AND+PD-1&page=1",
+    "retrieved_at": "2026-12-08T01:30:52.274102+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36752726",
+                "pmid": 36752726,
+                "title": "LITESPARK-011: belzutifan plus lenvatinib vs cabozantinib in advanced renal cell carcinoma after anti-PD-1/PD-L1 therapy.",
+                "journal": "Future Oncol",
+                "authors": [
+                    "Motzer RJ",
+                    "Schmidinger M",
+                    "Eto M",
+                    "Suarez C",
+                    "Figlin R",
+                    "Liu Y",
+                    "Perini R",
+                    "Zhang Y",
+                    "Heng DY"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.2217/fon-2022-0802",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "19",
+                "meta_issue": "2",
+                "meta_pages": "113-121",
+                "score": 288.97327,
+                "text_hl": "LITESPARK-011: @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ plus @CHEMICAL_lenvatinib @CHEMICAL_MESH:C531958 @@@lenvatinib@@@ vs @CHEMICAL_cabozantinib @CHEMICAL_MESH:C558660 @@@cabozantinib@@@ in advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@renal cell carcinoma@@@ after anti-@GENE_PDCD1 @GENE_5133 @@@<m>PD</m>-<m>1</m>@@@/@GENE_CD274 @GENE_29126 @@@<m>PD</m>-L1@@@ therapy.",
+                "citations": {
+                    "NLM": "Motzer RJ, Schmidinger M, Eto M, Suarez C, Figlin R, Liu Y, Perini R, Zhang Y, Heng DY. LITESPARK-011: belzutifan plus lenvatinib vs cabozantinib in advanced renal cell carcinoma after anti-PD-1/PD-L1 therapy. Future Oncol. 2023 Jan;19(2):113-121. PMID: 36752726",
+                    "BibTeX": "@article{36752726, title={LITESPARK-011: belzutifan plus lenvatinib vs cabozantinib in advanced renal cell carcinoma after anti-PD-1/PD-L1 therapy.}, author={Motzer RJ and Schmidinger M and Eto M and Suarez C and Figlin R and Liu Y and Perini R and Zhang Y and Heng DY}, journal={Future Oncol}, volume={19}, number={2}, pages={113-121}}"
+                }
+            },
+            {
+                "_id": "39248780",
+                "pmid": 39248780,
+                "pmcid": "PMC11567780",
+                "title": "FDA Approval Summary: Belzutifan for Patients with Advanced Renal Cell Carcinoma",
+                "journal": "Clin Cancer Res",
+                "authors": [
+                    "Fallah J",
+                    "Heiss BL",
+                    "Joeng HK",
+                    "Weinstock C",
+                    "Gao X",
+                    "Pierce WF",
+                    "Chukwurah B",
+                    "Bhatnagar V",
+                    "Fiero MH",
+                    "Amiri-Kordestani L",
+                    "Pazdur R",
+                    "Kluetz PG",
+                    "Suzman DL"
+                ],
+                "date": "2024-09-09T00:00:00Z",
+                "doi": "10.1158/1078-0432.CCR-24-1199",
+                "meta_date_publication": "2024 Sep 9",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 287.93652,
+                "text_hl": "On December 14, 2023, the United States Food and Drug Administration (FDA) approved @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ (<m>Welireg</m>, Merck & Co., Inc.) for @SPECIES_9606 @@@patients@@@ with advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@renal cell carcinoma@@@ (@DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@RCC@@@) following a programmed death receptor-<m>1</m> or programmed death-ligand <m>1</m> (@GENE_PDCD1 @GENE_5133 @@@<m>PD</m>-<m>1</m>@@@/@GENE_CD274 @GENE_29126 @@@<m>PD</m>-L1@@@) inhibitor and a vascular endothelial growth factor tyrosine kinase inhibitor (@GENE_VEGFA @GENE_7422 @@@VEGF@@@-TKI). ",
+                "citations": {
+                    "NLM": "Fallah J, Heiss BL, Joeng HK, Weinstock C, Gao X, Pierce WF, Chukwurah B, Bhatnagar V, Fiero MH, Amiri-Kordestani L, Pazdur R, Kluetz PG, Suzman DL. FDA Approval Summary: Belzutifan for Patients with Advanced Renal Cell Carcinoma Clin Cancer Res. 2024 Sep 9;():. PMID: 39248780",
+                    "BibTeX": "@article{39248780, title={FDA Approval Summary: Belzutifan for Patients with Advanced Renal Cell Carcinoma}, author={Fallah J and Heiss BL and Joeng HK and Weinstock C and Gao X and Pierce WF and Chukwurah B and Bhatnagar V and Fiero MH and Amiri-Kordestani L and Pazdur R and Kluetz PG and Suzman DL}, journal={Clin Cancer Res}}"
+                }
+            },
+            {
+                "_id": "42927855",
+                "pmid": 42927855,
+                "title": "Final prespecified analysis of the phase 3 LITESPARK-011 study: belzutifan plus lenvatinib versus cabozantinib for advanced renal cell carcinoma after anti-PD-(L)1 therapy.",
+                "journal": "Ann Oncol",
+                "authors": [
+                    "Heng DYC",
+                    "Schmidinger M",
+                    "McDermott R",
+                    "Park SH",
+                    "Burotto M",
+                    "Ciccarese C",
+                    "Verzoni E",
+                    "Su\u00e1rez C",
+                    "Eto M",
+                    "Cutuli HJ",
+                    "Porta C",
+                    "Kopp RM",
+                    "Rottey S",
+                    "de Velasco G",
+                    "Valderrama BP",
+                    "Azad AA",
+                    "De Giorgi U",
+                    "Pavic M",
+                    "Tomczak P",
+                    "Figlin R",
+                    "Westgeest HM",
+                    "Guida A",
+                    "Necchi A",
+                    "Schutz FA",
+                    "Suelmann BBM",
+                    "Haanen JB",
+                    "Lin J",
+                    "Perini RF",
+                    "Vickery D",
+                    "Motzer RJ",
+                    "LITESPARK-011 Investigators"
+                ],
+                "date": "2026-10-25T00:00:00Z",
+                "doi": "10.1016/j.annonc.2026.10.109",
+                "meta_date_publication": "2026 Oct 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 279.81638,
+                "text_hl": "These findings continue to support @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ plus @CHEMICAL_lenvatinib @CHEMICAL_MESH:C531958 @@@lenvatinib@@@ as a treatment option in advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@ccRCC@@@ following anti-@GENE_CD274 @GENE_29126 @@@<m>PD</m>-(L)<m>1</m>@@@ therapy.",
+                "citations": {
+                    "NLM": "Heng DYC, Schmidinger M, McDermott R, Park SH, Burotto M, Ciccarese C, Verzoni E, Su\u00e1rez C, Eto M, Cutuli HJ, Porta C, Kopp RM, Rottey S, de Velasco G, Valderrama BP, Azad AA, De Giorgi U, Pavic M, Tomczak P, Figlin R, Westgeest HM, Guida A, Necchi A, Schutz FA, Suelmann BBM, Haanen JB, Lin J, Perini RF, Vickery D, Motzer RJ, LITESPARK-011 Investigators. Final prespecified analysis of the phase 3 LITESPARK-011 study: belzutifan plus lenvatinib versus cabozantinib for advanced renal cell carcinoma after anti-PD-(L)1 therapy. Ann Oncol. 2026 Oct 25;():. PMID: 42927855",
+                    "BibTeX": "@article{42927855, title={Final prespecified analysis of the phase 3 LITESPARK-011 study: belzutifan plus lenvatinib versus cabozantinib for advanced renal cell carcinoma after anti-PD-(L)1 therapy.}, author={Heng DYC and Schmidinger M and McDermott R and Park SH and Burotto M and Ciccarese C and Verzoni E and Su\u00e1rez C and Eto M and Cutuli HJ and Porta C and Kopp RM and Rottey S and de Velasco G and Valderrama BP and Azad AA and De Giorgi U and Pavic M and Tomczak P and Figlin R and Westgeest HM and Guida A and Necchi A and Schutz FA and Suelmann BBM and Haanen JB and Lin J and Perini RF and Vickery D and Motzer RJ and LITESPARK-011 Investigators}, journal={Ann Oncol}}"
+                }
+            },
+            {
+                "_id": "39707485",
+                "pmid": 39707485,
+                "pmcid": "PMC11660830",
+                "title": "The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis",
+                "journal": "BMC Pharmacol Toxicol",
+                "authors": [
+                    "Song G",
+                    "Xue S",
+                    "Zhu Y",
+                    "Wu C",
+                    "Ji X"
+                ],
+                "date": "2024-12-20T00:00:00Z",
+                "doi": "10.1186/s40360-024-00828-5",
+                "meta_date_publication": "2024 Dec 20",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "100",
+                "score": 279.78876,
+                "text_hl": "@CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>Belzutifan</m>@@@ (<m>Welireg</m>, Merck & Co., Inc.) was permitted for use by the US FDA on December 14, 2023, for treating @SPECIES_9606 @@@patients@@@ with advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@RCC@@@ after ineffective therapy with a @GENE_PDCD1 @GENE_5133 @@@programmed cell death-<m>1</m>@@@ (@GENE_PDCD1 @GENE_5133 @@@<m>PD</m>-<m>1</m>@@@) or <m>PD</m>-ligand <m>1</m> (@GENE_CD274 @GENE_29126 @@@<m>PD</m>-L1@@@) inhibitor along with a TKI.",
+                "citations": {
+                    "NLM": "Song G, Xue S, Zhu Y, Wu C, Ji X. The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis BMC Pharmacol Toxicol. 2024 Dec 20;25(1):100. PMID: 39707485",
+                    "BibTeX": "@article{39707485, title={The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis}, author={Song G and Xue S and Zhu Y and Wu C and Ji X}, journal={BMC Pharmacol Toxicol}, volume={25}, number={1}, pages={100}}"
+                }
+            },
+            {
+                "_id": "39396375",
+                "pmid": 39396375,
+                "pmcid": "PMC11670269",
+                "title": "Targeting Hypoxia and Autophagy Inhibition via Delivering Sonodynamic Nanoparticles With HIF-2alpha Inhibitor for Enhancing Immunotherapy in Renal Cell Carcinoma",
+                "journal": "Adv Healthc Mater",
+                "authors": [
+                    "Zhu Y",
+                    "Li Y",
+                    "Li X",
+                    "Yu Y",
+                    "Zhang L",
+                    "Zhang H",
+                    "Chen C",
+                    "Chen D",
+                    "Wang M",
+                    "Xing N",
+                    "Yang F",
+                    "Wasilijiang W",
+                    "Ye X"
+                ],
+                "date": "2024-10-13T00:00:00Z",
+                "doi": "10.1002/adhm.202402973",
+                "meta_date_publication": "2024 Oct 13",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "e2402973",
+                "score": 276.35217,
+                "text_hl": "This study reports on a @DISEASE_Hypoxia @DISEASE_MESH:D000860 @@@hypoxia@@@-responsive nanoparticle loaded with a @GENE_EPAS1 @GENE_2034 @@@HIF-2alpha@@@ inhibitor (@CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@), and the ultrasonic sensitizer (@CHEMICAL_phytochlorin @CHEMICAL_MESH:C062985 @@@Chlorin e6@@@, Ce6), which can inhibit @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ @DISEASE_Hypoxia @DISEASE_MESH:D000860 @@@hypoxia@@@ and autophagy signaling pathways, and downregulate @GENE_CD274 @GENE_574058 @@@<m>PD</m>-L1@@@ expression in @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ cells, leading to improved efficacy of alphaPD-<m>1</m>. ",
+                "citations": {
+                    "NLM": "Zhu Y, Li Y, Li X, Yu Y, Zhang L, Zhang H, Chen C, Chen D, Wang M, Xing N, Yang F, Wasilijiang W, Ye X. Targeting Hypoxia and Autophagy Inhibition via Delivering Sonodynamic Nanoparticles With HIF-2alpha Inhibitor for Enhancing Immunotherapy in Renal Cell Carcinoma Adv Healthc Mater. 2024 Oct 13;():e2402973. PMID: 39396375",
+                    "BibTeX": "@article{39396375, title={Targeting Hypoxia and Autophagy Inhibition via Delivering Sonodynamic Nanoparticles With HIF-2alpha Inhibitor for Enhancing Immunotherapy in Renal Cell Carcinoma}, author={Zhu Y and Li Y and Li X and Yu Y and Zhang L and Zhang H and Chen C and Chen D and Wang M and Xing N and Yang F and Wasilijiang W and Ye X}, journal={Adv Healthc Mater}, pages={e2402973}}"
+                }
+            },
+            {
+                "_id": "42143718",
+                "pmid": 42143718,
+                "title": "From Prevention to Progression: Can Belzutifan-Based Strategies Deliver Across the RCC Disease Continuum?",
+                "journal": "Oncologist",
+                "authors": [
+                    "Beckermann K"
+                ],
+                "date": "2026-05-16T00:00:00Z",
+                "doi": "10.1093/oncolo/oyag193",
+                "meta_date_publication": "2026 May 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 275.0026,
+                "text_hl": "@CHEMICAL_cabozantinib @CHEMICAL_MESH:C558660 @@@cabozantinib@@@ in the post-@GENE_CD274 @GENE_29126 @@@<m>PD</m>-(L)<m>1</m>@@@ setting). LITESPARK-022 demonstrated a disease-free survival (DFS) benefit (HR 0.72; 95% CI 0.59-0.87; p = 0.0003), with early and sustained curve separation, though grade >=3 adverse events doubled and overall survival (OS) data remain immature. ",
+                "citations": {
+                    "NLM": "Beckermann K. From Prevention to Progression: Can Belzutifan-Based Strategies Deliver Across the RCC Disease Continuum? Oncologist. 2026 May 16;():. PMID: 42143718",
+                    "BibTeX": "@article{42143718, title={From Prevention to Progression: Can Belzutifan-Based Strategies Deliver Across the RCC Disease Continuum?}, author={Beckermann K}, journal={Oncologist}}"
+                }
+            },
+            {
+                "_id": "35054417",
+                "pmid": 35054417,
+                "pmcid": "PMC8781308",
+                "title": "Immunotherapy and Metastatic Renal Cell Carcinoma: A Review of New Treatment Approaches",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Kathuria-Prakash N",
+                    "Drolen C",
+                    "Hannigan CA",
+                    "Drakaki A"
+                ],
+                "date": "2021-12-24T00:00:00Z",
+                "doi": "10.3390/life12010024",
+                "meta_date_publication": "2021 Dec 24",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 272.9712,
+                "text_hl": "<m>PD</m>-<m>1</m> and @GENE_CTLA4 @GENE_397286 @@@CTLA-4@@@ are both expressed on activated T cells and act to down-regulate T cell response when in contact with their ligands. ",
+                "citations": {
+                    "NLM": "Kathuria-Prakash N, Drolen C, Hannigan CA, Drakaki A. Immunotherapy and Metastatic Renal Cell Carcinoma: A Review of New Treatment Approaches Life (Basel). 2021 Dec 24;12(1):. PMID: 35054417",
+                    "BibTeX": "@article{35054417, title={Immunotherapy and Metastatic Renal Cell Carcinoma: A Review of New Treatment Approaches}, author={Kathuria-Prakash N and Drolen C and Hannigan CA and Drakaki A}, journal={Life (Basel)}, volume={12}, number={1}}"
+                }
+            },
+            {
+                "_id": "36980625",
+                "pmid": 36980625,
+                "pmcid": "PMC10045999",
+                "title": "Non-Interventional Management of Advanced Pancreatic Neuroendocrine Neoplasms in Patients with von Hippel-Lindau Disease",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Halperin R",
+                    "Tirosh A"
+                ],
+                "date": "2023-03-13T00:00:00Z",
+                "doi": "10.3390/cancers15061739",
+                "meta_date_publication": "2023 Mar 13",
+                "meta_volume": "15",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 270.0866,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Halperin R, Tirosh A. Non-Interventional Management of Advanced Pancreatic Neuroendocrine Neoplasms in Patients with von Hippel-Lindau Disease Cancers (Basel). 2023 Mar 13;15(6):. PMID: 36980625",
+                    "BibTeX": "@article{36980625, title={Non-Interventional Management of Advanced Pancreatic Neuroendocrine Neoplasms in Patients with von Hippel-Lindau Disease}, author={Halperin R and Tirosh A}, journal={Cancers (Basel)}, volume={15}, number={6}}"
+                }
+            },
+            {
+                "_id": "42586114",
+                "pmid": 42586114,
+                "title": "Belzutifan plus lenvatinib versus cabozantinib in patients with previously treated advanced renal cell carcinoma (LITESPARK-011): an open-label, randomised, controlled, phase 3 trial.",
+                "journal": "Lancet",
+                "authors": [
+                    "Motzer RJ",
+                    "McDermott R",
+                    "Park SH",
+                    "Burotto M",
+                    "Iacovelli R",
+                    "Verzoni E",
+                    "Su\u00e1rez C",
+                    "Eto M",
+                    "Cutuli HJ",
+                    "Porta C",
+                    "Kopp RM",
+                    "Rottey S",
+                    "Velasco G",
+                    "Valderrama BP",
+                    "Azad AA",
+                    "De Giorgi U",
+                    "Pavic M",
+                    "Tomczak P",
+                    "Figlin R",
+                    "Westgeest HM",
+                    "Guida A",
+                    "Necchi A",
+                    "Schutz FA",
+                    "Suelmann BBM",
+                    "Haanen JBAG",
+                    "Yuan SS",
+                    "Perini RF",
+                    "Wang D",
+                    "Heng DYC",
+                    "Schmidinger M",
+                    "LITESPARK-011 Investigators"
+                ],
+                "date": "2026-08-12T00:00:00Z",
+                "doi": "10.1016/S0140-6736(26)01089-5",
+                "meta_date_publication": "2026 Aug 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 269.2157,
+                "text_hl": "Although overall survival was not significantly different between the groups, @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@-@CHEMICAL_lenvatinib @CHEMICAL_MESH:C531958 @@@lenvatinib@@@ might be a new standard of care for @SPECIES_9606 @@@patients@@@ with advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@clear-cell renal cell carcinoma@@@ with disease progression after previous anti-@GENE_PDCD1 @GENE_5133 @@@<m>PD</m>-<m>1</m>@@@ or anti-@GENE_CD274 @GENE_29126 @@@<m>PD</m>-L1@@@ therapy. ",
+                "citations": {
+                    "NLM": "Motzer RJ, McDermott R, Park SH, Burotto M, Iacovelli R, Verzoni E, Su\u00e1rez C, Eto M, Cutuli HJ, Porta C, Kopp RM, Rottey S, Velasco G, Valderrama BP, Azad AA, De Giorgi U, Pavic M, Tomczak P, Figlin R, Westgeest HM, Guida A, Necchi A, Schutz FA, Suelmann BBM, Haanen JBAG, Yuan SS, Perini RF, Wang D, Heng DYC, Schmidinger M, LITESPARK-011 Investigators. Belzutifan plus lenvatinib versus cabozantinib in patients with previously treated advanced renal cell carcinoma (LITESPARK-011): an open-label, randomised, controlled, phase 3 trial. Lancet. 2026 Aug 12;():. PMID: 42586114",
+                    "BibTeX": "@article{42586114, title={Belzutifan plus lenvatinib versus cabozantinib in patients with previously treated advanced renal cell carcinoma (LITESPARK-011): an open-label, randomised, controlled, phase 3 trial.}, author={Motzer RJ and McDermott R and Park SH and Burotto M and Iacovelli R and Verzoni E and Su\u00e1rez C and Eto M and Cutuli HJ and Porta C and Kopp RM and Rottey S and Velasco G and Valderrama BP and Azad AA and De Giorgi U and Pavic M and Tomczak P and Figlin R and Westgeest HM and Guida A and Necchi A and Schutz FA and Suelmann BBM and Haanen JBAG and Yuan SS and Perini RF and Wang D and Heng DYC and Schmidinger M and LITESPARK-011 Investigators}, journal={Lancet}}"
+                }
+            },
+            {
+                "_id": "39233312",
+                "pmid": 39233312,
+                "title": "Randomized phase 2 dose comparison LITESPARK-013 study of belzutifan in patients with advanced clear cell renal cell carcinoma.",
+                "journal": "Ann Oncol",
+                "authors": [
+                    "Agarwal N",
+                    "Brugarolas J",
+                    "Ghatalia P",
+                    "George S",
+                    "Haanen JB",
+                    "Gurney H",
+                    "Ravilla R",
+                    "Van der Veldt A",
+                    "Beuselinck B",
+                    "Pokataev I",
+                    "Suelmann BBM",
+                    "Tuthill MH",
+                    "Vaena D",
+                    "Zagouri F",
+                    "Wu J",
+                    "Perini RF",
+                    "Liu Y",
+                    "Merchan J",
+                    "Atkins MB"
+                ],
+                "date": "2024-09-02T00:00:00Z",
+                "doi": "10.1016/j.annonc.2024.08.2338",
+                "meta_date_publication": "2024 Sep 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 267.24954,
+                "text_hl": "However, whether @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ dose could be optimized is unclear. @SPECIES_9606 @@@PATIENTS@@@ AND METHODS: The phase 2 LITESPARK-013 study (NCT04489771) enrolled @SPECIES_9606 @@@patients@@@ with advanced @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@clear cell RCC@@@ whose disease progressed after <m>1</m>-3 prior systemic therapies, including an anti-@GENE_CD274 @GENE_29126 @@@<m>PD</m>-(L)<m>1</m>@@@ regimen. ",
+                "citations": {
+                    "NLM": "Agarwal N, Brugarolas J, Ghatalia P, George S, Haanen JB, Gurney H, Ravilla R, Van der Veldt A, Beuselinck B, Pokataev I, Suelmann BBM, Tuthill MH, Vaena D, Zagouri F, Wu J, Perini RF, Liu Y, Merchan J, Atkins MB. Randomized phase 2 dose comparison LITESPARK-013 study of belzutifan in patients with advanced clear cell renal cell carcinoma. Ann Oncol. 2024 Sep 2;():. PMID: 39233312",
+                    "BibTeX": "@article{39233312, title={Randomized phase 2 dose comparison LITESPARK-013 study of belzutifan in patients with advanced clear cell renal cell carcinoma.}, author={Agarwal N and Brugarolas J and Ghatalia P and George S and Haanen JB and Gurney H and Ravilla R and Van der Veldt A and Beuselinck B and Pokataev I and Suelmann BBM and Tuthill MH and Vaena D and Zagouri F and Wu J and Perini RF and Liu Y and Merchan J and Atkins MB}, journal={Ann Oncol}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Curr Oncol",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Oncologist",
+                        "type": "int",
+                        "value": 8
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 300
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 213
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 20
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 307,
+        "total_pages": 31
+    }
+}

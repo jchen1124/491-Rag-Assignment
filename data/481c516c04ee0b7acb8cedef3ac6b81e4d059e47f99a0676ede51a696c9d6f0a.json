@@ -1,0 +1,519 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=MSTN&page=1",
+    "retrieved_at": "2026-12-08T01:30:37.530913+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35697304",
+                "pmid": 35697304,
+                "title": "Application of PCR-RFLP for quick identification of MSTN mutants in MSTN mutant pig breeding.",
+                "journal": "Anim Biotechnol",
+                "authors": [
+                    "Paek HJ",
+                    "Li ZY",
+                    "Quan BH",
+                    "Yin XJ"
+                ],
+                "date": "2022-06-13T00:00:00Z",
+                "doi": "10.1080/10495398.2022.2083628",
+                "meta_date_publication": "2022 Jun 13",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-9",
+                "score": 271.8278,
+                "text_hl": "Application of PCR-RFLP for quick identification of @GENE_MSTN @GENE_399534 @@@<m>MSTN</m>@@@ mutants in @GENE_MSTN @GENE_399534 @@@<m>MSTN</m>@@@ mutant @SPECIES_9823 @@@pig@@@ breeding.",
+                "citations": {
+                    "NLM": "Paek HJ, Li ZY, Quan BH, Yin XJ. Application of PCR-RFLP for quick identification of MSTN mutants in MSTN mutant pig breeding. Anim Biotechnol. 2022 Jun 13;():1-9. PMID: 35697304",
+                    "BibTeX": "@article{35697304, title={Application of PCR-RFLP for quick identification of MSTN mutants in MSTN mutant pig breeding.}, author={Paek HJ and Li ZY and Quan BH and Yin XJ}, journal={Anim Biotechnol}, pages={1-9}}"
+                }
+            },
+            {
+                "_id": "35780124",
+                "pmid": 35780124,
+                "pmcid": "PMC9250276",
+                "title": "Myostatin: a multifunctional role in human female reproduction and fertility - a short review",
+                "journal": "Reprod Biol Endocrinol",
+                "authors": [
+                    "Wang S",
+                    "Fang L",
+                    "Cong L",
+                    "Chung JPW",
+                    "Li TC",
+                    "Chan DYL"
+                ],
+                "date": "2022-07-02T00:00:00Z",
+                "doi": "10.1186/s12958-022-00969-4",
+                "meta_date_publication": "2022 Jul 2",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "96",
+                "score": 269.3585,
+                "text_hl": "...Overview of <m>MSTN</m>",
+                "citations": {
+                    "NLM": "Wang S, Fang L, Cong L, Chung JPW, Li TC, Chan DYL. Myostatin: a multifunctional role in human female reproduction and fertility - a short review Reprod Biol Endocrinol. 2022 Jul 2;20(1):96. PMID: 35780124",
+                    "BibTeX": "@article{35780124, title={Myostatin: a multifunctional role in human female reproduction and fertility - a short review}, author={Wang S and Fang L and Cong L and Chung JPW and Li TC and Chan DYL}, journal={Reprod Biol Endocrinol}, volume={20}, number={1}, pages={96}}"
+                }
+            },
+            {
+                "_id": "35011151",
+                "pmid": 35011151,
+                "pmcid": "PMC8749606",
+                "title": "Myostatin Mutation in Japanese Quail Increased Egg Size but Reduced Eggshell Thickness and Strength",
+                "journal": "Animals (Basel)",
+                "authors": [
+                    "Lee J",
+                    "McCurdy C",
+                    "Chae C",
+                    "Hwang J",
+                    "Karolak MC",
+                    "Kim DH",
+                    "Baird CL",
+                    "Bohrer BM",
+                    "Lee K"
+                ],
+                "date": "2021-12-27T00:00:00Z",
+                "doi": "10.3390/ani12010047",
+                "meta_date_publication": "2021 Dec 27",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 269.23886,
+                "text_hl": "Although @GENE_MSTN @GENE_373964 @@@<m>MSTN</m>@@@ is known to be expressed mainly in muscle, expression of @GENE_MSTN @GENE_373964 @@@<m>MSTN</m>@@@ in other tissues and physiological functions of @GENE_MSTN @GENE_373964 @@@<m>MSTN</m>@@@ in these tissues have been reported. ",
+                "citations": {
+                    "NLM": "Lee J, McCurdy C, Chae C, Hwang J, Karolak MC, Kim DH, Baird CL, Bohrer BM, Lee K. Myostatin Mutation in Japanese Quail Increased Egg Size but Reduced Eggshell Thickness and Strength Animals (Basel). 2021 Dec 27;12(1):. PMID: 35011151",
+                    "BibTeX": "@article{35011151, title={Myostatin Mutation in Japanese Quail Increased Egg Size but Reduced Eggshell Thickness and Strength}, author={Lee J and McCurdy C and Chae C and Hwang J and Karolak MC and Kim DH and Baird CL and Bohrer BM and Lee K}, journal={Animals (Basel)}, volume={12}, number={1}}"
+                }
+            },
+            {
+                "_id": "35812316",
+                "pmid": 35812316,
+                "pmcid": "PMC9259834",
+                "title": "Myostatin and its Regulation: A Comprehensive Review of Myostatin Inhibiting Strategies",
+                "journal": "Front Physiol",
+                "authors": [
+                    "Baig MH",
+                    "Ahmad K",
+                    "Moon JS",
+                    "Park SY",
+                    "Ho Lim J",
+                    "Chun HJ",
+                    "Qadri AF",
+                    "Hwang YC",
+                    "Jan AT",
+                    "Ahmad SS",
+                    "Ali S",
+                    "Shaikh S",
+                    "Lee EJ",
+                    "Choi I"
+                ],
+                "date": "2022-06-23T00:00:00Z",
+                "doi": "10.3389/fphys.2022.876078",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "876078",
+                "score": 269.23886,
+                "text_hl": "...Structure of <m>MSTN</m>",
+                "citations": {
+                    "NLM": "Baig MH, Ahmad K, Moon JS, Park SY, Ho Lim J, Chun HJ, Qadri AF, Hwang YC, Jan AT, Ahmad SS, Ali S, Shaikh S, Lee EJ, Choi I. Myostatin and its Regulation: A Comprehensive Review of Myostatin Inhibiting Strategies Front Physiol. 2022;13():876078. PMID: 35812316",
+                    "BibTeX": "@article{35812316, title={Myostatin and its Regulation: A Comprehensive Review of Myostatin Inhibiting Strategies}, author={Baig MH and Ahmad K and Moon JS and Park SY and Ho Lim J and Chun HJ and Qadri AF and Hwang YC and Jan AT and Ahmad SS and Ali S and Shaikh S and Lee EJ and Choi I}, journal={Front Physiol}, volume={13}, pages={876078}}"
+                }
+            },
+            {
+                "_id": "39982358",
+                "pmid": 39982358,
+                "pmcid": "PMC11843916",
+                "title": "CRISPR/Cas9-Targeted Myostatin Deletion Improves the Myogenic Differentiation Parameters for Muscle-Derived Stem Cells in Mice",
+                "journal": "J Dev Biol",
+                "authors": [
+                    "Elashry MI",
+                    "Schneider VC",
+                    "Heimann M",
+                    "Wenisch S",
+                    "Arnhold S"
+                ],
+                "date": "2025-02-11T00:00:00Z",
+                "doi": "10.3390/jdb13010005",
+                "meta_date_publication": "2025 Feb 11",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 269.04773,
+                "text_hl": "The data demonstrated an increase in the myotube formation indicative of @DISEASE_Disorders_of_Sex_Development @DISEASE_MESH:D012734 @@@MD@@@ in the @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/--edited clones, including @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 17-7, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 17-9, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 18-19, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 18-20, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 19-21, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 19-27, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 20-36, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 20-38, @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 21-48 and @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@-/- 21-50 compared to those cells of either only @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@+/+ or @GENE_MSTN @GENE_100033832 @@@<m>Mstn</m>@@@+/+ transfected with naked pX459 vector without DNA insert (Figure 1c-n). ",
+                "citations": {
+                    "NLM": "Elashry MI, Schneider VC, Heimann M, Wenisch S, Arnhold S. CRISPR/Cas9-Targeted Myostatin Deletion Improves the Myogenic Differentiation Parameters for Muscle-Derived Stem Cells in Mice J Dev Biol. 2025 Feb 11;13(1):. PMID: 39982358",
+                    "BibTeX": "@article{39982358, title={CRISPR/Cas9-Targeted Myostatin Deletion Improves the Myogenic Differentiation Parameters for Muscle-Derived Stem Cells in Mice}, author={Elashry MI and Schneider VC and Heimann M and Wenisch S and Arnhold S}, journal={J Dev Biol}, volume={13}, number={1}}"
+                }
+            },
+            {
+                "_id": "35052399",
+                "pmid": 35052399,
+                "pmcid": "PMC8774668",
+                "title": "Transcriptomic Analysis of MSTN Knockout in the Early Differentiation of Chicken Fetal Myoblasts",
+                "journal": "Genes (Basel)",
+                "authors": [
+                    "Xu K",
+                    "Zhou H",
+                    "Han C",
+                    "Xu Z",
+                    "Ding J",
+                    "Zhu J",
+                    "Qin C",
+                    "Luo H",
+                    "Chen K",
+                    "Jiang S",
+                    "Liu J",
+                    "Zhu W",
+                    "Meng H"
+                ],
+                "date": "2021-12-26T00:00:00Z",
+                "doi": "10.3390/genes13010058",
+                "meta_date_publication": "2021 Dec 26",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 268.45236,
+                "text_hl": "Transcriptomic Analysis of @GENE_MSTN @GENE_373964 @@@<m>MSTN</m>@@@ Knockout in the Early Differentiation of Chicken Fetal Myoblasts",
+                "citations": {
+                    "NLM": "Xu K, Zhou H, Han C, Xu Z, Ding J, Zhu J, Qin C, Luo H, Chen K, Jiang S, Liu J, Zhu W, Meng H. Transcriptomic Analysis of MSTN Knockout in the Early Differentiation of Chicken Fetal Myoblasts Genes (Basel). 2021 Dec 26;13(1):. PMID: 35052399",
+                    "BibTeX": "@article{35052399, title={Transcriptomic Analysis of MSTN Knockout in the Early Differentiation of Chicken Fetal Myoblasts}, author={Xu K and Zhou H and Han C and Xu Z and Ding J and Zhu J and Qin C and Luo H and Chen K and Jiang S and Liu J and Zhu W and Meng H}, journal={Genes (Basel)}, volume={13}, number={1}}"
+                }
+            },
+            {
+                "_id": "34209534",
+                "pmid": 34209534,
+                "pmcid": "PMC8300113",
+                "title": "Effects of Myostatin Mutation on Onset of Laying, Egg Production, Fertility, and Hatchability",
+                "journal": "Animals (Basel)",
+                "authors": [
+                    "Lee J",
+                    "Kim DH",
+                    "Brower AM",
+                    "Schlachter I",
+                    "Lee K"
+                ],
+                "date": "2021-06-29T00:00:00Z",
+                "doi": "10.3390/ani11071935",
+                "meta_date_publication": "2021 Jun 29",
+                "meta_volume": "11",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 268.36365,
+                "text_hl": "Fat and Muscle of @GENE_MSTN @GENE_281187 @@@<m>MSTN</m>@@@ Mutant Quail",
+                "citations": {
+                    "NLM": "Lee J, Kim DH, Brower AM, Schlachter I, Lee K. Effects of Myostatin Mutation on Onset of Laying, Egg Production, Fertility, and Hatchability Animals (Basel). 2021 Jun 29;11(7):. PMID: 34209534",
+                    "BibTeX": "@article{34209534, title={Effects of Myostatin Mutation on Onset of Laying, Egg Production, Fertility, and Hatchability}, author={Lee J and Kim DH and Brower AM and Schlachter I and Lee K}, journal={Animals (Basel)}, volume={11}, number={7}}"
+                }
+            },
+            {
+                "_id": "36733427",
+                "pmid": 36733427,
+                "pmcid": "PMC9886680",
+                "title": "Gut fungal community composition analysis of myostatin mutant cattle prepared by CRISPR/Cas9",
+                "journal": "Front Vet Sci",
+                "authors": [
+                    "Gao L",
+                    "Wang S",
+                    "Yang M",
+                    "Wang L",
+                    "Li Z",
+                    "Yang L",
+                    "Li G",
+                    "Wen T"
+                ],
+                "date": "2023-01-17T00:00:00Z",
+                "doi": "10.3389/fvets.2022.1084945",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "1084945",
+                "score": 267.39508,
+                "text_hl": "The influence of @GENE_MSTN @GENE_281187 @@@<m>MSTN</m>@@@ mutations on @SPECIES_9913 @@@bovine@@@ gut fungi remains unknown. ",
+                "citations": {
+                    "NLM": "Gao L, Wang S, Yang M, Wang L, Li Z, Yang L, Li G, Wen T. Gut fungal community composition analysis of myostatin mutant cattle prepared by CRISPR/Cas9 Front Vet Sci. 2022;9():1084945. PMID: 36733427",
+                    "BibTeX": "@article{36733427, title={Gut fungal community composition analysis of myostatin mutant cattle prepared by CRISPR/Cas9}, author={Gao L and Wang S and Yang M and Wang L and Li Z and Yang L and Li G and Wen T}, journal={Front Vet Sci}, volume={9}, pages={1084945}}"
+                }
+            },
+            {
+                "_id": "34500839",
+                "pmid": 34500839,
+                "pmcid": "PMC8434277",
+                "title": "Computational Identification of Dithymoquinone as a Potential Inhibitor of Myostatin and Regulator of Muscle Mass",
+                "journal": "Molecules",
+                "authors": [
+                    "Ahmad SS",
+                    "Ahmad K",
+                    "Lee EJ",
+                    "Shaikh S",
+                    "Choi I"
+                ],
+                "date": "2021-09-06T00:00:00Z",
+                "doi": "10.3390/molecules26175407",
+                "meta_date_publication": "2021 Sep 6",
+                "meta_volume": "26",
+                "meta_issue": "17",
+                "meta_pages": "",
+                "score": 265.8777,
+                "text_hl": "PPI diagram: (A) The structure of the <m>MSTN</m>-DTQ-@GENE_ACVR2B @GENE_93 @@@ActR2B@@@ complex. (B) Amino acid residues that interact in <m>MSTN</m>-DTQ-@GENE_ACVR2B @GENE_93 @@@ActR2B@@@.",
+                "citations": {
+                    "NLM": "Ahmad SS, Ahmad K, Lee EJ, Shaikh S, Choi I. Computational Identification of Dithymoquinone as a Potential Inhibitor of Myostatin and Regulator of Muscle Mass Molecules. 2021 Sep 6;26(17):. PMID: 34500839",
+                    "BibTeX": "@article{34500839, title={Computational Identification of Dithymoquinone as a Potential Inhibitor of Myostatin and Regulator of Muscle Mass}, author={Ahmad SS and Ahmad K and Lee EJ and Shaikh S and Choi I}, journal={Molecules}, volume={26}, number={17}}"
+                }
+            },
+            {
+                "_id": "39794990",
+                "pmid": 39794990,
+                "pmcid": "PMC11718972",
+                "title": "The Impact of MSTN Gene Editing on Meat Quality and Metabolomics: A Comparative Study Among Three Breeds of MSTN-Edited and Non-Edited Cattle",
+                "journal": "Animals (Basel)",
+                "authors": [
+                    "Luo S",
+                    "Liu Y",
+                    "Bu L",
+                    "Wang D",
+                    "Wen Z",
+                    "Yang Y",
+                    "Xu Y",
+                    "Wu D",
+                    "Li G",
+                    "Yang L"
+                ],
+                "date": "2024-12-27T00:00:00Z",
+                "doi": "10.3390/ani15010047",
+                "meta_date_publication": "2024 Dec 27",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 265.75244,
+                "text_hl": "The Impact of @GENE_MSTN @GENE_281187 @@@<m>MSTN</m>@@@ Gene Editing on Meat Quality and Metabolomics: A Comparative Study Among Three Breeds of @GENE_MSTN @GENE_281187 @@@<m>MSTN</m>@@@-Edited and Non-Edited Cattle",
+                "citations": {
+                    "NLM": "Luo S, Liu Y, Bu L, Wang D, Wen Z, Yang Y, Xu Y, Wu D, Li G, Yang L. The Impact of MSTN Gene Editing on Meat Quality and Metabolomics: A Comparative Study Among Three Breeds of MSTN-Edited and Non-Edited Cattle Animals (Basel). 2024 Dec 27;15(1):. PMID: 39794990",
+                    "BibTeX": "@article{39794990, title={The Impact of MSTN Gene Editing on Meat Quality and Metabolomics: A Comparative Study Among Three Breeds of MSTN-Edited and Non-Edited Cattle}, author={Luo S and Liu Y and Bu L and Wang D and Wen Z and Yang Y and Xu Y and Wu D and Li G and Yang L}, journal={Animals (Basel)}, volume={15}, number={1}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 177
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 148
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 131
+                    },
+                    {
+                        "name": "Animals (Basel)",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "BMC Genomics",
+                        "type": "int",
+                        "value": 83
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3377
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 461
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 13
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 413
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 317
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 301
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 283
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 270
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 186
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 169
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 134
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 122
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3418,
+        "total_pages": 342
+    }
+}

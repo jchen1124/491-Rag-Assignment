@@ -1,0 +1,344 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=belzutifan&page=1",
+    "retrieved_at": "2026-12-08T01:30:52.495303+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34718390",
+                "pmid": 34718390,
+                "title": "Belzutifan.",
+                "journal": "Am J Health Syst Pharm",
+                "date": "2021-12-09T00:00:00Z",
+                "doi": "10.1093/ajhp/zxab366",
+                "meta_date_publication": "2021 Dec 9",
+                "meta_volume": "78",
+                "meta_issue": "24",
+                "meta_pages": "2185-2187",
+                "score": 291.78912,
+                "text_hl": "<m>Belzutifan</m>.",
+                "citations": {
+                    "NLM": "Belzutifan. Am J Health Syst Pharm. 2021 Dec 9;78(24):2185-2187. PMID: 34718390",
+                    "BibTeX": "@article{34718390, title={Belzutifan.}, journal={Am J Health Syst Pharm}, volume={78}, number={24}, pages={2185-2187}}"
+                }
+            },
+            {
+                "_id": "38691650",
+                "pmid": 38691650,
+                "title": "Belzutifan (Welireg) for advanced renal cell carcinoma.",
+                "journal": "Med Lett Drugs Ther",
+                "date": "2024-04-29T00:00:00Z",
+                "doi": "10.58347/tml.2024.1701g",
+                "meta_date_publication": "2024 Apr 29",
+                "meta_volume": "66",
+                "meta_issue": "1701",
+                "meta_pages": "e75-e76",
+                "score": 289.8869,
+                "text_hl": "<m>Belzutifan</m> (<m>Welireg</m>) for advanced renal cell carcinoma.",
+                "citations": {
+                    "NLM": "Belzutifan (Welireg) for advanced renal cell carcinoma. Med Lett Drugs Ther. 2024 Apr 29;66(1701):e75-e76. PMID: 38691650",
+                    "BibTeX": "@article{38691650, title={Belzutifan (Welireg) for advanced renal cell carcinoma.}, journal={Med Lett Drugs Ther}, volume={66}, number={1701}, pages={e75-e76}}"
+                }
+            },
+            {
+                "_id": "35691787",
+                "pmid": 35691787,
+                "title": "Belzutifan (Welireg ) for von Hippel Lindau disease.",
+                "journal": "Trends Pharmacol Sci",
+                "authors": [
+                    "McCabe EM",
+                    "Lee S",
+                    "Rasmussen TP"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1016/j.tips.2022.05.002",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "43",
+                "meta_issue": "10",
+                "meta_pages": "882-883",
+                "score": 286.21887,
+                "text_hl": "<m>Belzutifan</m> (<m>Welireg</m> ) for @DISEASE_von_Hippel_Lindau_Disease @DISEASE_MESH:D006623 @@@von Hippel Lindau disease@@@.",
+                "citations": {
+                    "NLM": "McCabe EM, Lee S, Rasmussen TP. Belzutifan (Welireg ) for von Hippel Lindau disease. Trends Pharmacol Sci. 2022 Oct;43(10):882-883. PMID: 35691787",
+                    "BibTeX": "@article{35691787, title={Belzutifan (Welireg ) for von Hippel Lindau disease.}, author={McCabe EM and Lee S and Rasmussen TP}, journal={Trends Pharmacol Sci}, volume={43}, number={10}, pages={882-883}}"
+                }
+            },
+            {
+                "_id": "39707485",
+                "pmid": 39707485,
+                "pmcid": "PMC11660830",
+                "title": "The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis",
+                "journal": "BMC Pharmacol Toxicol",
+                "authors": [
+                    "Song G",
+                    "Xue S",
+                    "Zhu Y",
+                    "Wu C",
+                    "Ji X"
+                ],
+                "date": "2024-12-20T00:00:00Z",
+                "doi": "10.1186/s40360-024-00828-5",
+                "meta_date_publication": "2024 Dec 20",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "100",
+                "score": 275.47174,
+                "text_hl": "@SPECIES_9606 @@@Patients@@@ were treated with @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ alone in four studies and with @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@-based combination therapy in the remaining three. ",
+                "citations": {
+                    "NLM": "Song G, Xue S, Zhu Y, Wu C, Ji X. The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis BMC Pharmacol Toxicol. 2024 Dec 20;25(1):100. PMID: 39707485",
+                    "BibTeX": "@article{39707485, title={The efficacy and safety of belzutifan inhibitor in patients with advanced or metastatic clear cell renal cell carcinoma: a meta-analysis}, author={Song G and Xue S and Zhu Y and Wu C and Ji X}, journal={BMC Pharmacol Toxicol}, volume={25}, number={1}, pages={100}}"
+                }
+            },
+            {
+                "_id": "33931768",
+                "pmid": 33931768,
+                "title": "Belzutifan has potential in RCC.",
+                "journal": "Nat Rev Clin Oncol",
+                "authors": [
+                    "Romero D"
+                ],
+                "date": "2021-06-01T00:00:00Z",
+                "doi": "10.1038/s41571-021-00517-w",
+                "meta_date_publication": "2021 Jun",
+                "meta_volume": "18",
+                "meta_issue": "6",
+                "meta_pages": "322",
+                "score": 274.98438,
+                "text_hl": "<m>Belzutifan</m> has potential in @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@RCC@@@.",
+                "citations": {
+                    "NLM": "Romero D. Belzutifan has potential in RCC. Nat Rev Clin Oncol. 2021 Jun;18(6):322. PMID: 33931768",
+                    "BibTeX": "@article{33931768, title={Belzutifan has potential in RCC.}, author={Romero D}, journal={Nat Rev Clin Oncol}, volume={18}, number={6}, pages={322}}"
+                }
+            },
+            {
+                "_id": "34613603",
+                "pmid": 34613603,
+                "title": "Belzutifan: First Approval.",
+                "journal": "Drugs",
+                "authors": [
+                    "Deeks ED"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1007/s40265-021-01606-x",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "81",
+                "meta_issue": "16",
+                "meta_pages": "1921-1927",
+                "score": 274.70975,
+                "text_hl": "@CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>Belzutifan</m>@@@: First Approval.",
+                "citations": {
+                    "NLM": "Deeks ED. Belzutifan: First Approval. Drugs. 2021 Nov;81(16):1921-1927. PMID: 34613603",
+                    "BibTeX": "@article{34613603, title={Belzutifan: First Approval.}, author={Deeks ED}, journal={Drugs}, volume={81}, number={16}, pages={1921-1927}}"
+                }
+            },
+            {
+                "_id": "35366789",
+                "pmid": 35366789,
+                "title": "Belzutifan: A Narrative Drug Review.",
+                "journal": "Curr Drug Res Rev",
+                "authors": [
+                    "Visweswaran V",
+                    "Pavithran K"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.2174/2589977514666220401094724",
+                "meta_date_publication": "2022",
+                "meta_volume": "14",
+                "meta_issue": "2",
+                "meta_pages": "88-95",
+                "score": 271.64417,
+                "text_hl": "@CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>Belzutifan</m>@@@: A Narrative Drug Review.",
+                "citations": {
+                    "NLM": "Visweswaran V, Pavithran K. Belzutifan: A Narrative Drug Review. Curr Drug Res Rev. 2022;14(2):88-95. PMID: 35366789",
+                    "BibTeX": "@article{35366789, title={Belzutifan: A Narrative Drug Review.}, author={Visweswaran V and Pavithran K}, journal={Curr Drug Res Rev}, volume={14}, number={2}, pages={88-95}}"
+                }
+            },
+            {
+                "_id": "41691135",
+                "pmid": 41691135,
+                "pmcid": "PMC12906557",
+                "title": "Belzutifan-induced tumor regression in sporadic hemangioblastoma: a case report and literature review",
+                "journal": "J Neurooncol",
+                "authors": [
+                    "Hooks RE",
+                    "Yadav N",
+                    "Mondia MWL",
+                    "Mantziaris G",
+                    "Saleh A",
+                    "Jones AV",
+                    "McCord M",
+                    "Mut M",
+                    "Asthagiri AR",
+                    "Purow BW"
+                ],
+                "date": "2026-02-14T00:00:00Z",
+                "doi": "10.1007/s11060-026-05466-x",
+                "meta_date_publication": "2026 Feb 14",
+                "meta_volume": "176",
+                "meta_issue": "3",
+                "meta_pages": "213",
+                "score": 269.64398,
+                "text_hl": "(A) baseline MRI before starting @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@, (B) follow-up MRI after 9 months of @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>belzutifan</m>@@@ 80 mg daily treatment. ",
+                "citations": {
+                    "NLM": "Hooks RE, Yadav N, Mondia MWL, Mantziaris G, Saleh A, Jones AV, McCord M, Mut M, Asthagiri AR, Purow BW. Belzutifan-induced tumor regression in sporadic hemangioblastoma: a case report and literature review J Neurooncol. 2026 Feb 14;176(3):213. PMID: 41691135",
+                    "BibTeX": "@article{41691135, title={Belzutifan-induced tumor regression in sporadic hemangioblastoma: a case report and literature review}, author={Hooks RE and Yadav N and Mondia MWL and Mantziaris G and Saleh A and Jones AV and McCord M and Mut M and Asthagiri AR and Purow BW}, journal={J Neurooncol}, volume={176}, number={3}, pages={213}}"
+                }
+            },
+            {
+                "_id": "36310638",
+                "pmid": 36310638,
+                "pmcid": "PMC9551368",
+                "title": "Understanding the Impact of Belzutifan on Treatment Strategies for Patients with VHL",
+                "journal": "J Kidney Cancer VHL",
+                "authors": [
+                    "Arevalo A",
+                    "Patel N",
+                    "Muraki P",
+                    "Ohtake S",
+                    "Bratslavsky G",
+                    "Clark C",
+                    "Mann J",
+                    "Iliopoulos O",
+                    "Jonasch E",
+                    "Srinivasan R",
+                    "Shuch B"
+                ],
+                "date": "2022-09-28T00:00:00Z",
+                "doi": "10.15586/jkcvhl.v9i3.245",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "3",
+                "meta_pages": "41-46",
+                "score": 269.51675,
+                "text_hl": "Understanding the Impact of @CHEMICAL_belzutifan @CHEMICAL_MESH:C000720612 @@@<m>Belzutifan</m>@@@ on Treatment Strategies for @SPECIES_9606 @@@Patients@@@ with @DISEASE_von_Hippel_Lindau_Disease @DISEASE_MESH:D006623 @@@VHL@@@",
+                "citations": {
+                    "NLM": "Arevalo A, Patel N, Muraki P, Ohtake S, Bratslavsky G, Clark C, Mann J, Iliopoulos O, Jonasch E, Srinivasan R, Shuch B. Understanding the Impact of Belzutifan on Treatment Strategies for Patients with VHL J Kidney Cancer VHL. 2022;9(3):41-46. PMID: 36310638",
+                    "BibTeX": "@article{36310638, title={Understanding the Impact of Belzutifan on Treatment Strategies for Patients with VHL}, author={Arevalo A and Patel N and Muraki P and Ohtake S and Bratslavsky G and Clark C and Mann J and Iliopoulos O and Jonasch E and Srinivasan R and Shuch B}, journal={J Kidney Cancer VHL}, volume={9}, number={3}, pages={41-46}}"
+                }
+            },
+            {
+                "_id": "34893759",
+                "pmid": 34893759,
+                "title": "Belzutifan is active in VHL-related cancers.",
+                "journal": "Nat Rev Clin Oncol",
+                "authors": [
+                    "Romero D"
+                ],
+                "date": "2022-02-01T00:00:00Z",
+                "doi": "10.1038/s41571-021-00587-w",
+                "meta_date_publication": "2022 Feb",
+                "meta_volume": "19",
+                "meta_issue": "2",
+                "meta_pages": "72",
+                "score": 268.82025,
+                "text_hl": "<m>Belzutifan</m> is active in @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@VHL-related cancers@@@.",
+                "citations": {
+                    "NLM": "Romero D. Belzutifan is active in VHL-related cancers. Nat Rev Clin Oncol. 2022 Feb;19(2):72. PMID: 34893759",
+                    "BibTeX": "@article{34893759, title={Belzutifan is active in VHL-related cancers.}, author={Romero D}, journal={Nat Rev Clin Oncol}, volume={19}, number={2}, pages={72}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Curr Oncol",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Oncologist",
+                        "type": "int",
+                        "value": 13
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 731
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 348
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 12
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 166
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 136
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 116
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 778,
+        "total_pages": 78
+    }
+}

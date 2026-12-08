@@ -1,0 +1,601 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=DNA2&page=1",
+    "retrieved_at": "2026-12-08T01:30:47.845806+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36185623",
+                "pmid": 36185623,
+                "pmcid": "PMC9519319",
+                "title": "miR-3059-3p Regulates Glioblastoma Multiforme Radiosensitivity Enhancement through the Homologous Recombination Pathway of DNA Repair",
+                "journal": "J Oncol",
+                "authors": [
+                    "Cheng YW",
+                    "Lin CJ",
+                    "Kuo SH",
+                    "Lieu AS",
+                    "Chai CY",
+                    "Tsai HP",
+                    "Kwan AL"
+                ],
+                "date": "2022-09-21T00:00:00Z",
+                "doi": "10.1155/2022/7250278",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "7250278",
+                "score": 273.7353,
+                "text_hl": "In our study, we focused on miR-3059-3p to target @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ and observed downregulated @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ expression. ",
+                "citations": {
+                    "NLM": "Cheng YW, Lin CJ, Kuo SH, Lieu AS, Chai CY, Tsai HP, Kwan AL. miR-3059-3p Regulates Glioblastoma Multiforme Radiosensitivity Enhancement through the Homologous Recombination Pathway of DNA Repair J Oncol. 2022;2022():7250278. PMID: 36185623",
+                    "BibTeX": "@article{36185623, title={miR-3059-3p Regulates Glioblastoma Multiforme Radiosensitivity Enhancement through the Homologous Recombination Pathway of DNA Repair}, author={Cheng YW and Lin CJ and Kuo SH and Lieu AS and Chai CY and Tsai HP and Kwan AL}, journal={J Oncol}, volume={2022}, pages={7250278}}"
+                }
+            },
+            {
+                "_id": "33924313",
+                "pmid": 33924313,
+                "pmcid": "PMC8069077",
+                "title": "DNA2 in Chromosome Stability and Cell Survival:Is It All about Replication Forks?",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Hudson JJR",
+                    "Rass U"
+                ],
+                "date": "2021-04-13T00:00:00Z",
+                "doi": "10.3390/ijms22083984",
+                "meta_date_publication": "2021 Apr 13",
+                "meta_volume": "22",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 262.5786,
+                "text_hl": "...2.3. Other Functions of <m>DNA2</m>",
+                "citations": {
+                    "NLM": "Hudson JJR, Rass U. DNA2 in Chromosome Stability and Cell Survival:Is It All about Replication Forks? Int J Mol Sci. 2021 Apr 13;22(8):. PMID: 33924313",
+                    "BibTeX": "@article{33924313, title={DNA2 in Chromosome Stability and Cell Survival:Is It All about Replication Forks?}, author={Hudson JJR and Rass U}, journal={Int J Mol Sci}, volume={22}, number={8}}"
+                }
+            },
+            {
+                "_id": "41153349",
+                "pmid": 41153349,
+                "title": "Dna2 Responds to Endogenous and Exogenous Replication Stress in Drosophila melanogaster.",
+                "journal": "Genes (Basel)",
+                "authors": [
+                    "Rivera I",
+                    "Shammari S",
+                    "Sohail H",
+                    "Villegas C",
+                    "Wasim Z",
+                    "Ip SH",
+                    "Becker V",
+                    "Kohl KP",
+                    "Stoffregen EP",
+                    "Swanson CI",
+                    "Bolterstein E"
+                ],
+                "date": "2025-09-25T00:00:00Z",
+                "doi": "10.3390/genes16101133",
+                "meta_date_publication": "2025 Sep 25",
+                "meta_volume": "16",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 262.5786,
+                "text_hl": "<m>Dna2</m> Responds to Endogenous and Exogenous Replication Stress in @SPECIES_7227 @@@Drosophila melanogaster@@@.",
+                "citations": {
+                    "NLM": "Rivera I, Shammari S, Sohail H, Villegas C, Wasim Z, Ip SH, Becker V, Kohl KP, Stoffregen EP, Swanson CI, Bolterstein E. Dna2 Responds to Endogenous and Exogenous Replication Stress in Drosophila melanogaster. Genes (Basel). 2025 Sep 25;16(10):. PMID: 41153349",
+                    "BibTeX": "@article{41153349, title={Dna2 Responds to Endogenous and Exogenous Replication Stress in Drosophila melanogaster.}, author={Rivera I and Shammari S and Sohail H and Villegas C and Wasim Z and Ip SH and Becker V and Kohl KP and Stoffregen EP and Swanson CI and Bolterstein E}, journal={Genes (Basel)}, volume={16}, number={10}}"
+                }
+            },
+            {
+                "_id": "40837225",
+                "pmid": 40837225,
+                "title": "Dna2 nuclease resolves RNA:DNA hybrids at double-strand breaks.",
+                "journal": "iScience",
+                "authors": [
+                    "Mojumdar A",
+                    "Granger C",
+                    "Lunke M",
+                    "Evans E",
+                    "Cobb JA"
+                ],
+                "date": "2025-07-30T00:00:00Z",
+                "doi": "10.1016/j.isci.2025.113235",
+                "meta_date_publication": "2025 Sep 19",
+                "meta_volume": "28",
+                "meta_issue": "9",
+                "meta_pages": "113235",
+                "score": 261.33,
+                "text_hl": "@GENE_DNA2 @GENE_1763 @@@<m>Dna2</m>@@@ nuclease resolves RNA:DNA hybrids at double-strand breaks.",
+                "citations": {
+                    "NLM": "Mojumdar A, Granger C, Lunke M, Evans E, Cobb JA. Dna2 nuclease resolves RNA:DNA hybrids at double-strand breaks. iScience. 2025 Sep 19;28(9):113235. PMID: 40837225",
+                    "BibTeX": "@article{40837225, title={Dna2 nuclease resolves RNA:DNA hybrids at double-strand breaks.}, author={Mojumdar A and Granger C and Lunke M and Evans E and Cobb JA}, journal={iScience}, volume={28}, number={9}, pages={113235}}"
+                }
+            },
+            {
+                "_id": "42967475",
+                "pmid": 42967475,
+                "title": "Off-target suppression of cell proliferation by commercially available DNA2 inhibitors.",
+                "journal": "DNA Repair (Amst)",
+                "authors": [
+                    "Awolalu O",
+                    "Hudson JJR",
+                    "Rass U"
+                ],
+                "date": "2026-10-28T00:00:00Z",
+                "doi": "10.1016/j.dnarep.2026.103972",
+                "meta_date_publication": "2026 Oct 28",
+                "meta_volume": "167",
+                "meta_issue": "",
+                "meta_pages": "103972",
+                "score": 261.00177,
+                "text_hl": "Off-target suppression of cell proliferation by commercially available @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ inhibitors.",
+                "citations": {
+                    "NLM": "Awolalu O, Hudson JJR, Rass U. Off-target suppression of cell proliferation by commercially available DNA2 inhibitors. DNA Repair (Amst). 2026 Oct 28;167():103972. PMID: 42967475",
+                    "BibTeX": "@article{42967475, title={Off-target suppression of cell proliferation by commercially available DNA2 inhibitors.}, author={Awolalu O and Hudson JJR and Rass U}, journal={DNA Repair (Amst)}, volume={167}, pages={103972}}"
+                }
+            },
+            {
+                "_id": "38331987",
+                "pmid": 38331987,
+                "pmcid": "PMC10853245",
+                "title": "Targeting DNA2 overcomes metabolic reprogramming in multiple myeloma",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Thongon N",
+                    "Ma F",
+                    "Baran N",
+                    "Lockyer P",
+                    "Liu J",
+                    "Jackson C",
+                    "Rose A",
+                    "Furudate K",
+                    "Wildeman B",
+                    "Marchesini M",
+                    "Marchica V",
+                    "Storti P",
+                    "Todaro G",
+                    "Ganan-Gomez I",
+                    "Adema V",
+                    "Rodriguez-Sevilla JJ",
+                    "Qing Y",
+                    "Ha MJ",
+                    "Fonseca R",
+                    "Stein C",
+                    "Class C",
+                    "Tan L",
+                    "Attanasio S",
+                    "Garcia-Manero G",
+                    "Giuliani N",
+                    "Berrios Nolasco D",
+                    "Santoni A",
+                    "Cerchione C",
+                    "Bueso-Ramos C",
+                    "Konopleva M",
+                    "Lorenzi P",
+                    "Takahashi K",
+                    "Manasanch E",
+                    "Sammarelli G",
+                    "Kanagal-Shamanna R",
+                    "Viale A",
+                    "Chesi M",
+                    "Colla S"
+                ],
+                "date": "2024-02-08T00:00:00Z",
+                "doi": "10.1038/s41467-024-45350-8",
+                "meta_date_publication": "2024 Feb 8",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "1203",
+                "score": 259.84872,
+                "text_hl": "Targeting @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ overcomes metabolic reprogramming in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@multiple myeloma@@@",
+                "citations": {
+                    "NLM": "Thongon N, Ma F, Baran N, Lockyer P, Liu J, Jackson C, Rose A, Furudate K, Wildeman B, Marchesini M, Marchica V, Storti P, Todaro G, Ganan-Gomez I, Adema V, Rodriguez-Sevilla JJ, Qing Y, Ha MJ, Fonseca R, Stein C, Class C, Tan L, Attanasio S, Garcia-Manero G, Giuliani N, Berrios Nolasco D, Santoni A, Cerchione C, Bueso-Ramos C, Konopleva M, Lorenzi P, Takahashi K, Manasanch E, Sammarelli G, Kanagal-Shamanna R, Viale A, Chesi M, Colla S. Targeting DNA2 overcomes metabolic reprogramming in multiple myeloma Nat Commun. 2024 Feb 8;15(1):1203. PMID: 38331987",
+                    "BibTeX": "@article{38331987, title={Targeting DNA2 overcomes metabolic reprogramming in multiple myeloma}, author={Thongon N and Ma F and Baran N and Lockyer P and Liu J and Jackson C and Rose A and Furudate K and Wildeman B and Marchesini M and Marchica V and Storti P and Todaro G and Ganan-Gomez I and Adema V and Rodriguez-Sevilla JJ and Qing Y and Ha MJ and Fonseca R and Stein C and Class C and Tan L and Attanasio S and Garcia-Manero G and Giuliani N and Berrios Nolasco D and Santoni A and Cerchione C and Bueso-Ramos C and Konopleva M and Lorenzi P and Takahashi K and Manasanch E and Sammarelli G and Kanagal-Shamanna R and Viale A and Chesi M and Colla S}, journal={Nat Commun}, volume={15}, number={1}, pages={1203}}"
+                }
+            },
+            {
+                "_id": "40903580",
+                "pmid": 40903580,
+                "title": "DNA2 enables growth by restricting recombination-restarted replication.",
+                "journal": "Nature",
+                "authors": [
+                    "Hudson JJR",
+                    "Appanah R",
+                    "Jones D",
+                    "Davidson K",
+                    "Budden AM",
+                    "Vaitsiankova A",
+                    "Chan KL",
+                    "Caldecott KW",
+                    "Carr AM",
+                    "Rass U"
+                ],
+                "date": "2025-09-03T00:00:00Z",
+                "doi": "10.1038/s41586-025-09470-5",
+                "meta_date_publication": "2025 Sep 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 258.91827,
+                "text_hl": "By contrast, @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@ cells frequently express high concentrations of @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ (refs. 8-11). The mechanism that precludes cell proliferation in the absence of @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ and the molecular aetiology of @DISEASE_Disease @DISEASE_MESH:D004194 @@@<m>DNA2</m>-linked diseases@@@ remain elusive. ",
+                "citations": {
+                    "NLM": "Hudson JJR, Appanah R, Jones D, Davidson K, Budden AM, Vaitsiankova A, Chan KL, Caldecott KW, Carr AM, Rass U. DNA2 enables growth by restricting recombination-restarted replication. Nature. 2025 Sep 3;():. PMID: 40903580",
+                    "BibTeX": "@article{40903580, title={DNA2 enables growth by restricting recombination-restarted replication.}, author={Hudson JJR and Appanah R and Jones D and Davidson K and Budden AM and Vaitsiankova A and Chan KL and Caldecott KW and Carr AM and Rass U}, journal={Nature}}"
+                }
+            },
+            {
+                "_id": "36865225",
+                "pmid": 36865225,
+                "title": "Targeting DNA2 Overcomes Metabolic Reprogramming in Multiple Myeloma.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Thongon N",
+                    "Ma F",
+                    "Lockyer P",
+                    "Baran N",
+                    "Liu J",
+                    "Jackson C",
+                    "Rose A",
+                    "Wildeman B",
+                    "Marchesini M",
+                    "Marchica V",
+                    "Storti P",
+                    "Giuliani N",
+                    "Ganan-Gomez I",
+                    "Adema V",
+                    "Qing Y",
+                    "Ha M",
+                    "Fonseca R",
+                    "Class C",
+                    "Tan L",
+                    "Kanagal-Shamanna R",
+                    "Nolasco DB",
+                    "Cerchione C",
+                    "Montalban-Bravo G",
+                    "Santoni A",
+                    "Bueso-Ramos C",
+                    "Konopleva M",
+                    "Lorenzi P",
+                    "Garcia-Manero G",
+                    "Manasanch E",
+                    "Viale A",
+                    "Chesi M",
+                    "Colla S"
+                ],
+                "date": "2023-02-22T00:00:00Z",
+                "doi": "10.1101/2023.02.22.529457",
+                "meta_date_publication": "2023 Feb 22",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 258.74655,
+                "text_hl": "Targeting @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ Overcomes Metabolic Reprogramming in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@Multiple Myeloma@@@.",
+                "citations": {
+                    "NLM": "Thongon N, Ma F, Lockyer P, Baran N, Liu J, Jackson C, Rose A, Wildeman B, Marchesini M, Marchica V, Storti P, Giuliani N, Ganan-Gomez I, Adema V, Qing Y, Ha M, Fonseca R, Class C, Tan L, Kanagal-Shamanna R, Nolasco DB, Cerchione C, Montalban-Bravo G, Santoni A, Bueso-Ramos C, Konopleva M, Lorenzi P, Garcia-Manero G, Manasanch E, Viale A, Chesi M, Colla S. Targeting DNA2 Overcomes Metabolic Reprogramming in Multiple Myeloma. bioRxiv. 2023 Feb 22;():. PMID: 36865225",
+                    "BibTeX": "@article{36865225, title={Targeting DNA2 Overcomes Metabolic Reprogramming in Multiple Myeloma.}, author={Thongon N and Ma F and Lockyer P and Baran N and Liu J and Jackson C and Rose A and Wildeman B and Marchesini M and Marchica V and Storti P and Giuliani N and Ganan-Gomez I and Adema V and Qing Y and Ha M and Fonseca R and Class C and Tan L and Kanagal-Shamanna R and Nolasco DB and Cerchione C and Montalban-Bravo G and Santoni A and Bueso-Ramos C and Konopleva M and Lorenzi P and Garcia-Manero G and Manasanch E and Viale A and Chesi M and Colla S}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "34047877",
+                "pmid": 34047877,
+                "pmcid": "PMC8324585",
+                "title": "Up-regulation of DNA2 results in cell proliferation and migration in endometriosis",
+                "journal": "J Mol Histol",
+                "authors": [
+                    "Wang X",
+                    "Zeng W",
+                    "Xu S",
+                    "Nie J",
+                    "Huang L",
+                    "Lai Y",
+                    "Yu Y"
+                ],
+                "date": "2021-08-01T00:00:00Z",
+                "doi": "10.1007/s10735-021-09983-z",
+                "meta_date_publication": "2021 Aug",
+                "meta_volume": "52",
+                "meta_issue": "4",
+                "meta_pages": "741-749",
+                "score": 258.74655,
+                "text_hl": "Histopathological examination of <m>DNA2</m>",
+                "citations": {
+                    "NLM": "Wang X, Zeng W, Xu S, Nie J, Huang L, Lai Y, Yu Y. Up-regulation of DNA2 results in cell proliferation and migration in endometriosis J Mol Histol. 2021 Aug;52(4):741-749. PMID: 34047877",
+                    "BibTeX": "@article{34047877, title={Up-regulation of DNA2 results in cell proliferation and migration in endometriosis}, author={Wang X and Zeng W and Xu S and Nie J and Huang L and Lai Y and Yu Y}, journal={J Mol Histol}, volume={52}, number={4}, pages={741-749}}"
+                }
+            },
+            {
+                "_id": "40911670",
+                "pmid": 40911670,
+                "pmcid": "PMC12412657",
+                "title": "Aplf/Dna2 variants drive chromosomal fission and accelerate speciation in zokors",
+                "journal": "Sci Adv",
+                "authors": [
+                    "Wan N",
+                    "Duan Q",
+                    "Cai Z",
+                    "Zhu Z",
+                    "Wang J",
+                    "Tian Y",
+                    "Shen W",
+                    "Li B",
+                    "Kuang Z",
+                    "Liang X",
+                    "Liu S",
+                    "An X",
+                    "Yang X",
+                    "Liu X",
+                    "Mao L",
+                    "Chen J",
+                    "Wang Y",
+                    "Feng Z",
+                    "Liu W",
+                    "Bu Y",
+                    "Nevo E",
+                    "Papa R",
+                    "Meyer A",
+                    "Liu J",
+                    "Li K"
+                ],
+                "date": "2025-09-05T00:00:00Z",
+                "doi": "10.1126/sciadv.adt2282",
+                "meta_date_publication": "2025 Sep 5",
+                "meta_volume": "11",
+                "meta_issue": "36",
+                "meta_pages": "eadt2282",
+                "score": 258.74655,
+                "text_hl": "Aplf/@GENE_DNA2 @GENE_1763 @@@<m>Dna2</m>@@@ variants drive chromosomal fission and accelerate speciation in zokors",
+                "citations": {
+                    "NLM": "Wan N, Duan Q, Cai Z, Zhu Z, Wang J, Tian Y, Shen W, Li B, Kuang Z, Liang X, Liu S, An X, Yang X, Liu X, Mao L, Chen J, Wang Y, Feng Z, Liu W, Bu Y, Nevo E, Papa R, Meyer A, Liu J, Li K. Aplf/Dna2 variants drive chromosomal fission and accelerate speciation in zokors Sci Adv. 2025 Sep 5;11(36):eadt2282. PMID: 40911670",
+                    "BibTeX": "@article{40911670, title={Aplf/Dna2 variants drive chromosomal fission and accelerate speciation in zokors}, author={Wan N and Duan Q and Cai Z and Zhu Z and Wang J and Tian Y and Shen W and Li B and Kuang Z and Liang X and Liu S and An X and Yang X and Liu X and Mao L and Chen J and Wang Y and Feng Z and Liu W and Bu Y and Nevo E and Papa R and Meyer A and Liu J and Li K}, journal={Sci Adv}, volume={11}, number={36}, pages={eadt2282}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Nucleic Acids Res",
+                        "type": "int",
+                        "value": 302
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 110
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "Genes (Basel)",
+                        "type": "int",
+                        "value": 82
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3067
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 701
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Published Erratum",
+                        "type": "int",
+                        "value": 6
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 341
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 323
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 322
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 269
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 237
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 199
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 183
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 67
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3123,
+        "total_pages": 313
+    }
+}

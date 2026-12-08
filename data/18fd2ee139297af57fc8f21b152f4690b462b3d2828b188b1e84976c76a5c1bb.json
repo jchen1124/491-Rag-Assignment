@@ -1,0 +1,434 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BsAb+AND+GPRC5D&page=1",
+    "retrieved_at": "2026-12-08T01:30:42.955795+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39414618",
+                "pmid": 39414618,
+                "pmcid": "PMC11518913",
+                "title": "  GPRC5D             ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "An JY",
+                    "Pan MM",
+                    "Ouyang HY",
+                    "Mi JQ"
+                ],
+                "date": "2024-09-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20240322-00109",
+                "meta_date_publication": "2024 Sep 14",
+                "meta_volume": "45",
+                "meta_issue": "9",
+                "meta_pages": "883-888",
+                "score": 325.2995,
+                "text_hl": "  @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ <m>BsAb</m> @GENE_CARTPT @GENE_9607 @@@CAR-T@@@           ",
+                "citations": {
+                    "NLM": "An JY, Pan MM, Ouyang HY, Mi JQ.   GPRC5D              Zhonghua Xue Ye Xue Za Zhi. 2024 Sep 14;45(9):883-888. PMID: 39414618",
+                    "BibTeX": "@article{39414618, title={  GPRC5D             }, author={An JY and Pan MM and Ouyang HY and Mi JQ}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={45}, number={9}, pages={883-888}}"
+                }
+            },
+            {
+                "_id": "38607646",
+                "pmid": 38607646,
+                "title": "Targeting GPRC5D in multiple myeloma.",
+                "journal": "Expert Rev Anticancer Ther",
+                "authors": [
+                    "Elemian S",
+                    "Al Hadidi S"
+                ],
+                "date": "2024-04-16T00:00:00Z",
+                "doi": "10.1080/14737140.2024.2343114",
+                "meta_date_publication": "2024 Apr 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-10",
+                "score": 305.4598,
+                "text_hl": "AREAS COVERED: This review covers the efficacy and safety of CAR-T and <m>BsAbs</m> targeting @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@MM@@@, focusing on talquetamab - the inaugural FDA-approved <m>BsAb</m> targeting @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>.@@@ Talquetamab has exhibited promising response rates alongside a distinctive side effect profile. ",
+                "citations": {
+                    "NLM": "Elemian S, Al Hadidi S. Targeting GPRC5D in multiple myeloma. Expert Rev Anticancer Ther. 2024 Apr 16;():1-10. PMID: 38607646",
+                    "BibTeX": "@article{38607646, title={Targeting GPRC5D in multiple myeloma.}, author={Elemian S and Al Hadidi S}, journal={Expert Rev Anticancer Ther}, pages={1-10}}"
+                }
+            },
+            {
+                "_id": "41036677",
+                "pmid": 41036677,
+                "pmcid": "PMC12489744",
+                "title": "Characterization and Management of Cytokine Release Syndrome From the MonumenTAL-1 Study of Talquetamab in Patients With Relapsed/Refractory Multiple Myeloma",
+                "journal": "Cancer Med",
+                "authors": [
+                    "van de Donk NWCJ",
+                    "Chari A",
+                    "Martin T",
+                    "Krishnan A",
+                    "Rasche L",
+                    "Ye JC",
+                    "Popat R",
+                    "Lipe B",
+                    "Rodriguez C",
+                    "Schinke C",
+                    "Skerget S",
+                    "Vishwamitra D",
+                    "Verona R",
+                    "Gong J",
+                    "Singh I",
+                    "Campagna M",
+                    "Masterson T",
+                    "Hilder B",
+                    "Tolbert J",
+                    "Renaud T",
+                    "Smit MD",
+                    "Heuck C",
+                    "Mateos MV"
+                ],
+                "date": "2025-10-01T00:00:00Z",
+                "doi": "10.1002/cam4.71276",
+                "meta_date_publication": "2025 Oct",
+                "meta_volume": "14",
+                "meta_issue": "19",
+                "meta_pages": "e71276",
+                "score": 304.55573,
+                "text_hl": "...Talquetamab is a <m>bsAb</m> targeting @GENE_GPRC5D @GENE_55507 @@@G protein-coupled receptor class C group 5 member D@@@ (@GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@) and CD3. ",
+                "citations": {
+                    "NLM": "van de Donk NWCJ, Chari A, Martin T, Krishnan A, Rasche L, Ye JC, Popat R, Lipe B, Rodriguez C, Schinke C, Skerget S, Vishwamitra D, Verona R, Gong J, Singh I, Campagna M, Masterson T, Hilder B, Tolbert J, Renaud T, Smit MD, Heuck C, Mateos MV. Characterization and Management of Cytokine Release Syndrome From the MonumenTAL-1 Study of Talquetamab in Patients With Relapsed/Refractory Multiple Myeloma Cancer Med. 2025 Oct;14(19):e71276. PMID: 41036677",
+                    "BibTeX": "@article{41036677, title={Characterization and Management of Cytokine Release Syndrome From the MonumenTAL-1 Study of Talquetamab in Patients With Relapsed/Refractory Multiple Myeloma}, author={van de Donk NWCJ and Chari A and Martin T and Krishnan A and Rasche L and Ye JC and Popat R and Lipe B and Rodriguez C and Schinke C and Skerget S and Vishwamitra D and Verona R and Gong J and Singh I and Campagna M and Masterson T and Hilder B and Tolbert J and Renaud T and Smit MD and Heuck C and Mateos MV}, journal={Cancer Med}, volume={14}, number={19}, pages={e71276}}"
+                }
+            },
+            {
+                "_id": "37601851",
+                "pmid": 37601851,
+                "pmcid": "PMC10435697",
+                "title": "T-cell redirecting bispecific antibodies in multiple myeloma: Current landscape and future directions",
+                "journal": "EJHaem",
+                "authors": [
+                    "O'Neill C",
+                    "van de Donk NWCJ"
+                ],
+                "date": "2023-06-06T00:00:00Z",
+                "doi": "10.1002/jha2.729",
+                "meta_date_publication": "2023 Aug",
+                "meta_volume": "4",
+                "meta_issue": "3",
+                "meta_pages": "811-822",
+                "score": 302.01965,
+                "text_hl": "@GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@-TARGETING <m>BSABS</m>",
+                "citations": {
+                    "NLM": "O'Neill C, van de Donk NWCJ. T-cell redirecting bispecific antibodies in multiple myeloma: Current landscape and future directions EJHaem. 2023 Aug;4(3):811-822. PMID: 37601851",
+                    "BibTeX": "@article{37601851, title={T-cell redirecting bispecific antibodies in multiple myeloma: Current landscape and future directions}, author={O'Neill C and van de Donk NWCJ}, journal={EJHaem}, volume={4}, number={3}, pages={811-822}}"
+                }
+            },
+            {
+                "_id": "37646658",
+                "pmid": 37646658,
+                "pmcid": "PMC10905074",
+                "title": "The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma",
+                "journal": "Haematologica",
+                "authors": [
+                    "Hammons L",
+                    "Szabo A",
+                    "Janardan A",
+                    "Bhatlapenumarthi V",
+                    "Annyapu E",
+                    "Dhakal B",
+                    "Al Hadidi S",
+                    "Radhakrishnan SV",
+                    "Narra R",
+                    "Bhutani D",
+                    "Thanendrarajan S",
+                    "Janz S",
+                    "Zangari M",
+                    "Lentzsch S",
+                    "Van Rhee F",
+                    "Crescencio JCR",
+                    "D'Souza A",
+                    "Chakraborty R",
+                    "Mohan M",
+                    "Schinke C"
+                ],
+                "date": "2023-08-31T00:00:00Z",
+                "doi": "10.3324/haematol.2023.283590",
+                "meta_date_publication": "2023 Aug 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 297.15112,
+                "text_hl": "Of interest is that IVIG use during <m>bsAb</m> therapy was significantly higher in the @GENE_TNFRSF17 @GENE_608 @@@BCMA@@@ <m>bsAb</m> and @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ <m>bsAb</m> combination groups compared to @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ <m>bsAb</m> monotherapy group; P=0.01.",
+                "citations": {
+                    "NLM": "Hammons L, Szabo A, Janardan A, Bhatlapenumarthi V, Annyapu E, Dhakal B, Al Hadidi S, Radhakrishnan SV, Narra R, Bhutani D, Thanendrarajan S, Janz S, Zangari M, Lentzsch S, Van Rhee F, Crescencio JCR, D'Souza A, Chakraborty R, Mohan M, Schinke C. The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma Haematologica. 2023 Aug 31;():. PMID: 37646658",
+                    "BibTeX": "@article{37646658, title={The changing spectrum of infection with BCMA and GPRC5D targeting bispecific antibody (bsAb) therapy in patients with relapsed refractory multiple myeloma}, author={Hammons L and Szabo A and Janardan A and Bhatlapenumarthi V and Annyapu E and Dhakal B and Al Hadidi S and Radhakrishnan SV and Narra R and Bhutani D and Thanendrarajan S and Janz S and Zangari M and Lentzsch S and Van Rhee F and Crescencio JCR and D'Souza A and Chakraborty R and Mohan M and Schinke C}, journal={Haematologica}}"
+                }
+            },
+            {
+                "_id": "37501530",
+                "pmid": 37501530,
+                "pmcid": "PMC10566598",
+                "title": "T-cell redirecting bispecific and trispecific antibodies in multiple myeloma beyond BCMA",
+                "journal": "Curr Opin Oncol",
+                "authors": [
+                    "van de Donk NWCJ",
+                    "O'Neill C",
+                    "de Ruijter MEM",
+                    "Verkleij CPM",
+                    "Zweegman S"
+                ],
+                "date": "2023-07-25T00:00:00Z",
+                "doi": "10.1097/CCO.0000000000000983",
+                "meta_date_publication": "2023 Jul 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 295.00818,
+                "text_hl": "Key characteristics of T-cell redirecting <m>BsAbs</m> targeting @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ or @GENE_FCRL5 @GENE_83416 @@@FcRH5@@@",
+                "citations": {
+                    "NLM": "van de Donk NWCJ, O'Neill C, de Ruijter MEM, Verkleij CPM, Zweegman S. T-cell redirecting bispecific and trispecific antibodies in multiple myeloma beyond BCMA Curr Opin Oncol. 2023 Jul 25;():. PMID: 37501530",
+                    "BibTeX": "@article{37501530, title={T-cell redirecting bispecific and trispecific antibodies in multiple myeloma beyond BCMA}, author={van de Donk NWCJ and O'Neill C and de Ruijter MEM and Verkleij CPM and Zweegman S}, journal={Curr Opin Oncol}}"
+                }
+            },
+            {
+                "_id": "39342286",
+                "pmid": 39342286,
+                "title": "Targeting GPRC5D for multiple myeloma therapy.",
+                "journal": "J Hematol Oncol",
+                "authors": [
+                    "Zhou D",
+                    "Wang Y",
+                    "Chen C",
+                    "Li Z",
+                    "Xu K",
+                    "Zhao K"
+                ],
+                "date": "2024-09-28T00:00:00Z",
+                "doi": "10.1186/s13045-024-01611-z",
+                "meta_date_publication": "2024 Sep 28",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "88",
+                "score": 293.55707,
+                "text_hl": "The therapeutic strategies targeting @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@, such as bispecific antibodies (<m>BsAbs</m>), chimeric antigen receptor (CAR) T cells, and antibody-drug conjugates (ADCs), have been prominently emphasized in relapsed/refractory @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@MM@@@ (R/R @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@MM@@@) in recent years. ",
+                "citations": {
+                    "NLM": "Zhou D, Wang Y, Chen C, Li Z, Xu K, Zhao K. Targeting GPRC5D for multiple myeloma therapy. J Hematol Oncol. 2024 Sep 28;17(1):88. PMID: 39342286",
+                    "BibTeX": "@article{39342286, title={Targeting GPRC5D for multiple myeloma therapy.}, author={Zhou D and Wang Y and Chen C and Li Z and Xu K and Zhao K}, journal={J Hematol Oncol}, volume={17}, number={1}, pages={88}}"
+                }
+            },
+            {
+                "_id": "40751114",
+                "pmid": 40751114,
+                "pmcid": "PMC12354547",
+                "title": "Bispecific Antibodies in Hematologic Malignancies: Attacking the Frontline",
+                "journal": "BioDrugs",
+                "authors": [
+                    "Shastri T",
+                    "Trabolsi A",
+                    "Arumov A",
+                    "Schatz JH"
+                ],
+                "date": "2025-08-01T00:00:00Z",
+                "doi": "10.1007/s40259-025-00735-z",
+                "meta_date_publication": "2025 Aug 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 292.06412,
+                "text_hl": "Currently, talquetamab is the only approved <m>BsAb</m> that targets @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>.@@@ However, forimtamig is another @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@-targeting <m>BsAb</m> under investigation for use in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@MM@@@. ",
+                "citations": {
+                    "NLM": "Shastri T, Trabolsi A, Arumov A, Schatz JH. Bispecific Antibodies in Hematologic Malignancies: Attacking the Frontline BioDrugs. 2025 Aug 1;():. PMID: 40751114",
+                    "BibTeX": "@article{40751114, title={Bispecific Antibodies in Hematologic Malignancies: Attacking the Frontline}, author={Shastri T and Trabolsi A and Arumov A and Schatz JH}, journal={BioDrugs}}"
+                }
+            },
+            {
+                "_id": "41405507",
+                "pmid": 41405507,
+                "pmcid": "PMC13014095",
+                "title": "Selective B-cell subset depletion underlies increased infection risk in patients with MM treated with anti-BCMA vs anti-GPRC5D bsAbs*",
+                "journal": "Blood",
+                "authors": [
+                    "Jelinek T",
+                    "\u017dihala D",
+                    "Zabaleta A",
+                    "Kostopoulos IV",
+                    "Soucek O",
+                    "Venglar O",
+                    "Moreno C",
+                    "Fotiou D",
+                    "Radova E",
+                    "Tamariz-Amador LE",
+                    "Theodorakakou F",
+                    "Muronova L",
+                    "Manubens A",
+                    "Tsitsilonis O",
+                    "Popkov\u00e1 T",
+                    "Gonzalez C",
+                    "Anilkumar Sithara A",
+                    "Corrado F",
+                    "Bidikian N",
+                    "Guerrero C",
+                    "Kapustova V",
+                    "Bilek D",
+                    "Hagner PR",
+                    "Larrayoz M",
+                    "Mart\u00ednez-Climent JA",
+                    "Broskevi\u010dov\u00e1 L",
+                    "Mihalyova J",
+                    "Merz M",
+                    "Sevcikova T",
+                    "Ghobrial IM",
+                    "San-Miguel JF",
+                    "Dimopoulos MA",
+                    "Rodriguez-Otero P",
+                    "Radocha J",
+                    "Kastritis E",
+                    "Paiva B",
+                    "Hajek R"
+                ],
+                "date": "2025-12-17T00:00:00Z",
+                "doi": "10.1182/blood.2025029572",
+                "meta_date_publication": "2025 Dec 17",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 289.8755,
+                "text_hl": "In conclusion, we show that although @GENE_GPRC5D @GENE_93746 @@@<m>GPRC5D</m>@@@ <m>bsAbs</m> selectively target PCs, anti-@GENE_TNFRSF17 @GENE_21935 @@@BCMA@@@ <m>bsAbs</m> target both PCs and B cells from the small pre-B stage onward. ",
+                "citations": {
+                    "NLM": "Jelinek T, \u017dihala D, Zabaleta A, Kostopoulos IV, Soucek O, Venglar O, Moreno C, Fotiou D, Radova E, Tamariz-Amador LE, Theodorakakou F, Muronova L, Manubens A, Tsitsilonis O, Popkov\u00e1 T, Gonzalez C, Anilkumar Sithara A, Corrado F, Bidikian N, Guerrero C, Kapustova V, Bilek D, Hagner PR, Larrayoz M, Mart\u00ednez-Climent JA, Broskevi\u010dov\u00e1 L, Mihalyova J, Merz M, Sevcikova T, Ghobrial IM, San-Miguel JF, Dimopoulos MA, Rodriguez-Otero P, Radocha J, Kastritis E, Paiva B, Hajek R. Selective B-cell subset depletion underlies increased infection risk in patients with MM treated with anti-BCMA vs anti-GPRC5D bsAbs* Blood. 2025 Dec 17;():. PMID: 41405507",
+                    "BibTeX": "@article{41405507, title={Selective B-cell subset depletion underlies increased infection risk in patients with MM treated with anti-BCMA vs anti-GPRC5D bsAbs*}, author={Jelinek T and \u017dihala D and Zabaleta A and Kostopoulos IV and Soucek O and Venglar O and Moreno C and Fotiou D and Radova E and Tamariz-Amador LE and Theodorakakou F and Muronova L and Manubens A and Tsitsilonis O and Popkov\u00e1 T and Gonzalez C and Anilkumar Sithara A and Corrado F and Bidikian N and Guerrero C and Kapustova V and Bilek D and Hagner PR and Larrayoz M and Mart\u00ednez-Climent JA and Broskevi\u010dov\u00e1 L and Mihalyova J and Merz M and Sevcikova T and Ghobrial IM and San-Miguel JF and Dimopoulos MA and Rodriguez-Otero P and Radocha J and Kastritis E and Paiva B and Hajek R}, journal={Blood}}"
+                }
+            },
+            {
+                "_id": "34640611",
+                "pmid": 34640611,
+                "pmcid": "PMC8509238",
+                "title": "Current State of the Art and Prospects of T Cell-Redirecting Bispecific Antibodies in Multiple Myeloma",
+                "journal": "J Clin Med",
+                "authors": [
+                    "Hosny M",
+                    "Verkleij CPM",
+                    "van der Schans J",
+                    "Frerichs KA",
+                    "Mutis T",
+                    "Zweegman S",
+                    "van de Donk NWCJ"
+                ],
+                "date": "2021-10-06T00:00:00Z",
+                "doi": "10.3390/jcm10194593",
+                "meta_date_publication": "2021 Oct 6",
+                "meta_volume": "10",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 289.75208,
+                "text_hl": "Several ongoing phase 1 studies show substantial activity and a favorable @DISEASE_Drug_Related_Side_Effects_and_Adverse_Reactions @DISEASE_MESH:D064420 @@@toxicity@@@ profile with @GENE_TNFRSF17 @GENE_608 @@@BCMA@@@-, @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@-, or @GENE_FCRL5 @GENE_83416 @@@FcRH5@@@-targeting <m>BsAbs</m> in heavily pre-treated @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@MM@@@ @SPECIES_9606 @@@patients@@@. ",
+                "citations": {
+                    "NLM": "Hosny M, Verkleij CPM, van der Schans J, Frerichs KA, Mutis T, Zweegman S, van de Donk NWCJ. Current State of the Art and Prospects of T Cell-Redirecting Bispecific Antibodies in Multiple Myeloma J Clin Med. 2021 Oct 6;10(19):. PMID: 34640611",
+                    "BibTeX": "@article{34640611, title={Current State of the Art and Prospects of T Cell-Redirecting Bispecific Antibodies in Multiple Myeloma}, author={Hosny M and Verkleij CPM and van der Schans J and Frerichs KA and Mutis T and Zweegman S and van de Donk NWCJ}, journal={J Clin Med}, volume={10}, number={19}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Blood Cancer J",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Blood Adv",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 8
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 211
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 133
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 226,
+        "total_pages": 23
+    }
+}

@@ -1,0 +1,441 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=miR-151a&page=1",
+    "retrieved_at": "2026-12-08T01:30:49.772239+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35432916",
+                "pmid": 35432916,
+                "pmcid": "PMC9007633",
+                "title": "Diagnostic Test to Identify Parkinson's Disease from the Blood Sera of Chinese Population: A Cross-Sectional Study",
+                "journal": "Parkinsons Dis",
+                "authors": [
+                    "Tong G",
+                    "Zhang P",
+                    "Hu W",
+                    "Zhang K",
+                    "Chen X"
+                ],
+                "date": "2022-04-06T00:00:00Z",
+                "doi": "10.1155/2022/8683877",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "8683877",
+                "score": 303.63568,
+                "text_hl": "...Interestingly, miRNA viz. <m>miR</m>-<m>151a</m>-5p, <m>miR</m>-24, <m>mir</m>-485-5p, <m>mir</m>-331-5p, and @GENE_MIR214 @GENE_406996 @@@<m>mir</m>-214@@@ were expressed in both serum exosomes and CSF exosomes. ",
+                "citations": {
+                    "NLM": "Tong G, Zhang P, Hu W, Zhang K, Chen X. Diagnostic Test to Identify Parkinson's Disease from the Blood Sera of Chinese Population: A Cross-Sectional Study Parkinsons Dis. 2022;2022():8683877. PMID: 35432916",
+                    "BibTeX": "@article{35432916, title={Diagnostic Test to Identify Parkinson's Disease from the Blood Sera of Chinese Population: A Cross-Sectional Study}, author={Tong G and Zhang P and Hu W and Zhang K and Chen X}, journal={Parkinsons Dis}, volume={2022}, pages={8683877}}"
+                }
+            },
+            {
+                "_id": "39138826",
+                "pmid": 39138826,
+                "pmcid": "PMC12738678",
+                "title": "Circulating miR-122-5p, miR-151a-3p, miR-126-5p and miR-21-5p as potential predictive biomarkers for Metabolic Dysfunction-Associated Steatotic Liver Disease assessment",
+                "journal": "J Physiol Biochem",
+                "authors": [
+                    "Tobaruela-Resola AL",
+                    "Milagro FI",
+                    "Elorz M",
+                    "Benito-Boillos A",
+                    "Herrero JI",
+                    "Mogna-Pel\u00e1ez P",
+                    "Tur JA",
+                    "Mart\u00ednez JA",
+                    "Abete I",
+                    "Zulet M\u00c1"
+                ],
+                "date": "2024-08-14T00:00:00Z",
+                "doi": "10.1007/s13105-024-01037-8",
+                "meta_date_publication": "2024 Aug 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 303.30597,
+                "text_hl": "@GENE_INS @GENE_3630 @@@Insulin@@@ was also positively associated with @GENE_MIR1225 @GENE_100188847 @@@<m>miR</m>-122-5p@@@, <m>miR</m>-<m>151a</m>-3p and @GENE_MIR1265 @GENE_100302116 @@@<m>miR</m>-126-5p@@@, and @GENE_LECT2 @GENE_3950 @@@LECT2@@@ was significantly correlated with @GENE_MIR1225 @GENE_100188847 @@@<m>miR</m>-122-5p@@@ and <m>miR</m>-<m>151a</m>-3p. ",
+                "citations": {
+                    "NLM": "Tobaruela-Resola AL, Milagro FI, Elorz M, Benito-Boillos A, Herrero JI, Mogna-Pel\u00e1ez P, Tur JA, Mart\u00ednez JA, Abete I, Zulet M\u00c1. Circulating miR-122-5p, miR-151a-3p, miR-126-5p and miR-21-5p as potential predictive biomarkers for Metabolic Dysfunction-Associated Steatotic Liver Disease assessment J Physiol Biochem. 2024 Aug 14;():. PMID: 39138826",
+                    "BibTeX": "@article{39138826, title={Circulating miR-122-5p, miR-151a-3p, miR-126-5p and miR-21-5p as potential predictive biomarkers for Metabolic Dysfunction-Associated Steatotic Liver Disease assessment}, author={Tobaruela-Resola AL and Milagro FI and Elorz M and Benito-Boillos A and Herrero JI and Mogna-Pel\u00e1ez P and Tur JA and Mart\u00ednez JA and Abete I and Zulet M\u00c1}, journal={J Physiol Biochem}}"
+                }
+            },
+            {
+                "_id": "37562284",
+                "pmid": 37562284,
+                "title": "The role of mir-151a-5p in tumorigenesis; A systematic review.",
+                "journal": "Pathol Res Pract",
+                "authors": [
+                    "Ebrahimi A",
+                    "Derakhshan SM",
+                    "Ghavi D",
+                    "Foruzandeh Z",
+                    "Hashemi S"
+                ],
+                "date": "2023-06-01T00:00:00Z",
+                "doi": "10.1016/j.prp.2023.154576",
+                "meta_date_publication": "2023 Jun 1",
+                "meta_volume": "249",
+                "meta_issue": "",
+                "meta_pages": "154576",
+                "score": 302.02533,
+                "text_hl": "The role of <m>mir</m>-<m>151a</m>-5p in @DISEASE_Carcinogenesis @DISEASE_MESH:D063646 @@@tumorigenesis@@@; A systematic review.",
+                "citations": {
+                    "NLM": "Ebrahimi A, Derakhshan SM, Ghavi D, Foruzandeh Z, Hashemi S. The role of mir-151a-5p in tumorigenesis; A systematic review. Pathol Res Pract. 2023 Jun 1;249():154576. PMID: 37562284",
+                    "BibTeX": "@article{37562284, title={The role of mir-151a-5p in tumorigenesis; A systematic review.}, author={Ebrahimi A and Derakhshan SM and Ghavi D and Foruzandeh Z and Hashemi S}, journal={Pathol Res Pract}, volume={249}, pages={154576}}"
+                }
+            },
+            {
+                "_id": "41219999",
+                "pmid": 41219999,
+                "pmcid": "PMC12606844",
+                "title": "Upregulation of miR-151a-5p in high DFI sperm induces DNA damage and mitochondrial dysfunction by targeting INPP4B and VAMP1",
+                "journal": "Reprod Biol Endocrinol",
+                "authors": [
+                    "Lin X",
+                    "Guo J",
+                    "Wang X",
+                    "Xiao X",
+                    "Sun J",
+                    "Ding W",
+                    "Peng Y",
+                    "Yan H"
+                ],
+                "date": "2025-11-11T00:00:00Z",
+                "doi": "10.1186/s12958-025-01474-0",
+                "meta_date_publication": "2025 Nov 11",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "141",
+                "score": 301.48248,
+                "text_hl": "...Effects of <m>miR</m>-<m>151a</m>-5p on early embryonic development",
+                "citations": {
+                    "NLM": "Lin X, Guo J, Wang X, Xiao X, Sun J, Ding W, Peng Y, Yan H. Upregulation of miR-151a-5p in high DFI sperm induces DNA damage and mitochondrial dysfunction by targeting INPP4B and VAMP1 Reprod Biol Endocrinol. 2025 Nov 11;23(1):141. PMID: 41219999",
+                    "BibTeX": "@article{41219999, title={Upregulation of miR-151a-5p in high DFI sperm induces DNA damage and mitochondrial dysfunction by targeting INPP4B and VAMP1}, author={Lin X and Guo J and Wang X and Xiao X and Sun J and Ding W and Peng Y and Yan H}, journal={Reprod Biol Endocrinol}, volume={23}, number={1}, pages={141}}"
+                }
+            },
+            {
+                "_id": "39641310",
+                "pmid": 39641310,
+                "pmcid": "PMC11639604",
+                "title": "Long Non-Coding RNA SNHG3 Promotes the Progression of Cholangiocarcinoma by Regulating the miR-151a-3p/STAT5a Axis",
+                "journal": "Turk J Gastroenterol",
+                "authors": [
+                    "Wei X",
+                    "Cun D",
+                    "Yang D",
+                    "Yi Q",
+                    "Tian D"
+                ],
+                "date": "2024-11-28T00:00:00Z",
+                "doi": "10.5152/tjg.2024.24140",
+                "meta_date_publication": "2024 Nov 28",
+                "meta_volume": "35",
+                "meta_issue": "12",
+                "meta_pages": "933-944",
+                "score": 301.11102,
+                "text_hl": "Inhibition of @GENE_SNHG3 @GENE_8420 @@@SNHG3@@@ increased <m>miR</m>-<m>151a</m>-3p, whereas treatment with a <m>miR</m>-<m>151a</m>-3p inhibitor downregulated <m>miR</m>-<m>151a</m>-3p in @DISEASE_Cholangiocarcinoma @DISEASE_MESH:D018281 @@@CCA@@@ cells (P < .001, Figure 4A). ",
+                "citations": {
+                    "NLM": "Wei X, Cun D, Yang D, Yi Q, Tian D. Long Non-Coding RNA SNHG3 Promotes the Progression of Cholangiocarcinoma by Regulating the miR-151a-3p/STAT5a Axis Turk J Gastroenterol. 2024 Nov 28;35(12):933-944. PMID: 39641310",
+                    "BibTeX": "@article{39641310, title={Long Non-Coding RNA SNHG3 Promotes the Progression of Cholangiocarcinoma by Regulating the miR-151a-3p/STAT5a Axis}, author={Wei X and Cun D and Yang D and Yi Q and Tian D}, journal={Turk J Gastroenterol}, volume={35}, number={12}, pages={933-944}}"
+                }
+            },
+            {
+                "_id": "42657381",
+                "pmid": 42657381,
+                "title": "Diagnostic value and prognostic effect of has-miR-151a-3p in tuberculosis.",
+                "journal": "J Res Med Sci",
+                "authors": [
+                    "Li J",
+                    "Luo T"
+                ],
+                "date": "2026-07-29T00:00:00Z",
+                "doi": "10.4103/jrms.jrms_1159_25",
+                "meta_date_publication": "2026",
+                "meta_volume": "31",
+                "meta_issue": "",
+                "meta_pages": "18",
+                "score": 301.105,
+                "text_hl": "Diagnostic value and prognostic effect of has-<m>miR</m>-<m>151a</m>-3p in @DISEASE_Tuberculosis @DISEASE_MESH:D014376 @@@tuberculosis@@@.",
+                "citations": {
+                    "NLM": "Li J, Luo T. Diagnostic value and prognostic effect of has-miR-151a-3p in tuberculosis. J Res Med Sci. 2026;31():18. PMID: 42657381",
+                    "BibTeX": "@article{42657381, title={Diagnostic value and prognostic effect of has-miR-151a-3p in tuberculosis.}, author={Li J and Luo T}, journal={J Res Med Sci}, volume={31}, pages={18}}"
+                }
+            },
+            {
+                "_id": "40993612",
+                "pmid": 40993612,
+                "pmcid": "PMC12462209",
+                "title": "Analysis of miR-151a-3p as a biomarker of osteoarthritis and its clinical value",
+                "journal": "J Orthop Surg Res",
+                "authors": [
+                    "Liu X",
+                    "Zhou M",
+                    "Yang D",
+                    "Gong L",
+                    "Chen X",
+                    "Zeng Z",
+                    "Huang Y"
+                ],
+                "date": "2025-09-24T00:00:00Z",
+                "doi": "10.1186/s13018-025-06228-7",
+                "meta_date_publication": "2025 Sep 24",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "832",
+                "score": 298.7469,
+                "text_hl": "...Target prediction of <m>miR</m>-<m>151a</m>-3p",
+                "citations": {
+                    "NLM": "Liu X, Zhou M, Yang D, Gong L, Chen X, Zeng Z, Huang Y. Analysis of miR-151a-3p as a biomarker of osteoarthritis and its clinical value J Orthop Surg Res. 2025 Sep 24;20(1):832. PMID: 40993612",
+                    "BibTeX": "@article{40993612, title={Analysis of miR-151a-3p as a biomarker of osteoarthritis and its clinical value}, author={Liu X and Zhou M and Yang D and Gong L and Chen X and Zeng Z and Huang Y}, journal={J Orthop Surg Res}, volume={20}, number={1}, pages={832}}"
+                }
+            },
+            {
+                "_id": "42845731",
+                "pmid": 42845731,
+                "title": "miR-151a-5p in Neuron-Derived Extracellular Vesicles Mediates Antidepressant Response.",
+                "journal": "medRxiv",
+                "authors": [
+                    "\u017burawek D",
+                    "Morgunova A",
+                    "Fiori LM",
+                    "Yang J",
+                    "Khoury R",
+                    "Belliveau C",
+                    "Davoli MA",
+                    "Ibrahim P",
+                    "Chawla A",
+                    "Codeluppi-Arrowsmith S",
+                    "Farzan F",
+                    "Kennedy SH",
+                    "Lam RW",
+                    "Milev R",
+                    "M\u00fcller DJ",
+                    "Soares CN",
+                    "Rotzinger S",
+                    "Taylor VH",
+                    "Uher R",
+                    "Foster JA",
+                    "Frey BN",
+                    "Mechawar N",
+                    "Flores C",
+                    "Nagy C",
+                    "Turecki G"
+                ],
+                "date": "2026-08-12T00:00:00Z",
+                "doi": "10.64898/2026.08.11.26360193",
+                "meta_date_publication": "2026 Aug 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 298.66678,
+                "text_hl": "<m>miR</m>-<m>151a</m>-5p in Neuron-Derived Extracellular Vesicles Mediates Antidepressant Response.",
+                "citations": {
+                    "NLM": "\u017burawek D, Morgunova A, Fiori LM, Yang J, Khoury R, Belliveau C, Davoli MA, Ibrahim P, Chawla A, Codeluppi-Arrowsmith S, Farzan F, Kennedy SH, Lam RW, Milev R, M\u00fcller DJ, Soares CN, Rotzinger S, Taylor VH, Uher R, Foster JA, Frey BN, Mechawar N, Flores C, Nagy C, Turecki G. miR-151a-5p in Neuron-Derived Extracellular Vesicles Mediates Antidepressant Response. medRxiv. 2026 Aug 12;():. PMID: 42845731",
+                    "BibTeX": "@article{42845731, title={miR-151a-5p in Neuron-Derived Extracellular Vesicles Mediates Antidepressant Response.}, author={\u017burawek D and Morgunova A and Fiori LM and Yang J and Khoury R and Belliveau C and Davoli MA and Ibrahim P and Chawla A and Codeluppi-Arrowsmith S and Farzan F and Kennedy SH and Lam RW and Milev R and M\u00fcller DJ and Soares CN and Rotzinger S and Taylor VH and Uher R and Foster JA and Frey BN and Mechawar N and Flores C and Nagy C and Turecki G}, journal={medRxiv}}"
+                }
+            },
+            {
+                "_id": "37792217",
+                "pmid": 37792217,
+                "pmcid": "PMC10630182",
+                "title": "Identification of miRNAs Involved in Intracranial Aneurysm Rupture in Cigarette-Smoking Patients",
+                "journal": "Neurol Ther",
+                "authors": [
+                    "Wang H",
+                    "Wang L",
+                    "Tan Y",
+                    "Fang C",
+                    "Li C",
+                    "Zhang L"
+                ],
+                "date": "2023-10-04T00:00:00Z",
+                "doi": "10.1007/s40120-023-00547-9",
+                "meta_date_publication": "2023 Oct 4",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 293.2295,
+                "text_hl": "The AUC of <m>miR</m>-574-5p, <m>miR</m>-<m>151a</m>-3p, and <m>miR</m>-652-3p were 97%, 92%, and 99%, respectively.",
+                "citations": {
+                    "NLM": "Wang H, Wang L, Tan Y, Fang C, Li C, Zhang L. Identification of miRNAs Involved in Intracranial Aneurysm Rupture in Cigarette-Smoking Patients Neurol Ther. 2023 Oct 4;():. PMID: 37792217",
+                    "BibTeX": "@article{37792217, title={Identification of miRNAs Involved in Intracranial Aneurysm Rupture in Cigarette-Smoking Patients}, author={Wang H and Wang L and Tan Y and Fang C and Li C and Zhang L}, journal={Neurol Ther}}"
+                }
+            },
+            {
+                "_id": "35118066",
+                "pmid": 35118066,
+                "pmcid": "PMC8804500",
+                "title": "Exosomal miRNA Profiling is a Potential Screening Route for Non-Functional Pituitary Adenoma",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Lyu L",
+                    "Li H",
+                    "Chen C",
+                    "Yu Y",
+                    "Wang L",
+                    "Yin S",
+                    "Hu Y",
+                    "Jiang S",
+                    "Ye F",
+                    "Zhou P"
+                ],
+                "date": "2022-01-18T00:00:00Z",
+                "doi": "10.3389/fcell.2021.771354",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "771354",
+                "score": 289.0578,
+                "text_hl": "(A-D) Among 13 selected DE-miRNAs, hsa-<m>miR</m>-486-5p, hsa-<m>miR</m>-<m>151a</m>-5p, hsa-<m>miR</m>-652-3p_R+1, and hsa-<m>miR</m>-1180-3p were up-regulated in NFPAs. ",
+                "citations": {
+                    "NLM": "Lyu L, Li H, Chen C, Yu Y, Wang L, Yin S, Hu Y, Jiang S, Ye F, Zhou P. Exosomal miRNA Profiling is a Potential Screening Route for Non-Functional Pituitary Adenoma Front Cell Dev Biol. 2021;9():771354. PMID: 35118066",
+                    "BibTeX": "@article{35118066, title={Exosomal miRNA Profiling is a Potential Screening Route for Non-Functional Pituitary Adenoma}, author={Lyu L and Li H and Chen C and Yu Y and Wang L and Yin S and Hu Y and Jiang S and Ye F and Zhou P}, journal={Front Cell Dev Biol}, volume={9}, pages={771354}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 42
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 1603
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 639
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 5
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 261
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 231
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 214
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 145
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 112
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 6
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 1619,
+        "total_pages": 162
+    }
+}

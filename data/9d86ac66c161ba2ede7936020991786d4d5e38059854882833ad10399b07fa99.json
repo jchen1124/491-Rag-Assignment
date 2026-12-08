@@ -1,0 +1,481 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=selenium+AND+PI3K&page=1",
+    "retrieved_at": "2026-12-08T01:30:59.211943+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "37241725",
+                "pmid": 37241725,
+                "pmcid": "PMC10222784",
+                "title": "Selenium Organic Content Prediction in Jengkol (Archidendron pauciflorum) and Its Molecular Interaction with Cardioprotection Receptors PPAR-gamma, NF-kappaB, and PI3K",
+                "journal": "Molecules",
+                "authors": [
+                    "Shalihat A",
+                    "Lesmana R",
+                    "Hasanah AN",
+                    "Mutakin M"
+                ],
+                "date": "2023-05-09T00:00:00Z",
+                "doi": "10.3390/molecules28103984",
+                "meta_date_publication": "2023 May 9",
+                "meta_volume": "28",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 268.06714,
+                "text_hl": "@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ Organic Content Prediction in Jengkol (Archidendron pauciflorum) and Its Molecular Interaction with Cardioprotection Receptors @GENE_PPARG @GENE_5468 @@@PPAR-gamma@@@, @GENE_NFKB1 @GENE_4790 @@@NF-kappaB@@@, and @GENE_PIK3CG @GENE_5294 @@@<m>PI3K</m>@@@",
+                "citations": {
+                    "NLM": "Shalihat A, Lesmana R, Hasanah AN, Mutakin M. Selenium Organic Content Prediction in Jengkol (Archidendron pauciflorum) and Its Molecular Interaction with Cardioprotection Receptors PPAR-gamma, NF-kappaB, and PI3K Molecules. 2023 May 9;28(10):. PMID: 37241725",
+                    "BibTeX": "@article{37241725, title={Selenium Organic Content Prediction in Jengkol (Archidendron pauciflorum) and Its Molecular Interaction with Cardioprotection Receptors PPAR-gamma, NF-kappaB, and PI3K}, author={Shalihat A and Lesmana R and Hasanah AN and Mutakin M}, journal={Molecules}, volume={28}, number={10}}"
+                }
+            },
+            {
+                "_id": "35757368",
+                "pmid": 35757368,
+                "pmcid": "PMC9216694",
+                "title": "Anhedonic- and anxiogenic-like behaviors and neurochemical alterations are abolished by a single administration of a selenium-containing compound in chronically stressed mice",
+                "journal": "Compr Psychoneuroendocrinol",
+                "authors": [
+                    "Casaril AM",
+                    "Louren\u00e7o DA",
+                    "Domingues M",
+                    "Smaniotto T\u00c2",
+                    "Birmann PT",
+                    "Vieira B",
+                    "Sonego MS",
+                    "Seixas FK",
+                    "Collares T",
+                    "Lenard\u00e3o EJ",
+                    "Savegnago L"
+                ],
+                "date": "2021-03-27T00:00:00Z",
+                "doi": "10.1016/j.cpnec.2021.100054",
+                "meta_date_publication": "2021 May",
+                "meta_volume": "6",
+                "meta_issue": "",
+                "meta_pages": "100054",
+                "score": 263.79324,
+                "text_hl": "...<m>PI3K</m>",
+                "citations": {
+                    "NLM": "Casaril AM, Louren\u00e7o DA, Domingues M, Smaniotto T\u00c2, Birmann PT, Vieira B, Sonego MS, Seixas FK, Collares T, Lenard\u00e3o EJ, Savegnago L. Anhedonic- and anxiogenic-like behaviors and neurochemical alterations are abolished by a single administration of a selenium-containing compound in chronically stressed mice Compr Psychoneuroendocrinol. 2021 May;6():100054. PMID: 35757368",
+                    "BibTeX": "@article{35757368, title={Anhedonic- and anxiogenic-like behaviors and neurochemical alterations are abolished by a single administration of a selenium-containing compound in chronically stressed mice}, author={Casaril AM and Louren\u00e7o DA and Domingues M and Smaniotto T\u00c2 and Birmann PT and Vieira B and Sonego MS and Seixas FK and Collares T and Lenard\u00e3o EJ and Savegnago L}, journal={Compr Psychoneuroendocrinol}, volume={6}, pages={100054}}"
+                }
+            },
+            {
+                "_id": "41253602",
+                "pmid": 41253602,
+                "pmcid": "PMC12685478",
+                "title": "Selenium Attenuates Dexamethasone-Induced Osteoblast Dysfunction and Prevents Femoral Head Osteonecrosis via PI3K/AKT/GSK3beta Pathway Activation",
+                "journal": "Orthop Surg",
+                "authors": [
+                    "Xuecheng S",
+                    "Changjun C",
+                    "Xiaojie M",
+                    "Shufeng L",
+                    "Lei Z",
+                    "Ma X"
+                ],
+                "date": "2025-11-18T00:00:00Z",
+                "doi": "10.1111/os.70191",
+                "meta_date_publication": "2025 Nov 18",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 261.25818,
+                "text_hl": "@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ Activates the @GENE_PIK3CB @GENE_5291 @@@<m>PI3K</m>@@@/@GENE_AKT1 @GENE_207 @@@AKT@@@/@GENE_GSK3B @GENE_2932 @@@GSK3beta@@@ Signaling Pathway",
+                "citations": {
+                    "NLM": "Xuecheng S, Changjun C, Xiaojie M, Shufeng L, Lei Z, Ma X. Selenium Attenuates Dexamethasone-Induced Osteoblast Dysfunction and Prevents Femoral Head Osteonecrosis via PI3K/AKT/GSK3beta Pathway Activation Orthop Surg. 2025 Nov 18;():. PMID: 41253602",
+                    "BibTeX": "@article{41253602, title={Selenium Attenuates Dexamethasone-Induced Osteoblast Dysfunction and Prevents Femoral Head Osteonecrosis via PI3K/AKT/GSK3beta Pathway Activation}, author={Xuecheng S and Changjun C and Xiaojie M and Shufeng L and Lei Z and Ma X}, journal={Orthop Surg}}"
+                }
+            },
+            {
+                "_id": "36209164",
+                "pmid": 36209164,
+                "pmcid": "PMC9548198",
+                "title": "Biologically synthesized black ginger-selenium nanoparticle induces apoptosis and autophagy of AGS gastric cancer cells by suppressing the PI3K/Akt/mTOR signaling pathway",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Wang R",
+                    "Ha KY",
+                    "Dhandapani S",
+                    "Kim YJ"
+                ],
+                "date": "2022-10-08T00:00:00Z",
+                "doi": "10.1186/s12951-022-01576-6",
+                "meta_date_publication": "2022 Oct 8",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "441",
+                "score": 260.69626,
+                "text_hl": "Biologically synthesized black ginger-@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ nanoparticle induces apoptosis and autophagy of @GENE_GLA @GENE_11605 @@@AGS@@@ @DISEASE_Stomach_Neoplasms @DISEASE_MESH:D013274 @@@gastric cancer@@@ cells by suppressing the @GENE_PIK3CB @GENE_5291 @@@<m>PI3K</m>@@@/@GENE_AKT1 @GENE_207 @@@Akt@@@/@GENE_MTOR @GENE_2475 @@@mTOR@@@ signaling pathway",
+                "citations": {
+                    "NLM": "Wang R, Ha KY, Dhandapani S, Kim YJ. Biologically synthesized black ginger-selenium nanoparticle induces apoptosis and autophagy of AGS gastric cancer cells by suppressing the PI3K/Akt/mTOR signaling pathway J Nanobiotechnology. 2022 Oct 8;20(1):441. PMID: 36209164",
+                    "BibTeX": "@article{36209164, title={Biologically synthesized black ginger-selenium nanoparticle induces apoptosis and autophagy of AGS gastric cancer cells by suppressing the PI3K/Akt/mTOR signaling pathway}, author={Wang R and Ha KY and Dhandapani S and Kim YJ}, journal={J Nanobiotechnology}, volume={20}, number={1}, pages={441}}"
+                }
+            },
+            {
+                "_id": "39426224",
+                "pmid": 39426224,
+                "pmcid": "PMC11513461",
+                "title": "Selenium promotes broiler myoblast proliferation through the ROS/PTEN/PI3K/AKT signaling axis",
+                "journal": "Poult Sci",
+                "authors": [
+                    "Wang S",
+                    "Tian B",
+                    "Feng X",
+                    "Hu Y",
+                    "Zhang L",
+                    "Zhang Z",
+                    "Xu S",
+                    "Hu Y",
+                    "Cui X",
+                    "Li T",
+                    "Luo X"
+                ],
+                "date": "2024-09-27T00:00:00Z",
+                "doi": "10.1016/j.psj.2024.104364",
+                "meta_date_publication": "2024 Sep 27",
+                "meta_volume": "103",
+                "meta_issue": "12",
+                "meta_pages": "104364",
+                "score": 259.20987,
+                "text_hl": "@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ promotes broiler myoblast proliferation through the @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@/@GENE_PTEN @GENE_423675 @@@PTEN@@@/<m>PI3K</m>/AKT signaling axis",
+                "citations": {
+                    "NLM": "Wang S, Tian B, Feng X, Hu Y, Zhang L, Zhang Z, Xu S, Hu Y, Cui X, Li T, Luo X. Selenium promotes broiler myoblast proliferation through the ROS/PTEN/PI3K/AKT signaling axis Poult Sci. 2024 Sep 27;103(12):104364. PMID: 39426224",
+                    "BibTeX": "@article{39426224, title={Selenium promotes broiler myoblast proliferation through the ROS/PTEN/PI3K/AKT signaling axis}, author={Wang S and Tian B and Feng X and Hu Y and Zhang L and Zhang Z and Xu S and Hu Y and Cui X and Li T and Luo X}, journal={Poult Sci}, volume={103}, number={12}, pages={104364}}"
+                }
+            },
+            {
+                "_id": "33933814",
+                "pmid": 33933814,
+                "title": "Antagonistic effect of nano-selenium on hepatocyte apoptosis induced by DEHP via PI3K/AKT pathway in chicken liver.",
+                "journal": "Ecotoxicol Environ Saf",
+                "authors": [
+                    "Li H",
+                    "Zhang J",
+                    "Xia Y",
+                    "Pan W",
+                    "Zhou D"
+                ],
+                "date": "2021-04-29T00:00:00Z",
+                "doi": "10.1016/j.ecoenv.2021.112282",
+                "meta_date_publication": "2021 Apr 29",
+                "meta_volume": "218",
+                "meta_issue": "",
+                "meta_pages": "112282",
+                "score": 257.6077,
+                "text_hl": "Antagonistic effect of nano-@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ on hepatocyte apoptosis induced by @CHEMICAL_Diethylhexyl_Phthalate @CHEMICAL_MESH:D004051 @@@DEHP@@@ via <m>PI3K</m>/AKT pathway in @SPECIES_9031 @@@chicken@@@ liver.",
+                "citations": {
+                    "NLM": "Li H, Zhang J, Xia Y, Pan W, Zhou D. Antagonistic effect of nano-selenium on hepatocyte apoptosis induced by DEHP via PI3K/AKT pathway in chicken liver. Ecotoxicol Environ Saf. 2021 Apr 29;218():112282. PMID: 33933814",
+                    "BibTeX": "@article{33933814, title={Antagonistic effect of nano-selenium on hepatocyte apoptosis induced by DEHP via PI3K/AKT pathway in chicken liver.}, author={Li H and Zhang J and Xia Y and Pan W and Zhou D}, journal={Ecotoxicol Environ Saf}, volume={218}, pages={112282}}"
+                }
+            },
+            {
+                "_id": "36973607",
+                "pmid": 36973607,
+                "title": "Nano-selenium Antagonizes Heat Stress-Induced Apoptosis of Rainbow Trout (Oncorhynchus mykiss) Hepatocytes by Activating the PI3K/AKT Pathway.",
+                "journal": "Biol Trace Elem Res",
+                "authors": [
+                    "Li L",
+                    "Liu Z",
+                    "Zhao G",
+                    "Quan J",
+                    "Sun J",
+                    "Lu J"
+                ],
+                "date": "2023-03-27T00:00:00Z",
+                "doi": "10.1007/s12011-023-03637-9",
+                "meta_date_publication": "2023 Mar 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.6046,
+                "text_hl": "Nano-<m>selenium</m> Antagonizes Heat Stress-Induced Apoptosis of @SPECIES_8022 @@@Rainbow Trout@@@ (@SPECIES_8022 @@@Oncorhynchus mykiss@@@) Hepatocytes by Activating the <m>PI3K</m>/AKT Pathway.",
+                "citations": {
+                    "NLM": "Li L, Liu Z, Zhao G, Quan J, Sun J, Lu J. Nano-selenium Antagonizes Heat Stress-Induced Apoptosis of Rainbow Trout (Oncorhynchus mykiss) Hepatocytes by Activating the PI3K/AKT Pathway. Biol Trace Elem Res. 2023 Mar 27;():. PMID: 36973607",
+                    "BibTeX": "@article{36973607, title={Nano-selenium Antagonizes Heat Stress-Induced Apoptosis of Rainbow Trout (Oncorhynchus mykiss) Hepatocytes by Activating the PI3K/AKT Pathway.}, author={Li L and Liu Z and Zhao G and Quan J and Sun J and Lu J}, journal={Biol Trace Elem Res}}"
+                }
+            },
+            {
+                "_id": "38231654",
+                "pmid": 38231654,
+                "pmcid": "PMC10706338",
+                "title": "Protective Effects of Different Selenium Green Tea Polysaccharides on the Development of Type 2 Diabetes in Mice",
+                "journal": "Foods",
+                "authors": [
+                    "Gao W",
+                    "Zheng Z",
+                    "Wang X",
+                    "Wang L",
+                    "Zhang N",
+                    "Liu H",
+                    "Cong X",
+                    "Li S",
+                    "Zhu Z"
+                ],
+                "date": "2023-11-21T00:00:00Z",
+                "doi": "10.3390/foods12234190",
+                "meta_date_publication": "2023 Nov 21",
+                "meta_volume": "12",
+                "meta_issue": "23",
+                "meta_pages": "",
+                "score": 257.4715,
+                "text_hl": "...3.3. Different <m>Selenium</m> Tea @CHEMICAL_Polysaccharides @CHEMICAL_MESH:D011134 @@@Polysaccharides@@@ Enhanced @GENE_INS @GENE_3630 @@@Insulin@@@ Signaling Pathway @GENE_PIK3CD @GENE_5293 @@@<m>PI3K</m>@@@/@GENE_AKT1 @GENE_207 @@@Akt@@@",
+                "citations": {
+                    "NLM": "Gao W, Zheng Z, Wang X, Wang L, Zhang N, Liu H, Cong X, Li S, Zhu Z. Protective Effects of Different Selenium Green Tea Polysaccharides on the Development of Type 2 Diabetes in Mice Foods. 2023 Nov 21;12(23):. PMID: 38231654",
+                    "BibTeX": "@article{38231654, title={Protective Effects of Different Selenium Green Tea Polysaccharides on the Development of Type 2 Diabetes in Mice}, author={Gao W and Zheng Z and Wang X and Wang L and Zhang N and Liu H and Cong X and Li S and Zhu Z}, journal={Foods}, volume={12}, number={23}}"
+                }
+            },
+            {
+                "_id": "39852524",
+                "pmid": 39852524,
+                "pmcid": "PMC11766607",
+                "title": "Selenium-Chondroitin Sulfate Nanoparticles Inhibit Angiogenesis by Regulating the VEGFR2-Mediated PI3K/Akt Pathway",
+                "journal": "Mar Drugs",
+                "authors": [
+                    "Zheng X",
+                    "Liu X",
+                    "Wang Z",
+                    "Li R",
+                    "Zhao Q",
+                    "Song B",
+                    "Cheong KL",
+                    "Chen J",
+                    "Zhong S"
+                ],
+                "date": "2025-01-02T00:00:00Z",
+                "doi": "10.3390/md23010022",
+                "meta_date_publication": "2025 Jan 2",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 257.39648,
+                "text_hl": "<m>Selenium</m>-Chondroitin Sulfate Nanoparticles Inhibit Angiogenesis by Regulating the @GENE_KDR @GENE_3791 @@@VEGFR2@@@-Mediated @GENE_PIK3CA @GENE_5290 @@@<m>PI3K</m>@@@/@GENE_AKT1 @GENE_207 @@@Akt@@@ Pathway",
+                "citations": {
+                    "NLM": "Zheng X, Liu X, Wang Z, Li R, Zhao Q, Song B, Cheong KL, Chen J, Zhong S. Selenium-Chondroitin Sulfate Nanoparticles Inhibit Angiogenesis by Regulating the VEGFR2-Mediated PI3K/Akt Pathway Mar Drugs. 2025 Jan 2;23(1):. PMID: 39852524",
+                    "BibTeX": "@article{39852524, title={Selenium-Chondroitin Sulfate Nanoparticles Inhibit Angiogenesis by Regulating the VEGFR2-Mediated PI3K/Akt Pathway}, author={Zheng X and Liu X and Wang Z and Li R and Zhao Q and Song B and Cheong KL and Chen J and Zhong S}, journal={Mar Drugs}, volume={23}, number={1}}"
+                }
+            },
+            {
+                "_id": "38500165",
+                "pmid": 38500165,
+                "pmcid": "PMC10946195",
+                "title": "The effect of selenium on the proliferation of bovine endometrial epithelial cells in a lipopolysaccharide-induced damage model",
+                "journal": "BMC Vet Res",
+                "authors": [
+                    "Li H",
+                    "Wang H",
+                    "Cui L",
+                    "Liu K",
+                    "Guo L",
+                    "Li J",
+                    "Dong J"
+                ],
+                "date": "2024-03-18T00:00:00Z",
+                "doi": "10.1186/s12917-024-03958-4",
+                "meta_date_publication": "2024 Mar 18",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "109",
+                "score": 257.35034,
+                "text_hl": "The effect of @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ on the proliferation of @SPECIES_9913 @@@bovine@@@ endometrial epithelial cells in a @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@lipopolysaccharide@@@-induced damage model",
+                "citations": {
+                    "NLM": "Li H, Wang H, Cui L, Liu K, Guo L, Li J, Dong J. The effect of selenium on the proliferation of bovine endometrial epithelial cells in a lipopolysaccharide-induced damage model BMC Vet Res. 2024 Mar 18;20(1):109. PMID: 38500165",
+                    "BibTeX": "@article{38500165, title={The effect of selenium on the proliferation of bovine endometrial epithelial cells in a lipopolysaccharide-induced damage model}, author={Li H and Wang H and Cui L and Liu K and Guo L and Li J and Dong J}, journal={BMC Vet Res}, volume={20}, number={1}, pages={109}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 288
+                    },
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 146
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 105
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 103
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3994
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2220
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 637
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 637
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 513
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 503
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 308
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 191
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 76
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 4030,
+        "total_pages": 403
+    }
+}

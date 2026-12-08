@@ -1,0 +1,856 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=PD-1&page=1",
+    "retrieved_at": "2026-12-08T01:30:52.782798+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34134189",
+                "pmid": 34134189,
+                "pmcid": "PMC8317093",
+                "title": "PD-1                1 ::              ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Yu H",
+                    "Li J",
+                    "Yu L",
+                    "Cheng X",
+                    "Han X",
+                    "Zhang X"
+                ],
+                "date": "2021-07-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.103.08",
+                "meta_date_publication": "2021 Jul 20",
+                "meta_volume": "24",
+                "meta_issue": "7",
+                "meta_pages": "519-525",
+                "score": 277.03635,
+                "text_hl": "<m>PD</m>-<m>1</m>                <m>1</m> ::              ",
+                "citations": {
+                    "NLM": "Yu H, Li J, Yu L, Cheng X, Han X, Zhang X. PD-1                1 ::               Zhongguo Fei Ai Za Zhi. 2021 Jul 20;24(7):519-525. PMID: 34134189",
+                    "BibTeX": "@article{34134189, title={PD-1                1 ::              }, author={Yu H and Li J and Yu L and Cheng X and Han X and Zhang X}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={7}, pages={519-525}}"
+                }
+            },
+            {
+                "_id": "40640098",
+                "pmid": 40640098,
+                "pmcid": "PMC12257171",
+                "title": "       PD-1                     ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Hu Y",
+                    "Zhao J",
+                    "Gao X",
+                    "Xu Y",
+                    "Wang M"
+                ],
+                "date": "2025-06-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.102.25",
+                "meta_date_publication": "2025 Jun 20",
+                "meta_volume": "28",
+                "meta_issue": "6",
+                "meta_pages": "472-476",
+                "score": 275.16016,
+                "text_hl": "       <m>PD</m>-<m>1</m>                     ",
+                "citations": {
+                    "NLM": "Hu Y, Zhao J, Gao X, Xu Y, Wang M.        PD-1                      Zhongguo Fei Ai Za Zhi. 2025 Jun 20;28(6):472-476. PMID: 40640098",
+                    "BibTeX": "@article{40640098, title={       PD-1                     }, author={Hu Y and Zhao J and Gao X and Xu Y and Wang M}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={6}, pages={472-476}}"
+                }
+            },
+            {
+                "_id": "34455735",
+                "pmid": 34455735,
+                "pmcid": "PMC8503983",
+                "title": "      PD-1/PD-L1                    ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Chen Q",
+                    "Li Y",
+                    "Zhang W",
+                    "Yang S",
+                    "Wang C",
+                    "Guo Q",
+                    "Shi W"
+                ],
+                "date": "2021-09-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.102.26",
+                "meta_date_publication": "2021 Sep 20",
+                "meta_volume": "24",
+                "meta_issue": "9",
+                "meta_pages": "605-612",
+                "score": 273.48022,
+                "text_hl": "      <m>PD</m>-<m>1</m>/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-L1@@@                    ",
+                "citations": {
+                    "NLM": "Chen Q, Li Y, Zhang W, Yang S, Wang C, Guo Q, Shi W.       PD-1/PD-L1                     Zhongguo Fei Ai Za Zhi. 2021 Sep 20;24(9):605-612. PMID: 34455735",
+                    "BibTeX": "@article{34455735, title={      PD-1/PD-L1                    }, author={Chen Q and Li Y and Zhang W and Yang S and Wang C and Guo Q and Shi W}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={9}, pages={605-612}}"
+                }
+            },
+            {
+                "_id": "42412171",
+                "pmid": 42412171,
+                "title": "PD-1+ CD8+ T cells: roles of PD-1 beyond an exhaustion marker.",
+                "journal": "Semin Immunopathol",
+                "authors": [
+                    "Chen J",
+                    "Chen Z",
+                    "Xu L",
+                    "Jia J",
+                    "Rui K",
+                    "Tian J"
+                ],
+                "date": "2026-07-07T00:00:00Z",
+                "doi": "10.1007/s00281-026-01078-9",
+                "meta_date_publication": "2026 Jul 7",
+                "meta_volume": "48",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 272.17978,
+                "text_hl": "<m>PD</m>-<m>1</m>+ CD8+ T cells: roles of <m>PD</m>-<m>1</m> beyond an exhaustion marker.",
+                "citations": {
+                    "NLM": "Chen J, Chen Z, Xu L, Jia J, Rui K, Tian J. PD-1+ CD8+ T cells: roles of PD-1 beyond an exhaustion marker. Semin Immunopathol. 2026 Jul 7;48(1):. PMID: 42412171",
+                    "BibTeX": "@article{42412171, title={PD-1+ CD8+ T cells: roles of PD-1 beyond an exhaustion marker.}, author={Chen J and Chen Z and Xu L and Jia J and Rui K and Tian J}, journal={Semin Immunopathol}, volume={48}, number={1}}"
+                }
+            },
+            {
+                "_id": "35045660",
+                "pmid": 35045660,
+                "pmcid": "PMC8763599",
+                "title": "PD-1              T              ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Qu S",
+                    "Liao LS",
+                    "Xie Y",
+                    "Zheng ZH",
+                    "Chen BY"
+                ],
+                "date": "2021-11-14T00:00:00Z",
+                "doi": "10.3760/cma.j.issn.0253-2727.2021.11.013",
+                "meta_date_publication": "2021 Nov 14",
+                "meta_volume": "42",
+                "meta_issue": "11",
+                "meta_pages": "959-961",
+                "score": 271.77554,
+                "text_hl": "<m>PD</m>-<m>1</m>              T              ",
+                "citations": {
+                    "NLM": "Qu S, Liao LS, Xie Y, Zheng ZH, Chen BY. PD-1              T               Zhonghua Xue Ye Xue Za Zhi. 2021 Nov 14;42(11):959-961. PMID: 35045660",
+                    "BibTeX": "@article{35045660, title={PD-1              T              }, author={Qu S and Liao LS and Xie Y and Zheng ZH and Chen BY}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={42}, number={11}, pages={959-961}}"
+                }
+            },
+            {
+                "_id": "34170628",
+                "pmid": 34170628,
+                "pmcid": "PMC10754315",
+                "title": "The PD-1 Interactome",
+                "journal": "Adv Biol (Weinh)",
+                "authors": [
+                    "Wang Q",
+                    "Bardhan K",
+                    "Boussiotis VA",
+                    "Patsoukis N"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1002/adbi.202100758",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "5",
+                "meta_issue": "9",
+                "meta_pages": "e2100758",
+                "score": 271.67114,
+                "text_hl": "The <m>PD</m>-<m>1</m> Interactome",
+                "citations": {
+                    "NLM": "Wang Q, Bardhan K, Boussiotis VA, Patsoukis N. The PD-1 Interactome Adv Biol (Weinh). 2021 Sep;5(9):e2100758. PMID: 34170628",
+                    "BibTeX": "@article{34170628, title={The PD-1 Interactome}, author={Wang Q and Bardhan K and Boussiotis VA and Patsoukis N}, journal={Adv Biol (Weinh)}, volume={5}, number={9}, pages={e2100758}}"
+                }
+            },
+            {
+                "_id": "40998875",
+                "pmid": 40998875,
+                "pmcid": "PMC12464212",
+                "title": "Molecular dynamics insights into the redox effects on PD-1/PD-L1 and PD-1/PD-L2 interactions",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Mashalov R",
+                    "Toshpulatova Z",
+                    "Chen Z",
+                    "Razzokov J"
+                ],
+                "date": "2025-09-25T00:00:00Z",
+                "doi": "10.1038/s41598-025-12902-x",
+                "meta_date_publication": "2025 Sep 25",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "32909",
+                "score": 271.54776,
+                "text_hl": "Molecular dynamics insights into the redox effects on <m>PD</m>-<m>1</m>/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-L1@@@ and <m>PD</m>-<m>1</m>/@GENE_PDCD1LG2 @GENE_574057 @@@<m>PD</m>-L2@@@ interactions",
+                "citations": {
+                    "NLM": "Mashalov R, Toshpulatova Z, Chen Z, Razzokov J. Molecular dynamics insights into the redox effects on PD-1/PD-L1 and PD-1/PD-L2 interactions Sci Rep. 2025 Sep 25;15(1):32909. PMID: 40998875",
+                    "BibTeX": "@article{40998875, title={Molecular dynamics insights into the redox effects on PD-1/PD-L1 and PD-1/PD-L2 interactions}, author={Mashalov R and Toshpulatova Z and Chen Z and Razzokov J}, journal={Sci Rep}, volume={15}, number={1}, pages={32909}}"
+                }
+            },
+            {
+                "_id": "38880924",
+                "pmid": 38880924,
+                "pmcid": "PMC11183317",
+                "title": "    NSCLC  PD-1/PD-L1               ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Mao Y",
+                    "Sheng S",
+                    "Wang A",
+                    "Zhai J",
+                    "Ge X",
+                    "Lu D",
+                    "Wang J"
+                ],
+                "date": "2024-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2024.106.10",
+                "meta_date_publication": "2024 May 20",
+                "meta_volume": "27",
+                "meta_issue": "5",
+                "meta_pages": "367-375",
+                "score": 271.23993,
+                "text_hl": "    NSCLC  <m>PD</m>-<m>1</m>/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-L1@@@               ",
+                "citations": {
+                    "NLM": "Mao Y, Sheng S, Wang A, Zhai J, Ge X, Lu D, Wang J.     NSCLC  PD-1/PD-L1                Zhongguo Fei Ai Za Zhi. 2024 May 20;27(5):367-375. PMID: 38880924",
+                    "BibTeX": "@article{38880924, title={    NSCLC  PD-1/PD-L1               }, author={Mao Y and Sheng S and Wang A and Zhai J and Ge X and Lu D and Wang J}, journal={Zhongguo Fei Ai Za Zhi}, volume={27}, number={5}, pages={367-375}}"
+                }
+            },
+            {
+                "_id": "34635486",
+                "pmid": 34635486,
+                "pmcid": "PMC8642283",
+                "title": "Monitoring PD-1 Phosphorylation to Evaluate PD-1 Signaling during Antitumor Immune Responses",
+                "journal": "Cancer Immunol Res",
+                "authors": [
+                    "Bu X",
+                    "Juneja VR",
+                    "Reynolds CG",
+                    "Mahoney KM",
+                    "Bu MT",
+                    "McGuire KA",
+                    "Maleri S",
+                    "Hua P",
+                    "Zhu B",
+                    "Klein SR",
+                    "Greenfield EA",
+                    "Armand P",
+                    "Ritz J",
+                    "Sharpe AH",
+                    "Freeman GJ"
+                ],
+                "date": "2021-12-01T00:00:00Z",
+                "doi": "10.1158/2326-6066.CIR-21-0493",
+                "meta_date_publication": "2021 Dec",
+                "meta_volume": "9",
+                "meta_issue": "12",
+                "meta_pages": "1465-1475",
+                "score": 270.61475,
+                "text_hl": "Monitoring <m>PD</m>-<m>1</m> Phosphorylation to Evaluate <m>PD</m>-<m>1</m> Signaling during Antitumor Immune Responses",
+                "citations": {
+                    "NLM": "Bu X, Juneja VR, Reynolds CG, Mahoney KM, Bu MT, McGuire KA, Maleri S, Hua P, Zhu B, Klein SR, Greenfield EA, Armand P, Ritz J, Sharpe AH, Freeman GJ. Monitoring PD-1 Phosphorylation to Evaluate PD-1 Signaling during Antitumor Immune Responses Cancer Immunol Res. 2021 Dec;9(12):1465-1475. PMID: 34635486",
+                    "BibTeX": "@article{34635486, title={Monitoring PD-1 Phosphorylation to Evaluate PD-1 Signaling during Antitumor Immune Responses}, author={Bu X and Juneja VR and Reynolds CG and Mahoney KM and Bu MT and McGuire KA and Maleri S and Hua P and Zhu B and Klein SR and Greenfield EA and Armand P and Ritz J and Sharpe AH and Freeman GJ}, journal={Cancer Immunol Res}, volume={9}, number={12}, pages={1465-1475}}"
+                }
+            },
+            {
+                "_id": "39844069",
+                "pmid": 39844069,
+                "pmcid": "PMC11755961",
+                "title": "Increased PD-1 expression in livers associated with PD-1-antibody-induced hepatotoxicity",
+                "journal": "BMC Immunol",
+                "authors": [
+                    "Saarela M",
+                    "Parviainen E",
+                    "Lleo A",
+                    "di Tommaso L",
+                    "Raunio H",
+                    "Kankaanranta K",
+                    "Vuopala K",
+                    "R\u00f6nk\u00e4 A",
+                    "Nurmenniemi S",
+                    "Kallio R",
+                    "Jukkola A",
+                    "Selander KS"
+                ],
+                "date": "2025-01-23T00:00:00Z",
+                "doi": "10.1186/s12865-025-00682-y",
+                "meta_date_publication": "2025 Jan 23",
+                "meta_volume": "26",
+                "meta_issue": "1",
+                "meta_pages": "4",
+                "score": 270.41003,
+                "text_hl": "Increased <m>PD</m>-<m>1</m> expression in livers associated with <m>PD</m>-<m>1</m>-antibody-induced hepatotoxicity",
+                "citations": {
+                    "NLM": "Saarela M, Parviainen E, Lleo A, di Tommaso L, Raunio H, Kankaanranta K, Vuopala K, R\u00f6nk\u00e4 A, Nurmenniemi S, Kallio R, Jukkola A, Selander KS. Increased PD-1 expression in livers associated with PD-1-antibody-induced hepatotoxicity BMC Immunol. 2025 Jan 23;26(1):4. PMID: 39844069",
+                    "BibTeX": "@article{39844069, title={Increased PD-1 expression in livers associated with PD-1-antibody-induced hepatotoxicity}, author={Saarela M and Parviainen E and Lleo A and di Tommaso L and Raunio H and Kankaanranta K and Vuopala K and R\u00f6nk\u00e4 A and Nurmenniemi S and Kallio R and Jukkola A and Selander KS}, journal={BMC Immunol}, volume={26}, number={1}, pages={4}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 13850
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 12058
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 11962
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 9782
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 8351
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 529704
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 97271
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 9700
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 8642
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 5555
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 62656
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 59911
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 53341
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 45976
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 45272
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 40019
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 28814
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 23978
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 20100
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 17761
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 17015
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 14447
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 12424
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 10532
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 9087
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 7527
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 6346
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 5442
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 4872
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 4098
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 3759
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 3490
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 3225
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 3122
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 2735
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 2709
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 2423
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 2322
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 2121
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 2035
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 1948
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 1899
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 1850
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 1805
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1642
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1571
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1538
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 1430
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1324
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 1280
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 1158
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1088
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 1021
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 927
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 888
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 820
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 734
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 730
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 728
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 714
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 691
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 646
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 593
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 519
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 491
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 405
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 405
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 396
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 343
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 332
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 316
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 257
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 241
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 238
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 153
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 123
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 122
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 110
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 71
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "1941",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1925",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1932",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1930",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1936",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1923",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1934",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1943",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1924",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1933",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1938",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1942",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1944",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1921",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1926",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 5
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 550562,
+        "total_pages": 55057
+    }
+}

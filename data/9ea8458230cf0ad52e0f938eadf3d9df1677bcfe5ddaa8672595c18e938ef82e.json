@@ -1,0 +1,442 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=JAK2+AND+TREM2&page=1",
+    "retrieved_at": "2026-12-08T01:30:44.351568+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38849370",
+                "pmid": 38849370,
+                "pmcid": "PMC11161629",
+                "title": "TREM2 deficiency aggravates renal injury by promoting macrophage apoptosis and polarization via the JAK-STAT pathway in mice",
+                "journal": "Cell Death Dis",
+                "authors": [
+                    "Cui Y",
+                    "Chen C",
+                    "Tang Z",
+                    "Yuan W",
+                    "Yue K",
+                    "Cui P",
+                    "Qiu X",
+                    "Zhang H",
+                    "Li T",
+                    "Zhu X",
+                    "Luo J",
+                    "Sun S",
+                    "Li Y",
+                    "Feng C",
+                    "Peng L",
+                    "Xie X",
+                    "Guo Y",
+                    "Xie Y",
+                    "Jiang X",
+                    "Qi Z",
+                    "Thomson AW",
+                    "Dai H"
+                ],
+                "date": "2024-06-07T00:00:00Z",
+                "doi": "10.1038/s41419-024-06756-w",
+                "meta_date_publication": "2024 Jun 7",
+                "meta_volume": "15",
+                "meta_issue": "6",
+                "meta_pages": "401",
+                "score": 282.61163,
+                "text_hl": "The results show that @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@ deficiency substantially reduced phosphorylation levels of @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@ in both control and @GENE_TGFB1 @GENE_21803 @@@TGF-beta1@@@-stimulated groups. ",
+                "citations": {
+                    "NLM": "Cui Y, Chen C, Tang Z, Yuan W, Yue K, Cui P, Qiu X, Zhang H, Li T, Zhu X, Luo J, Sun S, Li Y, Feng C, Peng L, Xie X, Guo Y, Xie Y, Jiang X, Qi Z, Thomson AW, Dai H. TREM2 deficiency aggravates renal injury by promoting macrophage apoptosis and polarization via the JAK-STAT pathway in mice Cell Death Dis. 2024 Jun 7;15(6):401. PMID: 38849370",
+                    "BibTeX": "@article{38849370, title={TREM2 deficiency aggravates renal injury by promoting macrophage apoptosis and polarization via the JAK-STAT pathway in mice}, author={Cui Y and Chen C and Tang Z and Yuan W and Yue K and Cui P and Qiu X and Zhang H and Li T and Zhu X and Luo J and Sun S and Li Y and Feng C and Peng L and Xie X and Guo Y and Xie Y and Jiang X and Qi Z and Thomson AW and Dai H}, journal={Cell Death Dis}, volume={15}, number={6}, pages={401}}"
+                }
+            },
+            {
+                "_id": "39240442",
+                "pmid": 39240442,
+                "title": "TREM2 Impairs Glycolysis to Interrupt Microglial M1 Polarization and Inflammation via JAK2/STAT3 Axis.",
+                "journal": "Cell Biochem Biophys",
+                "authors": [
+                    "Liu C",
+                    "Zhou X"
+                ],
+                "date": "2024-09-06T00:00:00Z",
+                "doi": "10.1007/s12013-024-01520-5",
+                "meta_date_publication": "2024 Sep 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 272.21103,
+                "text_hl": "@GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ Impairs Glycolysis to Interrupt Microglial M1 Polarization and @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@Inflammation@@@ via @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ Axis.",
+                "citations": {
+                    "NLM": "Liu C, Zhou X. TREM2 Impairs Glycolysis to Interrupt Microglial M1 Polarization and Inflammation via JAK2/STAT3 Axis. Cell Biochem Biophys. 2024 Sep 6;():. PMID: 39240442",
+                    "BibTeX": "@article{39240442, title={TREM2 Impairs Glycolysis to Interrupt Microglial M1 Polarization and Inflammation via JAK2/STAT3 Axis.}, author={Liu C and Zhou X}, journal={Cell Biochem Biophys}}"
+                }
+            },
+            {
+                "_id": "38750472",
+                "pmid": 38750472,
+                "title": "Knockdown of trem2 promotes proinflammatory microglia and inhibits glioma progression via the JAK2/STAT3 and NF-kappaB pathways.",
+                "journal": "Cell Commun Signal",
+                "authors": [
+                    "Yan Y",
+                    "Bai S",
+                    "Han H",
+                    "Dai J",
+                    "Niu L",
+                    "Wang H",
+                    "Dong Q",
+                    "Yin H",
+                    "Yuan G",
+                    "Pan Y"
+                ],
+                "date": "2024-05-15T00:00:00Z",
+                "doi": "10.1186/s12964-024-01642-6",
+                "meta_date_publication": "2024 May 15",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "272",
+                "score": 270.529,
+                "text_hl": "Knockdown of @GENE_TREM2 @GENE_83433 @@@<m>trem2</m>@@@ promotes proinflammatory microglia and inhibits glioma progression via the @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ and @GENE_NFKB1 @GENE_18033 @@@NF-kappaB@@@ pathways.",
+                "citations": {
+                    "NLM": "Yan Y, Bai S, Han H, Dai J, Niu L, Wang H, Dong Q, Yin H, Yuan G, Pan Y. Knockdown of trem2 promotes proinflammatory microglia and inhibits glioma progression via the JAK2/STAT3 and NF-kappaB pathways. Cell Commun Signal. 2024 May 15;22(1):272. PMID: 38750472",
+                    "BibTeX": "@article{38750472, title={Knockdown of trem2 promotes proinflammatory microglia and inhibits glioma progression via the JAK2/STAT3 and NF-kappaB pathways.}, author={Yan Y and Bai S and Han H and Dai J and Niu L and Wang H and Dong Q and Yin H and Yuan G and Pan Y}, journal={Cell Commun Signal}, volume={22}, number={1}, pages={272}}"
+                }
+            },
+            {
+                "_id": "42658285",
+                "pmid": 42658285,
+                "title": "Trem2 regulates macrophage phenotype via the JAK2/STAT3 signaling pathway to ameliorate ventricular remodeling after acute myocardial infarction.",
+                "journal": "Mol Biol Rep",
+                "authors": [
+                    "He Z",
+                    "Feng J",
+                    "Yan R",
+                    "Wu P",
+                    "Zhu B",
+                    "Li H",
+                    "Yang T",
+                    "Lu Y",
+                    "He B",
+                    "Ma X",
+                    "Jia S",
+                    "Cong G"
+                ],
+                "date": "2026-08-27T00:00:00Z",
+                "doi": "10.1007/s11033-026-12622-z",
+                "meta_date_publication": "2026 Aug 27",
+                "meta_volume": "53",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 269.91614,
+                "text_hl": "@GENE_TREM2 @GENE_83433 @@@<m>Trem2</m>@@@ regulates macrophage phenotype via the @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ signaling pathway to ameliorate @DISEASE_Ventricular_Remodeling @DISEASE_MESH:D020257 @@@ventricular remodeling@@@ after @DISEASE_Myocardial_Infarction @DISEASE_MESH:D009203 @@@acute myocardial infarction@@@.",
+                "citations": {
+                    "NLM": "He Z, Feng J, Yan R, Wu P, Zhu B, Li H, Yang T, Lu Y, He B, Ma X, Jia S, Cong G. Trem2 regulates macrophage phenotype via the JAK2/STAT3 signaling pathway to ameliorate ventricular remodeling after acute myocardial infarction. Mol Biol Rep. 2026 Aug 27;53(1):. PMID: 42658285",
+                    "BibTeX": "@article{42658285, title={Trem2 regulates macrophage phenotype via the JAK2/STAT3 signaling pathway to ameliorate ventricular remodeling after acute myocardial infarction.}, author={He Z and Feng J and Yan R and Wu P and Zhu B and Li H and Yang T and Lu Y and He B and Ma X and Jia S and Cong G}, journal={Mol Biol Rep}, volume={53}, number={1}}"
+                }
+            },
+            {
+                "_id": "40914218",
+                "pmid": 40914218,
+                "title": "Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages.",
+                "journal": "Biochem Pharmacol",
+                "authors": [
+                    "Wang X",
+                    "Jiang M",
+                    "Bao H",
+                    "Huang R",
+                    "Chen B",
+                    "Wu C",
+                    "Wang H",
+                    "Luo Z",
+                    "Li W"
+                ],
+                "date": "2025-09-04T00:00:00Z",
+                "doi": "10.1016/j.bcp.2025.117306",
+                "meta_date_publication": "2025 Sep 4",
+                "meta_volume": "242",
+                "meta_issue": "Pt 2",
+                "meta_pages": "117306",
+                "score": 268.90723,
+                "text_hl": "However, whether the effect of @CHEMICAL_Exenatide @CHEMICAL_MESH:D000077270 @@@Exendin-4@@@ mitigating @DISEASE_Atherosclerosis @DISEASE_MESH:D050197 @@@AS@@@ and the relations with @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ and its downstream @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ pathway are unknown. ",
+                "citations": {
+                    "NLM": "Wang X, Jiang M, Bao H, Huang R, Chen B, Wu C, Wang H, Luo Z, Li W. Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages. Biochem Pharmacol. 2025 Sep 4;242(Pt 2):117306. PMID: 40914218",
+                    "BibTeX": "@article{40914218, title={Exendin-4 Prevents oxLDL-Induced upregulation of TREM2 and attenuates foam cell formation and inflammation in Macrophages.}, author={Wang X and Jiang M and Bao H and Huang R and Chen B and Wu C and Wang H and Luo Z and Li W}, journal={Biochem Pharmacol}, volume={242}, number={Pt 2}, pages={117306}}"
+                }
+            },
+            {
+                "_id": "34523252",
+                "pmid": 34523252,
+                "pmcid": "PMC8564098",
+                "title": "Reduced TREM2 activation in microglia of patients with Alzheimer's disease",
+                "journal": "FEBS Open Bio",
+                "authors": [
+                    "Okuzono Y",
+                    "Sakuma H",
+                    "Miyakawa S",
+                    "Ifuku M",
+                    "Lee J",
+                    "Das D",
+                    "Banerjee A",
+                    "Zhao Y",
+                    "Yamamoto K",
+                    "Ando T",
+                    "Sato S"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1002/2211-5463.13300",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "11",
+                "meta_issue": "11",
+                "meta_pages": "3063-3080",
+                "score": 262.0446,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Okuzono Y, Sakuma H, Miyakawa S, Ifuku M, Lee J, Das D, Banerjee A, Zhao Y, Yamamoto K, Ando T, Sato S. Reduced TREM2 activation in microglia of patients with Alzheimer's disease FEBS Open Bio. 2021 Nov;11(11):3063-3080. PMID: 34523252",
+                    "BibTeX": "@article{34523252, title={Reduced TREM2 activation in microglia of patients with Alzheimer's disease}, author={Okuzono Y and Sakuma H and Miyakawa S and Ifuku M and Lee J and Das D and Banerjee A and Zhao Y and Yamamoto K and Ando T and Sato S}, journal={FEBS Open Bio}, volume={11}, number={11}, pages={3063-3080}}"
+                }
+            },
+            {
+                "_id": "37923002",
+                "pmid": 37923002,
+                "title": "TREM2 regulates BV2 microglia activation and influences corticosterone-induced neuroinflammation in depressive disorders.",
+                "journal": "Brain Res",
+                "authors": [
+                    "Shi J",
+                    "Wang X",
+                    "Kang C",
+                    "Liu J",
+                    "Ma C",
+                    "Yang L",
+                    "Hu J",
+                    "Zhao N"
+                ],
+                "date": "2023-11-01T00:00:00Z",
+                "doi": "10.1016/j.brainres.2023.148664",
+                "meta_date_publication": "2023 Nov 1",
+                "meta_volume": "1822",
+                "meta_issue": "",
+                "meta_pages": "148664",
+                "score": 261.9528,
+                "text_hl": "Therefore, this study investigated the role of @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ in @CHEMICAL_Corticosterone @CHEMICAL_MESH:D003345 @@@CORT@@@-induced @CELLLINE_CVCL:0182 @@@BV2@@@ cell damage and preliminarily analyzed the effects of @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ on @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ signaling pathway and microglia polarization. ",
+                "citations": {
+                    "NLM": "Shi J, Wang X, Kang C, Liu J, Ma C, Yang L, Hu J, Zhao N. TREM2 regulates BV2 microglia activation and influences corticosterone-induced neuroinflammation in depressive disorders. Brain Res. 2023 Nov 1;1822():148664. PMID: 37923002",
+                    "BibTeX": "@article{37923002, title={TREM2 regulates BV2 microglia activation and influences corticosterone-induced neuroinflammation in depressive disorders.}, author={Shi J and Wang X and Kang C and Liu J and Ma C and Yang L and Hu J and Zhao N}, journal={Brain Res}, volume={1822}, pages={148664}}"
+                }
+            },
+            {
+                "_id": "40242752",
+                "pmid": 40242752,
+                "pmcid": "PMC12000036",
+                "title": "TREM2+ macrophages: a key role in disease development",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Wang X",
+                    "Wang Y",
+                    "Yang L",
+                    "Zhang Y",
+                    "Yang L"
+                ],
+                "date": "2025-04-02T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1550893",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1550893",
+                "score": 255.83694,
+                "text_hl": "In @DISEASE_Alzheimer_Disease @DISEASE_MESH:D000544 @@@AD@@@ @SPECIES_10090 @@@mouse@@@ models, @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ overexpression effectively reduces @DISEASE_Neuroinflammatory_Diseases @DISEASE_MESH:D000090862 @@@neuroinflammation@@@ and improves cognitive function in @SPECIES_10090 @@@mice@@@ by inhibiting the @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@-@GENE_STAT1 @GENE_20846 @@@STAT1@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ signaling pathway. ",
+                "citations": {
+                    "NLM": "Wang X, Wang Y, Yang L, Zhang Y, Yang L. TREM2+ macrophages: a key role in disease development Front Immunol. 2025;16():1550893. PMID: 40242752",
+                    "BibTeX": "@article{40242752, title={TREM2+ macrophages: a key role in disease development}, author={Wang X and Wang Y and Yang L and Zhang Y and Yang L}, journal={Front Immunol}, volume={16}, pages={1550893}}"
+                }
+            },
+            {
+                "_id": "41413288",
+                "pmid": 41413288,
+                "pmcid": "PMC12715034",
+                "title": "The Role of TREM2 After Stroke: From Mechanisms to Therapeutic Potential",
+                "journal": "Mol Neurobiol",
+                "authors": [
+                    "Zhou T",
+                    "Chen A",
+                    "Sun Y",
+                    "Huang B",
+                    "Xu Y",
+                    "He Q"
+                ],
+                "date": "2025-12-18T00:00:00Z",
+                "doi": "10.1007/s12035-025-05622-w",
+                "meta_date_publication": "2025 Dec 18",
+                "meta_volume": "63",
+                "meta_issue": "1",
+                "meta_pages": "310",
+                "score": 253.38268,
+                "text_hl": "A recent study found that @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ inhibits the @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ axis to reduce microglial @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammation@@@ and drive M2-like microglial macrophage polarization, which may be related to the @GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@/@GENE_STAT3 @GENE_20848 @@@STAT3@@@ axis to reduce OGDR-induced glycolysis of @CELLLINE_CVCL:0182 @@@BV2@@@ cells. ",
+                "citations": {
+                    "NLM": "Zhou T, Chen A, Sun Y, Huang B, Xu Y, He Q. The Role of TREM2 After Stroke: From Mechanisms to Therapeutic Potential Mol Neurobiol. 2025 Dec 18;63(1):310. PMID: 41413288",
+                    "BibTeX": "@article{41413288, title={The Role of TREM2 After Stroke: From Mechanisms to Therapeutic Potential}, author={Zhou T and Chen A and Sun Y and Huang B and Xu Y and He Q}, journal={Mol Neurobiol}, volume={63}, number={1}, pages={310}}"
+                }
+            },
+            {
+                "_id": "39744945",
+                "pmid": 39744945,
+                "title": "Clonal hematopoiesis JAKs up plaque formation.",
+                "journal": "J Clin Invest",
+                "authors": [
+                    "Campbell K",
+                    "Li Q"
+                ],
+                "date": "2025-01-02T00:00:00Z",
+                "doi": "10.1172/JCI187529",
+                "meta_date_publication": "2025 Jan 2",
+                "meta_volume": "135",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 243.76532,
+                "text_hl": "Along with recapitulating features of plaque development, the authors identified the phagocytic receptors @GENE_MERTK @GENE_17289 @@@MERTK@@@ and @GENE_TREM2 @GENE_83433 @@@<m>TREM2</m>@@@ in WT cells as downstream of the @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokine @GENE_IL1 @GENE_111343 @@@IL-1@@@. ",
+                "citations": {
+                    "NLM": "Campbell K, Li Q. Clonal hematopoiesis JAKs up plaque formation. J Clin Invest. 2025 Jan 2;135(1):. PMID: 39744945",
+                    "BibTeX": "@article{39744945, title={Clonal hematopoiesis JAKs up plaque formation.}, author={Campbell K and Li Q}, journal={J Clin Invest}, volume={135}, number={1}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "Front Aging Neurosci",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Front Cell Neurosci",
+                        "type": "int",
+                        "value": 10
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 356
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 238
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 360,
+        "total_pages": 36
+    }
+}

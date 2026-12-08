@@ -1,0 +1,444 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=FSHR-1+AND+unc-10&page=1",
+    "retrieved_at": "2026-12-08T01:30:39.588044+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38405708",
+                "pmid": 38405708,
+                "title": "Cell non-autonomous signaling through the conserved C. elegans glycopeptide hormone receptor FSHR-1 regulates cholinergic neurotransmission.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Buckley M",
+                    "Jacob WP",
+                    "Bortey L",
+                    "McClain M",
+                    "Ritter AL",
+                    "Godfrey A",
+                    "Munneke AS",
+                    "Ramachandran S",
+                    "Kenis S",
+                    "Kolnik JC",
+                    "Olofsson S",
+                    "Adkins R",
+                    "Kutoloski T",
+                    "Rademacher L",
+                    "Heinecke O",
+                    "Alva A",
+                    "Beets I",
+                    "Francis MM",
+                    "Kowalski JR"
+                ],
+                "date": "2024-02-12T00:00:00Z",
+                "doi": "10.1101/2024.02.10.578699",
+                "meta_date_publication": "2024 Feb 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 282.20615,
+                "text_hl": "The @DISEASE_Neuromuscular_Junction_Diseases @DISEASE_MESH:D020511 @@@neuromuscular and locomotor defects@@@ in @GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@ loss-of-function mutants are associated with an underlying accumulation of synaptic vesicles, build-up of the synaptic vesicle priming factor @GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@/RIM, and decreased synaptic vesicle release from cholinergic motor neurons. ",
+                "citations": {
+                    "NLM": "Buckley M, Jacob WP, Bortey L, McClain M, Ritter AL, Godfrey A, Munneke AS, Ramachandran S, Kenis S, Kolnik JC, Olofsson S, Adkins R, Kutoloski T, Rademacher L, Heinecke O, Alva A, Beets I, Francis MM, Kowalski JR. Cell non-autonomous signaling through the conserved C. elegans glycopeptide hormone receptor FSHR-1 regulates cholinergic neurotransmission. bioRxiv. 2024 Feb 12;():. PMID: 38405708",
+                    "BibTeX": "@article{38405708, title={Cell non-autonomous signaling through the conserved C. elegans glycopeptide hormone receptor FSHR-1 regulates cholinergic neurotransmission.}, author={Buckley M and Jacob WP and Bortey L and McClain M and Ritter AL and Godfrey A and Munneke AS and Ramachandran S and Kenis S and Kolnik JC and Olofsson S and Adkins R and Kutoloski T and Rademacher L and Heinecke O and Alva A and Beets I and Francis MM and Kowalski JR}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "39561202",
+                "pmid": 39561202,
+                "pmcid": "PMC11614273",
+                "title": "Cell non-autonomous signaling through the conserved C. elegans glycoprotein hormone receptor FSHR-1 regulates cholinergic neurotransmission",
+                "journal": "PLoS Genet",
+                "authors": [
+                    "Buckley M",
+                    "Jacob WP",
+                    "Bortey L",
+                    "McClain ME",
+                    "Ritter AL",
+                    "Godfrey A",
+                    "Munneke AS",
+                    "Ramachandran S",
+                    "Kenis S",
+                    "Kolnik JC",
+                    "Olofsson S",
+                    "Nenadovich M",
+                    "Kutoloski T",
+                    "Rademacher L",
+                    "Alva A",
+                    "Heinecke O",
+                    "Adkins R",
+                    "Parkar S",
+                    "Bhagat R",
+                    "Lunato J",
+                    "Beets I",
+                    "Francis MM",
+                    "Kowalski JR"
+                ],
+                "date": "2024-11-19T00:00:00Z",
+                "doi": "10.1371/journal.pgen.1011461",
+                "meta_date_publication": "2024 Nov 19",
+                "meta_volume": "20",
+                "meta_issue": "11",
+                "meta_pages": "e1011461",
+                "score": 278.6457,
+                "text_hl": "Neither of these parameters differed for mCherry::@GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@ in the GABAergic motor neurons of @GENE_FSHR @GENE_2492 @@@<m>fshr</m>-<m>1</m>@@@ mutants (S3B Fig). ",
+                "citations": {
+                    "NLM": "Buckley M, Jacob WP, Bortey L, McClain ME, Ritter AL, Godfrey A, Munneke AS, Ramachandran S, Kenis S, Kolnik JC, Olofsson S, Nenadovich M, Kutoloski T, Rademacher L, Alva A, Heinecke O, Adkins R, Parkar S, Bhagat R, Lunato J, Beets I, Francis MM, Kowalski JR. Cell non-autonomous signaling through the conserved C. elegans glycoprotein hormone receptor FSHR-1 regulates cholinergic neurotransmission PLoS Genet. 2024 Nov 19;20(11):e1011461. PMID: 39561202",
+                    "BibTeX": "@article{39561202, title={Cell non-autonomous signaling through the conserved C. elegans glycoprotein hormone receptor FSHR-1 regulates cholinergic neurotransmission}, author={Buckley M and Jacob WP and Bortey L and McClain ME and Ritter AL and Godfrey A and Munneke AS and Ramachandran S and Kenis S and Kolnik JC and Olofsson S and Nenadovich M and Kutoloski T and Rademacher L and Alva A and Heinecke O and Adkins R and Parkar S and Bhagat R and Lunato J and Beets I and Francis MM and Kowalski JR}, journal={PLoS Genet}, volume={20}, number={11}, pages={e1011461}}"
+                }
+            },
+            {
+                "_id": "36415159",
+                "pmid": 36415159,
+                "pmcid": "PMC9835589",
+                "title": " GPCR signaling regulates severe stress-induced organismic death in Caenorhabditis elegans   GPCR signaling regulates severe stress-induced organismic death in C. elegans ",
+                "journal": "Aging Cell",
+                "authors": [
+                    "Wang C",
+                    "Long Y",
+                    "Wang B",
+                    "Zhang C",
+                    "Ma DK"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1111/acel.13735",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "e13735",
+                "score": 249.4903,
+                "text_hl": "Genotypes of strains used are: @GENE_GSA_1 @GENE_171687 @@@gsa-<m>1</m>@@@(ce81) I, ncr-2(nr2023) III, @GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@(ok778) V, @GENE_FLR_2 @GENE_186548 @@@flr-2@@@(ut5) V, @GENE_NCR_1 @GENE_180719 @@@ncr-<m>1</m>@@@(nr2022) X. dmaEx616 [<m>fshr</m>-1p::GFP; <m>unc</m>-54p::mCherry], vjEx1449[ges-1p::@GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@], dmaEx617 [<m>fshr</m>-1p::@GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@::GFP; <m>unc</m>-54p::mCherry], dmaEx620 [rpl-28p::<m>fshr</m>-1ECD::mCherry], @GENE_RDE_1 @GENE_179393 @@@rde-<m>1</m>@@@(ne219); Is[Pges-<m>1</m>::@GENE_RDE_1 @GENE_179393 @@@rde-<m>1</m>@@@::unc54 3'UTR; Pmyo-2::RFP3] (gift of Dr. ",
+                "citations": {
+                    "NLM": "Wang C, Long Y, Wang B, Zhang C, Ma DK.  GPCR signaling regulates severe stress-induced organismic death in Caenorhabditis elegans   GPCR signaling regulates severe stress-induced organismic death in C. elegans  Aging Cell. 2023 Jan;22(1):e13735. PMID: 36415159",
+                    "BibTeX": "@article{36415159, title={ GPCR signaling regulates severe stress-induced organismic death in Caenorhabditis elegans   GPCR signaling regulates severe stress-induced organismic death in C. elegans }, author={Wang C and Long Y and Wang B and Zhang C and Ma DK}, journal={Aging Cell}, volume={22}, number={1}, pages={e13735}}"
+                }
+            },
+            {
+                "_id": "37409228",
+                "pmid": 37409228,
+                "pmcid": "PMC10319355",
+                "title": "Ancestral glycoprotein hormone-receptor pathway controls growth in C. elegans ",
+                "journal": "Front Endocrinol (Lausanne)",
+                "authors": [
+                    "Kenis S",
+                    "Istiban MN",
+                    "Van Damme S",
+                    "Vandewyer E",
+                    "Watteyne J",
+                    "Schoofs L",
+                    "Beets I"
+                ],
+                "date": "2023-06-20T00:00:00Z",
+                "doi": "10.3389/fendo.2023.1200407",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1200407",
+                "score": 240.35675,
+                "text_hl": "(F) Double and triple mutants of gpla-<m>1</m>, gplb-<m>1</m> and @GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@ do not significantly differ in body length from @GENE_FSHR_1 @GENE_179381 @@@<m>fshr</m>-<m>1</m>@@@ single mutants. ",
+                "citations": {
+                    "NLM": "Kenis S, Istiban MN, Van Damme S, Vandewyer E, Watteyne J, Schoofs L, Beets I. Ancestral glycoprotein hormone-receptor pathway controls growth in C. elegans  Front Endocrinol (Lausanne). 2023;14():1200407. PMID: 37409228",
+                    "BibTeX": "@article{37409228, title={Ancestral glycoprotein hormone-receptor pathway controls growth in C. elegans }, author={Kenis S and Istiban MN and Van Damme S and Vandewyer E and Watteyne J and Schoofs L and Beets I}, journal={Front Endocrinol (Lausanne)}, volume={14}, pages={1200407}}"
+                }
+            },
+            {
+                "_id": "39087719",
+                "pmid": 39087719,
+                "pmcid": "PMC11891140",
+                "title": "Endosomal catabolism of phosphatidylinositol 4,5-bisphosphate is fundamental in building resilience against pathogens",
+                "journal": "Protein Cell",
+                "authors": [
+                    "Yang C",
+                    "Yao L",
+                    "Chen D",
+                    "Chen C",
+                    "Li W",
+                    "Tong H",
+                    "Cheng Z",
+                    "Yan Y",
+                    "Lin L",
+                    "Zhang J",
+                    "Shi A"
+                ],
+                "date": "2024-08-01T00:00:00Z",
+                "doi": "10.1093/procel/pwae041",
+                "meta_date_publication": "2024 Aug 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 239.86446,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Yang C, Yao L, Chen D, Chen C, Li W, Tong H, Cheng Z, Yan Y, Lin L, Zhang J, Shi A. Endosomal catabolism of phosphatidylinositol 4,5-bisphosphate is fundamental in building resilience against pathogens Protein Cell. 2024 Aug 1;():. PMID: 39087719",
+                    "BibTeX": "@article{39087719, title={Endosomal catabolism of phosphatidylinositol 4,5-bisphosphate is fundamental in building resilience against pathogens}, author={Yang C and Yao L and Chen D and Chen C and Li W and Tong H and Cheng Z and Yan Y and Lin L and Zhang J and Shi A}, journal={Protein Cell}}"
+                }
+            },
+            {
+                "_id": "40456752",
+                "pmid": 40456752,
+                "pmcid": "PMC12130505",
+                "title": "Methionine cycle in C. elegans serotonergic neurons regulates diet-dependent behaviour and longevity through neuron-gut signaling",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Rahman SS",
+                    "Bhattacharjee S",
+                    "Motwani S",
+                    "Prakash G",
+                    "Ujjainiya R",
+                    "Chitkara S",
+                    "Nair T",
+                    "Keerthana RS",
+                    "Sengupta S",
+                    "Mukhopadhyay A"
+                ],
+                "date": "2025-06-02T00:00:00Z",
+                "doi": "10.1038/s41467-025-60475-0",
+                "meta_date_publication": "2025 Jun 2",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "5118",
+                "score": 228.39423,
+                "text_hl": "@GENE_FLR_2 @GENE_186548 @@@FLR-2@@@ binding to its intestinal receptor, @GENE_FSHR_1 @GENE_179381 @@@<m>FSHR</m>-<m>1</m>@@@, induces the phase transition of the SARM domain protein @GENE_TIR_1 @GENE_175502 @@@TIR-<m>1</m>@@@, thereby activating the @GENE_MAPK14 @GENE_1432 @@@p38@@@-MAPK pathway. ",
+                "citations": {
+                    "NLM": "Rahman SS, Bhattacharjee S, Motwani S, Prakash G, Ujjainiya R, Chitkara S, Nair T, Keerthana RS, Sengupta S, Mukhopadhyay A. Methionine cycle in C. elegans serotonergic neurons regulates diet-dependent behaviour and longevity through neuron-gut signaling Nat Commun. 2025 Jun 2;16(1):5118. PMID: 40456752",
+                    "BibTeX": "@article{40456752, title={Methionine cycle in C. elegans serotonergic neurons regulates diet-dependent behaviour and longevity through neuron-gut signaling}, author={Rahman SS and Bhattacharjee S and Motwani S and Prakash G and Ujjainiya R and Chitkara S and Nair T and Keerthana RS and Sengupta S and Mukhopadhyay A}, journal={Nat Commun}, volume={16}, number={1}, pages={5118}}"
+                }
+            },
+            {
+                "_id": "33440633",
+                "pmid": 33440633,
+                "pmcid": "PMC7827673",
+                "title": "SMA-10 Is a Non-Canonical Member of the TGF-beta Sma/Mab Pathway and Immunity Regulator via the DAF-2 Insulin Receptor in Caenorhabditis elegans",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "de Lucas MP",
+                    "Jim\u00e9nez M",
+                    "S\u00e1nchez-Pav\u00f3n P",
+                    "S\u00e1ez AG",
+                    "Lozano E"
+                ],
+                "date": "2021-01-11T00:00:00Z",
+                "doi": "10.3390/ijms22020638",
+                "meta_date_publication": "2021 Jan 11",
+                "meta_volume": "22",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 209.23564,
+                "text_hl": "As in mammals, several proteins that modulate the strength of the @GENE_DBL_1 @GENE_179068 @@@DBL-<m>1</m>@@@ signal have been reported: DRAG-<m>1</m>, @GENE_SMA_10 @GENE_176849 @@@SMA-<m>10</m>@@@, @GENE_UNC_40 @GENE_172233 @@@<m>UNC</m>-40@@@, and others. ",
+                "citations": {
+                    "NLM": "de Lucas MP, Jim\u00e9nez M, S\u00e1nchez-Pav\u00f3n P, S\u00e1ez AG, Lozano E. SMA-10 Is a Non-Canonical Member of the TGF-beta Sma/Mab Pathway and Immunity Regulator via the DAF-2 Insulin Receptor in Caenorhabditis elegans Int J Mol Sci. 2021 Jan 11;22(2):. PMID: 33440633",
+                    "BibTeX": "@article{33440633, title={SMA-10 Is a Non-Canonical Member of the TGF-beta Sma/Mab Pathway and Immunity Regulator via the DAF-2 Insulin Receptor in Caenorhabditis elegans}, author={de Lucas MP and Jim\u00e9nez M and S\u00e1nchez-Pav\u00f3n P and S\u00e1ez AG and Lozano E}, journal={Int J Mol Sci}, volume={22}, number={2}}"
+                }
+            },
+            {
+                "_id": "41477859",
+                "pmid": 41477859,
+                "pmcid": "PMC12757043",
+                "title": "Circadian-shaped immune variability predicts infection outcome",
+                "journal": "Sci Adv",
+                "authors": [
+                    "Lalsiamthara J",
+                    "Locke M",
+                    "Aballay A"
+                ],
+                "date": "2026-01-02T00:00:00Z",
+                "doi": "10.1126/sciadv.adx8112",
+                "meta_date_publication": "2026 Jan 2",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "eadx8112",
+                "score": 208.95224,
+                "text_hl": "A genome-wide screen identified the myeloid ecotropic viral integration site-<m>1</m> (MEIS) homeobox protein @GENE_UNC_62 @GENE_178845 @@@<m>UNC</m>-62@@@ as a regulator of irg-5 expression, acting through @GENE_PMK_1 @GENE_191743 @@@PMK-<m>1</m>@@@ and GATA binding erythroid-like transcription factor (@GENE_ELT_2 @GENE_181250 @@@ELT-2@@@). ",
+                "citations": {
+                    "NLM": "Lalsiamthara J, Locke M, Aballay A. Circadian-shaped immune variability predicts infection outcome Sci Adv. 2026 Jan 2;12(1):eadx8112. PMID: 41477859",
+                    "BibTeX": "@article{41477859, title={Circadian-shaped immune variability predicts infection outcome}, author={Lalsiamthara J and Locke M and Aballay A}, journal={Sci Adv}, volume={12}, number={1}, pages={eadx8112}}"
+                }
+            },
+            {
+                "_id": "37258276",
+                "pmid": 37258276,
+                "pmcid": "PMC10233725",
+                "title": "Amphid sensory neurons of Caenorhabditis elegans orchestrate its survival from infection with broad classes of pathogens",
+                "journal": "Life Sci Alliance",
+                "authors": [
+                    "Venkatesh SR",
+                    "Gupta A",
+                    "Singh V"
+                ],
+                "date": "2023-05-31T00:00:00Z",
+                "doi": "10.26508/lsa.202301949",
+                "meta_date_publication": "2023 Aug",
+                "meta_volume": "6",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 208.52348,
+                "text_hl": "Other than <m>FSHR</m>-<m>1</m> and @GENE_DCAR_1 @GENE_259679 @@@DCAR-<m>1</m>@@@, most of the immune-modulating GPCRs are expressed predominantly in the nervous system. ",
+                "citations": {
+                    "NLM": "Venkatesh SR, Gupta A, Singh V. Amphid sensory neurons of Caenorhabditis elegans orchestrate its survival from infection with broad classes of pathogens Life Sci Alliance. 2023 Aug;6(8):. PMID: 37258276",
+                    "BibTeX": "@article{37258276, title={Amphid sensory neurons of Caenorhabditis elegans orchestrate its survival from infection with broad classes of pathogens}, author={Venkatesh SR and Gupta A and Singh V}, journal={Life Sci Alliance}, volume={6}, number={8}}"
+                }
+            },
+            {
+                "_id": "36837802",
+                "pmid": 36837802,
+                "pmcid": "PMC9964950",
+                "title": "Untargeted Metabolomics Revealed Potential Biomarkers of Small Yellow Follicles of Chickens during Sexual Maturation",
+                "journal": "Metabolites",
+                "authors": [
+                    "Zhao J",
+                    "Pan H",
+                    "Zhao W",
+                    "Li W",
+                    "Li H",
+                    "Tian Z",
+                    "Meng D",
+                    "Teng Y",
+                    "Li X",
+                    "He Y",
+                    "Shi H",
+                    "Ge C",
+                    "Wang K"
+                ],
+                "date": "2023-01-26T00:00:00Z",
+                "doi": "10.3390/metabo13020176",
+                "meta_date_publication": "2023 Jan 26",
+                "meta_volume": "13",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 207.98245,
+                "text_hl": "AMPK and @GENE_MTOR @GENE_419455 @@@mTOR@@@ can regulate autophagy through the direct phosphorylation of @GENE_ULK1 @GENE_416800 @@@<m>unc</m>-51-like kinase <m>1</m>@@@ (@GENE_ULK1 @GENE_416800 @@@ULK1@@@). ",
+                "citations": {
+                    "NLM": "Zhao J, Pan H, Zhao W, Li W, Li H, Tian Z, Meng D, Teng Y, Li X, He Y, Shi H, Ge C, Wang K. Untargeted Metabolomics Revealed Potential Biomarkers of Small Yellow Follicles of Chickens during Sexual Maturation Metabolites. 2023 Jan 26;13(2):. PMID: 36837802",
+                    "BibTeX": "@article{36837802, title={Untargeted Metabolomics Revealed Potential Biomarkers of Small Yellow Follicles of Chickens during Sexual Maturation}, author={Zhao J and Pan H and Zhao W and Li W and Li H and Tian Z and Meng D and Teng Y and Li X and He Y and Shi H and Ge C and Wang K}, journal={Metabolites}, volume={13}, number={2}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS Genet",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Cell Rep",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Elife",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 7
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 49,
+        "total_pages": 5
+    }
+}

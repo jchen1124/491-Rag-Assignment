@@ -1,0 +1,466 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ischemia+AND+CCL17&page=1",
+    "retrieved_at": "2026-12-08T01:31:02.029767+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39607395",
+                "pmid": 39607395,
+                "pmcid": "PMC11827734",
+                "title": "Ablation of CCL17-positive hippocampal neurons induces inflammation-dependent epilepsy",
+                "journal": "Epilepsia",
+                "authors": [
+                    "Eberhard J",
+                    "Henning L",
+                    "F\u00fclle L",
+                    "Kn\u00f6pper K",
+                    "B\u00f6hringer J",
+                    "Graelmann FJ",
+                    "H\u00e4nschke L",
+                    "Kenzler J",
+                    "Brosseron F",
+                    "Heneka MT",
+                    "Domingos AI",
+                    "Eyerich S",
+                    "Lochner M",
+                    "Weighardt H",
+                    "Bedner P",
+                    "Steinh\u00e4user C",
+                    "F\u00f6rster I"
+                ],
+                "date": "2024-11-28T00:00:00Z",
+                "doi": "10.1111/epi.18200",
+                "meta_date_publication": "2024 Nov 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 256.24118,
+                "text_hl": "Ablation of @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@-expressing neurons in CCL17DTR  mice",
+                "citations": {
+                    "NLM": "Eberhard J, Henning L, F\u00fclle L, Kn\u00f6pper K, B\u00f6hringer J, Graelmann FJ, H\u00e4nschke L, Kenzler J, Brosseron F, Heneka MT, Domingos AI, Eyerich S, Lochner M, Weighardt H, Bedner P, Steinh\u00e4user C, F\u00f6rster I. Ablation of CCL17-positive hippocampal neurons induces inflammation-dependent epilepsy Epilepsia. 2024 Nov 28;():. PMID: 39607395",
+                    "BibTeX": "@article{39607395, title={Ablation of CCL17-positive hippocampal neurons induces inflammation-dependent epilepsy}, author={Eberhard J and Henning L and F\u00fclle L and Kn\u00f6pper K and B\u00f6hringer J and Graelmann FJ and H\u00e4nschke L and Kenzler J and Brosseron F and Heneka MT and Domingos AI and Eyerich S and Lochner M and Weighardt H and Bedner P and Steinh\u00e4user C and F\u00f6rster I}, journal={Epilepsia}}"
+                }
+            },
+            {
+                "_id": "39272984",
+                "pmid": 39272984,
+                "pmcid": "PMC11394561",
+                "title": "Focal Cerebral Ischemia Induces Expression of Glutaminyl Cyclase along with Downstream Molecular and Cellular Inflammatory Responses",
+                "journal": "Cells",
+                "authors": [
+                    "H\u00f6fling C",
+                    "Ulrich L",
+                    "Burghardt S",
+                    "Donkersloot P",
+                    "Opitz M",
+                    "Geissler S",
+                    "Schilling S",
+                    "Cynis H",
+                    "Michalski D",
+                    "Ro\u00dfner S"
+                ],
+                "date": "2024-08-23T00:00:00Z",
+                "doi": "10.3390/cells13171412",
+                "meta_date_publication": "2024 Aug 23",
+                "meta_volume": "13",
+                "meta_issue": "17",
+                "meta_pages": "",
+                "score": 246.30737,
+                "text_hl": "Interestingly, @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@ levels increased between 24 h and 72 h of @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@ (Figure 5). ",
+                "citations": {
+                    "NLM": "H\u00f6fling C, Ulrich L, Burghardt S, Donkersloot P, Opitz M, Geissler S, Schilling S, Cynis H, Michalski D, Ro\u00dfner S. Focal Cerebral Ischemia Induces Expression of Glutaminyl Cyclase along with Downstream Molecular and Cellular Inflammatory Responses Cells. 2024 Aug 23;13(17):. PMID: 39272984",
+                    "BibTeX": "@article{39272984, title={Focal Cerebral Ischemia Induces Expression of Glutaminyl Cyclase along with Downstream Molecular and Cellular Inflammatory Responses}, author={H\u00f6fling C and Ulrich L and Burghardt S and Donkersloot P and Opitz M and Geissler S and Schilling S and Cynis H and Michalski D and Ro\u00dfner S}, journal={Cells}, volume={13}, number={17}}"
+                }
+            },
+            {
+                "_id": "38577078",
+                "pmid": 38577078,
+                "pmcid": "PMC10989346",
+                "title": "Inflammatory responses in esophageal mucosa before and after laparoscopic antireflux surgery",
+                "journal": "World J Gastrointest Surg",
+                "authors": [
+                    "Ergun P",
+                    "Kipcak S",
+                    "Selvi Gunel N",
+                    "Yildirim Sozmen E",
+                    "Bor S"
+                ],
+                "date": "2024-03-27T00:00:00Z",
+                "doi": "10.4240/wjgs.v16.i3.871",
+                "meta_date_publication": "2024 Mar 27",
+                "meta_volume": "16",
+                "meta_issue": "3",
+                "meta_pages": "871-881",
+                "score": 246.04478,
+                "text_hl": "@GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ and @GENE_CCL21 @GENE_6366 @@@CCL21@@@ levels were higher in pre-@DISEASE_Tissue_Adhesions @DISEASE_MESH:D000267 @@@LARS@@@ than in HCs (P < 0.05). ",
+                "citations": {
+                    "NLM": "Ergun P, Kipcak S, Selvi Gunel N, Yildirim Sozmen E, Bor S. Inflammatory responses in esophageal mucosa before and after laparoscopic antireflux surgery World J Gastrointest Surg. 2024 Mar 27;16(3):871-881. PMID: 38577078",
+                    "BibTeX": "@article{38577078, title={Inflammatory responses in esophageal mucosa before and after laparoscopic antireflux surgery}, author={Ergun P and Kipcak S and Selvi Gunel N and Yildirim Sozmen E and Bor S}, journal={World J Gastrointest Surg}, volume={16}, number={3}, pages={871-881}}"
+                }
+            },
+            {
+                "_id": "40446579",
+                "pmid": 40446579,
+                "title": "Hydroxysafflower yellow A mitigates renal ischemia-reperfusion injury by inhibiting the CCR4-mediated apoptosis pathway.",
+                "journal": "Phytomedicine",
+                "authors": [
+                    "Wang RY",
+                    "Jia D",
+                    "Zhang WQ",
+                    "Wu H",
+                    "Yang T",
+                    "Xu T",
+                    "Wang L",
+                    "Gao BS"
+                ],
+                "date": "2025-07-25T00:00:00Z",
+                "doi": "10.1016/j.phymed.2025.156857",
+                "meta_date_publication": "2025 Jul 25",
+                "meta_volume": "143",
+                "meta_issue": "",
+                "meta_pages": "156857",
+                "score": 245.77533,
+                "text_hl": "Hydroxysafflower yellow A mitigates @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@renal <m>ischemia</m>-reperfusion injury@@@ by inhibiting the @GENE_CCR4 @GENE_12773 @@@CCR4@@@-mediated apoptosis pathway.",
+                "citations": {
+                    "NLM": "Wang RY, Jia D, Zhang WQ, Wu H, Yang T, Xu T, Wang L, Gao BS. Hydroxysafflower yellow A mitigates renal ischemia-reperfusion injury by inhibiting the CCR4-mediated apoptosis pathway. Phytomedicine. 2025 Jul 25;143():156857. PMID: 40446579",
+                    "BibTeX": "@article{40446579, title={Hydroxysafflower yellow A mitigates renal ischemia-reperfusion injury by inhibiting the CCR4-mediated apoptosis pathway.}, author={Wang RY and Jia D and Zhang WQ and Wu H and Yang T and Xu T and Wang L and Gao BS}, journal={Phytomedicine}, volume={143}, pages={156857}}"
+                }
+            },
+            {
+                "_id": "39293688",
+                "pmid": 39293688,
+                "title": "Dipeptidyl peptidase 4 deficiency improves survival after focal cerebral ischemia in mice and ameliorates microglia activation and specific inflammatory markers.",
+                "journal": "Neurobiol Dis",
+                "authors": [
+                    "H\u00f6fling C",
+                    "Donkersloot P",
+                    "Ulrich L",
+                    "Burghardt S",
+                    "Opitz M",
+                    "Geissler S",
+                    "Schilling S",
+                    "Cynis H",
+                    "Michalski D",
+                    "Ro\u00dfner S"
+                ],
+                "date": "2024-09-16T00:00:00Z",
+                "doi": "10.1016/j.nbd.2024.106671",
+                "meta_date_publication": "2024 Sep 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "106671",
+                "score": 242.84656,
+                "text_hl": "In addition, after @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@ for 24 h to 72 h, decreased concentrations of @GENE_CCL5 @GENE_6352 @@@CCL5@@@ and CCL12 in plasma and of @GENE_CCL17 @GENE_6361 @@@<m>CCL17</m>@@@ in brain tissue of @GENE_DPP4 @GENE_1803 @@@DPP4@@@ KO @SPECIES_10090 @@@mice@@@ were observed when compared to wild type @SPECIES_10090 @@@mice@@@. ",
+                "citations": {
+                    "NLM": "H\u00f6fling C, Donkersloot P, Ulrich L, Burghardt S, Opitz M, Geissler S, Schilling S, Cynis H, Michalski D, Ro\u00dfner S. Dipeptidyl peptidase 4 deficiency improves survival after focal cerebral ischemia in mice and ameliorates microglia activation and specific inflammatory markers. Neurobiol Dis. 2024 Sep 16;():106671. PMID: 39293688",
+                    "BibTeX": "@article{39293688, title={Dipeptidyl peptidase 4 deficiency improves survival after focal cerebral ischemia in mice and ameliorates microglia activation and specific inflammatory markers.}, author={H\u00f6fling C and Donkersloot P and Ulrich L and Burghardt S and Opitz M and Geissler S and Schilling S and Cynis H and Michalski D and Ro\u00dfner S}, journal={Neurobiol Dis}, pages={106671}}"
+                }
+            },
+            {
+                "_id": "38145295",
+                "pmid": 38145295,
+                "title": "Cenicriviroc prevents dysregulation of astrocyte/endothelial cross talk induced by ischemia and HIV-1 via inhibiting the NLRP3 inflammasome and pyroptosis.",
+                "journal": "Am J Physiol Cell Physiol",
+                "authors": [
+                    "Fattakhov N",
+                    "Ngo A",
+                    "Torices S",
+                    "Joseph JA",
+                    "Okoro A",
+                    "Moore C",
+                    "Naranjo O",
+                    "Becker S",
+                    "Toborek M"
+                ],
+                "date": "2023-12-25T00:00:00Z",
+                "doi": "10.1152/ajpcell.00600.2023",
+                "meta_date_publication": "2023 Dec 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 238.94188,
+                "text_hl": "@CHEMICAL_cenicriviroc @CHEMICAL_MESH:C506967 @@@Cenicriviroc@@@ prevents dysregulation of astrocyte/endothelial cross talk induced by @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@ and HIV-1 via inhibiting the @GENE_DFNA34 @GENE_114548 @@@NLRP3@@@ inflammasome and pyroptosis.",
+                "citations": {
+                    "NLM": "Fattakhov N, Ngo A, Torices S, Joseph JA, Okoro A, Moore C, Naranjo O, Becker S, Toborek M. Cenicriviroc prevents dysregulation of astrocyte/endothelial cross talk induced by ischemia and HIV-1 via inhibiting the NLRP3 inflammasome and pyroptosis. Am J Physiol Cell Physiol. 2023 Dec 25;():. PMID: 38145295",
+                    "BibTeX": "@article{38145295, title={Cenicriviroc prevents dysregulation of astrocyte/endothelial cross talk induced by ischemia and HIV-1 via inhibiting the NLRP3 inflammasome and pyroptosis.}, author={Fattakhov N and Ngo A and Torices S and Joseph JA and Okoro A and Moore C and Naranjo O and Becker S and Toborek M}, journal={Am J Physiol Cell Physiol}}"
+                }
+            },
+            {
+                "_id": "33526969",
+                "pmid": 33526969,
+                "pmcid": "PMC7847630",
+                "title": "Macrophage Polarization and Liver Ischemia-Reperfusion Injury",
+                "journal": "Int J Med Sci",
+                "authors": [
+                    "Wang H",
+                    "Xi Z",
+                    "Deng L",
+                    "Pan Y",
+                    "He K",
+                    "Xia Q"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.7150/ijms.52691",
+                "meta_date_publication": "2021",
+                "meta_volume": "18",
+                "meta_issue": "5",
+                "meta_pages": "1104-1113",
+                "score": 234.90315,
+                "text_hl": "Macrophage Polarization and @DISEASE_Reperfusion_Injury @DISEASE_MESH:D015427 @@@Liver <m>Ischemia</m>-Reperfusion Injury@@@",
+                "citations": {
+                    "NLM": "Wang H, Xi Z, Deng L, Pan Y, He K, Xia Q. Macrophage Polarization and Liver Ischemia-Reperfusion Injury Int J Med Sci. 2021;18(5):1104-1113. PMID: 33526969",
+                    "BibTeX": "@article{33526969, title={Macrophage Polarization and Liver Ischemia-Reperfusion Injury}, author={Wang H and Xi Z and Deng L and Pan Y and He K and Xia Q}, journal={Int J Med Sci}, volume={18}, number={5}, pages={1104-1113}}"
+                }
+            },
+            {
+                "_id": "36793549",
+                "pmid": 36793549,
+                "pmcid": "PMC9924086",
+                "title": "Inhibition of thrombin on endothelium enhances recruitment of regulatory T cells during IRI and when combined with adoptive Treg transfer, significantly protects against acute tissue injury and prolongs allograft survival",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Peng Q",
+                    "Nowocin A",
+                    "Ratnasothy K",
+                    "Smith RA",
+                    "Smyth LA",
+                    "Lechler RI",
+                    "Dorling A",
+                    "Lombardi G"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.980462",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "980462",
+                "score": 234.79344,
+                "text_hl": "In some cases, kidney or Treg cells were also stained with @GENE_CCL17 @GENE_20295 @@@<m>CCL17</m>@@@ or @GENE_CCR4 @GENE_12773 @@@CCR4@@@ as indicated, respectively. ",
+                "citations": {
+                    "NLM": "Peng Q, Nowocin A, Ratnasothy K, Smith RA, Smyth LA, Lechler RI, Dorling A, Lombardi G. Inhibition of thrombin on endothelium enhances recruitment of regulatory T cells during IRI and when combined with adoptive Treg transfer, significantly protects against acute tissue injury and prolongs allograft survival Front Immunol. 2022;13():980462. PMID: 36793549",
+                    "BibTeX": "@article{36793549, title={Inhibition of thrombin on endothelium enhances recruitment of regulatory T cells during IRI and when combined with adoptive Treg transfer, significantly protects against acute tissue injury and prolongs allograft survival}, author={Peng Q and Nowocin A and Ratnasothy K and Smith RA and Smyth LA and Lechler RI and Dorling A and Lombardi G}, journal={Front Immunol}, volume={13}, pages={980462}}"
+                }
+            },
+            {
+                "_id": "34844502",
+                "pmid": 34844502,
+                "pmcid": "PMC9196113",
+                "title": "Emerging therapeutic targets for cerebral edema",
+                "journal": "Expert Opin Ther Targets",
+                "authors": [
+                    "Jha RM",
+                    "Raikwar SP",
+                    "Mihaljevic S",
+                    "Casabella AM",
+                    "Catapano JS",
+                    "Rani A",
+                    "Desai S",
+                    "Gerzanich V",
+                    "Simard JM"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1080/14728222.2021.2010045",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "25",
+                "meta_issue": "11",
+                "meta_pages": "917-938",
+                "score": 234.09631,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Jha RM, Raikwar SP, Mihaljevic S, Casabella AM, Catapano JS, Rani A, Desai S, Gerzanich V, Simard JM. Emerging therapeutic targets for cerebral edema Expert Opin Ther Targets. 2021 Nov;25(11):917-938. PMID: 34844502",
+                    "BibTeX": "@article{34844502, title={Emerging therapeutic targets for cerebral edema}, author={Jha RM and Raikwar SP and Mihaljevic S and Casabella AM and Catapano JS and Rani A and Desai S and Gerzanich V and Simard JM}, journal={Expert Opin Ther Targets}, volume={25}, number={11}, pages={917-938}}"
+                }
+            },
+            {
+                "_id": "36138889",
+                "pmid": 36138889,
+                "pmcid": "PMC9496994",
+                "title": "Regulation of Microglia-Activation-Mediated Neuroinflammation to Ameliorate Ischemia-Reperfusion Injury via the STAT5-NF-kappaB Pathway in Ischemic Stroke",
+                "journal": "Brain Sci",
+                "authors": [
+                    "Pu Z",
+                    "Xia S",
+                    "Shao P",
+                    "Bao X",
+                    "Wu D",
+                    "Xu Y"
+                ],
+                "date": "2022-08-29T00:00:00Z",
+                "doi": "10.3390/brainsci12091153",
+                "meta_date_publication": "2022 Aug 29",
+                "meta_volume": "12",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 233.81335,
+                "text_hl": "One dose at the first reperfusion of focal @DISEASE_Brain_Ischemia @DISEASE_MESH:D002545 @@@cerebral <m>ischemia</m>@@@ was given within 30 min, with one dose given per day. ",
+                "citations": {
+                    "NLM": "Pu Z, Xia S, Shao P, Bao X, Wu D, Xu Y. Regulation of Microglia-Activation-Mediated Neuroinflammation to Ameliorate Ischemia-Reperfusion Injury via the STAT5-NF-kappaB Pathway in Ischemic Stroke Brain Sci. 2022 Aug 29;12(9):. PMID: 36138889",
+                    "BibTeX": "@article{36138889, title={Regulation of Microglia-Activation-Mediated Neuroinflammation to Ameliorate Ischemia-Reperfusion Injury via the STAT5-NF-kappaB Pathway in Ischemic Stroke}, author={Pu Z and Xia S and Shao P and Bao X and Wu D and Xu Y}, journal={Brain Sci}, volume={12}, number={9}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "J Neuroinflammation",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 12
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 516
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 307
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 76
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 67
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 520,
+        "total_pages": 52
+    }
+}

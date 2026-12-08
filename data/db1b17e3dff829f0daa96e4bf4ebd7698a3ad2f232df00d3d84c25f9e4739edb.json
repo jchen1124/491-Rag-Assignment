@@ -1,0 +1,419 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=miR-4479&page=1",
+    "retrieved_at": "2026-12-08T01:30:41.970730+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36591520",
+                "pmid": 36591520,
+                "pmcid": "PMC9795228",
+                "title": "Plasma exosomal miR-320d, miR-4479, and miR-6763-5p as diagnostic biomarkers in epithelial ovarian cancer",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Wang S",
+                    "Song X",
+                    "Wang K",
+                    "Zheng B",
+                    "Lin Q",
+                    "Yu M",
+                    "Xie L",
+                    "Chen L",
+                    "Song X"
+                ],
+                "date": "2022-12-14T00:00:00Z",
+                "doi": "10.3389/fonc.2022.986343",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "986343",
+                "score": 295.57108,
+                "text_hl": "Plasma exosomal <m>miR</m>-320d, @GENE_MIR4479 @GENE_100616480 @@@<m>miR</m>-<m>4479</m>@@@, and @GENE_MIR6763 @GENE_102465975 @@@<m>miR</m>-6763-@@@5p as diagnostic biomarkers in @DISEASE_Carcinoma_Ovarian_Epithelial @DISEASE_MESH:D000077216 @@@epithelial ovarian cancer@@@",
+                "citations": {
+                    "NLM": "Wang S, Song X, Wang K, Zheng B, Lin Q, Yu M, Xie L, Chen L, Song X. Plasma exosomal miR-320d, miR-4479, and miR-6763-5p as diagnostic biomarkers in epithelial ovarian cancer Front Oncol. 2022;12():986343. PMID: 36591520",
+                    "BibTeX": "@article{36591520, title={Plasma exosomal miR-320d, miR-4479, and miR-6763-5p as diagnostic biomarkers in epithelial ovarian cancer}, author={Wang S and Song X and Wang K and Zheng B and Lin Q and Yu M and Xie L and Chen L and Song X}, journal={Front Oncol}, volume={12}, pages={986343}}"
+                }
+            },
+            {
+                "_id": "41897301",
+                "pmid": 41897301,
+                "title": "Apigenin Inhibits the Growth of Esophageal Squamous Cell Carcinoma (ESCC) Cells by Harnessing the Expression of MicroRNAs.",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Amjad N",
+                    "Majid M",
+                    "Sun Z",
+                    "Basnet R",
+                    "Rasool K",
+                    "Wu L",
+                    "Li Z"
+                ],
+                "date": "2026-02-28T00:00:00Z",
+                "doi": "10.3390/biom16030366",
+                "meta_date_publication": "2026 Feb 28",
+                "meta_volume": "16",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 247.07767,
+                "text_hl": "In TE-1 cells, @CHEMICAL_Apigenin @CHEMICAL_MESH:D047310 @@@apigenin@@@ upregulated hsa-let-7c-3p, hsa-<m>miR</m>-374c-3p, @GENE_MIR3177 @GENE_100423012 @@@hsa-<m>miR</m>-3177@@@-3p hsa@GENE_MIR4454 @GENE_100616234 @@@-<m>miR</m>-4454@@@, and hsa-<m>miR</m>-4728-3p, while downregulating @GENE_MIR573 @GENE_693158 @@@hsa-<m>miR</m>-573@@@, @GENE_MIR548AZ @GENE_102466162 @@@hsa-<m>miR</m>-548az@@@-5p, @GENE_MIR33B @GENE_693120 @@@hsa-<m>miR</m>-33b@@@-5p, @GENE_MIR4479 @GENE_100616480 @@@hsa-<m>miR</m>-<m>4479</m>@@@, and @GENE_MIR3198_1 @GENE_100423025 @@@hsa-<m>miR</m>-3198@@@. ",
+                "citations": {
+                    "NLM": "Amjad N, Majid M, Sun Z, Basnet R, Rasool K, Wu L, Li Z. Apigenin Inhibits the Growth of Esophageal Squamous Cell Carcinoma (ESCC) Cells by Harnessing the Expression of MicroRNAs. Biomolecules. 2026 Feb 28;16(3):. PMID: 41897301",
+                    "BibTeX": "@article{41897301, title={Apigenin Inhibits the Growth of Esophageal Squamous Cell Carcinoma (ESCC) Cells by Harnessing the Expression of MicroRNAs.}, author={Amjad N and Majid M and Sun Z and Basnet R and Rasool K and Wu L and Li Z}, journal={Biomolecules}, volume={16}, number={3}}"
+                }
+            },
+            {
+                "_id": "35435592",
+                "pmid": 35435592,
+                "title": "A Study on microRNAs Targeting the Genes Overexpressed in Lung Cancer and their Codon Usage Patterns.",
+                "journal": "Mol Biotechnol",
+                "authors": [
+                    "Chakraborty S",
+                    "Nath D"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1007/s12033-022-00491-3",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "64",
+                "meta_issue": "10",
+                "meta_pages": "1095-1119",
+                "score": 241.96686,
+                "text_hl": "Following filtration, 7 genes were selected that possessed binding sites for maximum miRNAs viz., @GENE_MUC5B @GENE_727897 @@@MUC5B@@@ (<m>miR</m>-<m>4479</m>, @GENE_MIR1227 @GENE_100302283 @@@<m>miR</m>-1227@@@-5p, <m>miR</m>-3940-5p, <m>miR</m>-604, <m>miR</m>-4455, @GENE_MIR4267 @GENE_100422994 @@@<m>miR</m>-4267@@@, @GENE_MIR6750 @GENE_102466192 @@@<m>miR</m>-6750@@@-3p, @GENE_MIR4530 @GENE_100616163 @@@<m>miR</m>-4530@@@, <m>miR</m>-5587-5p, @GENE_MIR4508 @GENE_100616275 @@@<m>miR</m>-4508@@@, @GENE_MIR4534 @GENE_100616146 @@@<m>miR</m>-4534@@@, @GENE_MIR4443 @GENE_100616407 @@@<m>miR</m>-4443@@@, @GENE_MIR4253 @GENE_100422914 @@@<m>miR</m>-4253@@@, @GENE_MIR1321 @GENE_100302171 @@@<m>miR</m>-1321@@@, @GENE_MIR4655 @GENE_100616160 @@@<m>miR</m>-4655@@@-5p, @GENE_MIR4297 @GENE_100422873 @@@<m>miR</m>-4297@@@, @GENE_MIR4296 @GENE_100423041 @@@<m>miR</m>-4296@@@, @GENE_MIR1268A @GENE_100302233 @@@<m>miR</m>-1268a@@@, @GENE_MIR3178 @GENE_100422974 @@@<m>miR</m>-3178@@@, @GENE_MIR4750 @GENE_100616314 @@@<m>miR</m>-4750@@@-3p, @GENE_MIR1306 @GENE_100302197 @@@<m>miR</m>-1306@@@-3p, @GENE_MIR1268B @GENE_100616121 @@@<m>miR</m>-1268b@@@, @GENE_MIR3656 @GENE_100500840 @@@<m>miR</m>-3656@@@, @GENE_MIR1233_1 @GENE_100302160 @@@<m>miR</m>-1233@@@-3p, <m>miR</m>-6804-5p), @GENE_MUC16 @GENE_94025 @@@MUC16@@@ (<m>miR</m>-4456, @GENE_MIR1205 @GENE_100302161 @@@<m>miR</m>-1205@@@, <m>miR</m>-665, <m>miR</m>-6808-3p, @GENE_MIR1279 @GENE_100302182 @@@<m>miR</m>-1279@@@, @GENE_MIR4257 @GENE_100422997 @@@<m>miR</m>-4257@@@, @GENE_MIR1227 @GENE_100302283 @@@<m>miR</m>-1227@@@-5p, @GENE_MIR888 @GENE_100126306 @@@<m>miR</m>-888@@@-3p, <m>miR</m>-4455, @GENE_MIR4267 @GENE_100422994 @@@<m>miR</m>-4267@@@, @GENE_MIR4294 @GENE_100422895 @@@<m>miR</m>-4294@@@, @GENE_MIR1275 @GENE_100302123 @@@<m>miR</m>-1275@@@, <m>miR</m>-4288, @GENE_MIR1178 @GENE_100302274 @@@<m>miR</m>-1178@@@-5p, <m>miR</m>-4314, <m>miR</m>-6829-3p, @GENE_MIR548AV @GENE_100847083 @@@<m>miR</m>-548av@@@-5p, @GENE_MARCHF8 @GENE_220972 @@@<m>miR</m>-@@@1294, <m>miR</m>-5587-5p, <m>miR</m>-3622b-5p, <m>miR</m>-1273f, @GENE_MIR4770 @GENE_100616373 @@@<m>miR</m>-4770@@@, <m>miR</m>-4327, <m>miR</m>-4318, <m>miR</m>-4531, @GENE_MIR4534 @GENE_100616146 @@@<m>miR</m>-4534@@@, @GENE_MIR4443 @GENE_100616407 @@@<m>miR</m>-4443@@@, <m>miR</m>-7106-5p, <m>miR</m>-3125, <m>miR</m>-3650, <m>miR</m>-4325, <m>miR</m>-4266, <m>miR</m>-7976, <m>miR</m>-1290, <m>miR</m>-4500, <m>miR</m>-7160-5p, <m>miR</m>-4291, @GENE_MIR1306 @GENE_100302197 @@@<m>miR</m>-1306@@@-3p, <m>miR</m>-6130, <m>miR</m>-4430, <m>miR</m>-4725-5p, @GENE_MIR4441 @GENE_100616493 @@@<m>miR</m>-4441@@@, <m>miR</m>-6077, <m>miR</m>-1304-5p, <m>miR</m>-7515, <m>miR</m>-3182, <m>miR</m>-6134), COL1A1 (<m>miR</m>-3665, @GENE_MIR1227 @GENE_100302283 @@@<m>miR</m>-1227@@@-5p, <m>miR</m>-6132, <m>miR</m>-2861, @GENE_MIR4530 @GENE_100616163 @@@<m>miR</m>-4530@@@, <m>miR</m>-3155b, <m>miR</m>-3155a, <m>miR</m>-1292-3p, @GENE_MIR4497 @GENE_100616454 @@@<m>miR</m>-4497@@@), COL5A1 (<m>miR</m>-7162-5p, <m>miR</m>-3665, <m>miR</m>-6809-3p, <m>miR</m>-4313, <m>miR</m>-4531, @GENE_MIR4532 @GENE_100616353 @@@<m>miR</m>-4532@@@, <m>miR</m>-3155b, <m>miR</m>-4323, <m>miR</m>-1207-3p, <m>miR</m>-4260, <m>miR</m>-6071, @GENE_MIR4710 @GENE_100616300 @@@<m>miR</m>-4710@@@, <m>miR</m>-7162-5p), CELSR2 (<m>miR</m>-7150, <m>miR</m>-4308, <m>miR</m>-6132, @GENE_MIR4770 @GENE_100616373 @@@<m>miR</m>-4770@@@, @GENE_MIR4534 @GENE_100616146 @@@<m>miR</m>-4534@@@, <m>miR</m>-4492, <m>miR</m>-3960, @GENE_MIR3178 @GENE_100422974 @@@<m>miR</m>-3178@@@, <m>miR</m>-4291, <m>miR</m>-563), COL7A1 (<m>miR</m>-665, <m>miR</m>-6730-3p, @GENE_MIR4265 @GENE_100422863 @@@<m>miR</m>-1227-5p, <m>miR</m>-4265, <m>miR</m>-6829-3p, <m>miR</m>-4297@@@, @GENE_MIR4532 @GENE_100616353 @@@<m>miR</m>-4532@@@, @GENE_MIR3181 @GENE_100422972 @@@<m>miR</m>-3181@@@, @GENE_MIR4310 @GENE_100423013 @@@<m>miR</m>-4310@@@, @GENE_MIR4441 @GENE_100616493 @@@<m>miR</m>-4441@@@, @GENE_MIR4497 @GENE_100616454 @@@<m>miR</m>-4497@@@, @GENE_MIR1237 @GENE_100302280 @@@<m>miR</m>-1237@@@-3p), and @GENE_FAT2 @GENE_2196 @@@FAT2@@@ (@GENE_MIR4267 @GENE_100422994 @@@<m>miR</m>-4267@@@, @GENE_MIR1275 @GENE_100302123 @@@<m>miR</m>-1275@@@, @GENE_MIR4770 @GENE_100616373 @@@<m>miR</m>-4770@@@, @GENE_MIR1825 @GENE_100302183 @@@<m>miR</m>-1825@@@, @GENE_MIR6895 @GENE_102465539 @@@<m>miR</m>-6895@@@-5p, @GENE_MIR4535 @GENE_100616415 @@@<m>miR</m>-4535@@@, @GENE_MIR4493 @GENE_100616319 @@@<m>miR</m>-4493@@@, @GENE_MIR940 @GENE_100126328 @@@<m>miR</m>-940@@@, @GENE_MIR6861 @GENE_102465519 @@@<m>miR</m>-6861@@@-3p, @GENE_MIR4310 @GENE_100423013 @@@<m>miR</m>-4310@@@, @GENE_MIR4710 @GENE_100616300 @@@<m>miR</m>-4710@@@, @GENE_MIR4447 @GENE_100616485 @@@<m>miR</m>-4447@@@, <m>miR</m>-4472). ",
+                "citations": {
+                    "NLM": "Chakraborty S, Nath D. A Study on microRNAs Targeting the Genes Overexpressed in Lung Cancer and their Codon Usage Patterns. Mol Biotechnol. 2022 Oct;64(10):1095-1119. PMID: 35435592",
+                    "BibTeX": "@article{35435592, title={A Study on microRNAs Targeting the Genes Overexpressed in Lung Cancer and their Codon Usage Patterns.}, author={Chakraborty S and Nath D}, journal={Mol Biotechnol}, volume={64}, number={10}, pages={1095-1119}}"
+                }
+            },
+            {
+                "_id": "34651050",
+                "pmid": 34651050,
+                "pmcid": "PMC8506137",
+                "title": "Gene Expression Characteristics of Liver Tissue Reveal the Underlying Pathogenesis of Hepatocellular Carcinoma",
+                "journal": "Biomed Res Int",
+                "authors": [
+                    "Guo C",
+                    "Guo X",
+                    "Rong Y",
+                    "Guo Y",
+                    "Zhang L"
+                ],
+                "date": "2021-10-04T00:00:00Z",
+                "doi": "10.1155/2021/9458328",
+                "meta_date_publication": "2021",
+                "meta_volume": "2021",
+                "meta_issue": "",
+                "meta_pages": "9458328",
+                "score": 238.16785,
+                "text_hl": "In terms of the driving force of ncRNA, <m>miR</m>-30b-5p and @GENE_TUG1 @GENE_55000 @@@TUG1@@@ both regulate the three functional disorder modules. ",
+                "citations": {
+                    "NLM": "Guo C, Guo X, Rong Y, Guo Y, Zhang L. Gene Expression Characteristics of Liver Tissue Reveal the Underlying Pathogenesis of Hepatocellular Carcinoma Biomed Res Int. 2021;2021():9458328. PMID: 34651050",
+                    "BibTeX": "@article{34651050, title={Gene Expression Characteristics of Liver Tissue Reveal the Underlying Pathogenesis of Hepatocellular Carcinoma}, author={Guo C and Guo X and Rong Y and Guo Y and Zhang L}, journal={Biomed Res Int}, volume={2021}, pages={9458328}}"
+                }
+            },
+            {
+                "_id": "40233623",
+                "pmid": 40233623,
+                "pmcid": "PMC12043013",
+                "title": "Identification and Validation of Ferritinophagy-Related Biomarkers in Periodontitis",
+                "journal": "Int Dent J",
+                "authors": [
+                    "Li YM",
+                    "Li CX",
+                    "Jureti R",
+                    "Awuti G"
+                ],
+                "date": "2025-04-14T00:00:00Z",
+                "doi": "10.1016/j.identj.2025.03.011",
+                "meta_date_publication": "2025 Apr 14",
+                "meta_volume": "75",
+                "meta_issue": "3",
+                "meta_pages": "1781-1797",
+                "score": 237.6547,
+                "text_hl": "All five biomarkers are involved in the translation initiation pathway, including transcription factors like @GENE_KLF5 @GENE_688 @@@KLF5@@@ and microRNAs such as hsa-<m>miR</m>-495-3p and hsa-<m>miR</m>-27a-3p. Reverse transcription-quantitative polymerase chain reaction analysis showed that all biomarkers were expressed at low levels in the @DISEASE_Periodontitis @DISEASE_MESH:D010518 @@@periodontitis@@@ group. ",
+                "citations": {
+                    "NLM": "Li YM, Li CX, Jureti R, Awuti G. Identification and Validation of Ferritinophagy-Related Biomarkers in Periodontitis Int Dent J. 2025 Apr 14;75(3):1781-1797. PMID: 40233623",
+                    "BibTeX": "@article{40233623, title={Identification and Validation of Ferritinophagy-Related Biomarkers in Periodontitis}, author={Li YM and Li CX and Jureti R and Awuti G}, journal={Int Dent J}, volume={75}, number={3}, pages={1781-1797}}"
+                }
+            },
+            {
+                "_id": "33959565",
+                "pmid": 33959565,
+                "pmcid": "PMC8095259",
+                "title": "Prediction of Single-Nucleotide Polymorphisms within microRNAs Binding Sites of Neuronal Genes Related to Multiple Sclerosis: A Preliminary Study",
+                "journal": "Adv Biomed Res",
+                "authors": [
+                    "Dehghanzad R",
+                    "Panahi Moghadam S",
+                    "Shirvani Farsani Z"
+                ],
+                "date": "2021-02-26T00:00:00Z",
+                "doi": "10.4103/abr.abr_143_20",
+                "meta_date_publication": "2021",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "8",
+                "score": 209.37273,
+                "text_hl": "...Up and downregulation of hsa-<m>mir</m>-196b-5p, hsa-<m>mir</m>-26a, @GENE_MIR4479 @GENE_100616480 @@@hsa-<m>mir</m>-<m>4479</m>@@@, has-<m>mir</m>-660, has@GENE_MIR484 @GENE_619553 @@@-<m>mir</m>-484@@@, has-4665-5p, has@GENE_MIR199A1 @GENE_406976 @@@-<m>mir</m>-199a-3p@@@ in @DISEASE_Multiple_Sclerosis @DISEASE_MESH:D009103 @@@MS@@@ have been reported by previous studies. ",
+                "citations": {
+                    "NLM": "Dehghanzad R, Panahi Moghadam S, Shirvani Farsani Z. Prediction of Single-Nucleotide Polymorphisms within microRNAs Binding Sites of Neuronal Genes Related to Multiple Sclerosis: A Preliminary Study Adv Biomed Res. 2021;10():8. PMID: 33959565",
+                    "BibTeX": "@article{33959565, title={Prediction of Single-Nucleotide Polymorphisms within microRNAs Binding Sites of Neuronal Genes Related to Multiple Sclerosis: A Preliminary Study}, author={Dehghanzad R and Panahi Moghadam S and Shirvani Farsani Z}, journal={Adv Biomed Res}, volume={10}, pages={8}}"
+                }
+            },
+            {
+                "_id": "34291080",
+                "pmid": 34291080,
+                "pmcid": "PMC8287568",
+                "title": "GWAS-Top Polymorphisms Associated With Late-Onset Alzheimer Disease in Brazil: Pointing Out Possible New Culprits Among Non-Coding RNAs",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Kretzschmar GC",
+                    "Alencar NM",
+                    "da Silva SSL",
+                    "Sulzbach CD",
+                    "Meissner CG",
+                    "Petzl-Erler ML",
+                    "Souza RLR",
+                    "Boldt ABW"
+                ],
+                "date": "2021-07-05T00:00:00Z",
+                "doi": "10.3389/fmolb.2021.632314",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "632314",
+                "score": 209.14662,
+                "text_hl": "Furthermore, @VARIANT_p.C130R_APOE_human @VARIANT_tmVar:rs429358;VariantGroup:9;CorrespondingGene:348;RS#:429358;CorrespondingSpecies:9606 @@@rs429358@@@ is located within two lncRNA genes (NONHSAT066732.2 and NONHSAT179793.1), resulting in a gain (@GENE_MIR4479 @GENE_100616480 @@@hsa-<m>miR</m>-<m>4479</m>@@@) and a loss (@GENE_MIR4479 @GENE_100616480 @@@hsa-<m>miR</m>-<m>4479</m>@@@) of miRNA-binding sites in NONHSAT066732.2 and a gain (hsa-<m>miR</m>-6869-3p) in NONHSAT179793.1.",
+                "citations": {
+                    "NLM": "Kretzschmar GC, Alencar NM, da Silva SSL, Sulzbach CD, Meissner CG, Petzl-Erler ML, Souza RLR, Boldt ABW. GWAS-Top Polymorphisms Associated With Late-Onset Alzheimer Disease in Brazil: Pointing Out Possible New Culprits Among Non-Coding RNAs Front Mol Biosci. 2021;8():632314. PMID: 34291080",
+                    "BibTeX": "@article{34291080, title={GWAS-Top Polymorphisms Associated With Late-Onset Alzheimer Disease in Brazil: Pointing Out Possible New Culprits Among Non-Coding RNAs}, author={Kretzschmar GC and Alencar NM and da Silva SSL and Sulzbach CD and Meissner CG and Petzl-Erler ML and Souza RLR and Boldt ABW}, journal={Front Mol Biosci}, volume={8}, pages={632314}}"
+                }
+            },
+            {
+                "_id": "39630213",
+                "pmid": 39630213,
+                "pmcid": "PMC11785691",
+                "title": "Discovery and validation of Hsa-microRNA-3665 promoter methylation as a potential biomarker for the prognosis of esophageal squaous cell carcinoma",
+                "journal": "Int J Clin Oncol",
+                "authors": [
+                    "Zhou J",
+                    "Liu S",
+                    "Zhang J",
+                    "Zeng Q",
+                    "Lin Z",
+                    "Fu R",
+                    "Lin Y",
+                    "Hu Z"
+                ],
+                "date": "2024-12-04T00:00:00Z",
+                "doi": "10.1007/s10147-024-02656-3",
+                "meta_date_publication": "2024 Dec 4",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 208.95168,
+                "text_hl": "No\tmiRNAs\tRQ(CC vs NC)*\tRQ(DAC vs DMSO)*\t \t1\t@GENE_ALB @GENE_213 @@@hsa@@@-<m>miR</m>-9-5p\t0.005\t17.563\t \t2\t@GENE_MIR203A @GENE_406986 @@@hsa-<m>miR</m>-203@@@\t0.128\t3.535\t \t3\t@GENE_ALB @GENE_213 @@@hsa@@@-<m>miR</m>-375\t0.182\t2.010\t \t4\t@GENE_ALB @GENE_213 @@@hsa@@@-<m>miR</m>-1258\t0.449\t2.458\t \t5\t@GENE_MIR1914 @GENE_100302137 @@@hsa-<m>miR</m>-1914@@@-5p\t0.116\t2.656\t \t6\t@GENE_ALB @GENE_213 @@@hsa@@@-@GENE_MIR3665 @GENE_100500861 @@@<m>miR</m>-3665@@@\t0.206\t2.896\t \t7\t@GENE_MIR4470 @GENE_100616484 @@@hsa-<m>miR</m>-4470@@@\t0.251\t3.215\t \t8\t@GENE_MIR4479 @GENE_100616480 @@@hsa-<m>miR</m>-<m>4479</m>@@@\t0.107\t3.411\t \t9\t@GENE_MIR4530 @GENE_100616163 @@@hsa-<m>miR</m>-4530@@@\t0.158\t3.383\t \t10\t@GENE_MIR4634 @GENE_100616202 @@@hsa-<m>miR</m>-4634@@@\t0.467\t3.137\t \t11\t@GENE_MIR4664 @GENE_100616318 @@@hsa-<m>miR</m>-4664@@@-5p\t0.220\t7.804\t \t12\t@GENE_MIR4665 @GENE_100616288 @@@hsa-<m>miR</m>-4665@@@-5p\t0.284\t7.364\t \t13\t@GENE_MIR4674 @GENE_100616301 @@@hsa-<m>miR</m>-4674@@@\t0.356\t3.342\t \t14\t@GENE_MIR4687 @GENE_100616453 @@@hsa-<m>miR</m>-4687@@@-5p\t0.378\t3.434\t \t15\t@GENE_MIR4734 @GENE_100616203 @@@hsa-<m>miR</m>-4734@@@\t0.236\t2.629\t \t",
+                "citations": {
+                    "NLM": "Zhou J, Liu S, Zhang J, Zeng Q, Lin Z, Fu R, Lin Y, Hu Z. Discovery and validation of Hsa-microRNA-3665 promoter methylation as a potential biomarker for the prognosis of esophageal squaous cell carcinoma Int J Clin Oncol. 2024 Dec 4;():. PMID: 39630213",
+                    "BibTeX": "@article{39630213, title={Discovery and validation of Hsa-microRNA-3665 promoter methylation as a potential biomarker for the prognosis of esophageal squaous cell carcinoma}, author={Zhou J and Liu S and Zhang J and Zeng Q and Lin Z and Fu R and Lin Y and Hu Z}, journal={Int J Clin Oncol}}"
+                }
+            },
+            {
+                "_id": "39249513",
+                "pmid": 39249513,
+                "pmcid": "PMC11868165",
+                "title": "Comprehensive microRNA analyses using vitreous humor of ocular sarcoidosis",
+                "journal": "Graefes Arch Clin Exp Ophthalmol",
+                "authors": [
+                    "Asakage M",
+                    "Usui Y",
+                    "Komatsu H",
+                    "Maruyama K",
+                    "Nezu N",
+                    "Shimizu H",
+                    "Tsubota K",
+                    "Yamakawa N",
+                    "Umezu T",
+                    "Takanashi M",
+                    "Kuroda M",
+                    "Goto H"
+                ],
+                "date": "2024-09-09T00:00:00Z",
+                "doi": "10.1007/s00417-024-06619-2",
+                "meta_date_publication": "2024 Sep 9",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 207.58182,
+                "text_hl": "@GENE_MIRLET7D @GENE_406886 @@@let-7d@@@-3p\t<m>miR</m>-3173-5p\t<m>miR</m>-4433b-3p\t<m>miR</m>-4763-5p\t<m>miR</m>-6510-5p\t<m>miR</m>-6781-5p\t<m>miR</m>-6872-3p\t \t<m>miR</m>-1182\t<m>miR</m>-3178\t<m>miR</m>-4437\t<m>miR</m>-4767\t<m>miR</m>-6511b-3p\t<m>miR</m>-6782-3p\t<m>miR</m>-6875-3p\t \t<m>miR</m>-1202\t<m>miR</m>-3180\t<m>miR</m>-4440\t<m>miR</m>-4769-3p\t<m>miR</m>-657\t<m>miR</m>-6783-3p\t<m>miR</m>-6875-5p\t \t<m>miR</m>-1203\t<m>miR</m>-3184-3p\t<m>miR</m>-4449\t<m>miR</m>-4780\t<m>miR</m>-665\t<m>miR</m>-6786-3p\t<m>miR</m>-6877-3p\t \t<m>miR</m>-1207-3p\t<m>miR</m>-3184-5p\t<m>miR</m>-4453\t<m>miR</m>-4787-5p\t<m>miR</m>-671-3p\t<m>miR</m>-6786-5p\t<m>miR</m>-6879-3p\t \t<m>miR</m>-1225-5p\t<m>miR</m>-3188\t<m>miR</m>-4456\t<m>miR</m>-4793-3p\t<m>miR</m>-6716-5p\t<m>miR</m>-6787-3p\t<m>miR</m>-6879-5p\t \t<m>miR</m>-1227-5p\t<m>miR</m>-3189-5p\t<m>miR</m>-4463\t<m>miR</m>-4804-3p\t<m>miR</m>-6721-5p\t<m>miR</m>-6788-5p\t<m>miR</m>-6880-5p\t \t<m>miR</m>-1228-3p\t<m>miR</m>-3195\t<m>miR</m>-4466\t<m>miR</m>-483-3p\t<m>miR</m>-6722-3p\t<m>miR</m>-6789-3p\t<m>miR</m>-6883-5p\t \t<m>miR</m>-1228-5p\t<m>miR</m>-3196\t<m>miR</m>-4472\t<m>miR</m>-487a-5p\t<m>miR</m>-6722-5p\t<m>miR</m>-6790-3p\t<m>miR</m>-6884-5p\t \t<m>miR</m>-1229-5p\t<m>miR</m>-3197\t<m>miR</m>-4474-3p\t<m>miR</m>-493-3p\t<m>miR</m>-6724-5p\t<m>miR</m>-6790-5p\t<m>miR</m>-6886-3p\t \t<m>miR</m>-1237-3p\t<m>miR</m>-3198\t<m>miR</m>-4478\t<m>miR</m>-5002-3p\t<m>miR</m>-6727-3p\t<m>miR</m>-6791-3p\t<m>miR</m>-6891-5p\t \t<m>miR</m>-1237-5p\t<m>miR</m>-320c\t<m>miR</m>-<m>4479</m>\t<m>miR</m>-5008-5p\t<m>miR</m>-6727-5p\t<m>miR</m>-6799-5p\t<m>miR</m>-6894-5p\t \t<m>miR</m>-1238-3p\t<m>miR</m>-328-5p\t<m>miR</m>-4484\t<m>miR</m>-500b-3p\t<m>miR</m>-6728-3p\t<m>miR</m>-6800-3p\t<m>miR</m>-7108-5p\t \t<m>miR</m>-1249-5p\t<m>miR</m>-345-3p\t<m>miR</m>-4488\t<m>miR</m>-504-3p\t<m>miR</m>-6729-5p\t<m>miR</m>-6800-5p\t<m>miR</m>-7109-3p\t \t<m>miR</m>-125a-5p\t@GENE_MIR34A @GENE_407040 @@@<m>miR</m>-34a@@@-5p\t<m>miR</m>-4502\t<m>miR</m>-5090\t<m>miR</m>-6730-3p\t<m>miR</m>-6803-3p\t<m>miR</m>-7110-3p\t \t<m>miR</m>-1266-3p\t<m>miR</m>-34c-3p\t<m>miR</m>-4507\t<m>miR</m>-5096\t<m>miR</m>-6732-3p\t<m>miR</m>-6803-5p\t<m>miR</m>-7111-5p\t \t<m>miR</m>-1266-5p\t<m>miR</m>-3605-3p\t<m>miR</m>-4508\t<m>miR</m>-5193\t<m>miR</m>-6734-5p\t<m>miR</m>-6804-3p\t<m>miR</m>-7113-3p\t \t<m>miR</m>-1273e\t<m>miR</m>-3614-5p\t<m>miR</m>-4521\t<m>miR</m>-541-5p\t<m>miR</m>-6735-5p\t<m>miR</m>-6805-5p\t<m>miR</m>-7150\t \t<m>miR</m>-1273f\t<m>miR</m>-3617-3p\t<m>miR</m>-4540\t@GENE_MIR548AB @GENE_100616336 @@@<m>miR</m>-548ab@@@\t<m>miR</m>-6737-3p\t<m>miR</m>-6806-5p\t<m>miR</m>-7151-3p\t \t<m>miR</m>-1281\t<m>miR</m>-3620-3p\t<m>miR</m>-4634\t<m>miR</m>-550a-5p\t<m>miR</m>-6737-5p\t<m>miR</m>-6808-5p\t<m>miR</m>-7151-5p\t \t<m>miR</m>-128-1-5p\t<m>miR</m>-3621\t<m>miR</m>-4641\t<m>miR</m>-551a\t<m>miR</m>-6738-3p\t<m>miR</m>-6813-5p\t<m>miR</m>-7155-3p\t \t<m>miR</m>-1288-3p\t<m>miR</m>-3622a-3p\t<m>miR</m>-4642\t<m>miR</m>-557\t<m>miR</m>-6741-3p\t<m>miR</m>-6814-3p\t<m>miR</m>-7155-5p\t \t<m>miR</m>-1293\t<m>miR</m>-3646\t<m>miR</m>-4655-5p\t<m>miR</m>-5580-5p\t<m>miR</m>-6742-5p\t<m>miR</m>-6815-3p\t<m>miR</m>-7160-5p\t \t<m>miR</m>-1296-5p\t<m>miR</m>-3648\t<m>miR</m>-4656\t<m>miR</m>-5584-3p\t<m>miR</m>-6743-3p\t<m>miR</m>-6816-5p\t<m>miR</m>-718\t \t<m>miR</m>-1303\t<m>miR</m>-3655\t<m>miR</m>-466\t<m>miR</m>-5585-3p\t<m>miR</m>-6745\t<m>miR</m>-6823-3p\t<m>miR</m>-744-3p\t \t<m>miR</m>-138-1-3p\t<m>miR</m>-3656\t<m>miR</m>-4664-3p\t<m>miR</m>-5684\t<m>miR</m>-6749-3p\t<m>miR</m>-6824-5p\t<m>miR</m>-762\t \t<m>miR</m>-1468-5p\t<m>miR</m>-3663-5p\t<m>miR</m>-4665-3p\t<m>miR</m>-5705\t<m>miR</m>-6749-5p\t<m>miR</m>-6825-3p\t@GENE_MIR764 @GENE_100313838 @@@<m>miR</m>-764@@@\t \t<m>miR</m>-1469\t<m>miR</m>-3665\t<m>miR</m>-4667-3p\t<m>miR</m>-574-3p\t<m>miR</m>-6750-3p\t<m>miR</m>-6825-5p\t<m>miR</m>-766-3p\t \t<m>miR</m>-149-3p\t<m>miR</m>-3679-5p\t<m>miR</m>-4667-5p\t<m>miR</m>-574-5p\t<m>miR</m>-6751-5p\t<m>miR</m>-6830-3p\t<m>miR</m>-769-3p\t \t@GENE_MIR150 @GENE_406942 @@@<m>miR</m>-150@@@-3p\t<m>miR</m>-3689a-3p\t<m>miR</m>-4673\t<m>miR</m>-585-5p\t<m>miR</m>-6752-5p\t<m>miR</m>-6831-5p\t<m>miR</m>-7702\t \t<m>miR</m>-1538\t<m>miR</m>-3689b-3p, <m>miR</m>-3689c\t<m>miR</m>-4682\t<m>miR</m>-595\t<m>miR</m>-675-3p\t<m>miR</m>-6837-5p\t<m>miR</m>-7704\t \t<m>miR</m>-1539\t<m>miR</m>-3690\t<m>miR</m>-4685-5p\t<m>miR</m>-602\t<m>miR</m>-6756-3p\t<m>miR</m>-6840-3p\t<m>miR</m>-7845-5p\t \t<m>miR</m>-181a-2-3p\t<m>miR</m>-371b-3p\t<m>miR</m>-4687-3p\t<m>miR</m>-6072\t<m>miR</m>-6757-3p\t<m>miR</m>-6842-5p\t<m>miR</m>-7851-3p\t \t<m>miR</m>-187-5p\t<m>miR</m>-3935\t<m>miR</m>-4688\t<m>miR</m>-608\t<m>miR</m>-6758-5p\t<m>miR</m>-6845-3p\t<m>miR</m>-8069\t \t<m>miR</m>-1909-3p\t<m>miR</m>-3940-3p\t<m>miR</m>-4692\t<m>miR</m>-6085\t<m>miR</m>-6759-3p\t<m>miR</m>-6845-5p\t<m>miR</m>-8072\t \t<m>miR</m>-1913\t<m>miR</m>-4251\t<m>miR</m>-4695-3p\t<m>miR</m>-6087\t<m>miR</m>-6762-3p\t<m>miR</m>-6847-3p\t<m>miR</m>-8077\t \t<m>miR</m>-1914-3p\t<m>miR</m>-4268\t<m>miR</m>-4697-3p\t<m>miR</m>-6089\t<m>miR</m>-6762-5p\t<m>miR</m>-6848-5p\t<m>miR</m>-8485\t \t<m>miR</m>-1915-3p\t<m>miR</m>-4270\t<m>miR</m>-4700-3p\t<m>miR</m>-6090\t<m>miR</m>-6765-5p\t<m>miR</m>-6849-3p\t<m>miR</m>-874-5p\t \t<m>miR</m>-197-3p\t<m>miR</m>-4276\t<m>miR</m>-4701-3p\t<m>miR</m>-6124\t<m>miR</m>-6769a-3p\t<m>miR</m>-6851-5p\t<m>miR</m>-877-3p\t \t@GENE_MIR222 @GENE_407007 @@@<m>miR</m>-222@@@-5p\t<m>miR</m>-4279\t<m>miR</m>-4707-3p\t<m>miR</m>-6125\t<m>miR</m>-6770-3p\t<m>miR</m>-6852-5p\t<m>miR</m>-892b\t \t<m>miR</m>-2277-5p\t<m>miR</m>-4281\t<m>miR</m>-4707-5p\t<m>miR</m>-6126\t<m>miR</m>-6771-5p\t<m>miR</m>-6855-3p\t<m>miR</m>-92a-2-5p\t \t<m>miR</m>-2861\t<m>miR</m>-4283\t<m>miR</m>-4723-5p\t<m>miR</m>-6127\t<m>miR</m>-6772-3p\t<m>miR</m>-6855-5p\t<m>miR</m>-937-5p\t \t<m>miR</m>-30b-3p\t<m>miR</m>-4290\t<m>miR</m>-4725-3p\t<m>miR</m>-6133\t<m>miR</m>-6772-5p\t<m>miR</m>-6857-3p\t<m>miR</m>-939-3p\t \t<m>miR</m>-3120-5p\t<m>miR</m>-4319\t<m>miR</m>-4726-3p\t<m>miR</m>-637\t<m>miR</m>-6774-3p\t<m>miR</m>-6857-5p\t<m>miR</m>-943\t \t<m>miR</m>-3135b\t<m>miR</m>-4323\t<m>miR</m>-4726-5p\t<m>miR</m>-638\t<m>miR</m>-6774-5p\t<m>miR</m>-6858-3p\t\t \t<m>miR</m>-3141\t<m>miR</m>-4329\t<m>miR</m>-4731-5p\t<m>miR</m>-642b-3p\t<m>miR</m>-6775-5p\t<m>miR</m>-6861-3p\t\t \t<m>miR</m>-3150b-3p\t<m>miR</m>-433-5p\t<m>miR</m>-4733-3p\t<m>miR</m>-6499-3p\t<m>miR</m>-6777-3p\t<m>miR</m>-6862-3p\t\t \t<m>miR</m>-3154\t<m>miR</m>-4417\t<m>miR</m>-4739\t<m>miR</m>-6500-3p\t<m>miR</m>-6779-5p\t<m>miR</m>-6867-3p\t\t \t<m>miR</m>-3160-3p\t<m>miR</m>-4419a\t<m>miR</m>-4748\t<m>miR</m>-6504-5p\t<m>miR</m>-6780a-3p\t<m>miR</m>-6868-5p\t\t \t<m>miR</m>-3162-5p\t<m>miR</m>-4433a-3p\t<m>miR</m>-4758-3p\t<m>miR</m>-6509-3p\t<m>miR</m>-6780b-5p\t<m>miR</m>-6870-5p\t\t \t",
+                "citations": {
+                    "NLM": "Asakage M, Usui Y, Komatsu H, Maruyama K, Nezu N, Shimizu H, Tsubota K, Yamakawa N, Umezu T, Takanashi M, Kuroda M, Goto H. Comprehensive microRNA analyses using vitreous humor of ocular sarcoidosis Graefes Arch Clin Exp Ophthalmol. 2024 Sep 9;():. PMID: 39249513",
+                    "BibTeX": "@article{39249513, title={Comprehensive microRNA analyses using vitreous humor of ocular sarcoidosis}, author={Asakage M and Usui Y and Komatsu H and Maruyama K and Nezu N and Shimizu H and Tsubota K and Yamakawa N and Umezu T and Takanashi M and Kuroda M and Goto H}, journal={Graefes Arch Clin Exp Ophthalmol}}"
+                }
+            },
+            {
+                "_id": "41456067",
+                "pmid": 41456067,
+                "pmcid": "PMC12853850",
+                "title": "A combined transcriptomic, epigenetic, and functional analysis identifies novel biomarkers in breast cancer",
+                "journal": "Hereditas",
+                "authors": [
+                    "Gari M",
+                    "Baothman BK",
+                    "Gari K",
+                    "Alhomrani M",
+                    "Alsehli H",
+                    "Bagarish AG",
+                    "Hameed Y",
+                    "Natto M",
+                    "Alkhatabi H",
+                    "Abuzenadah A",
+                    "Karim S",
+                    "Al-Maghrabi J"
+                ],
+                "date": "2025-12-27T00:00:00Z",
+                "doi": "10.1186/s41065-025-00630-1",
+                "meta_date_publication": "2025 Dec 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 207.13379,
+                "text_hl": "E ROC curves of selected miRNAs (<m>miR</m>-301a-3p, <m>miR</m>-<m>4479</m>, <m>miR</m>-5087, and <m>miR</m>-9-5p) showing diagnostic performance. ",
+                "citations": {
+                    "NLM": "Gari M, Baothman BK, Gari K, Alhomrani M, Alsehli H, Bagarish AG, Hameed Y, Natto M, Alkhatabi H, Abuzenadah A, Karim S, Al-Maghrabi J. A combined transcriptomic, epigenetic, and functional analysis identifies novel biomarkers in breast cancer Hereditas. 2025 Dec 27;():. PMID: 41456067",
+                    "BibTeX": "@article{41456067, title={A combined transcriptomic, epigenetic, and functional analysis identifies novel biomarkers in breast cancer}, author={Gari M and Baothman BK and Gari K and Alhomrani M and Alsehli H and Bagarish AG and Hameed Y and Natto M and Alkhatabi H and Abuzenadah A and Karim S and Al-Maghrabi J}, journal={Hereditas}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Cancer Cell Int",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Medicine (Baltimore)",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Nucleic Acids Res",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Research Support, Non-U.S. Gov't",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 57,
+        "total_pages": 6
+    }
+}

@@ -1,0 +1,861 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=selenium&page=1",
+    "retrieved_at": "2026-12-08T01:30:59.418550+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38150828",
+                "pmid": 38150828,
+                "pmcid": "PMC10788287",
+                "title": "Effects of different selenium sources and levels on the physiological state, selenoprotein expression, and production and preservation of selenium-enriched eggs in laying hens",
+                "journal": "Poult Sci",
+                "authors": [
+                    "Li Y",
+                    "Mu T",
+                    "Li R",
+                    "Miao S",
+                    "Jian H",
+                    "Dong X",
+                    "Zou X"
+                ],
+                "date": "2023-12-04T00:00:00Z",
+                "doi": "10.1016/j.psj.2023.103347",
+                "meta_date_publication": "2023 Dec 4",
+                "meta_volume": "103",
+                "meta_issue": "2",
+                "meta_pages": "103347",
+                "score": 252.77899,
+                "text_hl": "Effects of different @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ sources and levels on the physiological state, selenoprotein expression, and production and preservation of @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@-enriched eggs in laying hens",
+                "citations": {
+                    "NLM": "Li Y, Mu T, Li R, Miao S, Jian H, Dong X, Zou X. Effects of different selenium sources and levels on the physiological state, selenoprotein expression, and production and preservation of selenium-enriched eggs in laying hens Poult Sci. 2023 Dec 4;103(2):103347. PMID: 38150828",
+                    "BibTeX": "@article{38150828, title={Effects of different selenium sources and levels on the physiological state, selenoprotein expression, and production and preservation of selenium-enriched eggs in laying hens}, author={Li Y and Mu T and Li R and Miao S and Jian H and Dong X and Zou X}, journal={Poult Sci}, volume={103}, number={2}, pages={103347}}"
+                }
+            },
+            {
+                "_id": "36573243",
+                "pmid": 36573243,
+                "pmcid": "PMC9789900",
+                "title": "Effects of Selenium-Enriched Rape Returning Amount on Available Selenium Content in Paddy Soil and Selenium Accumulation in Rice",
+                "journal": "Int J Anal Chem",
+                "authors": [
+                    "Huang W",
+                    "Xu Q",
+                    "Wu N"
+                ],
+                "date": "2022-12-17T00:00:00Z",
+                "doi": "10.1155/2022/3101069",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "3101069",
+                "score": 252.68893,
+                "text_hl": "Effects of @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@-Enriched Rape Returning Amount on Available @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ Content in Paddy Soil and @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ Accumulation in Rice",
+                "citations": {
+                    "NLM": "Huang W, Xu Q, Wu N. Effects of Selenium-Enriched Rape Returning Amount on Available Selenium Content in Paddy Soil and Selenium Accumulation in Rice Int J Anal Chem. 2022;2022():3101069. PMID: 36573243",
+                    "BibTeX": "@article{36573243, title={Effects of Selenium-Enriched Rape Returning Amount on Available Selenium Content in Paddy Soil and Selenium Accumulation in Rice}, author={Huang W and Xu Q and Wu N}, journal={Int J Anal Chem}, volume={2022}, pages={3101069}}"
+                }
+            },
+            {
+                "_id": "41388067",
+                "pmid": 41388067,
+                "pmcid": "PMC12820371",
+                "title": "A U-shaped association between blood selenium levels and prostate cancer: findings of a case-control study among Nigerian men",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Bede-Ojimadu O",
+                    "Nnamah N",
+                    "Onuegbu JA",
+                    "Barraza F",
+                    "Grant-Weaver I",
+                    "Orakwe J",
+                    "Abiahu J",
+                    "Ezeama N",
+                    "Obi E",
+                    "Orisakwe OE",
+                    "Nriagu J"
+                ],
+                "date": "2025-12-12T00:00:00Z",
+                "doi": "10.1038/s41598-025-32341-y",
+                "meta_date_publication": "2025 Dec 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 252.376,
+                "text_hl": "@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ is widely distributed in nature, and diet is the main source of @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ exposure to @SPECIES_9606 @@@humans@@@. ",
+                "citations": {
+                    "NLM": "Bede-Ojimadu O, Nnamah N, Onuegbu JA, Barraza F, Grant-Weaver I, Orakwe J, Abiahu J, Ezeama N, Obi E, Orisakwe OE, Nriagu J. A U-shaped association between blood selenium levels and prostate cancer: findings of a case-control study among Nigerian men Sci Rep. 2025 Dec 12;():. PMID: 41388067",
+                    "BibTeX": "@article{41388067, title={A U-shaped association between blood selenium levels and prostate cancer: findings of a case-control study among Nigerian men}, author={Bede-Ojimadu O and Nnamah N and Onuegbu JA and Barraza F and Grant-Weaver I and Orakwe J and Abiahu J and Ezeama N and Obi E and Orisakwe OE and Nriagu J}, journal={Sci Rep}}"
+                }
+            },
+            {
+                "_id": "38912508",
+                "pmid": 38912508,
+                "pmcid": "PMC11193015",
+                "title": "Selenium enhancement strategy under precise fertilization in foxtail millet rhizosphere",
+                "journal": "Heliyon",
+                "authors": [
+                    "Wang X",
+                    "Wu G",
+                    "Wang Y",
+                    "Lu M",
+                    "Guo Y",
+                    "Yin W",
+                    "Sun C",
+                    "Chen Y",
+                    "Yin X"
+                ],
+                "date": "2024-06-08T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2024.e32764",
+                "meta_date_publication": "2024 Jun 15",
+                "meta_volume": "10",
+                "meta_issue": "11",
+                "meta_pages": "e32764",
+                "score": 252.2938,
+                "text_hl": "@CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ enhancement strategy under precise fertilization in @SPECIES_4555 @@@foxtail millet@@@ rhizosphere",
+                "citations": {
+                    "NLM": "Wang X, Wu G, Wang Y, Lu M, Guo Y, Yin W, Sun C, Chen Y, Yin X. Selenium enhancement strategy under precise fertilization in foxtail millet rhizosphere Heliyon. 2024 Jun 15;10(11):e32764. PMID: 38912508",
+                    "BibTeX": "@article{38912508, title={Selenium enhancement strategy under precise fertilization in foxtail millet rhizosphere}, author={Wang X and Wu G and Wang Y and Lu M and Guo Y and Yin W and Sun C and Chen Y and Yin X}, journal={Heliyon}, volume={10}, number={11}, pages={e32764}}"
+                }
+            },
+            {
+                "_id": "36699906",
+                "pmid": 36699906,
+                "pmcid": "PMC9869146",
+                "title": "Association of habitually low intake of dietary selenium with new-onset stroke: A retrospective cohort study (2004-2015 China Health and Nutrition Survey)",
+                "journal": "Front Public Health",
+                "authors": [
+                    "Zhang H",
+                    "Qiu H",
+                    "Wang S",
+                    "Zhang Y"
+                ],
+                "date": "2023-01-09T00:00:00Z",
+                "doi": "10.3389/fpubh.2022.1115908",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "1115908",
+                "score": 252.09206,
+                "text_hl": "Assessments of dietary @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ intake",
+                "citations": {
+                    "NLM": "Zhang H, Qiu H, Wang S, Zhang Y. Association of habitually low intake of dietary selenium with new-onset stroke: A retrospective cohort study (2004-2015 China Health and Nutrition Survey) Front Public Health. 2022;10():1115908. PMID: 36699906",
+                    "BibTeX": "@article{36699906, title={Association of habitually low intake of dietary selenium with new-onset stroke: A retrospective cohort study (2004-2015 China Health and Nutrition Survey)}, author={Zhang H and Qiu H and Wang S and Zhang Y}, journal={Front Public Health}, volume={10}, pages={1115908}}"
+                }
+            },
+            {
+                "_id": "38140488",
+                "pmid": 38140488,
+                "pmcid": "PMC10747177",
+                "title": "Nitrogen Application Can Optimize Form of Selenium in Soil in Selenium-Rich Areas to Affect Selenium Absorption and Accumulation in Black Wheat",
+                "journal": "Plants (Basel)",
+                "authors": [
+                    "Kong W",
+                    "Huo R",
+                    "Lu Y",
+                    "Fan Z",
+                    "Yue R",
+                    "Ren A",
+                    "Li L",
+                    "Ding P",
+                    "Ren Y",
+                    "Gao Z",
+                    "Sun M"
+                ],
+                "date": "2023-12-14T00:00:00Z",
+                "doi": "10.3390/plants12244160",
+                "meta_date_publication": "2023 Dec 14",
+                "meta_volume": "12",
+                "meta_issue": "24",
+                "meta_pages": "",
+                "score": 251.9555,
+                "text_hl": "@CHEMICAL_Nitrogen @CHEMICAL_MESH:D009584 @@@Nitrogen@@@ Application Can Optimize Form of @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ in Soil in @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@-Rich Areas to Affect @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>Selenium</m>@@@ Absorption and Accumulation in Black Wheat",
+                "citations": {
+                    "NLM": "Kong W, Huo R, Lu Y, Fan Z, Yue R, Ren A, Li L, Ding P, Ren Y, Gao Z, Sun M. Nitrogen Application Can Optimize Form of Selenium in Soil in Selenium-Rich Areas to Affect Selenium Absorption and Accumulation in Black Wheat Plants (Basel). 2023 Dec 14;12(24):. PMID: 38140488",
+                    "BibTeX": "@article{38140488, title={Nitrogen Application Can Optimize Form of Selenium in Soil in Selenium-Rich Areas to Affect Selenium Absorption and Accumulation in Black Wheat}, author={Kong W and Huo R and Lu Y and Fan Z and Yue R and Ren A and Li L and Ding P and Ren Y and Gao Z and Sun M}, journal={Plants (Basel)}, volume={12}, number={24}}"
+                }
+            },
+            {
+                "_id": "37484993",
+                "pmid": 37484993,
+                "pmcid": "PMC10362088",
+                "title": "Advances in selenium supplementation: From selenium-enriched yeast to potential selenium-enriched insects, and selenium nanoparticles",
+                "journal": "Anim Nutr",
+                "authors": [
+                    "Ferrari L",
+                    "Cattaneo DMIR",
+                    "Abbate R",
+                    "Manoni M",
+                    "Ottoboni M",
+                    "Luciano A",
+                    "von Holst C",
+                    "Pinotti L"
+                ],
+                "date": "2023-05-20T00:00:00Z",
+                "doi": "10.1016/j.aninu.2023.05.002",
+                "meta_date_publication": "2023 Sep",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "193-203",
+                "score": 251.89748,
+                "text_hl": "Advances in @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ supplementation: From @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@-enriched @SPECIES_4932 @@@yeast@@@ to potential @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@-enriched insects, and @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ nanoparticles",
+                "citations": {
+                    "NLM": "Ferrari L, Cattaneo DMIR, Abbate R, Manoni M, Ottoboni M, Luciano A, von Holst C, Pinotti L. Advances in selenium supplementation: From selenium-enriched yeast to potential selenium-enriched insects, and selenium nanoparticles Anim Nutr. 2023 Sep;14():193-203. PMID: 37484993",
+                    "BibTeX": "@article{37484993, title={Advances in selenium supplementation: From selenium-enriched yeast to potential selenium-enriched insects, and selenium nanoparticles}, author={Ferrari L and Cattaneo DMIR and Abbate R and Manoni M and Ottoboni M and Luciano A and von Holst C and Pinotti L}, journal={Anim Nutr}, volume={14}, pages={193-203}}"
+                }
+            },
+            {
+                "_id": "36083522",
+                "pmid": 36083522,
+                "pmcid": "PMC9899741",
+                "title": "First review on the selenium status in Germany covering the last 50 years and on the selenium content of selected food items",
+                "journal": "Eur J Nutr",
+                "authors": [
+                    "Liaskos M",
+                    "Fark N",
+                    "Ferrario P",
+                    "Engelbert AK",
+                    "Merz B",
+                    "Hartmann B",
+                    "Watzl B"
+                ],
+                "date": "2023-02-01T00:00:00Z",
+                "doi": "10.1007/s00394-022-02990-0",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "62",
+                "meta_issue": "1",
+                "meta_pages": "71-82",
+                "score": 251.81192,
+                "text_hl": "First review on the @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ status in Germany covering the last 50 years and on the @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ content of selected food items",
+                "citations": {
+                    "NLM": "Liaskos M, Fark N, Ferrario P, Engelbert AK, Merz B, Hartmann B, Watzl B. First review on the selenium status in Germany covering the last 50 years and on the selenium content of selected food items Eur J Nutr. 2023 Feb;62(1):71-82. PMID: 36083522",
+                    "BibTeX": "@article{36083522, title={First review on the selenium status in Germany covering the last 50 years and on the selenium content of selected food items}, author={Liaskos M and Fark N and Ferrario P and Engelbert AK and Merz B and Hartmann B and Watzl B}, journal={Eur J Nutr}, volume={62}, number={1}, pages={71-82}}"
+                }
+            },
+            {
+                "_id": "37407020",
+                "pmid": 37407020,
+                "pmcid": "PMC10322231",
+                "title": "The association between selenium and bone health: a meta-analysis",
+                "journal": "Bone Joint Res",
+                "authors": [
+                    "Xie H",
+                    "Wang N",
+                    "He H",
+                    "Yang Z",
+                    "Wu J",
+                    "Yang T",
+                    "Wang Y"
+                ],
+                "date": "2023-07-06T00:00:00Z",
+                "doi": "10.1302/2046-3758.127.BJR-2022-0420.R1",
+                "meta_date_publication": "2023 Jul 6",
+                "meta_volume": "12",
+                "meta_issue": "7",
+                "meta_pages": "423-432",
+                "score": 251.5473,
+                "text_hl": "The association between @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ and bone health: a meta-analysis",
+                "citations": {
+                    "NLM": "Xie H, Wang N, He H, Yang Z, Wu J, Yang T, Wang Y. The association between selenium and bone health: a meta-analysis Bone Joint Res. 2023 Jul 6;12(7):423-432. PMID: 37407020",
+                    "BibTeX": "@article{37407020, title={The association between selenium and bone health: a meta-analysis}, author={Xie H and Wang N and He H and Yang Z and Wu J and Yang T and Wang Y}, journal={Bone Joint Res}, volume={12}, number={7}, pages={423-432}}"
+                }
+            },
+            {
+                "_id": "35711534",
+                "pmid": 35711534,
+                "pmcid": "PMC9196882",
+                "title": "Novel Strategies for Assessing Associations Between Selenium Biomarkers and Cardiometabolic Risk Factors: Concentration, Visit-to-Visit Variability, or Individual Mean? Evidence From a Repeated-Measures Study of Older Adults With High Selenium",
+                "journal": "Front Nutr",
+                "authors": [
+                    "Li A",
+                    "Zhou Q",
+                    "Mei Y",
+                    "Zhao J",
+                    "Zhao M",
+                    "Xu J",
+                    "Ge X",
+                    "Xu Q"
+                ],
+                "date": "2022-05-30T00:00:00Z",
+                "doi": "10.3389/fnut.2022.838613",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "838613",
+                "score": 251.54309,
+                "text_hl": "Whole blood @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ and urinary @CHEMICAL_Selenium @CHEMICAL_MESH:D012643 @@@<m>selenium</m>@@@ concentrations were measured. ",
+                "citations": {
+                    "NLM": "Li A, Zhou Q, Mei Y, Zhao J, Zhao M, Xu J, Ge X, Xu Q. Novel Strategies for Assessing Associations Between Selenium Biomarkers and Cardiometabolic Risk Factors: Concentration, Visit-to-Visit Variability, or Individual Mean? Evidence From a Repeated-Measures Study of Older Adults With High Selenium Front Nutr. 2022;9():838613. PMID: 35711534",
+                    "BibTeX": "@article{35711534, title={Novel Strategies for Assessing Associations Between Selenium Biomarkers and Cardiometabolic Risk Factors: Concentration, Visit-to-Visit Variability, or Individual Mean? Evidence From a Repeated-Measures Study of Older Adults With High Selenium}, author={Li A and Zhou Q and Mei Y and Zhao J and Zhao M and Xu J and Ge X and Xu Q}, journal={Front Nutr}, volume={9}, pages={838613}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 2536
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2218
+                    },
+                    {
+                        "name": "Biol Trace Elem Res",
+                        "type": "int",
+                        "value": 2032
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2001
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1777
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 87216
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 16692
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1499
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 672
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 556
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 8735
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 8696
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 7279
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6838
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 6639
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5657
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 4211
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3461
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3049
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2888
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2699
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2440
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2313
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2092
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1846
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1530
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1338
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1117
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1060
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 933
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 822
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 780
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 769
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 637
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 615
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 608
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 578
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 493
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 472
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 465
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 458
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 447
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 405
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 401
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 389
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 386
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 384
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 384
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 379
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 361
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 337
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 298
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 290
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 211
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 204
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 174
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 172
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 154
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 76
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1936",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1938",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1925",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1933",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1939",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1923",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1937",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1942",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1909",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1912",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1919",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1926",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1927",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1940",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1941",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 88787,
+        "total_pages": 8879
+    }
+}

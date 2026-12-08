@@ -1,0 +1,655 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=social+isolation&page=1",
+    "retrieved_at": "2026-12-08T01:30:47.182200+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41620309",
+                "pmid": 41620309,
+                "title": "You Just Don't Get It! Social Isolation, Loneliness, and Social Cognition.",
+                "journal": "Am J Geriatr Psychiatry",
+                "authors": [
+                    "Blazer DG"
+                ],
+                "date": "2026-01-01T00:00:00Z",
+                "doi": "10.1016/j.jagp.2025.12.013",
+                "meta_date_publication": "2026 Jan 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 272.58875,
+                "text_hl": "You Just Don't Get It! <m>Social</m> <m>Isolation</m>, Loneliness, and <m>Social</m> Cognition.",
+                "citations": {
+                    "NLM": "Blazer DG. You Just Don't Get It! Social Isolation, Loneliness, and Social Cognition. Am J Geriatr Psychiatry. 2026 Jan 1;():. PMID: 41620309",
+                    "BibTeX": "@article{41620309, title={You Just Don't Get It! Social Isolation, Loneliness, and Social Cognition.}, author={Blazer DG}, journal={Am J Geriatr Psychiatry}}"
+                }
+            },
+            {
+                "_id": "39935264",
+                "pmid": 39935264,
+                "title": "[Childhood Social Isolation and Social Brain Development].",
+                "journal": "Brain Nerve",
+                "authors": [
+                    "Kawatake-Kuno A",
+                    "Morishita H"
+                ],
+                "date": "2025-02-01T00:00:00Z",
+                "doi": "10.11477/mf.188160960770020155",
+                "meta_date_publication": "2025 Feb",
+                "meta_volume": "77",
+                "meta_issue": "2",
+                "meta_pages": "155-160",
+                "score": 272.34674,
+                "text_hl": "[Childhood <m>Social</m> <m>Isolation</m> and <m>Social</m> Brain Development].",
+                "citations": {
+                    "NLM": "Kawatake-Kuno A, Morishita H. [Childhood Social Isolation and Social Brain Development]. Brain Nerve. 2025 Feb;77(2):155-160. PMID: 39935264",
+                    "BibTeX": "@article{39935264, title={[Childhood Social Isolation and Social Brain Development].}, author={Kawatake-Kuno A and Morishita H}, journal={Brain Nerve}, volume={77}, number={2}, pages={155-160}}"
+                }
+            },
+            {
+                "_id": "37342271",
+                "pmid": 37342271,
+                "pmcid": "PMC10278941",
+                "title": "Prevention of the social isolation of older persons: the impact of community environmental satisfaction on social isolation",
+                "journal": "Front Public Health",
+                "authors": [
+                    "Ma S",
+                    "Lou G",
+                    "Duan Y"
+                ],
+                "date": "2023-06-05T00:00:00Z",
+                "doi": "10.3389/fpubh.2023.1177483",
+                "meta_date_publication": "2023",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "1177483",
+                "score": 272.15222,
+                "text_hl": "Prevention of the <m>social</m> <m>isolation</m> of older persons: the impact of community environmental satisfaction on <m>social</m> <m>isolation</m>",
+                "citations": {
+                    "NLM": "Ma S, Lou G, Duan Y. Prevention of the social isolation of older persons: the impact of community environmental satisfaction on social isolation Front Public Health. 2023;11():1177483. PMID: 37342271",
+                    "BibTeX": "@article{37342271, title={Prevention of the social isolation of older persons: the impact of community environmental satisfaction on social isolation}, author={Ma S and Lou G and Duan Y}, journal={Front Public Health}, volume={11}, pages={1177483}}"
+                }
+            },
+            {
+                "_id": "41006987",
+                "pmid": 41006987,
+                "title": "Social Isolation in Turkish Adolescents: Translation, Cross-Cultural Adaptation, and Validation of the Social Isolation Questionnaire.",
+                "journal": "Children (Basel)",
+                "authors": [
+                    "\u00c7evik \u00d6zdemir HN",
+                    "Ayran G"
+                ],
+                "date": "2025-08-26T00:00:00Z",
+                "doi": "10.3390/children12091122",
+                "meta_date_publication": "2025 Aug 26",
+                "meta_volume": "12",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 270.61002,
+                "text_hl": "<m>Social</m> <m>Isolation</m> in Turkish Adolescents: Translation, Cross-Cultural Adaptation, and Validation of the <m>Social</m> <m>Isolation</m> Questionnaire.",
+                "citations": {
+                    "NLM": "\u00c7evik \u00d6zdemir HN, Ayran G. Social Isolation in Turkish Adolescents: Translation, Cross-Cultural Adaptation, and Validation of the Social Isolation Questionnaire. Children (Basel). 2025 Aug 26;12(9):. PMID: 41006987",
+                    "BibTeX": "@article{41006987, title={Social Isolation in Turkish Adolescents: Translation, Cross-Cultural Adaptation, and Validation of the Social Isolation Questionnaire.}, author={\u00c7evik \u00d6zdemir HN and Ayran G}, journal={Children (Basel)}, volume={12}, number={9}}"
+                }
+            },
+            {
+                "_id": "35728529",
+                "pmid": 35728529,
+                "title": "Neuroscience: The sting of social isolation.",
+                "journal": "Curr Biol",
+                "authors": [
+                    "Grammer J",
+                    "Zelikowsky M"
+                ],
+                "date": "2022-06-20T00:00:00Z",
+                "doi": "10.1016/j.cub.2022.05.036",
+                "meta_date_publication": "2022 Jun 20",
+                "meta_volume": "32",
+                "meta_issue": "12",
+                "meta_pages": "R572-R574",
+                "score": 270.3274,
+                "text_hl": "Neuroscience: The sting of <m>social</m> <m>isolation</m>.",
+                "citations": {
+                    "NLM": "Grammer J, Zelikowsky M. Neuroscience: The sting of social isolation. Curr Biol. 2022 Jun 20;32(12):R572-R574. PMID: 35728529",
+                    "BibTeX": "@article{35728529, title={Neuroscience: The sting of social isolation.}, author={Grammer J and Zelikowsky M}, journal={Curr Biol}, volume={32}, number={12}, pages={R572-R574}}"
+                }
+            },
+            {
+                "_id": "39127540",
+                "pmid": 39127540,
+                "title": "Social isolation and loneliness in laryngectomees.",
+                "journal": "Eur Ann Otorhinolaryngol Head Neck Dis",
+                "authors": [
+                    "Brook I"
+                ],
+                "date": "2024-08-09T00:00:00Z",
+                "doi": "10.1016/j.anorl.2024.07.006",
+                "meta_date_publication": "2024 Aug 9",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 270.22687,
+                "text_hl": "<m>Social</m> <m>isolation</m> and loneliness in laryngectomees.",
+                "citations": {
+                    "NLM": "Brook I. Social isolation and loneliness in laryngectomees. Eur Ann Otorhinolaryngol Head Neck Dis. 2024 Aug 9;():. PMID: 39127540",
+                    "BibTeX": "@article{39127540, title={Social isolation and loneliness in laryngectomees.}, author={Brook I}, journal={Eur Ann Otorhinolaryngol Head Neck Dis}}"
+                }
+            },
+            {
+                "_id": "35676092",
+                "pmid": 35676092,
+                "title": "The Cognitive Costs of Social Isolation.",
+                "journal": "Neurology",
+                "authors": [
+                    "Whalley L"
+                ],
+                "date": "2022-06-08T00:00:00Z",
+                "doi": "10.1212/WNL.0000000000200813",
+                "meta_date_publication": "2022 Jun 8",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 270.22314,
+                "text_hl": "The Cognitive Costs of <m>Social</m> <m>Isolation</m>.",
+                "citations": {
+                    "NLM": "Whalley L. The Cognitive Costs of Social Isolation. Neurology. 2022 Jun 8;():. PMID: 35676092",
+                    "BibTeX": "@article{35676092, title={The Cognitive Costs of Social Isolation.}, author={Whalley L}, journal={Neurology}}"
+                }
+            },
+            {
+                "_id": "37934514",
+                "pmid": 37934514,
+                "title": "Strategies to Address Social Isolation.",
+                "journal": "Rehabil Nurs",
+                "authors": [
+                    "Larsen PD"
+                ],
+                "date": "2023-11-01T00:00:00Z",
+                "doi": "10.1097/RNJ.0000000000000436",
+                "meta_date_publication": "2023 Nov-Dec 01",
+                "meta_volume": "48",
+                "meta_issue": "6",
+                "meta_pages": "181-182",
+                "score": 270.179,
+                "text_hl": "Strategies to Address <m>Social</m> <m>Isolation</m>.",
+                "citations": {
+                    "NLM": "Larsen PD. Strategies to Address Social Isolation. Rehabil Nurs. 2023 Nov-Dec 01;48(6):181-182. PMID: 37934514",
+                    "BibTeX": "@article{37934514, title={Strategies to Address Social Isolation.}, author={Larsen PD}, journal={Rehabil Nurs}, volume={48}, number={6}, pages={181-182}}"
+                }
+            },
+            {
+                "_id": "38479978",
+                "pmid": 38479978,
+                "title": "From Social Isolation to Social Justice: The Neuroscience of Solitary Confinement.",
+                "journal": "Biol Psychiatry",
+                "authors": [
+                    "Danzig A",
+                    "Novick AM",
+                    "Chang WL",
+                    "Ross DA"
+                ],
+                "date": "2024-04-01T00:00:00Z",
+                "doi": "10.1016/j.biopsych.2024.01.017",
+                "meta_date_publication": "2024 Apr 1",
+                "meta_volume": "95",
+                "meta_issue": "7",
+                "meta_pages": "e13-e15",
+                "score": 270.1786,
+                "text_hl": "From <m>Social</m> <m>Isolation</m> to <m>Social</m> Justice: The Neuroscience of Solitary Confinement.",
+                "citations": {
+                    "NLM": "Danzig A, Novick AM, Chang WL, Ross DA. From Social Isolation to Social Justice: The Neuroscience of Solitary Confinement. Biol Psychiatry. 2024 Apr 1;95(7):e13-e15. PMID: 38479978",
+                    "BibTeX": "@article{38479978, title={From Social Isolation to Social Justice: The Neuroscience of Solitary Confinement.}, author={Danzig A and Novick AM and Chang WL and Ross DA}, journal={Biol Psychiatry}, volume={95}, number={7}, pages={e13-e15}}"
+                }
+            },
+            {
+                "_id": "32873902",
+                "pmid": 32873902,
+                "title": "A prefrontal social circuit vulnerable to juvenile social isolation.",
+                "journal": "Neuropsychopharmacology",
+                "authors": [
+                    "Morishita H"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1038/s41386-020-00821-6",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "46",
+                "meta_issue": "1",
+                "meta_pages": "229-230",
+                "score": 270.14365,
+                "text_hl": "A prefrontal <m>social</m> circuit vulnerable to juvenile <m>social</m> <m>isolation</m>.",
+                "citations": {
+                    "NLM": "Morishita H. A prefrontal social circuit vulnerable to juvenile social isolation. Neuropsychopharmacology. 2021 Jan;46(1):229-230. PMID: 32873902",
+                    "BibTeX": "@article{32873902, title={A prefrontal social circuit vulnerable to juvenile social isolation.}, author={Morishita H}, journal={Neuropsychopharmacology}, volume={46}, number={1}, pages={229-230}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 10533
+                    },
+                    {
+                        "name": "Int J Environ Res Public Health",
+                        "type": "int",
+                        "value": 7974
+                    },
+                    {
+                        "name": "Front Psychol",
+                        "type": "int",
+                        "value": 5373
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 5272
+                    },
+                    {
+                        "name": "Front Public Health",
+                        "type": "int",
+                        "value": 3553
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 212607
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 29127
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 2843
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 2583
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1899
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 36185
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 31783
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 30010
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 21421
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 20642
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 19695
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 9095
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 7577
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 6175
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 5945
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 5622
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 4648
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 4139
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3386
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2659
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1995
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1430
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1096
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 846
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 644
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 581
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 454
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 397
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 286
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 221
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 219
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 200
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 156
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 152
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 124
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 100
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 94
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 219465,
+        "total_pages": 21947
+    }
+}

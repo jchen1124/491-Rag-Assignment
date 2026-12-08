@@ -1,0 +1,381 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=spesolimab+AND+IL-17&page=1",
+    "retrieved_at": "2026-12-08T01:30:53.207386+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36418672",
+                "pmid": 36418672,
+                "pmcid": "PMC9744699",
+                "title": "Spesolimab: First Approval",
+                "journal": "Drugs",
+                "authors": [
+                    "Blair HA"
+                ],
+                "date": "2022-11-01T00:00:00Z",
+                "doi": "10.1007/s40265-022-01801-4",
+                "meta_date_publication": "2022 Nov",
+                "meta_volume": "82",
+                "meta_issue": "17",
+                "meta_pages": "1681-1686",
+                "score": 309.6896,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ is a humanized monoclonal immunoglobulin (Ig) G1 antibody that binds specifically to the @GENE_IL1RL2 @GENE_8808 @@@<m>IL</m>-36 receptor@@@ (@GENE_IL1RL2 @GENE_8808 @@@<m>IL</m>-36R@@@). ",
+                "citations": {
+                    "NLM": "Blair HA. Spesolimab: First Approval Drugs. 2022 Nov;82(17):1681-1686. PMID: 36418672",
+                    "BibTeX": "@article{36418672, title={Spesolimab: First Approval}, author={Blair HA}, journal={Drugs}, volume={82}, number={17}, pages={1681-1686}}"
+                }
+            },
+            {
+                "_id": "36208408",
+                "pmid": 36208408,
+                "pmcid": "PMC9674804",
+                "title": "Commentary on a Clinical Trial of Spesolimab, a Humanized Anti-interleukin-36 Receptor Monoclonal Antibody, in Generalized Pustular Psoriasis",
+                "journal": "Dermatol Ther (Heidelb)",
+                "authors": [
+                    "Shao S",
+                    "Wang G"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.1007/s13555-022-00830-x",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "12",
+                "meta_issue": "12",
+                "meta_pages": "2627-2635",
+                "score": 301.1236,
+                "text_hl": "...@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@/<m>IL</m>-<m>17</m> Receptor (@GENE_IL17RA @GENE_23765 @@@<m>IL</m>-17R@@@) Inhibitors",
+                "citations": {
+                    "NLM": "Shao S, Wang G. Commentary on a Clinical Trial of Spesolimab, a Humanized Anti-interleukin-36 Receptor Monoclonal Antibody, in Generalized Pustular Psoriasis Dermatol Ther (Heidelb). 2022 Dec;12(12):2627-2635. PMID: 36208408",
+                    "BibTeX": "@article{36208408, title={Commentary on a Clinical Trial of Spesolimab, a Humanized Anti-interleukin-36 Receptor Monoclonal Antibody, in Generalized Pustular Psoriasis}, author={Shao S and Wang G}, journal={Dermatol Ther (Heidelb)}, volume={12}, number={12}, pages={2627-2635}}"
+                }
+            },
+            {
+                "_id": "34440590",
+                "pmid": 34440590,
+                "pmcid": "PMC8402141",
+                "title": "Establishment of an Intradermal Ear Injection Model of IL-17A and IL-36gamma as a Tool to Investigate the Psoriatic Cytokine Network",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Kluwig D",
+                    "Huth S",
+                    "Abdallah AT",
+                    "Pfaff CM",
+                    "Fietkau K",
+                    "Huth L",
+                    "Marquardt Y",
+                    "Baron JM",
+                    "L\u00fcscher B"
+                ],
+                "date": "2021-08-19T00:00:00Z",
+                "doi": "10.3390/life11080846",
+                "meta_date_publication": "2021 Aug 19",
+                "meta_volume": "11",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 294.9179,
+                "text_hl": "In addition to @GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@, @GENE_IL23A @GENE_83430 @@@<m>IL</m>-23@@@ is also involved in @DISEASE_Psoriasis @DISEASE_MESH:D011565 @@@psoriasis@@@. ",
+                "citations": {
+                    "NLM": "Kluwig D, Huth S, Abdallah AT, Pfaff CM, Fietkau K, Huth L, Marquardt Y, Baron JM, L\u00fcscher B. Establishment of an Intradermal Ear Injection Model of IL-17A and IL-36gamma as a Tool to Investigate the Psoriatic Cytokine Network Life (Basel). 2021 Aug 19;11(8):. PMID: 34440590",
+                    "BibTeX": "@article{34440590, title={Establishment of an Intradermal Ear Injection Model of IL-17A and IL-36gamma as a Tool to Investigate the Psoriatic Cytokine Network}, author={Kluwig D and Huth S and Abdallah AT and Pfaff CM and Fietkau K and Huth L and Marquardt Y and Baron JM and L\u00fcscher B}, journal={Life (Basel)}, volume={11}, number={8}}"
+                }
+            },
+            {
+                "_id": "33919434",
+                "pmid": 33919434,
+                "pmcid": "PMC8122427",
+                "title": "Exploring the Role of IL-36 Cytokines as a New Target in Psoriatic Disease",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Iznardo H",
+                    "Puig L"
+                ],
+                "date": "2021-04-21T00:00:00Z",
+                "doi": "10.3390/ijms22094344",
+                "meta_date_publication": "2021 Apr 21",
+                "meta_volume": "22",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 292.98724,
+                "text_hl": "In turn, monocytes increase the release of @GENE_IL23A @GENE_51561 @@@<m>IL</m>-23@@@, promoting the polarization of @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@/@GENE_IL22 @GENE_50616 @@@<m>IL</m>-22@@@-expressing lymphocytes. ",
+                "citations": {
+                    "NLM": "Iznardo H, Puig L. Exploring the Role of IL-36 Cytokines as a New Target in Psoriatic Disease Int J Mol Sci. 2021 Apr 21;22(9):. PMID: 33919434",
+                    "BibTeX": "@article{33919434, title={Exploring the Role of IL-36 Cytokines as a New Target in Psoriatic Disease}, author={Iznardo H and Puig L}, journal={Int J Mol Sci}, volume={22}, number={9}}"
+                }
+            },
+            {
+                "_id": "40260260",
+                "pmid": 40260260,
+                "pmcid": "PMC12009905",
+                "title": "Case Report: Spesolimab for pyoderma gangrenosum in an undifferentiated oligoarthritis patient receiving anti-IL-17 therapy",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Xin W",
+                    "Gu L",
+                    "Du F",
+                    "Li T",
+                    "Ye S"
+                ],
+                "date": "2025-04-07T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1581996",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1581996",
+                "score": 289.2534,
+                "text_hl": "Case Report: @CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ for @DISEASE_Pyoderma_Gangrenosum @DISEASE_MESH:D017511 @@@pyoderma gangrenosum@@@ in an undifferentiated @DISEASE_Arthritis @DISEASE_MESH:D001168 @@@oligoarthritis@@@ @SPECIES_9606 @@@patient@@@ receiving anti-@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ therapy",
+                "citations": {
+                    "NLM": "Xin W, Gu L, Du F, Li T, Ye S. Case Report: Spesolimab for pyoderma gangrenosum in an undifferentiated oligoarthritis patient receiving anti-IL-17 therapy Front Immunol. 2025;16():1581996. PMID: 40260260",
+                    "BibTeX": "@article{40260260, title={Case Report: Spesolimab for pyoderma gangrenosum in an undifferentiated oligoarthritis patient receiving anti-IL-17 therapy}, author={Xin W and Gu L and Du F and Li T and Ye S}, journal={Front Immunol}, volume={16}, pages={1581996}}"
+                }
+            },
+            {
+                "_id": "38505140",
+                "pmid": 38505140,
+                "pmcid": "PMC10950078",
+                "title": "Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date",
+                "journal": "Psoriasis (Auckl)",
+                "authors": [
+                    "Rega F",
+                    "Trovato F",
+                    "Bortone G",
+                    "Pellacani G",
+                    "Richetta AG",
+                    "Dattola A"
+                ],
+                "date": "2024-03-15T00:00:00Z",
+                "doi": "10.2147/PTT.S393978",
+                "meta_date_publication": "2024",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "23-27",
+                "score": 287.52588,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ represents the first real therapeutic strategy targeting the <m>IL</m>-36 pathway, crucial in @DISEASE_Psoriasis @DISEASE_MESH:D011565 @@@GPP@@@. ",
+                "citations": {
+                    "NLM": "Rega F, Trovato F, Bortone G, Pellacani G, Richetta AG, Dattola A. Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date Psoriasis (Auckl). 2024;14():23-27. PMID: 38505140",
+                    "BibTeX": "@article{38505140, title={Therapeutic Potential of Spesolimab-Sbzo in the Management of Generalized Pustular Psoriasis Flares in Adults: Evidence to Date}, author={Rega F and Trovato F and Bortone G and Pellacani G and Richetta AG and Dattola A}, journal={Psoriasis (Auckl)}, volume={14}, pages={23-27}}"
+                }
+            },
+            {
+                "_id": "39928095",
+                "pmid": 39928095,
+                "pmcid": "PMC11832866",
+                "title": "Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions",
+                "journal": "Dermatol Ther (Heidelb)",
+                "authors": [
+                    "Gordon KB",
+                    "Tada Y",
+                    "Anadkat MJ",
+                    "Choon SE",
+                    "Elewski B",
+                    "Barker JN",
+                    "Mostaghimi A",
+                    "Eyerich K",
+                    "Tang M",
+                    "Haeufel T",
+                    "Thoma C",
+                    "Tha\u00e7i D"
+                ],
+                "date": "2025-02-10T00:00:00Z",
+                "doi": "10.1007/s13555-024-01325-7",
+                "meta_date_publication": "2025 Feb 10",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 280.36252,
+                "text_hl": "Why carry out this study?\t \t<m>Spesolimab</m> is a monoclonal antibody targeting the interleukin-36 (<m>IL</m>-36) receptor, approved for the treatment of generalised pustular psoriasis (GPP).\t \t",
+                "citations": {
+                    "NLM": "Gordon KB, Tada Y, Anadkat MJ, Choon SE, Elewski B, Barker JN, Mostaghimi A, Eyerich K, Tang M, Haeufel T, Thoma C, Tha\u00e7i D. Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions Dermatol Ther (Heidelb). 2025 Feb 10;():. PMID: 39928095",
+                    "BibTeX": "@article{39928095, title={Analysis of Predefined Safety Events Across Spesolimab Trials in Dermatological and Non-Dermatological Conditions}, author={Gordon KB and Tada Y and Anadkat MJ and Choon SE and Elewski B and Barker JN and Mostaghimi A and Eyerich K and Tang M and Haeufel T and Thoma C and Tha\u00e7i D}, journal={Dermatol Ther (Heidelb)}}"
+                }
+            },
+            {
+                "_id": "39004117",
+                "pmid": 39004117,
+                "title": "Spesolimab Reduces Inflammation in Generalized Pustular Psoriasis: Molecular Characterisation of Flare Treatment in EFFISAYIL  1.",
+                "journal": "J Invest Dermatol",
+                "authors": [
+                    "Farag A",
+                    "Visvanathan S",
+                    "Bachelez H",
+                    "Morita A",
+                    "Lebwohl MG",
+                    "Barker JN",
+                    "Choon SE",
+                    "Burden AD",
+                    "Tsai TF",
+                    "Leparc G",
+                    "Delic D",
+                    "Lang B",
+                    "Thoma C",
+                    "Krueger JG"
+                ],
+                "date": "2024-07-12T00:00:00Z",
+                "doi": "10.1016/j.jid.2024.05.034",
+                "meta_date_publication": "2024 Jul 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 279.67392,
+                "text_hl": "At the systemic level, reductions in serum biomarkers of inflammation (@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@, @GENE_CXCL8 @GENE_3576 @@@<m>IL</m>-8@@@, @GENE_IL6 @GENE_3569 @@@<m>IL</m>-6@@@) were sustained until 12 weeks post-@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>spesolimab</m>@@@ treatment. ",
+                "citations": {
+                    "NLM": "Farag A, Visvanathan S, Bachelez H, Morita A, Lebwohl MG, Barker JN, Choon SE, Burden AD, Tsai TF, Leparc G, Delic D, Lang B, Thoma C, Krueger JG. Spesolimab Reduces Inflammation in Generalized Pustular Psoriasis: Molecular Characterisation of Flare Treatment in EFFISAYIL  1. J Invest Dermatol. 2024 Jul 12;():. PMID: 39004117",
+                    "BibTeX": "@article{39004117, title={Spesolimab Reduces Inflammation in Generalized Pustular Psoriasis: Molecular Characterisation of Flare Treatment in EFFISAYIL  1.}, author={Farag A and Visvanathan S and Bachelez H and Morita A and Lebwohl MG and Barker JN and Choon SE and Burden AD and Tsai TF and Leparc G and Delic D and Lang B and Thoma C and Krueger JG}, journal={J Invest Dermatol}}"
+                }
+            },
+            {
+                "_id": "39882245",
+                "pmid": 39882245,
+                "pmcid": "PMC11774742",
+                "title": "Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Zheng J",
+                    "Ding Y",
+                    "Shi Y",
+                    "Yi X"
+                ],
+                "date": "2025-01-15T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1440102",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1440102",
+                "score": 276.2658,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@ is a first-in-class humanized monoclonal antibody that binds specifically to the @GENE_IL1RL2 @GENE_8808 @@@<m>IL</m>-36 receptor@@@ to antagonize <m>IL</m>-36 signaling and inhibit the downstream activation of proinflammatory and profibrotic pathways. ",
+                "citations": {
+                    "NLM": "Zheng J, Ding Y, Shi Y, Yi X. Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations Front Immunol. 2024;15():1440102. PMID: 39882245",
+                    "BibTeX": "@article{39882245, title={Case report: Successful treatment with spesolimab of acrodermatitis continua of Hallopeau in an older patient without IL36RN mutations}, author={Zheng J and Ding Y and Shi Y and Yi X}, journal={Front Immunol}, volume={15}, pages={1440102}}"
+                }
+            },
+            {
+                "_id": "38464535",
+                "pmid": 38464535,
+                "pmcid": "PMC10920288",
+                "title": "Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Wen P",
+                    "Liu C",
+                    "Wang T",
+                    "Jiang X",
+                    "Wang P",
+                    "Wang S"
+                ],
+                "date": "2024-02-23T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1338285",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1338285",
+                "score": 273.2884,
+                "text_hl": "@CHEMICAL_spesolimab @CHEMICAL_MESH:C000712973 @@@<m>Spesolimab</m>@@@, targeting <m>IL</m>-36R 2, effectively inhibits the activation of pathogenic <m>IL</m>-36 pathways and downstream inflammasome pathways. ",
+                "citations": {
+                    "NLM": "Wen P, Liu C, Wang T, Jiang X, Wang P, Wang S. Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report Front Immunol. 2024;15():1338285. PMID: 38464535",
+                    "BibTeX": "@article{38464535, title={Successful treatment of acrodermatitis continua of Hallopeau coexisting with generalized pustular psoriasis with spesolimab: a case report}, author={Wen P and Liu C and Wang T and Jiang X and Wang P and Wang S}, journal={Front Immunol}, volume={15}, pages={1338285}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Dermatol Ther (Heidelb)",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "Clin Cosmet Investig Dermatol",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Biomedicines",
+                        "type": "int",
+                        "value": 7
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 220
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 144
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Comparative Study",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 6
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 230,
+        "total_pages": 23
+    }
+}

@@ -1,0 +1,469 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=Nacad&page=1",
+    "retrieved_at": "2026-12-08T01:30:52.040142+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34678309",
+                "pmid": 34678309,
+                "pmcid": "PMC8526121",
+                "title": "Whole Exome Sequencing Identifies a Rare Mutation in NACAD as a Possible Cause of COVID Orchitis in Brothers",
+                "journal": "Urology",
+                "authors": [
+                    "Reddy R",
+                    "Efimenko I",
+                    "Chertman W",
+                    "Kohn T",
+                    "Diaz P",
+                    "Seetharam D",
+                    "Khodamoradi K",
+                    "Kresch E",
+                    "Ramasamy R"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1016/j.urology.2021.09.021",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "159",
+                "meta_issue": "",
+                "meta_pages": "83-86",
+                "score": 267.5282,
+                "text_hl": "Whole Exome Sequencing Identifies a Rare Mutation in @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@ as a Possible Cause of @DISEASE_Orchitis @DISEASE_MESH:D009920 @@@COVID Orchitis@@@ in Brothers",
+                "citations": {
+                    "NLM": "Reddy R, Efimenko I, Chertman W, Kohn T, Diaz P, Seetharam D, Khodamoradi K, Kresch E, Ramasamy R. Whole Exome Sequencing Identifies a Rare Mutation in NACAD as a Possible Cause of COVID Orchitis in Brothers Urology. 2022 Jan;159():83-86. PMID: 34678309",
+                    "BibTeX": "@article{34678309, title={Whole Exome Sequencing Identifies a Rare Mutation in NACAD as a Possible Cause of COVID Orchitis in Brothers}, author={Reddy R and Efimenko I and Chertman W and Kohn T and Diaz P and Seetharam D and Khodamoradi K and Kresch E and Ramasamy R}, journal={Urology}, volume={159}, pages={83-86}}"
+                }
+            },
+            {
+                "_id": "41068978",
+                "pmid": 41068978,
+                "title": "Epigenetic and transcriptomic analysis revealed ceRNA regulatory network in glioblastoma multiforme.",
+                "journal": "Eur J Med Res",
+                "authors": [
+                    "Li Z",
+                    "Li Y",
+                    "Liang JZ",
+                    "Geng T",
+                    "Chen J",
+                    "Yuan Y",
+                    "Sui Y",
+                    "Zhang W",
+                    "Chen Q",
+                    "Tan G",
+                    "Shan Q"
+                ],
+                "date": "2025-10-09T00:00:00Z",
+                "doi": "10.1186/s40001-025-03020-5",
+                "meta_date_publication": "2025 Oct 9",
+                "meta_volume": "30",
+                "meta_issue": "1",
+                "meta_pages": "951",
+                "score": 252.10016,
+                "text_hl": "Furthermore, we identified @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@ as an independent prognostic factor for both @DISEASE_Glioblastoma @DISEASE_MESH:D005909 @@@GBM@@@ OS and DSS. ",
+                "citations": {
+                    "NLM": "Li Z, Li Y, Liang JZ, Geng T, Chen J, Yuan Y, Sui Y, Zhang W, Chen Q, Tan G, Shan Q. Epigenetic and transcriptomic analysis revealed ceRNA regulatory network in glioblastoma multiforme. Eur J Med Res. 2025 Oct 9;30(1):951. PMID: 41068978",
+                    "BibTeX": "@article{41068978, title={Epigenetic and transcriptomic analysis revealed ceRNA regulatory network in glioblastoma multiforme.}, author={Li Z and Li Y and Liang JZ and Geng T and Chen J and Yuan Y and Sui Y and Zhang W and Chen Q and Tan G and Shan Q}, journal={Eur J Med Res}, volume={30}, number={1}, pages={951}}"
+                }
+            },
+            {
+                "_id": "41911226",
+                "pmid": 41911226,
+                "pmcid": "PMC13035142",
+                "title": "Unraveling the toxicological impact of Bisphenol A exposure on dermatomyositis: An integration of network toxicology and machine learning approaches",
+                "journal": "PLoS One",
+                "authors": [
+                    "Cheng L",
+                    "Tang Z",
+                    "Li M",
+                    "Huang C"
+                ],
+                "date": "2026-03-30T00:00:00Z",
+                "doi": "10.1371/journal.pone.0344169",
+                "meta_date_publication": "2026",
+                "meta_volume": "21",
+                "meta_issue": "3",
+                "meta_pages": "e0344169",
+                "score": 251.07611,
+                "text_hl": "Intersection analysis revealed four key genes: @GENE_SAA1 @GENE_6288 @@@SAA1@@@, @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@, @GENE_SLC14A1 @GENE_6563 @@@SLC14A1@@@, and @GENE_MYBPH @GENE_4608 @@@MYBPH@@@. ",
+                "citations": {
+                    "NLM": "Cheng L, Tang Z, Li M, Huang C. Unraveling the toxicological impact of Bisphenol A exposure on dermatomyositis: An integration of network toxicology and machine learning approaches PLoS One. 2026;21(3):e0344169. PMID: 41911226",
+                    "BibTeX": "@article{41911226, title={Unraveling the toxicological impact of Bisphenol A exposure on dermatomyositis: An integration of network toxicology and machine learning approaches}, author={Cheng L and Tang Z and Li M and Huang C}, journal={PLoS One}, volume={21}, number={3}, pages={e0344169}}"
+                }
+            },
+            {
+                "_id": "39970938",
+                "pmid": 39970938,
+                "title": "Quantitative Proteome and Phosphoproteome Profiling across Three Cell Lines Revealed Potential Proteins Relevant to Nasopharyngeal Carcinoma Metastasis.",
+                "journal": "J Proteome Res",
+                "authors": [
+                    "Song J",
+                    "Shen Y",
+                    "Wu Z",
+                    "Huang L",
+                    "Deng Y",
+                    "Yu W",
+                    "Wang X",
+                    "Zhang X"
+                ],
+                "date": "2025-02-19T00:00:00Z",
+                "doi": "10.1021/acs.jproteome.4c01002",
+                "meta_date_publication": "2025 Feb 19",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 247.34888,
+                "text_hl": "Notably, @GENE_DNAJC15 @GENE_29103 @@@DNAJC15@@@ and @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@ are identified for the first time as novel @DISEASE_Neoplasm_Metastasis @DISEASE_MESH:D009362 @@@metastasis@@@-related proteins. ",
+                "citations": {
+                    "NLM": "Song J, Shen Y, Wu Z, Huang L, Deng Y, Yu W, Wang X, Zhang X. Quantitative Proteome and Phosphoproteome Profiling across Three Cell Lines Revealed Potential Proteins Relevant to Nasopharyngeal Carcinoma Metastasis. J Proteome Res. 2025 Feb 19;():. PMID: 39970938",
+                    "BibTeX": "@article{39970938, title={Quantitative Proteome and Phosphoproteome Profiling across Three Cell Lines Revealed Potential Proteins Relevant to Nasopharyngeal Carcinoma Metastasis.}, author={Song J and Shen Y and Wu Z and Huang L and Deng Y and Yu W and Wang X and Zhang X}, journal={J Proteome Res}}"
+                }
+            },
+            {
+                "_id": "35488064",
+                "pmid": 35488064,
+                "pmcid": "PMC9940658",
+                "title": "Genetic genealogy uncovers a founder deletion mutation in the Cerebral Cavernous Malformations 2 gene",
+                "journal": "Hum Genet",
+                "authors": [
+                    "Gallione CJ",
+                    "Detter MR",
+                    "Sheline A",
+                    "Christmas HM",
+                    "Lee C",
+                    "Marchuk DA"
+                ],
+                "date": "2022-11-01T00:00:00Z",
+                "doi": "10.1007/s00439-022-02458-5",
+                "meta_date_publication": "2022 Nov",
+                "meta_volume": "141",
+                "meta_issue": "11",
+                "meta_pages": "1761-1769",
+                "score": 245.35095,
+                "text_hl": "We also note that an entire gene, @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@, is included in the deletion but was not noted previously. ",
+                "citations": {
+                    "NLM": "Gallione CJ, Detter MR, Sheline A, Christmas HM, Lee C, Marchuk DA. Genetic genealogy uncovers a founder deletion mutation in the Cerebral Cavernous Malformations 2 gene Hum Genet. 2022 Nov;141(11):1761-1769. PMID: 35488064",
+                    "BibTeX": "@article{35488064, title={Genetic genealogy uncovers a founder deletion mutation in the Cerebral Cavernous Malformations 2 gene}, author={Gallione CJ and Detter MR and Sheline A and Christmas HM and Lee C and Marchuk DA}, journal={Hum Genet}, volume={141}, number={11}, pages={1761-1769}}"
+                }
+            },
+            {
+                "_id": "42599302",
+                "pmid": 42599302,
+                "title": "U-shaped fiber-optic biosensor with gold nanoparticle-assisted signal amplification for allergy-related biomarker detection.",
+                "journal": "Anal Bioanal Chem",
+                "authors": [
+                    "Tseng CH",
+                    "Chen LC",
+                    "Su LC",
+                    "Ho JA",
+                    "Chang YF"
+                ],
+                "date": "2026-08-14T00:00:00Z",
+                "doi": "10.1007/s00216-026-06740-7",
+                "meta_date_publication": "2026 Aug 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 236.96646,
+                "text_hl": "For detection of a surrogate @DISEASE_Drug_Hypersensitivity @DISEASE_MESH:D004342 @@@allergy@@@-related target (anti-@GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@ IgG) in a serum-containing surrogate matrix (5% horse serum in @CHEMICAL_Lead @CHEMICAL_MESH:D007854 @@@PBS@@@), the biosensor achieved a competitive limit of detection (LOD) of 16 pg/mL. ",
+                "citations": {
+                    "NLM": "Tseng CH, Chen LC, Su LC, Ho JA, Chang YF. U-shaped fiber-optic biosensor with gold nanoparticle-assisted signal amplification for allergy-related biomarker detection. Anal Bioanal Chem. 2026 Aug 14;():. PMID: 42599302",
+                    "BibTeX": "@article{42599302, title={U-shaped fiber-optic biosensor with gold nanoparticle-assisted signal amplification for allergy-related biomarker detection.}, author={Tseng CH and Chen LC and Su LC and Ho JA and Chang YF}, journal={Anal Bioanal Chem}}"
+                }
+            },
+            {
+                "_id": "36555281",
+                "pmid": 36555281,
+                "pmcid": "PMC9779250",
+                "title": "Cas9-Mediated Nanopore Sequencing Enables Precise Characterization of Structural Variants in CCM Genes",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Skowronek D",
+                    "Pilz RA",
+                    "Bonde L",
+                    "Schamuhn OJ",
+                    "Feldmann JL",
+                    "Hoffjan S",
+                    "Much CD",
+                    "Felbor U",
+                    "Rath M"
+                ],
+                "date": "2022-12-09T00:00:00Z",
+                "doi": "10.3390/ijms232415639",
+                "meta_date_publication": "2022 Dec 9",
+                "meta_volume": "23",
+                "meta_issue": "24",
+                "meta_pages": "",
+                "score": 233.05698,
+                "text_hl": "The Locus Reference Genomic (LRG) transcript (@GENE_CCM2 @GENE_83605 @@@CCM2@@@) and RefSeq transcript (@GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@) are shown (b).",
+                "citations": {
+                    "NLM": "Skowronek D, Pilz RA, Bonde L, Schamuhn OJ, Feldmann JL, Hoffjan S, Much CD, Felbor U, Rath M. Cas9-Mediated Nanopore Sequencing Enables Precise Characterization of Structural Variants in CCM Genes Int J Mol Sci. 2022 Dec 9;23(24):. PMID: 36555281",
+                    "BibTeX": "@article{36555281, title={Cas9-Mediated Nanopore Sequencing Enables Precise Characterization of Structural Variants in CCM Genes}, author={Skowronek D and Pilz RA and Bonde L and Schamuhn OJ and Feldmann JL and Hoffjan S and Much CD and Felbor U and Rath M}, journal={Int J Mol Sci}, volume={23}, number={24}}"
+                }
+            },
+            {
+                "_id": "34224739",
+                "pmid": 34224739,
+                "title": "Recurrent Frameshift Neoantigen Vaccine Elicits Protective Immunity With Reduced Tumor Burden and Improved Overall Survival in a Lynch Syndrome Mouse Model.",
+                "journal": "Gastroenterology",
+                "authors": [
+                    "Gebert J",
+                    "Gelincik O",
+                    "Oezcan-Wahlbrink M",
+                    "Marshall JD",
+                    "Hernandez-Sanchez A",
+                    "Urban K",
+                    "Long M",
+                    "Cortes E",
+                    "Tosti E",
+                    "Katzenmaier EM",
+                    "Song Y",
+                    "Elsaadi A",
+                    "Deng N",
+                    "Vilar E",
+                    "Fuchs V",
+                    "Nelius N",
+                    "Yuan YP",
+                    "Ahadova A",
+                    "Sei S",
+                    "Shoemaker RH",
+                    "Umar A",
+                    "Wei L",
+                    "Liu S",
+                    "Bork P",
+                    "Edelmann W",
+                    "von Knebel Doeberitz M",
+                    "Lipkin SM",
+                    "Kloor M"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.1053/j.gastro.2021.06.073",
+                "meta_date_publication": "2021 Oct",
+                "meta_volume": "161",
+                "meta_issue": "4",
+                "meta_pages": "1288-1302.e13",
+                "score": 226.8089,
+                "text_hl": "RESULTS: We identified 4 shared @GENE_SPON1 @GENE_233744 @@@FSP@@@ neoantigens (@GENE_NACAD @GENE_192950 @@@<m>Nacad</m>@@@ [@GENE_ATL1 @GENE_73991 @@@FSP-1@@@], @GENE_MAZ @GENE_17188 @@@Maz@@@ [@GENE_ATL1 @GENE_73991 @@@FSP-1@@@], @GENE_SENP6 @GENE_215351 @@@Senp6@@@ [@GENE_ATL1 @GENE_73991 @@@FSP-1@@@], @GENE_XIRP1 @GENE_22437 @@@Xirp1@@@ [@GENE_ATL1 @GENE_73991 @@@FSP-1@@@]) that induced @GENE_CD4 @GENE_12504 @@@CD4@@@/CD8 T cell responses in naive @CELLLINE_CVCL:C0MU @@@C57BL/6@@@ @SPECIES_10090 @@@mice@@@. ",
+                "citations": {
+                    "NLM": "Gebert J, Gelincik O, Oezcan-Wahlbrink M, Marshall JD, Hernandez-Sanchez A, Urban K, Long M, Cortes E, Tosti E, Katzenmaier EM, Song Y, Elsaadi A, Deng N, Vilar E, Fuchs V, Nelius N, Yuan YP, Ahadova A, Sei S, Shoemaker RH, Umar A, Wei L, Liu S, Bork P, Edelmann W, von Knebel Doeberitz M, Lipkin SM, Kloor M. Recurrent Frameshift Neoantigen Vaccine Elicits Protective Immunity With Reduced Tumor Burden and Improved Overall Survival in a Lynch Syndrome Mouse Model. Gastroenterology. 2021 Oct;161(4):1288-1302.e13. PMID: 34224739",
+                    "BibTeX": "@article{34224739, title={Recurrent Frameshift Neoantigen Vaccine Elicits Protective Immunity With Reduced Tumor Burden and Improved Overall Survival in a Lynch Syndrome Mouse Model.}, author={Gebert J and Gelincik O and Oezcan-Wahlbrink M and Marshall JD and Hernandez-Sanchez A and Urban K and Long M and Cortes E and Tosti E and Katzenmaier EM and Song Y and Elsaadi A and Deng N and Vilar E and Fuchs V and Nelius N and Yuan YP and Ahadova A and Sei S and Shoemaker RH and Umar A and Wei L and Liu S and Bork P and Edelmann W and von Knebel Doeberitz M and Lipkin SM and Kloor M}, journal={Gastroenterology}, volume={161}, number={4}, pages={1288-1302.e13}}"
+                }
+            },
+            {
+                "_id": "37564657",
+                "pmid": 37564657,
+                "pmcid": "PMC10410148",
+                "title": "Integrative multi-omics analyses unravel the immunological implication and prognostic significance of CXCL12 in breast cancer",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Gao ZJ",
+                    "Fang Z",
+                    "Yuan JP",
+                    "Sun SR",
+                    "Li B"
+                ],
+                "date": "2023-07-26T00:00:00Z",
+                "doi": "10.3389/fimmu.2023.1188351",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1188351",
+                "score": 224.07025,
+                "text_hl": "A total of 402 genes were identified by WGCNA analysis and 11 genes, covering @GENE_VAT1L @GENE_57687 @@@VAT1L@@@, @GENE_TMEM92 @GENE_162461 @@@TMEM92@@@, @GENE_SDC1 @GENE_6382 @@@SDC1@@@, @GENE_RORB @GENE_6096 @@@RORB@@@, @GENE_PCSK9 @GENE_255738 @@@PCSK9@@@, @GENE_NRN1 @GENE_51299 @@@NRN1@@@, @GENE_NACAD @GENE_23148 @@@<m>NACAD</m>@@@, @GENE_JPH3 @GENE_57338 @@@JPH3@@@, @GENE_GJA1 @GENE_2697 @@@GJA1@@@, @GENE_BMP8B @GENE_656 @@@BMP8B@@@ and @GENE_ADAMTS2 @GENE_9509 @@@ADAMTS2@@@, were screened as the candidate prognostic genes. ",
+                "citations": {
+                    "NLM": "Gao ZJ, Fang Z, Yuan JP, Sun SR, Li B. Integrative multi-omics analyses unravel the immunological implication and prognostic significance of CXCL12 in breast cancer Front Immunol. 2023;14():1188351. PMID: 37564657",
+                    "BibTeX": "@article{37564657, title={Integrative multi-omics analyses unravel the immunological implication and prognostic significance of CXCL12 in breast cancer}, author={Gao ZJ and Fang Z and Yuan JP and Sun SR and Li B}, journal={Front Immunol}, volume={14}, pages={1188351}}"
+                }
+            },
+            {
+                "_id": "33829047",
+                "pmid": 33829047,
+                "pmcid": "PMC8019948",
+                "title": "Comprehensive Analysis of the Transcriptome-Wide m6A Methylome of Heart via MeRIP After Birth: Day 0 vs. Day 7",
+                "journal": "Front Cardiovasc Med",
+                "authors": [
+                    "Yang C",
+                    "Zhao K",
+                    "Zhang J",
+                    "Wu X",
+                    "Sun W",
+                    "Kong X",
+                    "Shi J"
+                ],
+                "date": "2021-03-22T00:00:00Z",
+                "doi": "10.3389/fcvm.2021.633631",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "633631",
+                "score": 207.78252,
+                "text_hl": "(K) Protein expression levels of @GENE_DHCR24 @GENE_298298 @@@Dhcr24@@@, @GENE_NACAD @GENE_289786 @@@<m>Nacad</m>@@@, @GENE_SLC16A3 @GENE_80878 @@@Slc16a3@@@, and @GENE_SLC7A5 @GENE_50719 @@@Slc7a5@@@ in P0 @DISEASE_Infant_Newborn_Diseases @DISEASE_MESH:D007232 @@@NRCMs@@@ transfected with si-NC or si-@GENE_METTL3 @GENE_361035 @@@METTL3@@@ (up) and the corresponding densitometric analysis (down). ",
+                "citations": {
+                    "NLM": "Yang C, Zhao K, Zhang J, Wu X, Sun W, Kong X, Shi J. Comprehensive Analysis of the Transcriptome-Wide m6A Methylome of Heart via MeRIP After Birth: Day 0 vs. Day 7 Front Cardiovasc Med. 2021;8():633631. PMID: 33829047",
+                    "BibTeX": "@article{33829047, title={Comprehensive Analysis of the Transcriptome-Wide m6A Methylome of Heart via MeRIP After Birth: Day 0 vs. Day 7}, author={Yang C and Zhao K and Zhang J and Wu X and Sun W and Kong X and Shi J}, journal={Front Cardiovasc Med}, volume={8}, pages={633631}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Exp Toxicol Pathol",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Guideline",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Practice Guideline",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 101,
+        "total_pages": 11
+    }
+}

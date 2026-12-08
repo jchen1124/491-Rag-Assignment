@@ -1,0 +1,422 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=Yoda1&page=1",
+    "retrieved_at": "2026-12-08T01:30:58.352582+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38987801",
+                "pmid": 38987801,
+                "title": "Yoda1 pretreated BMSC derived exosomes accelerate osteogenesis by activating phospho-ErK signaling via Yoda1-mediated signal transmission.",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "He X",
+                    "Liu Y",
+                    "Dai Z",
+                    "Chen Y",
+                    "Liu W",
+                    "Dai H",
+                    "Hu Y"
+                ],
+                "date": "2024-07-10T00:00:00Z",
+                "doi": "10.1186/s12951-024-02669-0",
+                "meta_date_publication": "2024 Jul 10",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "407",
+                "score": 277.71997,
+                "text_hl": "<m>Yoda1</m> pretreated BMSC derived exosomes accelerate osteogenesis by activating phospho-@GENE_EPHB1 @GENE_24338 @@@ErK@@@ signaling via <m>Yoda1</m>-mediated signal transmission.",
+                "citations": {
+                    "NLM": "He X, Liu Y, Dai Z, Chen Y, Liu W, Dai H, Hu Y. Yoda1 pretreated BMSC derived exosomes accelerate osteogenesis by activating phospho-ErK signaling via Yoda1-mediated signal transmission. J Nanobiotechnology. 2024 Jul 10;22(1):407. PMID: 38987801",
+                    "BibTeX": "@article{38987801, title={Yoda1 pretreated BMSC derived exosomes accelerate osteogenesis by activating phospho-ErK signaling via Yoda1-mediated signal transmission.}, author={He X and Liu Y and Dai Z and Chen Y and Liu W and Dai H and Hu Y}, journal={J Nanobiotechnology}, volume={22}, number={1}, pages={407}}"
+                }
+            },
+            {
+                "_id": "38357924",
+                "pmid": 38357924,
+                "pmcid": "PMC10866666",
+                "title": "Yoda1 opens the lymphatic path for craniosynostosis therapy",
+                "journal": "J Clin Invest",
+                "authors": [
+                    "Aspelund A",
+                    "Alitalo K"
+                ],
+                "date": "2024-02-15T00:00:00Z",
+                "doi": "10.1172/JCI176858",
+                "meta_date_publication": "2024 Feb 15",
+                "meta_volume": "134",
+                "meta_issue": "4",
+                "meta_pages": "",
+                "score": 277.05,
+                "text_hl": "...<m>Yoda1</m> to the rescue",
+                "citations": {
+                    "NLM": "Aspelund A, Alitalo K. Yoda1 opens the lymphatic path for craniosynostosis therapy J Clin Invest. 2024 Feb 15;134(4):. PMID: 38357924",
+                    "BibTeX": "@article{38357924, title={Yoda1 opens the lymphatic path for craniosynostosis therapy}, author={Aspelund A and Alitalo K}, journal={J Clin Invest}, volume={134}, number={4}}"
+                }
+            },
+            {
+                "_id": "40911285",
+                "pmid": 40911285,
+                "pmcid": "PMC12445009",
+                "title": "ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation",
+                "journal": "ACS Nano",
+                "authors": [
+                    "Xiao Y",
+                    "Xu M",
+                    "Shi Y",
+                    "Wang J",
+                    "Li Z",
+                    "Xiao T",
+                    "Yu H",
+                    "Lv N",
+                    "Jiang W",
+                    "Sun Y",
+                    "Hu D",
+                    "Hu Y",
+                    "Yu J"
+                ],
+                "date": "2025-09-05T00:00:00Z",
+                "doi": "10.1021/acsnano.5c10123",
+                "meta_date_publication": "2025 Sep 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 272.01917,
+                "text_hl": "(F) Schematic illustration of the GelMA-ZC-<m>Yoda1</m> hydrogel synthesis process. (G) Images before and after photo-cross-linking of the GelMA and GelMA-ZC-<m>Yoda1</m> hydrogels. ",
+                "citations": {
+                    "NLM": "Xiao Y, Xu M, Shi Y, Wang J, Li Z, Xiao T, Yu H, Lv N, Jiang W, Sun Y, Hu D, Hu Y, Yu J. ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation ACS Nano. 2025 Sep 5;():. PMID: 40911285",
+                    "BibTeX": "@article{40911285, title={ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation}, author={Xiao Y and Xu M and Shi Y and Wang J and Li Z and Xiao T and Yu H and Lv N and Jiang W and Sun Y and Hu D and Hu Y and Yu J}, journal={ACS Nano}}"
+                }
+            },
+            {
+                "_id": "36457143",
+                "pmid": 36457143,
+                "pmcid": "PMC10952572",
+                "title": "Improved PIEZO1 agonism through 4-benzoic acid modification of Yoda1",
+                "journal": "Br J Pharmacol",
+                "authors": [
+                    "Parsonage G",
+                    "Cuthbertson K",
+                    "Endesh N",
+                    "Murciano N",
+                    "Hyman AJ",
+                    "Revill CH",
+                    "Povstyan OV",
+                    "Chuntharpursat-Bon E",
+                    "Debant M",
+                    "Ludlow MJ",
+                    "Futers TS",
+                    "Lichtenstein L",
+                    "Kinsella JA",
+                    "Bartoli F",
+                    "Rotordam MG",
+                    "Becker N",
+                    "Br\u00fcggemann A",
+                    "Foster R",
+                    "Beech DJ"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.1111/bph.15996",
+                "meta_date_publication": "2022 Dec 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 271.6007,
+                "text_hl": "Improved @GENE_PIEZO1 @GENE_9780 @@@PIEZO1@@@ agonism through 4-benzoic acid modification of <m>Yoda1</m>",
+                "citations": {
+                    "NLM": "Parsonage G, Cuthbertson K, Endesh N, Murciano N, Hyman AJ, Revill CH, Povstyan OV, Chuntharpursat-Bon E, Debant M, Ludlow MJ, Futers TS, Lichtenstein L, Kinsella JA, Bartoli F, Rotordam MG, Becker N, Br\u00fcggemann A, Foster R, Beech DJ. Improved PIEZO1 agonism through 4-benzoic acid modification of Yoda1 Br J Pharmacol. 2022 Dec 1;():. PMID: 36457143",
+                    "BibTeX": "@article{36457143, title={Improved PIEZO1 agonism through 4-benzoic acid modification of Yoda1}, author={Parsonage G and Cuthbertson K and Endesh N and Murciano N and Hyman AJ and Revill CH and Povstyan OV and Chuntharpursat-Bon E and Debant M and Ludlow MJ and Futers TS and Lichtenstein L and Kinsella JA and Bartoli F and Rotordam MG and Becker N and Br\u00fcggemann A and Foster R and Beech DJ}, journal={Br J Pharmacol}}"
+                }
+            },
+            {
+                "_id": "36912184",
+                "pmid": 36912184,
+                "title": "Accelerated Bone Reconstruction by the Yoda1 Bilayer Membrane via Promotion of Osteointegration and Angiogenesis.",
+                "journal": "Adv Healthc Mater",
+                "authors": [
+                    "Yang J",
+                    "Yuan K",
+                    "Zhang T",
+                    "Zhou S",
+                    "Li W",
+                    "Chen Z",
+                    "Wang Y"
+                ],
+                "date": "2023-03-13T00:00:00Z",
+                "doi": "10.1002/adhm.202203105",
+                "meta_date_publication": "2023 Mar 13",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "e2203105",
+                "score": 268.14935,
+                "text_hl": "Accelerated Bone Reconstruction by the <m>Yoda1</m> Bilayer Membrane via Promotion of Osteointegration and Angiogenesis.",
+                "citations": {
+                    "NLM": "Yang J, Yuan K, Zhang T, Zhou S, Li W, Chen Z, Wang Y. Accelerated Bone Reconstruction by the Yoda1 Bilayer Membrane via Promotion of Osteointegration and Angiogenesis. Adv Healthc Mater. 2023 Mar 13;():e2203105. PMID: 36912184",
+                    "BibTeX": "@article{36912184, title={Accelerated Bone Reconstruction by the Yoda1 Bilayer Membrane via Promotion of Osteointegration and Angiogenesis.}, author={Yang J and Yuan K and Zhang T and Zhou S and Li W and Chen Z and Wang Y}, journal={Adv Healthc Mater}, pages={e2203105}}"
+                }
+            },
+            {
+                "_id": "40377908",
+                "pmid": 40377908,
+                "pmcid": "PMC12123560",
+                "title": "Yoda1-Loaded Microfibrous Scaffolds Accelerate Osteogenesis through Piezo1-F-Actin Pathway-Mediated YAP Nuclear Localization and Functionalization",
+                "journal": "ACS Appl Mater Interfaces",
+                "authors": [
+                    "Liu J",
+                    "Meng Z",
+                    "Song J",
+                    "Yu J",
+                    "Guo Q",
+                    "Zhang J",
+                    "Wang S",
+                    "Wang Y",
+                    "Qiu Z",
+                    "Zhang X",
+                    "He J",
+                    "Wang W"
+                ],
+                "date": "2025-05-28T00:00:00Z",
+                "doi": "10.1021/acsami.5c03093",
+                "meta_date_publication": "2025 May 28",
+                "meta_volume": "17",
+                "meta_issue": "21",
+                "meta_pages": "30559-30572",
+                "score": 268.07373,
+                "text_hl": "However, the local delivery strategy of <m>Yoda1</m> is uncommon, and the underlying mechanism through which <m>Yoda1</m> enhances osteogenesis has been poorly investigated. ",
+                "citations": {
+                    "NLM": "Liu J, Meng Z, Song J, Yu J, Guo Q, Zhang J, Wang S, Wang Y, Qiu Z, Zhang X, He J, Wang W. Yoda1-Loaded Microfibrous Scaffolds Accelerate Osteogenesis through Piezo1-F-Actin Pathway-Mediated YAP Nuclear Localization and Functionalization ACS Appl Mater Interfaces. 2025 May 28;17(21):30559-30572. PMID: 40377908",
+                    "BibTeX": "@article{40377908, title={Yoda1-Loaded Microfibrous Scaffolds Accelerate Osteogenesis through Piezo1-F-Actin Pathway-Mediated YAP Nuclear Localization and Functionalization}, author={Liu J and Meng Z and Song J and Yu J and Guo Q and Zhang J and Wang S and Wang Y and Qiu Z and Zhang X and He J and Wang W}, journal={ACS Appl Mater Interfaces}, volume={17}, number={21}, pages={30559-30572}}"
+                }
+            },
+            {
+                "_id": "35858335",
+                "pmid": 35858335,
+                "pmcid": "PMC9303978",
+                "title": "Yoda1's energetic footprint on Piezo1 channels and its modulation by voltage and temperature",
+                "journal": "Proc Natl Acad Sci U S A",
+                "authors": [
+                    "Wijerathne TD",
+                    "Ozkan AD",
+                    "Lacroix JJ"
+                ],
+                "date": "2022-07-19T00:00:00Z",
+                "doi": "10.1073/pnas.2202269119",
+                "meta_date_publication": "2022 Jul 19",
+                "meta_volume": "119",
+                "meta_issue": "29",
+                "meta_pages": "e2202269119",
+                "score": 267.7934,
+                "text_hl": "This essential ion channel is selectively activated by a synthetic small molecule called <m>Yoda1</m>. Despite current efforts to develop <m>Yoda1</m> analogs with potential clinical value, the nature and extent of @GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@ functions modulated by <m>Yoda1</m> remain unknown. ",
+                "citations": {
+                    "NLM": "Wijerathne TD, Ozkan AD, Lacroix JJ. Yoda1's energetic footprint on Piezo1 channels and its modulation by voltage and temperature Proc Natl Acad Sci U S A. 2022 Jul 19;119(29):e2202269119. PMID: 35858335",
+                    "BibTeX": "@article{35858335, title={Yoda1's energetic footprint on Piezo1 channels and its modulation by voltage and temperature}, author={Wijerathne TD and Ozkan AD and Lacroix JJ}, journal={Proc Natl Acad Sci U S A}, volume={119}, number={29}, pages={e2202269119}}"
+                }
+            },
+            {
+                "_id": "40867555",
+                "pmid": 40867555,
+                "title": "Piezo1 Channel Activators Yoda1 and Yoda2 in the Context of Red Blood Cells.",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Qiao M",
+                    "Penttinen R",
+                    "Coli A",
+                    "Murciano N",
+                    "Maurer FM",
+                    "Wagner C",
+                    "Rotordam MG",
+                    "Kaestner L"
+                ],
+                "date": "2025-08-01T00:00:00Z",
+                "doi": "10.3390/biom15081110",
+                "meta_date_publication": "2025 Aug 1",
+                "meta_volume": "15",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 265.49835,
+                "text_hl": "@GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@ Channel Activators <m>Yoda1</m> and Yoda2 in the Context of Red Blood Cells.",
+                "citations": {
+                    "NLM": "Qiao M, Penttinen R, Coli A, Murciano N, Maurer FM, Wagner C, Rotordam MG, Kaestner L. Piezo1 Channel Activators Yoda1 and Yoda2 in the Context of Red Blood Cells. Biomolecules. 2025 Aug 1;15(8):. PMID: 40867555",
+                    "BibTeX": "@article{40867555, title={Piezo1 Channel Activators Yoda1 and Yoda2 in the Context of Red Blood Cells.}, author={Qiao M and Penttinen R and Coli A and Murciano N and Maurer FM and Wagner C and Rotordam MG and Kaestner L}, journal={Biomolecules}, volume={15}, number={8}}"
+                }
+            },
+            {
+                "_id": "38783744",
+                "pmid": 38783744,
+                "title": "Investigation of calcium variations in single cells and the impact of Yoda1 on osteocytes by ICP-OES.",
+                "journal": "Anal Chim Acta",
+                "authors": [
+                    "Guo X",
+                    "Lin CY",
+                    "Alavi S",
+                    "You L",
+                    "Mostaghimi J"
+                ],
+                "date": "2023-11-15T00:00:00Z",
+                "doi": "10.1016/j.aca.2023.341906",
+                "meta_date_publication": "2023 Nov 15",
+                "meta_volume": "1281",
+                "meta_issue": "",
+                "meta_pages": "341906",
+                "score": 263.34357,
+                "text_hl": "Investigation of @CHEMICAL_Calcium @CHEMICAL_MESH:D002118 @@@calcium@@@ variations in single cells and the impact of <m>Yoda1</m> on osteocytes by ICP-OES.",
+                "citations": {
+                    "NLM": "Guo X, Lin CY, Alavi S, You L, Mostaghimi J. Investigation of calcium variations in single cells and the impact of Yoda1 on osteocytes by ICP-OES. Anal Chim Acta. 2023 Nov 15;1281():341906. PMID: 38783744",
+                    "BibTeX": "@article{38783744, title={Investigation of calcium variations in single cells and the impact of Yoda1 on osteocytes by ICP-OES.}, author={Guo X and Lin CY and Alavi S and You L and Mostaghimi J}, journal={Anal Chim Acta}, volume={1281}, pages={341906}}"
+                }
+            },
+            {
+                "_id": "41065874",
+                "pmid": 41065874,
+                "title": "Piezo1 activator Yoda1 promotes protein anabolism in cultured murine myotubes.",
+                "journal": "Mol Biol Rep",
+                "authors": [
+                    "Babkova AR",
+                    "Vilchinskaya NA",
+                    "Sergeeva KV",
+                    "Shenkman BS",
+                    "Mirzoev TM"
+                ],
+                "date": "2025-10-09T00:00:00Z",
+                "doi": "10.1007/s11033-025-11115-9",
+                "meta_date_publication": "2025 Oct 9",
+                "meta_volume": "52",
+                "meta_issue": "1",
+                "meta_pages": "1003",
+                "score": 263.06793,
+                "text_hl": "@GENE_PIEZO1 @GENE_234839 @@@Piezo1@@@ activator <m>Yoda1</m> promotes protein anabolism in cultured @SPECIES_10090 @@@murine@@@ myotubes.",
+                "citations": {
+                    "NLM": "Babkova AR, Vilchinskaya NA, Sergeeva KV, Shenkman BS, Mirzoev TM. Piezo1 activator Yoda1 promotes protein anabolism in cultured murine myotubes. Mol Biol Rep. 2025 Oct 9;52(1):1003. PMID: 41065874",
+                    "BibTeX": "@article{41065874, title={Piezo1 activator Yoda1 promotes protein anabolism in cultured murine myotubes.}, author={Babkova AR and Vilchinskaya NA and Sergeeva KV and Shenkman BS and Mirzoev TM}, journal={Mol Biol Rep}, volume={52}, number={1}, pages={1003}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "Front Physiol",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "bioRxiv",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Adv Sci (Weinh)",
+                        "type": "int",
+                        "value": 23
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 912
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 187
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Preprint",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 200
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 125
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 115
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 939,
+        "total_pages": 94
+    }
+}

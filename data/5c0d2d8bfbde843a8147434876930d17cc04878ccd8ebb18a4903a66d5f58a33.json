@@ -1,0 +1,439 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=dextran+sulfate+sodium+AND+AMPK&page=1",
+    "retrieved_at": "2026-12-08T01:30:54.894243+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "42557623",
+                "pmid": 42557623,
+                "title": "Correction to \"AMPK Activation Alleviated Dextran Sulfate Sodium-Induced Colitis by Inhibiting Ferroptosis\".",
+                "journal": "J Dig Dis",
+                "date": "2026-08-05T00:00:00Z",
+                "doi": "10.1111/1751-2980.70062",
+                "meta_date_publication": "2026 Aug 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 315.752,
+                "text_hl": "Correction to \"@GENE_PRKAA2 @GENE_5563 @@@<m>AMPK</m>@@@ Activation Alleviated @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>Dextran</m> <m>Sulfate</m> <m>Sodium</m>@@@-Induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@ by Inhibiting Ferroptosis\".",
+                "citations": {
+                    "NLM": "Correction to \"AMPK Activation Alleviated Dextran Sulfate Sodium-Induced Colitis by Inhibiting Ferroptosis\". J Dig Dis. 2026 Aug 5;():. PMID: 42557623",
+                    "BibTeX": "@article{42557623, title={Correction to \"AMPK Activation Alleviated Dextran Sulfate Sodium-Induced Colitis by Inhibiting Ferroptosis\".}, journal={J Dig Dis}}"
+                }
+            },
+            {
+                "_id": "42190407",
+                "pmid": 42190407,
+                "title": "Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers.",
+                "journal": "Mol Immunol",
+                "authors": [
+                    "Bai X",
+                    "Li R",
+                    "Quan T",
+                    "Chen Y",
+                    "Gao T"
+                ],
+                "date": "2026-05-26T00:00:00Z",
+                "doi": "10.1016/j.molimm.2026.04.017",
+                "meta_date_publication": "2026 May 26",
+                "meta_volume": "195",
+                "meta_issue": "",
+                "meta_pages": "209-220",
+                "score": 311.85803,
+                "text_hl": "@CHEMICAL_Butyrates @CHEMICAL_MESH:D002087 @@@Butyrate@@@ improves @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>dextran</m> <m>sulfate</m> <m>sodium</m>@@@-induced enterotoxicity in broilers.",
+                "citations": {
+                    "NLM": "Bai X, Li R, Quan T, Chen Y, Gao T. Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers. Mol Immunol. 2026 May 26;195():209-220. PMID: 42190407",
+                    "BibTeX": "@article{42190407, title={Butyrate improves dextran sulfate sodium-induced enterotoxicity in broilers.}, author={Bai X and Li R and Quan T and Chen Y and Gao T}, journal={Mol Immunol}, volume={195}, pages={209-220}}"
+                }
+            },
+            {
+                "_id": "33766052",
+                "pmid": 33766052,
+                "pmcid": "PMC7995754",
+                "title": "Graphene oxide exacerbates dextran sodium sulfate-induced colitis via ROS/AMPK/p53 signaling to mediate apoptosis",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Liu S",
+                    "Xu A",
+                    "Gao Y",
+                    "Xie Y",
+                    "Liu Z",
+                    "Sun M",
+                    "Mao H",
+                    "Wang X"
+                ],
+                "date": "2021-03-25T00:00:00Z",
+                "doi": "10.1186/s12951-021-00832-5",
+                "meta_date_publication": "2021 Mar 25",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "85",
+                "score": 300.00873,
+                "text_hl": "@CHEMICAL_graphene_oxide @CHEMICAL_MESH:C000628730 @@@Graphene oxide@@@ exacerbates <m>dextran</m> <m>sodium</m> <m>sulfate</m>-induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@colitis@@@ via @CHEMICAL_Reactive_Oxygen_Species @CHEMICAL_MESH:D017382 @@@ROS@@@/@GENE_PRKAA2 @GENE_5563 @@@<m>AMPK</m>@@@/@GENE_TP53 @GENE_7157 @@@p53@@@ signaling to mediate apoptosis",
+                "citations": {
+                    "NLM": "Liu S, Xu A, Gao Y, Xie Y, Liu Z, Sun M, Mao H, Wang X. Graphene oxide exacerbates dextran sodium sulfate-induced colitis via ROS/AMPK/p53 signaling to mediate apoptosis J Nanobiotechnology. 2021 Mar 25;19(1):85. PMID: 33766052",
+                    "BibTeX": "@article{33766052, title={Graphene oxide exacerbates dextran sodium sulfate-induced colitis via ROS/AMPK/p53 signaling to mediate apoptosis}, author={Liu S and Xu A and Gao Y and Xie Y and Liu Z and Sun M and Mao H and Wang X}, journal={J Nanobiotechnology}, volume={19}, number={1}, pages={85}}"
+                }
+            },
+            {
+                "_id": "39182265",
+                "pmid": 39182265,
+                "title": "Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.",
+                "journal": "Int Immunopharmacol",
+                "authors": [
+                    "Qi Y",
+                    "Wang X",
+                    "Chen Y",
+                    "Sheng L",
+                    "Wu D",
+                    "Leng Y",
+                    "Wang X",
+                    "Wang J"
+                ],
+                "date": "2024-08-23T00:00:00Z",
+                "doi": "10.1016/j.intimp.2024.112998",
+                "meta_date_publication": "2024 Aug 23",
+                "meta_volume": "141",
+                "meta_issue": "",
+                "meta_pages": "112998",
+                "score": 295.69727,
+                "text_hl": "Protective effect of walnut active peptide against @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>dextran</m> <m>sulfate</m> <m>sodium</m>@@@-induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@colitis@@@ in @SPECIES_10090 @@@mice@@@ based on untargeted metabolomics.",
+                "citations": {
+                    "NLM": "Qi Y, Wang X, Chen Y, Sheng L, Wu D, Leng Y, Wang X, Wang J. Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics. Int Immunopharmacol. 2024 Aug 23;141():112998. PMID: 39182265",
+                    "BibTeX": "@article{39182265, title={Protective effect of walnut active peptide against dextran sulfate sodium-induced colitis in mice based on untargeted metabolomics.}, author={Qi Y and Wang X and Chen Y and Sheng L and Wu D and Leng Y and Wang X and Wang J}, journal={Int Immunopharmacol}, volume={141}, pages={112998}}"
+                }
+            },
+            {
+                "_id": "40840121",
+                "pmid": 40840121,
+                "title": "Network pharmacology and experimental validation reveal clotrimazole alleviates dextran sulfate sodium-induced ulcerative colitis by inhibiting intestinal senescence.",
+                "journal": "J Pharmacol Exp Ther",
+                "authors": [
+                    "Chen C",
+                    "Wang ZW",
+                    "Liu ZL",
+                    "Lian W",
+                    "Song SJ",
+                    "Xu YX",
+                    "Li LH",
+                    "Zhou M",
+                    "Wang XB"
+                ],
+                "date": "2025-07-18T00:00:00Z",
+                "doi": "10.1016/j.jpet.2025.103664",
+                "meta_date_publication": "2025 Jul 18",
+                "meta_volume": "392",
+                "meta_issue": "9",
+                "meta_pages": "103664",
+                "score": 294.457,
+                "text_hl": "Network pharmacology and experimental validation reveal @CHEMICAL_Clotrimazole @CHEMICAL_MESH:D003022 @@@clotrimazole@@@ alleviates @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>dextran</m> <m>sulfate</m> <m>sodium</m>@@@-induced @DISEASE_Colitis_Ulcerative @DISEASE_MESH:D003093 @@@ulcerative colitis@@@ by inhibiting intestinal senescence.",
+                "citations": {
+                    "NLM": "Chen C, Wang ZW, Liu ZL, Lian W, Song SJ, Xu YX, Li LH, Zhou M, Wang XB. Network pharmacology and experimental validation reveal clotrimazole alleviates dextran sulfate sodium-induced ulcerative colitis by inhibiting intestinal senescence. J Pharmacol Exp Ther. 2025 Jul 18;392(9):103664. PMID: 40840121",
+                    "BibTeX": "@article{40840121, title={Network pharmacology and experimental validation reveal clotrimazole alleviates dextran sulfate sodium-induced ulcerative colitis by inhibiting intestinal senescence.}, author={Chen C and Wang ZW and Liu ZL and Lian W and Song SJ and Xu YX and Li LH and Zhou M and Wang XB}, journal={J Pharmacol Exp Ther}, volume={392}, number={9}, pages={103664}}"
+                }
+            },
+            {
+                "_id": "33252129",
+                "pmid": 33252129,
+                "title": "Salicylates Ameliorate Intestinal Inflammation by Activating Macrophage AMPK.",
+                "journal": "Inflamm Bowel Dis",
+                "authors": [
+                    "Banskota S",
+                    "Wang H",
+                    "Kwon YH",
+                    "Gautam J",
+                    "Gurung P",
+                    "Haq S",
+                    "Hassan FMN",
+                    "Bowdish DM",
+                    "Kim JA",
+                    "Carling D",
+                    "Fullerton MD",
+                    "Steinberg GR",
+                    "Khan WI"
+                ],
+                "date": "2021-05-17T00:00:00Z",
+                "doi": "10.1093/ibd/izaa305",
+                "meta_date_publication": "2021 May 17",
+                "meta_volume": "27",
+                "meta_issue": "6",
+                "meta_pages": "914-926",
+                "score": 293.70038,
+                "text_hl": "Notably, the commonly used anti-inflammatory @CHEMICAL_Mesalamine @CHEMICAL_MESH:D019804 @@@5-aminosalicylic acid@@@ (ie, @CHEMICAL_Mesalamine @CHEMICAL_MESH:D019804 @@@mesalazine@@@) and @CHEMICAL_Sodium_Salicylate @CHEMICAL_MESH:D012980 @@@<m>sodium</m> salicylate@@@ ameliorated <m>dextran</m> <m>sodium</m> <m>sulfate</m>-induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@colitis@@@ through the activation of macrophage <m>AMPK</m> targeting the @GENE_HBB_B1 @GENE_15129 @@@beta1@@@ subunit. ",
+                "citations": {
+                    "NLM": "Banskota S, Wang H, Kwon YH, Gautam J, Gurung P, Haq S, Hassan FMN, Bowdish DM, Kim JA, Carling D, Fullerton MD, Steinberg GR, Khan WI. Salicylates Ameliorate Intestinal Inflammation by Activating Macrophage AMPK. Inflamm Bowel Dis. 2021 May 17;27(6):914-926. PMID: 33252129",
+                    "BibTeX": "@article{33252129, title={Salicylates Ameliorate Intestinal Inflammation by Activating Macrophage AMPK.}, author={Banskota S and Wang H and Kwon YH and Gautam J and Gurung P and Haq S and Hassan FMN and Bowdish DM and Kim JA and Carling D and Fullerton MD and Steinberg GR and Khan WI}, journal={Inflamm Bowel Dis}, volume={27}, number={6}, pages={914-926}}"
+                }
+            },
+            {
+                "_id": "35796402",
+                "pmid": 35796402,
+                "title": "Heterophyllin B an Active Cyclopeptide Alleviates Dextran Sulfate Sodium-Induced Colitis by Modulating Gut Microbiota and Repairing Intestinal Mucosal Barrier via AMPK Activation.",
+                "journal": "Mol Nutr Food Res",
+                "authors": [
+                    "Chen C",
+                    "Liang H",
+                    "Wang J",
+                    "Ren G",
+                    "Li R",
+                    "Cui ZG",
+                    "Zhang C"
+                ],
+                "date": "2022-09-01T00:00:00Z",
+                "doi": "10.1002/mnfr.202101169",
+                "meta_date_publication": "2022 Sep",
+                "meta_volume": "66",
+                "meta_issue": "17",
+                "meta_pages": "e2101169",
+                "score": 290.41562,
+                "text_hl": "@CHEMICAL_heterophyllin_B @CHEMICAL_MESH:C000608358 @@@Heterophyllin B@@@ an Active @CHEMICAL_Peptides_Cyclic @CHEMICAL_MESH:D010456 @@@Cyclopeptide@@@ Alleviates @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>Dextran</m> <m>Sulfate</m> <m>Sodium</m>@@@-Induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@ by Modulating Gut Microbiota and Repairing Intestinal Mucosal Barrier via <m>AMPK</m> Activation.",
+                "citations": {
+                    "NLM": "Chen C, Liang H, Wang J, Ren G, Li R, Cui ZG, Zhang C. Heterophyllin B an Active Cyclopeptide Alleviates Dextran Sulfate Sodium-Induced Colitis by Modulating Gut Microbiota and Repairing Intestinal Mucosal Barrier via AMPK Activation. Mol Nutr Food Res. 2022 Sep;66(17):e2101169. PMID: 35796402",
+                    "BibTeX": "@article{35796402, title={Heterophyllin B an Active Cyclopeptide Alleviates Dextran Sulfate Sodium-Induced Colitis by Modulating Gut Microbiota and Repairing Intestinal Mucosal Barrier via AMPK Activation.}, author={Chen C and Liang H and Wang J and Ren G and Li R and Cui ZG and Zhang C}, journal={Mol Nutr Food Res}, volume={66}, number={17}, pages={e2101169}}"
+                }
+            },
+            {
+                "_id": "33652919",
+                "pmid": 33652919,
+                "pmcid": "PMC7996728",
+                "title": "Protective Effect of Tuna Bioactive Peptide on Dextran Sulfate Sodium-Induced Colitis in Mice",
+                "journal": "Mar Drugs",
+                "authors": [
+                    "Xiang XW",
+                    "Zhou XL",
+                    "Wang R",
+                    "Shu CH",
+                    "Zhou YF",
+                    "Ying XG",
+                    "Zheng B"
+                ],
+                "date": "2021-02-26T00:00:00Z",
+                "doi": "10.3390/md19030127",
+                "meta_date_publication": "2021 Feb 26",
+                "meta_volume": "19",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 289.03842,
+                "text_hl": "Protective Effect of Tuna Bioactive Peptide on @CHEMICAL_Dextran_Sulfate @CHEMICAL_MESH:D016264 @@@<m>Dextran</m> <m>Sulfate</m> <m>Sodium</m>@@@-Induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@ in Mice",
+                "citations": {
+                    "NLM": "Xiang XW, Zhou XL, Wang R, Shu CH, Zhou YF, Ying XG, Zheng B. Protective Effect of Tuna Bioactive Peptide on Dextran Sulfate Sodium-Induced Colitis in Mice Mar Drugs. 2021 Feb 26;19(3):. PMID: 33652919",
+                    "BibTeX": "@article{33652919, title={Protective Effect of Tuna Bioactive Peptide on Dextran Sulfate Sodium-Induced Colitis in Mice}, author={Xiang XW and Zhou XL and Wang R and Shu CH and Zhou YF and Ying XG and Zheng B}, journal={Mar Drugs}, volume={19}, number={3}}"
+                }
+            },
+            {
+                "_id": "36286060",
+                "pmid": 36286060,
+                "pmcid": "PMC9600592",
+                "title": "Bamboo Shoot and Artemisia capillaris Extract Mixture Ameliorates Dextran Sodium Sulfate-Induced Colitis",
+                "journal": "Curr Issues Mol Biol",
+                "authors": [
+                    "Kim HJ",
+                    "Kim B",
+                    "Lee MR",
+                    "Ra M",
+                    "Lee Y"
+                ],
+                "date": "2022-10-20T00:00:00Z",
+                "doi": "10.3390/cimb44100345",
+                "meta_date_publication": "2022 Oct 20",
+                "meta_volume": "44",
+                "meta_issue": "10",
+                "meta_pages": "5086-5103",
+                "score": 288.95322,
+                "text_hl": "Bamboo Shoot and @SPECIES_265783 @@@Artemisia capillaris@@@ Extract Mixture Ameliorates <m>Dextran</m> <m>Sodium</m> <m>Sulfate</m>-Induced @DISEASE_Colitis @DISEASE_MESH:D003092 @@@Colitis@@@",
+                "citations": {
+                    "NLM": "Kim HJ, Kim B, Lee MR, Ra M, Lee Y. Bamboo Shoot and Artemisia capillaris Extract Mixture Ameliorates Dextran Sodium Sulfate-Induced Colitis Curr Issues Mol Biol. 2022 Oct 20;44(10):5086-5103. PMID: 36286060",
+                    "BibTeX": "@article{36286060, title={Bamboo Shoot and Artemisia capillaris Extract Mixture Ameliorates Dextran Sodium Sulfate-Induced Colitis}, author={Kim HJ and Kim B and Lee MR and Ra M and Lee Y}, journal={Curr Issues Mol Biol}, volume={44}, number={10}, pages={5086-5103}}"
+                }
+            },
+            {
+                "_id": "34361052",
+                "pmid": 34361052,
+                "pmcid": "PMC8347436",
+                "title": "Polyphenol Containing Sorghum Brans Exhibit an Anti-Cancer Effect in Apc Min/+ Mice Treated with Dextran Sodium Sulfate",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Lee SH",
+                    "Lee HS",
+                    "Lee J",
+                    "Amarakoon D",
+                    "Lou Z",
+                    "Noronha LE",
+                    "Herald TJ",
+                    "Perumal R",
+                    "Smolensky D"
+                ],
+                "date": "2021-08-01T00:00:00Z",
+                "doi": "10.3390/ijms22158286",
+                "meta_date_publication": "2021 Aug 1",
+                "meta_volume": "22",
+                "meta_issue": "15",
+                "meta_pages": "",
+                "score": 288.77536,
+                "text_hl": "Furthermore, high-phenolic sorghum bran extracts activated @GENE_PRKAB1 @GENE_5564 @@@<m>AMPK</m>@@@ and autophagy. Feeding with high-phenolic sorghum bran for 6 weeks significantly suppressed @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ formation in an @GENE_APC @GENE_11789 @@@APC@@@ Min/+ <m>dextran</m> <m>sodium</m> <m>sulfate</m> promoted @DISEASE_Colorectal_Neoplasms @DISEASE_MESH:D015179 @@@CC@@@ @SPECIES_10090 @@@mouse@@@ model. ",
+                "citations": {
+                    "NLM": "Lee SH, Lee HS, Lee J, Amarakoon D, Lou Z, Noronha LE, Herald TJ, Perumal R, Smolensky D. Polyphenol Containing Sorghum Brans Exhibit an Anti-Cancer Effect in Apc Min/+ Mice Treated with Dextran Sodium Sulfate Int J Mol Sci. 2021 Aug 1;22(15):. PMID: 34361052",
+                    "BibTeX": "@article{34361052, title={Polyphenol Containing Sorghum Brans Exhibit an Anti-Cancer Effect in Apc Min/+ Mice Treated with Dextran Sodium Sulfate}, author={Lee SH and Lee HS and Lee J and Amarakoon D and Lou Z and Noronha LE and Herald TJ and Perumal R and Smolensky D}, journal={Int J Mol Sci}, volume={22}, number={15}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 54
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 1570
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 1005
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 299
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 283
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 195
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 186
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 1587,
+        "total_pages": 159
+    }
+}

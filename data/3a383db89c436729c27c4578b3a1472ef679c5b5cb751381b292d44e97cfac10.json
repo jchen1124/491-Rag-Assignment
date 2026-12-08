@@ -1,0 +1,442 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=K3+AND+PKR&page=1",
+    "retrieved_at": "2026-12-08T01:30:49.981302+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39066257",
+                "pmid": 39066257,
+                "pmcid": "PMC11281682",
+                "title": "Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion",
+                "journal": "Viruses",
+                "authors": [
+                    "Megawati D",
+                    "Stroup JN",
+                    "Park C",
+                    "Clarkson T",
+                    "Tazi L",
+                    "Brennan G",
+                    "Rothenburg S"
+                ],
+                "date": "2024-07-08T00:00:00Z",
+                "doi": "10.3390/v16071095",
+                "meta_date_publication": "2024 Jul 8",
+                "meta_volume": "16",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 316.76343,
+                "text_hl": "In contrast, both <m>K3</m> orthologs inhibited the other four primate <m>PKRs</m> comparably well. ",
+                "citations": {
+                    "NLM": "Megawati D, Stroup JN, Park C, Clarkson T, Tazi L, Brennan G, Rothenburg S. Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion Viruses. 2024 Jul 8;16(7):. PMID: 39066257",
+                    "BibTeX": "@article{39066257, title={Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion}, author={Megawati D and Stroup JN and Park C and Clarkson T and Tazi L and Brennan G and Rothenburg S}, journal={Viruses}, volume={16}, number={7}}"
+                }
+            },
+            {
+                "_id": "35891544",
+                "pmid": 35891544,
+                "pmcid": "PMC9318007",
+                "title": "Crocodilepox Virus Protein 157 Is an Independently Evolved Inhibitor of Protein Kinase R",
+                "journal": "Viruses",
+                "authors": [
+                    "Rahman MJ",
+                    "Tazi L",
+                    "Haller SL",
+                    "Rothenburg S"
+                ],
+                "date": "2022-07-19T00:00:00Z",
+                "doi": "10.3390/v14071564",
+                "meta_date_publication": "2022 Jul 19",
+                "meta_volume": "14",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 305.3452,
+                "text_hl": "@VARIANT_tmVar:p|Allele|K|3;VariantGroup:0;OriginalGene:19106;CorrespondingGene:5610;CorrespondingSpecies:10090 @@@<m>K3</m>@@@ is a pseudosubstrate inhibitor of @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@, which restricts @GENE_EIF2A @GENE_83939 @@@eIF2alpha@@@-@GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ interactions.",
+                "citations": {
+                    "NLM": "Rahman MJ, Tazi L, Haller SL, Rothenburg S. Crocodilepox Virus Protein 157 Is an Independently Evolved Inhibitor of Protein Kinase R Viruses. 2022 Jul 19;14(7):. PMID: 35891544",
+                    "BibTeX": "@article{35891544, title={Crocodilepox Virus Protein 157 Is an Independently Evolved Inhibitor of Protein Kinase R}, author={Rahman MJ and Tazi L and Haller SL and Rothenburg S}, journal={Viruses}, volume={14}, number={7}}"
+                }
+            },
+            {
+                "_id": "33444388",
+                "pmid": 33444388,
+                "pmcid": "PMC7840043",
+                "title": "Orthopoxvirus K3 orthologs show virus- and host-specific inhibition of the antiviral protein kinase PKR",
+                "journal": "PLoS Pathog",
+                "authors": [
+                    "Park C",
+                    "Peng C",
+                    "Rahman MJ",
+                    "Haller SL",
+                    "Tazi L",
+                    "Brennan G",
+                    "Rothenburg S"
+                ],
+                "date": "2021-01-14T00:00:00Z",
+                "doi": "10.1371/journal.ppat.1009183",
+                "meta_date_publication": "2021 Jan",
+                "meta_volume": "17",
+                "meta_issue": "1",
+                "meta_pages": "e1009183",
+                "score": 304.1718,
+                "text_hl": "Orthopoxvirus <m>K3</m> orthologs show virus- and host-specific inhibition of the antiviral protein kinase <m>PKR</m>",
+                "citations": {
+                    "NLM": "Park C, Peng C, Rahman MJ, Haller SL, Tazi L, Brennan G, Rothenburg S. Orthopoxvirus K3 orthologs show virus- and host-specific inhibition of the antiviral protein kinase PKR PLoS Pathog. 2021 Jan;17(1):e1009183. PMID: 33444388",
+                    "BibTeX": "@article{33444388, title={Orthopoxvirus K3 orthologs show virus- and host-specific inhibition of the antiviral protein kinase PKR}, author={Park C and Peng C and Rahman MJ and Haller SL and Tazi L and Brennan G and Rothenburg S}, journal={PLoS Pathog}, volume={17}, number={1}, pages={e1009183}}"
+                }
+            },
+            {
+                "_id": "38076952",
+                "pmid": 38076952,
+                "pmcid": "PMC10705557",
+                "title": "Systematic characterization of the local evolutionary space available to human PKR and vaccinia virus K3",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Chambers MJ",
+                    "Scobell S",
+                    "Sadhu MJ"
+                ],
+                "date": "2023-11-22T00:00:00Z",
+                "doi": "10.1101/2023.11.21.568178",
+                "meta_date_publication": "2023 Nov 22",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 294.4081,
+                "text_hl": "However, co-expression of @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ and <m>K3</m> results in growth recovery due to <m>K3</m> antagonism of @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@. ",
+                "citations": {
+                    "NLM": "Chambers MJ, Scobell S, Sadhu MJ. Systematic characterization of the local evolutionary space available to human PKR and vaccinia virus K3 bioRxiv. 2023 Nov 22;():. PMID: 38076952",
+                    "BibTeX": "@article{38076952, title={Systematic characterization of the local evolutionary space available to human PKR and vaccinia virus K3}, author={Chambers MJ and Scobell S and Sadhu MJ}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "41472221",
+                "pmid": 41472221,
+                "title": "Molecular Determinants of Species-Specific Interactions Between Protein Kinase R and Poxvirus K3 Orthologs.",
+                "journal": "Viruses",
+                "authors": [
+                    "Park C",
+                    "Brennan G",
+                    "Peng C",
+                    "Zhang C",
+                    "Cao J",
+                    "Tazi L",
+                    "Rothenburg S"
+                ],
+                "date": "2025-11-26T00:00:00Z",
+                "doi": "10.3390/v17121550",
+                "meta_date_publication": "2025 Nov 26",
+                "meta_volume": "17",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 290.72516,
+                "text_hl": "Analysis of the @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ sensitivities from 20 @SPECIES_9606 @@@mammalian@@@ species to VACV <m>K3</m> and SPPV 011 revealed four different sensitivity patterns: some <m>PKRs</m> were inhibited by only one <m>K3</m> ortholog, as previously reported, whereas other <m>PKRs</m> were either resistant or sensitive to both inhibitors. ",
+                "citations": {
+                    "NLM": "Park C, Brennan G, Peng C, Zhang C, Cao J, Tazi L, Rothenburg S. Molecular Determinants of Species-Specific Interactions Between Protein Kinase R and Poxvirus K3 Orthologs. Viruses. 2025 Nov 26;17(12):. PMID: 41472221",
+                    "BibTeX": "@article{41472221, title={Molecular Determinants of Species-Specific Interactions Between Protein Kinase R and Poxvirus K3 Orthologs.}, author={Park C and Brennan G and Peng C and Zhang C and Cao J and Tazi L and Rothenburg S}, journal={Viruses}, volume={17}, number={12}}"
+                }
+            },
+            {
+                "_id": "38798513",
+                "pmid": 38798513,
+                "title": "Molecular basis for the host range function of the poxvirus PKR inhibitor E3.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Haller SL",
+                    "Park C",
+                    "Bruneau RC",
+                    "Megawati D",
+                    "Zhang C",
+                    "Vipat S",
+                    "Peng C",
+                    "Senkevich TG",
+                    "Brennan G",
+                    "Tazi L",
+                    "Rothenburg S"
+                ],
+                "date": "2024-05-16T00:00:00Z",
+                "doi": "10.1101/2024.05.16.594589",
+                "meta_date_publication": "2024 May 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 285.33167,
+                "text_hl": "However, @SPECIES_10036 @@@Syrian hamster@@@ @GENE_EIF2AK2 @GENE_101836026 @@@<m>PKR</m>@@@ was still sensitive to <m>K3</m> inhibition. In contrast, @SPECIES_10032 @@@Armenian hamster@@@ @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ showed opposite sensitivities, being sensitive to E3 and resistant to <m>K3</m> inhibition. ",
+                "citations": {
+                    "NLM": "Haller SL, Park C, Bruneau RC, Megawati D, Zhang C, Vipat S, Peng C, Senkevich TG, Brennan G, Tazi L, Rothenburg S. Molecular basis for the host range function of the poxvirus PKR inhibitor E3. bioRxiv. 2024 May 16;():. PMID: 38798513",
+                    "BibTeX": "@article{38798513, title={Molecular basis for the host range function of the poxvirus PKR inhibitor E3.}, author={Haller SL and Park C and Bruneau RC and Megawati D and Zhang C and Vipat S and Peng C and Senkevich TG and Brennan G and Tazi L and Rothenburg S}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "42845555",
+                "pmid": 42845555,
+                "title": "Systematic screen of PKR reveals genetic variants that broadly evade divergent viral pseudosubstrate inhibitors.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Chambers MJ",
+                    "Grieve TR",
+                    "Scobell SB",
+                    "Sadhu MJ"
+                ],
+                "date": "2026-10-01T00:00:00Z",
+                "doi": "10.64898/2026.08.11.744216",
+                "meta_date_publication": "2026 Oct 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 279.8748,
+                "text_hl": "Inhibitor-specific effects are largely explained by differences in contact residues between @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ and each inhibitor. Notably, no @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ variant became newly susceptible to @DISEASE_Myxoma @DISEASE_MESH:D009232 @@@myxoma <m>K3</m>@@@, which does not naturally inhibit @SPECIES_9606 @@@human@@@ @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@. ",
+                "citations": {
+                    "NLM": "Chambers MJ, Grieve TR, Scobell SB, Sadhu MJ. Systematic screen of PKR reveals genetic variants that broadly evade divergent viral pseudosubstrate inhibitors. bioRxiv. 2026 Oct 1;():. PMID: 42845555",
+                    "BibTeX": "@article{42845555, title={Systematic screen of PKR reveals genetic variants that broadly evade divergent viral pseudosubstrate inhibitors.}, author={Chambers MJ and Grieve TR and Scobell SB and Sadhu MJ}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "38903081",
+                "pmid": 38903081,
+                "pmcid": "PMC11188142",
+                "title": "Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a viral substrate mimic",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Chambers MJ",
+                    "Scobell SB",
+                    "Sadhu MJ"
+                ],
+                "date": "2024-06-05T00:00:00Z",
+                "doi": "10.1101/2024.05.29.596416",
+                "meta_date_publication": "2024 Jun 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 278.7619,
+                "text_hl": "...@GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ and <m>K3</m> plasmid construction",
+                "citations": {
+                    "NLM": "Chambers MJ, Scobell SB, Sadhu MJ. Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a viral substrate mimic bioRxiv. 2024 Jun 5;():. PMID: 38903081",
+                    "BibTeX": "@article{38903081, title={Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a viral substrate mimic}, author={Chambers MJ and Scobell SB and Sadhu MJ}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "39531012",
+                "pmid": 39531012,
+                "title": "Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a poxvirus substrate mimic.",
+                "journal": "Elife",
+                "authors": [
+                    "Chambers MJ",
+                    "Scobell SB",
+                    "Sadhu MJ"
+                ],
+                "date": "2024-11-12T00:00:00Z",
+                "doi": "10.7554/eLife.99575",
+                "meta_date_publication": "2024 Nov 12",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 277.72406,
+                "text_hl": "To systematically explore the evolutionary opportunities available at this dynamic interface, we generated and characterized a library of 426 SNP-accessible nonsynonymous variants of @SPECIES_9606 @@@human@@@ @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ for their ability to escape inhibition by the model pseudosubstrate inhibitor @CHEMICAL_KS_3 @CHEMICAL_MESH:C058433 @@@<m>K3</m>@@@, encoded by the @SPECIES_10245 @@@vaccinia virus@@@ gene @GENE_K3L @GENE_3707649 @@@K3L.@@@ We identified key sites in the @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ kinase domain that harbor @CHEMICAL_KS_3 @CHEMICAL_MESH:C058433 @@@<m>K3</m>@@@-resistant variants, as well as critical sites where variation leads to loss of function. ",
+                "citations": {
+                    "NLM": "Chambers MJ, Scobell SB, Sadhu MJ. Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a poxvirus substrate mimic. Elife. 2024 Nov 12;13():. PMID: 39531012",
+                    "BibTeX": "@article{39531012, title={Systematic genetic characterization of the human PKR kinase domain highlights its functional malleability to escape a poxvirus substrate mimic.}, author={Chambers MJ and Scobell SB and Sadhu MJ}, journal={Elife}, volume={13}}"
+                }
+            },
+            {
+                "_id": "40872887",
+                "pmid": 40872887,
+                "title": "Poxvirus K3 Orthologs Regulate NF-kappaB-Dependent Inflammatory Responses by Targeting the PKR-eIF2alpha Axis in Multiple Species.",
+                "journal": "Vaccines (Basel)",
+                "authors": [
+                    "Yu H",
+                    "Fernandez MEL",
+                    "Peng C",
+                    "Megawati D",
+                    "Brennan G",
+                    "Tazi L",
+                    "Rothenburg S"
+                ],
+                "date": "2025-07-28T00:00:00Z",
+                "doi": "10.3390/vaccines13080800",
+                "meta_date_publication": "2025 Jul 28",
+                "meta_volume": "13",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 277.5857,
+                "text_hl": "Inhibition of these responses was specifically mediated by poxviral <m>K3</m> orthologs that effectively suppressed @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ activation. ",
+                "citations": {
+                    "NLM": "Yu H, Fernandez MEL, Peng C, Megawati D, Brennan G, Tazi L, Rothenburg S. Poxvirus K3 Orthologs Regulate NF-kappaB-Dependent Inflammatory Responses by Targeting the PKR-eIF2alpha Axis in Multiple Species. Vaccines (Basel). 2025 Jul 28;13(8):. PMID: 40872887",
+                    "BibTeX": "@article{40872887, title={Poxvirus K3 Orthologs Regulate NF-kappaB-Dependent Inflammatory Responses by Targeting the PKR-eIF2alpha Axis in Multiple Species.}, author={Yu H and Fernandez MEL and Peng C and Megawati D and Brennan G and Tazi L and Rothenburg S}, journal={Vaccines (Basel)}, volume={13}, number={8}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Viruses",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Vaccines (Basel)",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 5
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "Historical Article",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Preprint",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 166,
+        "total_pages": 17
+    }
+}

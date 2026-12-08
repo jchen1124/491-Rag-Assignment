@@ -1,0 +1,488 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=USP50&page=1",
+    "retrieved_at": "2026-12-08T01:30:48.057217+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39284827",
+                "pmid": 39284827,
+                "title": "USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Mackay HL",
+                    "Stone HR",
+                    "Ronson GE",
+                    "Ellis K",
+                    "Lanz A",
+                    "Aghabi Y",
+                    "Walker AK",
+                    "Starowicz K",
+                    "Garvin AJ",
+                    "Van Eijk P",
+                    "Koestler SA",
+                    "Anthony EJ",
+                    "Piberger AL",
+                    "Chauhan AS",
+                    "Conway-Thomas P",
+                    "Vaitsiankova A",
+                    "Vijayendran S",
+                    "Beesley JF",
+                    "Petermann E",
+                    "Brown EJ",
+                    "Densham RM",
+                    "Reed SH",
+                    "Dobbs F",
+                    "Saponaro M",
+                    "Morris JR"
+                ],
+                "date": "2024-09-16T00:00:00Z",
+                "doi": "10.1038/s41467-024-52250-4",
+                "meta_date_publication": "2024 Sep 16",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "8102",
+                "score": 266.5652,
+                "text_hl": "@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ suppresses alternative RecQ helicase use and deleterious @GENE_DNA2 @GENE_1763 @@@DNA2@@@ activity during replication.",
+                "citations": {
+                    "NLM": "Mackay HL, Stone HR, Ronson GE, Ellis K, Lanz A, Aghabi Y, Walker AK, Starowicz K, Garvin AJ, Van Eijk P, Koestler SA, Anthony EJ, Piberger AL, Chauhan AS, Conway-Thomas P, Vaitsiankova A, Vijayendran S, Beesley JF, Petermann E, Brown EJ, Densham RM, Reed SH, Dobbs F, Saponaro M, Morris JR. USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication. Nat Commun. 2024 Sep 16;15(1):8102. PMID: 39284827",
+                    "BibTeX": "@article{39284827, title={USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.}, author={Mackay HL and Stone HR and Ronson GE and Ellis K and Lanz A and Aghabi Y and Walker AK and Starowicz K and Garvin AJ and Van Eijk P and Koestler SA and Anthony EJ and Piberger AL and Chauhan AS and Conway-Thomas P and Vaitsiankova A and Vijayendran S and Beesley JF and Petermann E and Brown EJ and Densham RM and Reed SH and Dobbs F and Saponaro M and Morris JR}, journal={Nat Commun}, volume={15}, number={1}, pages={8102}}"
+                }
+            },
+            {
+                "_id": "38260523",
+                "pmid": 38260523,
+                "title": "USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Mackay HL",
+                    "Stone HR",
+                    "Ellis K",
+                    "Ronson GE",
+                    "Walker AK",
+                    "Starowicz K",
+                    "Garvin AJ",
+                    "van Eijk P",
+                    "Vaitsiankova A",
+                    "Vijayendran S",
+                    "Beesley JF",
+                    "Petermann E",
+                    "Brown EJ",
+                    "Densham RM",
+                    "Reed SH",
+                    "Dobbs F",
+                    "Saponaro M",
+                    "Morris JR"
+                ],
+                "date": "2024-01-11T00:00:00Z",
+                "doi": "10.1101/2024.01.10.574674",
+                "meta_date_publication": "2024 Jan 11",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 264.3773,
+                "text_hl": "@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ suppresses alternative RecQ helicase use and deleterious @GENE_DNA2 @GENE_1763 @@@DNA2@@@ activity during replication.",
+                "citations": {
+                    "NLM": "Mackay HL, Stone HR, Ellis K, Ronson GE, Walker AK, Starowicz K, Garvin AJ, van Eijk P, Vaitsiankova A, Vijayendran S, Beesley JF, Petermann E, Brown EJ, Densham RM, Reed SH, Dobbs F, Saponaro M, Morris JR. USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication. bioRxiv. 2024 Jan 11;():. PMID: 38260523",
+                    "BibTeX": "@article{38260523, title={USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.}, author={Mackay HL and Stone HR and Ellis K and Ronson GE and Walker AK and Starowicz K and Garvin AJ and van Eijk P and Vaitsiankova A and Vijayendran S and Beesley JF and Petermann E and Brown EJ and Densham RM and Reed SH and Dobbs F and Saponaro M and Morris JR}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "40702108",
+                "pmid": 40702108,
+                "pmcid": "PMC12287425",
+                "title": "Interfering with USP50 expression inhibits macrophage pyroptosis in sepsis-induced acute lung injury by degrading NLRP3 protein",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Hu S",
+                    "Hu J",
+                    "Shu S",
+                    "Chen Y",
+                    "Wang L"
+                ],
+                "date": "2025-07-23T00:00:00Z",
+                "doi": "10.1038/s41598-025-11224-2",
+                "meta_date_publication": "2025 Jul 23",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "26768",
+                "score": 260.26035,
+                "text_hl": "These macrophages were transfected with si-@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ and si-NC, and the mRNA and protein levels of @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ was measured by qPCR and immunoblotting, respectively. ",
+                "citations": {
+                    "NLM": "Hu S, Hu J, Shu S, Chen Y, Wang L. Interfering with USP50 expression inhibits macrophage pyroptosis in sepsis-induced acute lung injury by degrading NLRP3 protein Sci Rep. 2025 Jul 23;15(1):26768. PMID: 40702108",
+                    "BibTeX": "@article{40702108, title={Interfering with USP50 expression inhibits macrophage pyroptosis in sepsis-induced acute lung injury by degrading NLRP3 protein}, author={Hu S and Hu J and Shu S and Chen Y and Wang L}, journal={Sci Rep}, volume={15}, number={1}, pages={26768}}"
+                }
+            },
+            {
+                "_id": "38469295",
+                "pmid": 38469295,
+                "pmcid": "PMC10925683",
+                "title": "USP50 regulates NLRP3 inflammasome activation in duodenogastric reflux-induced gastric tumorigenesis",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Zhao C",
+                    "Mu M",
+                    "Li X",
+                    "Dong Z",
+                    "Wang J",
+                    "Yao C",
+                    "Zheng J",
+                    "Sun X",
+                    "Yu J"
+                ],
+                "date": "2024-02-26T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1326137",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1326137",
+                "score": 259.11566,
+                "text_hl": "The significant correlation between @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ and the @GENE_PYCARD @GENE_29108 @@@ASC@@@ protein implies that the @GENE_PYCARD @GENE_29108 @@@ASC@@@ protein could potentially be targeted by @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@. ",
+                "citations": {
+                    "NLM": "Zhao C, Mu M, Li X, Dong Z, Wang J, Yao C, Zheng J, Sun X, Yu J. USP50 regulates NLRP3 inflammasome activation in duodenogastric reflux-induced gastric tumorigenesis Front Immunol. 2024;15():1326137. PMID: 38469295",
+                    "BibTeX": "@article{38469295, title={USP50 regulates NLRP3 inflammasome activation in duodenogastric reflux-induced gastric tumorigenesis}, author={Zhao C and Mu M and Li X and Dong Z and Wang J and Yao C and Zheng J and Sun X and Yu J}, journal={Front Immunol}, volume={15}, pages={1326137}}"
+                }
+            },
+            {
+                "_id": "41404189",
+                "pmid": 41404189,
+                "title": "USP50-mediated NLRP3 deubiquitination enhances NLRP3 inflammasome activation to suppress HCC metastasis.",
+                "journal": "J Pharm Anal",
+                "authors": [
+                    "Gong Z",
+                    "Li Y",
+                    "Nie Y",
+                    "Zhang S",
+                    "Tang X",
+                    "Hu Y",
+                    "Yang T",
+                    "Zhu M",
+                    "Tang W",
+                    "Su Q",
+                    "Zhan Y",
+                    "Zhang D",
+                    "Dai B",
+                    "Zhang Y"
+                ],
+                "date": "2025-11-01T00:00:00Z",
+                "doi": "10.1016/j.jpha.2025.101380",
+                "meta_date_publication": "2025 Nov",
+                "meta_volume": "15",
+                "meta_issue": "11",
+                "meta_pages": "101380",
+                "score": 255.77362,
+                "text_hl": "@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@-mediated @GENE_DFNA34 @GENE_114548 @@@NLRP3@@@ deubiquitination enhances @GENE_DFNA34 @GENE_114548 @@@NLRP3@@@ inflammasome activation to suppress @DISEASE_Neoplasm_Metastasis @DISEASE_MESH:D009362 @@@HCC metastasis@@@.",
+                "citations": {
+                    "NLM": "Gong Z, Li Y, Nie Y, Zhang S, Tang X, Hu Y, Yang T, Zhu M, Tang W, Su Q, Zhan Y, Zhang D, Dai B, Zhang Y. USP50-mediated NLRP3 deubiquitination enhances NLRP3 inflammasome activation to suppress HCC metastasis. J Pharm Anal. 2025 Nov;15(11):101380. PMID: 41404189",
+                    "BibTeX": "@article{41404189, title={USP50-mediated NLRP3 deubiquitination enhances NLRP3 inflammasome activation to suppress HCC metastasis.}, author={Gong Z and Li Y and Nie Y and Zhang S and Tang X and Hu Y and Yang T and Zhu M and Tang W and Su Q and Zhan Y and Zhang D and Dai B and Zhang Y}, journal={J Pharm Anal}, volume={15}, number={11}, pages={101380}}"
+                }
+            },
+            {
+                "_id": "34684425",
+                "pmid": 34684425,
+                "pmcid": "PMC8540559",
+                "title": "6-Shogaol Mitigates Sepsis-Associated Hepatic Injury through Transcriptional Regulation",
+                "journal": "Nutrients",
+                "authors": [
+                    "Guo X",
+                    "Qiu J",
+                    "Qian Y"
+                ],
+                "date": "2021-09-28T00:00:00Z",
+                "doi": "10.3390/nu13103427",
+                "meta_date_publication": "2021 Sep 28",
+                "meta_volume": "13",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 251.98627,
+                "text_hl": "Moreover, it significantly elevated @GENE_USP50 @GENE_311399 @@@<m>Usp50</m>@@@ mRNA expression by over twofold, compared to the @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@-treated group (p < 0.01). ",
+                "citations": {
+                    "NLM": "Guo X, Qiu J, Qian Y. 6-Shogaol Mitigates Sepsis-Associated Hepatic Injury through Transcriptional Regulation Nutrients. 2021 Sep 28;13(10):. PMID: 34684425",
+                    "BibTeX": "@article{34684425, title={6-Shogaol Mitigates Sepsis-Associated Hepatic Injury through Transcriptional Regulation}, author={Guo X and Qiu J and Qian Y}, journal={Nutrients}, volume={13}, number={10}}"
+                }
+            },
+            {
+                "_id": "34976224",
+                "pmid": 34976224,
+                "pmcid": "PMC8692896",
+                "title": "Mitochondrial STAT3 exacerbates LPS-induced sepsis by driving CPT1a-mediated fatty acid oxidation",
+                "journal": "Theranostics",
+                "authors": [
+                    "Li R",
+                    "Li X",
+                    "Zhao J",
+                    "Meng F",
+                    "Yao C",
+                    "Bao E",
+                    "Sun N",
+                    "Chen X",
+                    "Cheng W",
+                    "Hua H",
+                    "Li X",
+                    "Wang B",
+                    "Wang H",
+                    "Pan X",
+                    "You H",
+                    "Yang J",
+                    "Ikezoe T"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.7150/thno.63751",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "2",
+                "meta_pages": "976-998",
+                "score": 250.56607,
+                "text_hl": "@SPECIES_9606 @@@Human@@@ @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ cDNA was amplified and cloned into the pcDNA3-3myc vector. ",
+                "citations": {
+                    "NLM": "Li R, Li X, Zhao J, Meng F, Yao C, Bao E, Sun N, Chen X, Cheng W, Hua H, Li X, Wang B, Wang H, Pan X, You H, Yang J, Ikezoe T. Mitochondrial STAT3 exacerbates LPS-induced sepsis by driving CPT1a-mediated fatty acid oxidation Theranostics. 2022;12(2):976-998. PMID: 34976224",
+                    "BibTeX": "@article{34976224, title={Mitochondrial STAT3 exacerbates LPS-induced sepsis by driving CPT1a-mediated fatty acid oxidation}, author={Li R and Li X and Zhao J and Meng F and Yao C and Bao E and Sun N and Chen X and Cheng W and Hua H and Li X and Wang B and Wang H and Pan X and You H and Yang J and Ikezoe T}, journal={Theranostics}, volume={12}, number={2}, pages={976-998}}"
+                }
+            },
+            {
+                "_id": "37647255",
+                "pmid": 37647255,
+                "title": "Pristimerin suppresses AIM2 inflammasome by modulating AIM2-PYCARD/ASC stability via selective autophagy to alleviate tendinopathy.",
+                "journal": "Autophagy",
+                "authors": [
+                    "Jiang H",
+                    "Xie Y",
+                    "Lu J",
+                    "Li H",
+                    "Zeng K",
+                    "Hu Z",
+                    "Wu D",
+                    "Yang J",
+                    "Yao Z",
+                    "Chen H",
+                    "Gong X",
+                    "Yu X"
+                ],
+                "date": "2023-08-30T00:00:00Z",
+                "doi": "10.1080/15548627.2023.2249392",
+                "meta_date_publication": "2023 Aug 30",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-18",
+                "score": 245.35541,
+                "text_hl": "We further identify that @CHEMICAL_celastrol_methyl_ester @CHEMICAL_MESH:C000718427 @@@PM@@@ binds the Cys53 site of deubiquitinase @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ through the Michael-acceptor and blocks the binding of @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ to @GENE_PYCARD @GENE_29108 @@@PYCARD@@@/@GENE_PYCARD @GENE_29108 @@@ASC@@@, thereby reducing @GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@-mediated cleavage of K63-linked ubiquitin chains of @GENE_PYCARD @GENE_29108 @@@PYCARD@@@/@GENE_PYCARD @GENE_29108 @@@ASC@@@. ",
+                "citations": {
+                    "NLM": "Jiang H, Xie Y, Lu J, Li H, Zeng K, Hu Z, Wu D, Yang J, Yao Z, Chen H, Gong X, Yu X. Pristimerin suppresses AIM2 inflammasome by modulating AIM2-PYCARD/ASC stability via selective autophagy to alleviate tendinopathy. Autophagy. 2023 Aug 30;():1-18. PMID: 37647255",
+                    "BibTeX": "@article{37647255, title={Pristimerin suppresses AIM2 inflammasome by modulating AIM2-PYCARD/ASC stability via selective autophagy to alleviate tendinopathy.}, author={Jiang H and Xie Y and Lu J and Li H and Zeng K and Hu Z and Wu D and Yang J and Yao Z and Chen H and Gong X and Yu X}, journal={Autophagy}, pages={1-18}}"
+                }
+            },
+            {
+                "_id": "36876523",
+                "pmid": 36876523,
+                "title": "Vitamin C promotes ACE2 degradation and protects against SARS-CoV-2 infection.",
+                "journal": "EMBO Rep",
+                "authors": [
+                    "Zuo Y",
+                    "Zheng Z",
+                    "Huang Y",
+                    "He J",
+                    "Zang L",
+                    "Ren T",
+                    "Cao X",
+                    "Miao Y",
+                    "Yuan Y",
+                    "Liu Y",
+                    "Ma F",
+                    "Dai J",
+                    "Tian S",
+                    "Ding Q",
+                    "Zheng H"
+                ],
+                "date": "2023-04-05T00:00:00Z",
+                "doi": "10.15252/embr.202256374",
+                "meta_date_publication": "2023 Apr 5",
+                "meta_volume": "24",
+                "meta_issue": "4",
+                "meta_pages": "e56374",
+                "score": 243.64888,
+                "text_hl": "Further studies reveal that @GENE_USP50 @GENE_75083 @@@<m>USP50</m>@@@ is a crucial regulator of @GENE_ACE2 @GENE_59272 @@@ACE2@@@ levels. ",
+                "citations": {
+                    "NLM": "Zuo Y, Zheng Z, Huang Y, He J, Zang L, Ren T, Cao X, Miao Y, Yuan Y, Liu Y, Ma F, Dai J, Tian S, Ding Q, Zheng H. Vitamin C promotes ACE2 degradation and protects against SARS-CoV-2 infection. EMBO Rep. 2023 Apr 5;24(4):e56374. PMID: 36876523",
+                    "BibTeX": "@article{36876523, title={Vitamin C promotes ACE2 degradation and protects against SARS-CoV-2 infection.}, author={Zuo Y and Zheng Z and Huang Y and He J and Zang L and Ren T and Cao X and Miao Y and Yuan Y and Liu Y and Ma F and Dai J and Tian S and Ding Q and Zheng H}, journal={EMBO Rep}, volume={24}, number={4}, pages={e56374}}"
+                }
+            },
+            {
+                "_id": "38203295",
+                "pmid": 38203295,
+                "pmcid": "PMC10778899",
+                "title": "Genome-Wide Association Analysis of Heat Tolerance in F2 Progeny from the Hybridization between Two Congeneric Oyster Species",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Du M",
+                    "Jiang Z",
+                    "Wang C",
+                    "Wei C",
+                    "Li Q",
+                    "Cong R",
+                    "Wang W",
+                    "Zhang G",
+                    "Li L"
+                ],
+                "date": "2023-12-21T00:00:00Z",
+                "doi": "10.3390/ijms25010125",
+                "meta_date_publication": "2023 Dec 21",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 243.48698,
+                "text_hl": "In contrast, @GENE_UCHL3 @GENE_108266798 @@@Uchl3@@@, <m>Usp50</m> showed a decrease after heat stress in @SPECIES_29159 @@@C. gigas@@@. ",
+                "citations": {
+                    "NLM": "Du M, Jiang Z, Wang C, Wei C, Li Q, Cong R, Wang W, Zhang G, Li L. Genome-Wide Association Analysis of Heat Tolerance in F2 Progeny from the Hybridization between Two Congeneric Oyster Species Int J Mol Sci. 2023 Dec 21;25(1):. PMID: 38203295",
+                    "BibTeX": "@article{38203295, title={Genome-Wide Association Analysis of Heat Tolerance in F2 Progeny from the Hybridization between Two Congeneric Oyster Species}, author={Du M and Jiang Z and Wang C and Wei C and Li Q and Cong R and Wang W and Zhang G and Li L}, journal={Int J Mol Sci}, volume={25}, number={1}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Front Cell Dev Biol",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 163,
+        "total_pages": 17
+    }
+}

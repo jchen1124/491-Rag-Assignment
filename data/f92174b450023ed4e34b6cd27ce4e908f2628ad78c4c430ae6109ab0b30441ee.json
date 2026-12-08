@@ -1,0 +1,454 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TREM2&page=1",
+    "retrieved_at": "2026-12-08T01:30:45.055227+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38236825",
+                "pmid": 38236825,
+                "pmcid": "PMC10796033",
+                "title": "Function and mechanism of TREM2 in bacterial infection",
+                "journal": "PLoS Pathog",
+                "authors": [
+                    "Wu Z",
+                    "Yang S",
+                    "Fang X",
+                    "Shu Q",
+                    "Chen Q"
+                ],
+                "date": "2024-01-18T00:00:00Z",
+                "doi": "10.1371/journal.ppat.1011895",
+                "meta_date_publication": "2024 Jan",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "e1011895",
+                "score": 267.17242,
+                "text_hl": "...@GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@-mediated bacterial removal",
+                "citations": {
+                    "NLM": "Wu Z, Yang S, Fang X, Shu Q, Chen Q. Function and mechanism of TREM2 in bacterial infection PLoS Pathog. 2024 Jan;20(1):e1011895. PMID: 38236825",
+                    "BibTeX": "@article{38236825, title={Function and mechanism of TREM2 in bacterial infection}, author={Wu Z and Yang S and Fang X and Shu Q and Chen Q}, journal={PLoS Pathog}, volume={20}, number={1}, pages={e1011895}}"
+                }
+            },
+            {
+                "_id": "37235776",
+                "pmid": 37235776,
+                "pmcid": "PMC10786670",
+                "title": "Total Chemical Synthesis of Glycosylated TREM2 Ectodomain",
+                "journal": "ACS Chem Neurosci",
+                "authors": [
+                    "Wijegunawardena G",
+                    "Castillo E",
+                    "Henrickson B",
+                    "Davis R",
+                    "Condello C",
+                    "Wu H"
+                ],
+                "date": "2023-06-07T00:00:00Z",
+                "doi": "10.1021/acschemneuro.3c00257",
+                "meta_date_publication": "2023 Jun 7",
+                "meta_volume": "14",
+                "meta_issue": "11",
+                "meta_pages": "2243-2251",
+                "score": 265.76086,
+                "text_hl": "Total Chemical Synthesis of Glycosylated @GENE_TREM2 @GENE_101099297 @@@<m>TREM2</m>@@@ Ectodomain",
+                "citations": {
+                    "NLM": "Wijegunawardena G, Castillo E, Henrickson B, Davis R, Condello C, Wu H. Total Chemical Synthesis of Glycosylated TREM2 Ectodomain ACS Chem Neurosci. 2023 Jun 7;14(11):2243-2251. PMID: 37235776",
+                    "BibTeX": "@article{37235776, title={Total Chemical Synthesis of Glycosylated TREM2 Ectodomain}, author={Wijegunawardena G and Castillo E and Henrickson B and Davis R and Condello C and Wu H}, journal={ACS Chem Neurosci}, volume={14}, number={11}, pages={2243-2251}}"
+                }
+            },
+            {
+                "_id": "40083551",
+                "pmid": 40083551,
+                "pmcid": "PMC11903262",
+                "title": "The various roles of TREM2 in cardiovascular disease",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Wang S",
+                    "Cao C",
+                    "Peng D"
+                ],
+                "date": "2025-02-27T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1462508",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1462508",
+                "score": 265.2756,
+                "text_hl": "Soluble @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@",
+                "citations": {
+                    "NLM": "Wang S, Cao C, Peng D. The various roles of TREM2 in cardiovascular disease Front Immunol. 2025;16():1462508. PMID: 40083551",
+                    "BibTeX": "@article{40083551, title={The various roles of TREM2 in cardiovascular disease}, author={Wang S and Cao C and Peng D}, journal={Front Immunol}, volume={16}, pages={1462508}}"
+                }
+            },
+            {
+                "_id": "38821351",
+                "pmid": 38821351,
+                "title": "Microglia and TREM2.",
+                "journal": "Neuropharmacology",
+                "authors": [
+                    "Pocock J",
+                    "Vasilopoulou F",
+                    "Svensson E",
+                    "Cosker K"
+                ],
+                "date": "2024-05-29T00:00:00Z",
+                "doi": "10.1016/j.neuropharm.2024.110020",
+                "meta_date_publication": "2024 May 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "110020",
+                "score": 264.89215,
+                "text_hl": "Microglia and @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@.",
+                "citations": {
+                    "NLM": "Pocock J, Vasilopoulou F, Svensson E, Cosker K. Microglia and TREM2. Neuropharmacology. 2024 May 29;():110020. PMID: 38821351",
+                    "BibTeX": "@article{38821351, title={Microglia and TREM2.}, author={Pocock J and Vasilopoulou F and Svensson E and Cosker K}, journal={Neuropharmacology}, pages={110020}}"
+                }
+            },
+            {
+                "_id": "37371067",
+                "pmid": 37371067,
+                "pmcid": "PMC10296847",
+                "title": "TREM2-Deficient Microglia Attenuate Tau Spreading In Vivo",
+                "journal": "Cells",
+                "authors": [
+                    "Lee-Gosselin A",
+                    "Jury-Garfe N",
+                    "You Y",
+                    "Dabin L",
+                    "Soni D",
+                    "Dutta S",
+                    "Rochet JC",
+                    "Kim J",
+                    "Oblak AL",
+                    "Lasagna-Reeves CA"
+                ],
+                "date": "2023-06-10T00:00:00Z",
+                "doi": "10.3390/cells12121597",
+                "meta_date_publication": "2023 Jun 10",
+                "meta_volume": "12",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 264.65057,
+                "text_hl": "@GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@-Deficient Microglia Attenuate @GENE_MAPT @GENE_4137 @@@Tau@@@ Spreading In Vivo",
+                "citations": {
+                    "NLM": "Lee-Gosselin A, Jury-Garfe N, You Y, Dabin L, Soni D, Dutta S, Rochet JC, Kim J, Oblak AL, Lasagna-Reeves CA. TREM2-Deficient Microglia Attenuate Tau Spreading In Vivo Cells. 2023 Jun 10;12(12):. PMID: 37371067",
+                    "BibTeX": "@article{37371067, title={TREM2-Deficient Microglia Attenuate Tau Spreading In Vivo}, author={Lee-Gosselin A and Jury-Garfe N and You Y and Dabin L and Soni D and Dutta S and Rochet JC and Kim J and Oblak AL and Lasagna-Reeves CA}, journal={Cells}, volume={12}, number={12}}"
+                }
+            },
+            {
+                "_id": "34312904",
+                "pmid": 34312904,
+                "title": "TREM2 splicing emerges as crucial aspect to understand TREM2 biology.",
+                "journal": "J Leukoc Biol",
+                "authors": [
+                    "Moutinho M",
+                    "Landreth GE"
+                ],
+                "date": "2021-11-01T00:00:00Z",
+                "doi": "10.1002/JLB.2CE0521-264R",
+                "meta_date_publication": "2021 Nov",
+                "meta_volume": "110",
+                "meta_issue": "5",
+                "meta_pages": "827-828",
+                "score": 264.37286,
+                "text_hl": "@GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@ splicing emerges as crucial aspect to understand @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@ biology.",
+                "citations": {
+                    "NLM": "Moutinho M, Landreth GE. TREM2 splicing emerges as crucial aspect to understand TREM2 biology. J Leukoc Biol. 2021 Nov;110(5):827-828. PMID: 34312904",
+                    "BibTeX": "@article{34312904, title={TREM2 splicing emerges as crucial aspect to understand TREM2 biology.}, author={Moutinho M and Landreth GE}, journal={J Leukoc Biol}, volume={110}, number={5}, pages={827-828}}"
+                }
+            },
+            {
+                "_id": "39497214",
+                "pmid": 39497214,
+                "pmcid": "PMC11533605",
+                "title": "The double-edged role and therapeutic potential of TREM2 in atherosclerosis",
+                "journal": "Biomark Res",
+                "authors": [
+                    "Zhu B",
+                    "Liu Y",
+                    "Peng D"
+                ],
+                "date": "2024-11-04T00:00:00Z",
+                "doi": "10.1186/s40364-024-00675-w",
+                "meta_date_publication": "2024 Nov 4",
+                "meta_volume": "12",
+                "meta_issue": "1",
+                "meta_pages": "131",
+                "score": 263.8705,
+                "text_hl": "Structure and function of @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@",
+                "citations": {
+                    "NLM": "Zhu B, Liu Y, Peng D. The double-edged role and therapeutic potential of TREM2 in atherosclerosis Biomark Res. 2024 Nov 4;12(1):131. PMID: 39497214",
+                    "BibTeX": "@article{39497214, title={The double-edged role and therapeutic potential of TREM2 in atherosclerosis}, author={Zhu B and Liu Y and Peng D}, journal={Biomark Res}, volume={12}, number={1}, pages={131}}"
+                }
+            },
+            {
+                "_id": "34470515",
+                "pmid": 34470515,
+                "pmcid": "PMC10810316",
+                "title": "Microglial TREM2 at the intersection of brain aging and Alzheimer's disease",
+                "journal": "Neuroscientist",
+                "authors": [
+                    "Qu W",
+                    "Li L"
+                ],
+                "date": "2021-09-02T00:00:00Z",
+                "doi": "10.1177/10738584211040786",
+                "meta_date_publication": "2021 Sep 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "10738584211040786",
+                "score": 263.6434,
+                "text_hl": "...@GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@ in normal brain aging",
+                "citations": {
+                    "NLM": "Qu W, Li L. Microglial TREM2 at the intersection of brain aging and Alzheimer's disease Neuroscientist. 2021 Sep 2;():10738584211040786. PMID: 34470515",
+                    "BibTeX": "@article{34470515, title={Microglial TREM2 at the intersection of brain aging and Alzheimer's disease}, author={Qu W and Li L}, journal={Neuroscientist}, pages={10738584211040786}}"
+                }
+            },
+            {
+                "_id": "36119485",
+                "pmid": 36119485,
+                "pmcid": "PMC9479103",
+                "title": "The therapeutic potential of TREM2 in cancer",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Wolf EM",
+                    "Fingleton B",
+                    "Hasty AH"
+                ],
+                "date": "2022-09-02T00:00:00Z",
+                "doi": "10.3389/fonc.2022.984193",
+                "meta_date_publication": "2022",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "984193",
+                "score": 263.59787,
+                "text_hl": "The therapeutic potential of @GENE_TREM2 @GENE_54209 @@@<m>TREM2</m>@@@ in @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@cancer@@@",
+                "citations": {
+                    "NLM": "Wolf EM, Fingleton B, Hasty AH. The therapeutic potential of TREM2 in cancer Front Oncol. 2022;12():984193. PMID: 36119485",
+                    "BibTeX": "@article{36119485, title={The therapeutic potential of TREM2 in cancer}, author={Wolf EM and Fingleton B and Hasty AH}, journal={Front Oncol}, volume={12}, pages={984193}}"
+                }
+            },
+            {
+                "_id": "35003116",
+                "pmid": 35003116,
+                "pmcid": "PMC8740229",
+                "title": "Targeting TREM2 for Parkinson's Disease: Where to Go?",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Li XX",
+                    "Zhang F"
+                ],
+                "date": "2021-12-24T00:00:00Z",
+                "doi": "10.3389/fimmu.2021.795036",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "795036",
+                "score": 263.52994,
+                "text_hl": "...<m>TREM2</m>",
+                "citations": {
+                    "NLM": "Li XX, Zhang F. Targeting TREM2 for Parkinson's Disease: Where to Go? Front Immunol. 2021;12():795036. PMID: 35003116",
+                    "BibTeX": "@article{35003116, title={Targeting TREM2 for Parkinson's Disease: Where to Go?}, author={Li XX and Zhang F}, journal={Front Immunol}, volume={12}, pages={795036}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 470
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 464
+                    },
+                    {
+                        "name": "J Neuroinflammation",
+                        "type": "int",
+                        "value": 274
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 267
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 251
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 10818
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 3702
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 68
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 66
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1737
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1735
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1524
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1478
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 1132
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 861
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 795
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 467
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 401
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 255
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 221
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 186
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 11151,
+        "total_pages": 1116
+    }
+}

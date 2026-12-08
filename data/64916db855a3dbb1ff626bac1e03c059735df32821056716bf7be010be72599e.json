@@ -1,0 +1,512 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=punicalin&page=1",
+    "retrieved_at": "2026-12-08T01:30:45.769468+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39408858",
+                "pmid": 39408858,
+                "pmcid": "PMC11476419",
+                "title": "Analysis of Punicalin and Punicalagin Interaction with PDIA3 and PDIA1",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Meschiari G",
+                    "Minacori M",
+                    "Fiorini S",
+                    "Tedesco M",
+                    "Eufemi M",
+                    "Altieri F"
+                ],
+                "date": "2024-09-30T00:00:00Z",
+                "doi": "10.3390/ijms251910531",
+                "meta_date_publication": "2024 Sep 30",
+                "meta_volume": "25",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 275.2889,
+                "text_hl": "Analysis of <m>Punicalin</m> and Punicalagin Interaction with @GENE_PDIA3 @GENE_2923 @@@PDIA3@@@ and @GENE_P4HB @GENE_5034 @@@PDIA1@@@",
+                "citations": {
+                    "NLM": "Meschiari G, Minacori M, Fiorini S, Tedesco M, Eufemi M, Altieri F. Analysis of Punicalin and Punicalagin Interaction with PDIA3 and PDIA1 Int J Mol Sci. 2024 Sep 30;25(19):. PMID: 39408858",
+                    "BibTeX": "@article{39408858, title={Analysis of Punicalin and Punicalagin Interaction with PDIA3 and PDIA1}, author={Meschiari G and Minacori M and Fiorini S and Tedesco M and Eufemi M and Altieri F}, journal={Int J Mol Sci}, volume={25}, number={19}}"
+                }
+            },
+            {
+                "_id": "33628309",
+                "pmid": 33628309,
+                "pmcid": "PMC7895578",
+                "title": "Punicalin Alleviates OGD/R-Triggered Cell Injury via TGF-beta-Mediated Oxidative Stress and Cell Cycle in Neuroblastoma Cells SH-SY5Y",
+                "journal": "Evid Based Complement Alternat Med",
+                "authors": [
+                    "Yang T",
+                    "Wang Q",
+                    "Qu Y",
+                    "Liu Y",
+                    "Feng C",
+                    "Wang Y",
+                    "Sun W",
+                    "Sun Z",
+                    "Zhu Y"
+                ],
+                "date": "2021-02-12T00:00:00Z",
+                "doi": "10.1155/2021/6671282",
+                "meta_date_publication": "2021",
+                "meta_volume": "2021",
+                "meta_issue": "",
+                "meta_pages": "6671282",
+                "score": 272.73224,
+                "text_hl": "PL, @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>punicalin</m>@@@.",
+                "citations": {
+                    "NLM": "Yang T, Wang Q, Qu Y, Liu Y, Feng C, Wang Y, Sun W, Sun Z, Zhu Y. Punicalin Alleviates OGD/R-Triggered Cell Injury via TGF-beta-Mediated Oxidative Stress and Cell Cycle in Neuroblastoma Cells SH-SY5Y Evid Based Complement Alternat Med. 2021;2021():6671282. PMID: 33628309",
+                    "BibTeX": "@article{33628309, title={Punicalin Alleviates OGD/R-Triggered Cell Injury via TGF-beta-Mediated Oxidative Stress and Cell Cycle in Neuroblastoma Cells SH-SY5Y}, author={Yang T and Wang Q and Qu Y and Liu Y and Feng C and Wang Y and Sun W and Sun Z and Zhu Y}, journal={Evid Based Complement Alternat Med}, volume={2021}, pages={6671282}}"
+                }
+            },
+            {
+                "_id": "37970376",
+                "pmid": 37970376,
+                "pmcid": "PMC10630828",
+                "title": "Assessing the multitargeted antidiabetic potential of three pomegranate peel-specific metabolites: An in silico and pharmacokinetics study",
+                "journal": "Food Sci Nutr",
+                "authors": [
+                    "Gull H",
+                    "Ikram A",
+                    "Khalil AA",
+                    "Ahmed Z",
+                    "Nemat A"
+                ],
+                "date": "2023-09-13T00:00:00Z",
+                "doi": "10.1002/fsn3.3644",
+                "meta_date_publication": "2023 Nov",
+                "meta_volume": "11",
+                "meta_issue": "11",
+                "meta_pages": "7188-7205",
+                "score": 267.84372,
+                "text_hl": "The binding energy of TK-IR with @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>punicalin</m>@@@ is -8.5 kcal/mol. Five H-bonds were determined in the complex of @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>punicalin</m>@@@ with TK-IR with five @CHEMICAL_Amino_Acids @CHEMICAL_MESH:D000596 @@@amino acids@@@ (Table 2). ",
+                "citations": {
+                    "NLM": "Gull H, Ikram A, Khalil AA, Ahmed Z, Nemat A. Assessing the multitargeted antidiabetic potential of three pomegranate peel-specific metabolites: An in silico and pharmacokinetics study Food Sci Nutr. 2023 Nov;11(11):7188-7205. PMID: 37970376",
+                    "BibTeX": "@article{37970376, title={Assessing the multitargeted antidiabetic potential of three pomegranate peel-specific metabolites: An in silico and pharmacokinetics study}, author={Gull H and Ikram A and Khalil AA and Ahmed Z and Nemat A}, journal={Food Sci Nutr}, volume={11}, number={11}, pages={7188-7205}}"
+                }
+            },
+            {
+                "_id": "42790425",
+                "pmid": 42790425,
+                "title": "Punicalin targets RSV glycoprotein and fusion protein at non-overlapping sites to prevent viral escape.",
+                "journal": "Cell Rep Med",
+                "authors": [
+                    "Xiong Y",
+                    "Ming J",
+                    "Zhang Z",
+                    "Zhang J",
+                    "Zhou X",
+                    "Cao B",
+                    "Li G",
+                    "Zhu Y",
+                    "Yang Z",
+                    "Song J",
+                    "Wang Z",
+                    "Chen M",
+                    "Tao K",
+                    "Kang Y",
+                    "Ji J"
+                ],
+                "date": "2026-09-25T00:00:00Z",
+                "doi": "10.1016/j.xcrm.2026.103078",
+                "meta_date_publication": "2026 Sep 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "103078",
+                "score": 263.73367,
+                "text_hl": "<m>Punicalin</m> targets RSV glycoprotein and fusion protein at non-overlapping sites to prevent viral escape.",
+                "citations": {
+                    "NLM": "Xiong Y, Ming J, Zhang Z, Zhang J, Zhou X, Cao B, Li G, Zhu Y, Yang Z, Song J, Wang Z, Chen M, Tao K, Kang Y, Ji J. Punicalin targets RSV glycoprotein and fusion protein at non-overlapping sites to prevent viral escape. Cell Rep Med. 2026 Sep 25;():103078. PMID: 42790425",
+                    "BibTeX": "@article{42790425, title={Punicalin targets RSV glycoprotein and fusion protein at non-overlapping sites to prevent viral escape.}, author={Xiong Y and Ming J and Zhang Z and Zhang J and Zhou X and Cao B and Li G and Zhu Y and Yang Z and Song J and Wang Z and Chen M and Tao K and Kang Y and Ji J}, journal={Cell Rep Med}, pages={103078}}"
+                }
+            },
+            {
+                "_id": "34925563",
+                "pmid": 34925563,
+                "title": "PUNICALAGIN AND PUNICALIN SUPPRESS THE ADIPOCYTE DIFFERENTIATION THROUGH THE TRANSCRIPTION FACTORS.",
+                "journal": "Acta Endocrinol (Buchar)",
+                "authors": [
+                    "Berkoz M",
+                    "Yalin S",
+                    "Yildirim M",
+                    "Yal\u0131n AE",
+                    "\u00c7\u00f6meleko\u011flu \u00dc"
+                ],
+                "date": "2021-04-01T00:00:00Z",
+                "doi": "10.4183/aeb.2021.157",
+                "meta_date_publication": "2021 Apr-Jun",
+                "meta_volume": "17",
+                "meta_issue": "2",
+                "meta_pages": "157-167",
+                "score": 263.72137,
+                "text_hl": "PUNICALAGIN AND @DISEASE_Amblyopia @DISEASE_MESH:D000550 @@@<m>PUNICALIN</m> SUPPRESS@@@ THE @DISEASE_Disorders_of_Sex_Development @DISEASE_MESH:D012734 @@@ADIPOCYTE DIFFERENTIATION@@@ THROUGH THE @DISEASE_Factor_X_Deficiency @DISEASE_MESH:D005171 @@@TRANSCRIPTION FACTORS@@@.",
+                "citations": {
+                    "NLM": "Berkoz M, Yalin S, Yildirim M, Yal\u0131n AE, \u00c7\u00f6meleko\u011flu \u00dc. PUNICALAGIN AND PUNICALIN SUPPRESS THE ADIPOCYTE DIFFERENTIATION THROUGH THE TRANSCRIPTION FACTORS. Acta Endocrinol (Buchar). 2021 Apr-Jun;17(2):157-167. PMID: 34925563",
+                    "BibTeX": "@article{34925563, title={PUNICALAGIN AND PUNICALIN SUPPRESS THE ADIPOCYTE DIFFERENTIATION THROUGH THE TRANSCRIPTION FACTORS.}, author={Berkoz M and Yalin S and Yildirim M and Yal\u0131n AE and \u00c7\u00f6meleko\u011flu \u00dc}, journal={Acta Endocrinol (Buchar)}, volume={17}, number={2}, pages={157-167}}"
+                }
+            },
+            {
+                "_id": "41683951",
+                "pmid": 41683951,
+                "title": "Punicalin Modulates Angiogenesis and Tumor Microenvironment-Related Processes in Triple-Negative Breast Cancer and Endothelial Cells.",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Banqueri-Pegalajar MC",
+                    "Posligua-Garc\u00eda JD",
+                    "C\u00e1rdenas-Vela CU",
+                    "Bernal M",
+                    "Medina M\u00c1"
+                ],
+                "date": "2026-02-04T00:00:00Z",
+                "doi": "10.3390/ijms27031533",
+                "meta_date_publication": "2026 Feb 4",
+                "meta_volume": "27",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 256.53442,
+                "text_hl": "<m>Punicalin</m> Modulates Angiogenesis and @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@Tumor@@@ Microenvironment-Related Processes in @DISEASE_Triple_Negative_Breast_Neoplasms @DISEASE_MESH:D064726 @@@Triple-Negative Breast Cancer@@@ and Endothelial Cells.",
+                "citations": {
+                    "NLM": "Banqueri-Pegalajar MC, Posligua-Garc\u00eda JD, C\u00e1rdenas-Vela CU, Bernal M, Medina M\u00c1. Punicalin Modulates Angiogenesis and Tumor Microenvironment-Related Processes in Triple-Negative Breast Cancer and Endothelial Cells. Int J Mol Sci. 2026 Feb 4;27(3):. PMID: 41683951",
+                    "BibTeX": "@article{41683951, title={Punicalin Modulates Angiogenesis and Tumor Microenvironment-Related Processes in Triple-Negative Breast Cancer and Endothelial Cells.}, author={Banqueri-Pegalajar MC and Posligua-Garc\u00eda JD and C\u00e1rdenas-Vela CU and Bernal M and Medina M\u00c1}, journal={Int J Mol Sci}, volume={27}, number={3}}"
+                }
+            },
+            {
+                "_id": "34867423",
+                "pmid": 34867423,
+                "pmcid": "PMC8633107",
+                "title": "Punicalin Attenuates Breast Cancer-Associated Osteolysis by Inhibiting the NF-kappaB Signaling Pathway of Osteoclasts",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Li T",
+                    "Jiang G",
+                    "Hu X",
+                    "Yang D",
+                    "Tan T",
+                    "Gao Z",
+                    "Chen Z",
+                    "Xiang C",
+                    "Li S",
+                    "Ouyang Z",
+                    "Guo X"
+                ],
+                "date": "2021-11-12T00:00:00Z",
+                "doi": "10.3389/fphar.2021.789552",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "789552",
+                "score": 255.99649,
+                "text_hl": "...<m>Punicalin</m> Inhibited Osteoclast-Specific Gene Expression Levels In Vitro ",
+                "citations": {
+                    "NLM": "Li T, Jiang G, Hu X, Yang D, Tan T, Gao Z, Chen Z, Xiang C, Li S, Ouyang Z, Guo X. Punicalin Attenuates Breast Cancer-Associated Osteolysis by Inhibiting the NF-kappaB Signaling Pathway of Osteoclasts Front Pharmacol. 2021;12():789552. PMID: 34867423",
+                    "BibTeX": "@article{34867423, title={Punicalin Attenuates Breast Cancer-Associated Osteolysis by Inhibiting the NF-kappaB Signaling Pathway of Osteoclasts}, author={Li T and Jiang G and Hu X and Yang D and Tan T and Gao Z and Chen Z and Xiang C and Li S and Ouyang Z and Guo X}, journal={Front Pharmacol}, volume={12}, pages={789552}}"
+                }
+            },
+            {
+                "_id": "36431972",
+                "pmid": 36431972,
+                "pmcid": "PMC9695876",
+                "title": "Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract",
+                "journal": "Molecules",
+                "authors": [
+                    "\u010coli\u0107 M",
+                    "Mihajlovi\u0107 D",
+                    "Beki\u0107 M",
+                    "Markovi\u0107 M",
+                    "Dragi\u0161i\u0107 B",
+                    "Tomi\u0107 S",
+                    "Milju\u0161 N",
+                    "\u0160avikin K",
+                    "\u0160krbi\u0107 R"
+                ],
+                "date": "2022-11-15T00:00:00Z",
+                "doi": "10.3390/molecules27227871",
+                "meta_date_publication": "2022 Nov 15",
+                "meta_volume": "27",
+                "meta_issue": "22",
+                "meta_pages": "",
+                "score": 254.71957,
+                "text_hl": "Immunomodulatory Activity of @CHEMICAL_punicalagin @CHEMICAL_MESH:C115642 @@@Punicalagin@@@, @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>Punicalin</m>@@@, and @CHEMICAL_Ellagic_Acid @CHEMICAL_MESH:D004610 @@@Ellagic Acid@@@ Differs from the Effect of Pomegranate Peel Extract",
+                "citations": {
+                    "NLM": "\u010coli\u0107 M, Mihajlovi\u0107 D, Beki\u0107 M, Markovi\u0107 M, Dragi\u0161i\u0107 B, Tomi\u0107 S, Milju\u0161 N, \u0160avikin K, \u0160krbi\u0107 R. Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract Molecules. 2022 Nov 15;27(22):. PMID: 36431972",
+                    "BibTeX": "@article{36431972, title={Immunomodulatory Activity of Punicalagin, Punicalin, and Ellagic Acid Differs from the Effect of Pomegranate Peel Extract}, author={\u010coli\u0107 M and Mihajlovi\u0107 D and Beki\u0107 M and Markovi\u0107 M and Dragi\u0161i\u0107 B and Tomi\u0107 S and Milju\u0161 N and \u0160avikin K and \u0160krbi\u0107 R}, journal={Molecules}, volume={27}, number={22}}"
+                }
+            },
+            {
+                "_id": "38400007",
+                "pmid": 38400007,
+                "pmcid": "PMC10892935",
+                "title": "Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1",
+                "journal": "Viruses",
+                "authors": [
+                    "Liu B",
+                    "Jiao XQ",
+                    "Dong XF",
+                    "Guo P",
+                    "Wang SB",
+                    "Qin ZH"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.3390/v16020231",
+                "meta_date_publication": "2024 Feb 1",
+                "meta_volume": "16",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 254.71957,
+                "text_hl": "@CHEMICAL_saikosaponin_D @CHEMICAL_MESH:C025759 @@@Saikosaponin B2@@@, @CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>Punicalin</m>@@@, and @CHEMICAL_punicalagin @CHEMICAL_MESH:C115642 @@@Punicalagin@@@ in Vitro Block Cellular Entry of Feline Herpesvirus-1",
+                "citations": {
+                    "NLM": "Liu B, Jiao XQ, Dong XF, Guo P, Wang SB, Qin ZH. Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1 Viruses. 2024 Feb 1;16(2):. PMID: 38400007",
+                    "BibTeX": "@article{38400007, title={Saikosaponin B2, Punicalin, and Punicalagin in Vitro Block Cellular Entry of Feline Herpesvirus-1}, author={Liu B and Jiao XQ and Dong XF and Guo P and Wang SB and Qin ZH}, journal={Viruses}, volume={16}, number={2}}"
+                }
+            },
+            {
+                "_id": "40897118",
+                "pmid": 40897118,
+                "title": "Punicalin ameliorates vascular endothelial cell pyroptosis and dysfunction induced by hyperlipidemia and hyperglycemia through activation of PPARgamma.",
+                "journal": "Int Immunopharmacol",
+                "authors": [
+                    "Chen X",
+                    "Wei X",
+                    "Yuan W",
+                    "Liao Z",
+                    "Feng C",
+                    "Xiong S",
+                    "Wang K",
+                    "Yan G",
+                    "Kong Y"
+                ],
+                "date": "2025-09-01T00:00:00Z",
+                "doi": "10.1016/j.intimp.2025.115389",
+                "meta_date_publication": "2025 Sep 1",
+                "meta_volume": "165",
+                "meta_issue": "",
+                "meta_pages": "115389",
+                "score": 254.18057,
+                "text_hl": "@CHEMICAL_punicalin @CHEMICAL_MESH:C115643 @@@<m>Punicalin</m>@@@ ameliorates vascular endothelial cell pyroptosis and dysfunction induced by @DISEASE_Hyperlipidemias @DISEASE_MESH:D006949 @@@hyperlipidemia@@@ and @DISEASE_Hyperglycemia @DISEASE_MESH:D006943 @@@hyperglycemia@@@ through activation of @GENE_PPARG @GENE_5468 @@@PPARgamma@@@.",
+                "citations": {
+                    "NLM": "Chen X, Wei X, Yuan W, Liao Z, Feng C, Xiong S, Wang K, Yan G, Kong Y. Punicalin ameliorates vascular endothelial cell pyroptosis and dysfunction induced by hyperlipidemia and hyperglycemia through activation of PPARgamma. Int Immunopharmacol. 2025 Sep 1;165():115389. PMID: 40897118",
+                    "BibTeX": "@article{40897118, title={Punicalin ameliorates vascular endothelial cell pyroptosis and dysfunction induced by hyperlipidemia and hyperglycemia through activation of PPARgamma.}, author={Chen X and Wei X and Yuan W and Liao Z and Feng C and Xiong S and Wang K and Yan G and Kong Y}, journal={Int Immunopharmacol}, volume={165}, pages={115389}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "Foods",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Evid Based Complement Alternat Med",
+                        "type": "int",
+                        "value": 22
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 627
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 209
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 88
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 632,
+        "total_pages": 64
+    }
+}

@@ -1,0 +1,168 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=DNA2+AND+USP50&page=1",
+    "retrieved_at": "2026-12-08T01:30:47.674497+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39284827",
+                "pmid": 39284827,
+                "title": "USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Mackay HL",
+                    "Stone HR",
+                    "Ronson GE",
+                    "Ellis K",
+                    "Lanz A",
+                    "Aghabi Y",
+                    "Walker AK",
+                    "Starowicz K",
+                    "Garvin AJ",
+                    "Van Eijk P",
+                    "Koestler SA",
+                    "Anthony EJ",
+                    "Piberger AL",
+                    "Chauhan AS",
+                    "Conway-Thomas P",
+                    "Vaitsiankova A",
+                    "Vijayendran S",
+                    "Beesley JF",
+                    "Petermann E",
+                    "Brown EJ",
+                    "Densham RM",
+                    "Reed SH",
+                    "Dobbs F",
+                    "Saponaro M",
+                    "Morris JR"
+                ],
+                "date": "2024-09-16T00:00:00Z",
+                "doi": "10.1038/s41467-024-52250-4",
+                "meta_date_publication": "2024 Sep 16",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "8102",
+                "score": 319.67313,
+                "text_hl": "@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ suppresses alternative RecQ helicase use and deleterious @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ activity during replication.",
+                "citations": {
+                    "NLM": "Mackay HL, Stone HR, Ronson GE, Ellis K, Lanz A, Aghabi Y, Walker AK, Starowicz K, Garvin AJ, Van Eijk P, Koestler SA, Anthony EJ, Piberger AL, Chauhan AS, Conway-Thomas P, Vaitsiankova A, Vijayendran S, Beesley JF, Petermann E, Brown EJ, Densham RM, Reed SH, Dobbs F, Saponaro M, Morris JR. USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication. Nat Commun. 2024 Sep 16;15(1):8102. PMID: 39284827",
+                    "BibTeX": "@article{39284827, title={USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.}, author={Mackay HL and Stone HR and Ronson GE and Ellis K and Lanz A and Aghabi Y and Walker AK and Starowicz K and Garvin AJ and Van Eijk P and Koestler SA and Anthony EJ and Piberger AL and Chauhan AS and Conway-Thomas P and Vaitsiankova A and Vijayendran S and Beesley JF and Petermann E and Brown EJ and Densham RM and Reed SH and Dobbs F and Saponaro M and Morris JR}, journal={Nat Commun}, volume={15}, number={1}, pages={8102}}"
+                }
+            },
+            {
+                "_id": "38260523",
+                "pmid": 38260523,
+                "title": "USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Mackay HL",
+                    "Stone HR",
+                    "Ellis K",
+                    "Ronson GE",
+                    "Walker AK",
+                    "Starowicz K",
+                    "Garvin AJ",
+                    "van Eijk P",
+                    "Vaitsiankova A",
+                    "Vijayendran S",
+                    "Beesley JF",
+                    "Petermann E",
+                    "Brown EJ",
+                    "Densham RM",
+                    "Reed SH",
+                    "Dobbs F",
+                    "Saponaro M",
+                    "Morris JR"
+                ],
+                "date": "2024-01-11T00:00:00Z",
+                "doi": "10.1101/2024.01.10.574674",
+                "meta_date_publication": "2024 Jan 11",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 316.9209,
+                "text_hl": "@GENE_USP50 @GENE_373509 @@@<m>USP50</m>@@@ suppresses alternative RecQ helicase use and deleterious @GENE_DNA2 @GENE_1763 @@@<m>DNA2</m>@@@ activity during replication.",
+                "citations": {
+                    "NLM": "Mackay HL, Stone HR, Ellis K, Ronson GE, Walker AK, Starowicz K, Garvin AJ, van Eijk P, Vaitsiankova A, Vijayendran S, Beesley JF, Petermann E, Brown EJ, Densham RM, Reed SH, Dobbs F, Saponaro M, Morris JR. USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication. bioRxiv. 2024 Jan 11;():. PMID: 38260523",
+                    "BibTeX": "@article{38260523, title={USP50 suppresses alternative RecQ helicase use and deleterious DNA2 activity during replication.}, author={Mackay HL and Stone HR and Ellis K and Ronson GE and Walker AK and Starowicz K and Garvin AJ and van Eijk P and Vaitsiankova A and Vijayendran S and Beesley JF and Petermann E and Brown EJ and Densham RM and Reed SH and Dobbs F and Saponaro M and Morris JR}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "41663970",
+                "pmid": 41663970,
+                "pmcid": "PMC12983607",
+                "title": "Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: explorations based on interpretable machine learning",
+                "journal": "BMC Cardiovasc Disord",
+                "authors": [
+                    "Kong Z",
+                    "Zhang XZ",
+                    "Zhou YY",
+                    "Wang Q",
+                    "Pan YH",
+                    "Lu Y",
+                    "Ye H",
+                    "Hong XY"
+                ],
+                "date": "2026-02-09T00:00:00Z",
+                "doi": "10.1186/s12872-026-05533-1",
+                "meta_date_publication": "2026 Feb 9",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 201.57162,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Kong Z, Zhang XZ, Zhou YY, Wang Q, Pan YH, Lu Y, Ye H, Hong XY. Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: explorations based on interpretable machine learning BMC Cardiovasc Disord. 2026 Feb 9;():. PMID: 41663970",
+                    "BibTeX": "@article{41663970, title={Unraveling key genes and mitochondrial-related mechanisms of atherosclerosis severity: explorations based on interpretable machine learning}, author={Kong Z and Zhang XZ and Zhou YY and Wang Q and Pan YH and Lu Y and Ye H and Hong XY}, journal={BMC Cardiovasc Disord}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "BMC Cardiovasc Disord",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "bioRxiv",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3,
+        "total_pages": 1
+    }
+}

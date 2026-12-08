@@ -1,0 +1,390 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=Yoda1+AND+TGF-beta&page=1",
+    "retrieved_at": "2026-12-08T01:30:58.162714+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39585648",
+                "pmid": 39585648,
+                "title": "PIEZO1 attenuates Marfan syndrome aneurysm development through TGF-beta signaling pathway inhibition via TGFBR2.",
+                "journal": "Eur Heart J",
+                "authors": [
+                    "Yang P",
+                    "Liu H",
+                    "Wang S",
+                    "Xiao X",
+                    "Jiang L",
+                    "Le S",
+                    "Chen S",
+                    "Ye P",
+                    "Xia J"
+                ],
+                "date": "2024-11-25T00:00:00Z",
+                "doi": "10.1093/eurheartj/ehae786",
+                "meta_date_publication": "2024 Nov 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 285.99796,
+                "text_hl": "Mechanistically, @GENE_PIEZO1 @GENE_9780 @@@PIEZO1@@@ knockout exacerbated the activation of the @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ signalling pathway by inhibiting the endocytosis and autophagy of <m>TGF</m>-<m>beta</m> receptor 2 mediated by Rab GTPase 3C. ",
+                "citations": {
+                    "NLM": "Yang P, Liu H, Wang S, Xiao X, Jiang L, Le S, Chen S, Ye P, Xia J. PIEZO1 attenuates Marfan syndrome aneurysm development through TGF-beta signaling pathway inhibition via TGFBR2. Eur Heart J. 2024 Nov 25;():. PMID: 39585648",
+                    "BibTeX": "@article{39585648, title={PIEZO1 attenuates Marfan syndrome aneurysm development through TGF-beta signaling pathway inhibition via TGFBR2.}, author={Yang P and Liu H and Wang S and Xiao X and Jiang L and Le S and Chen S and Ye P and Xia J}, journal={Eur Heart J}}"
+                }
+            },
+            {
+                "_id": "40911285",
+                "pmid": 40911285,
+                "pmcid": "PMC12445009",
+                "title": "ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation",
+                "journal": "ACS Nano",
+                "authors": [
+                    "Xiao Y",
+                    "Xu M",
+                    "Shi Y",
+                    "Wang J",
+                    "Li Z",
+                    "Xiao T",
+                    "Yu H",
+                    "Lv N",
+                    "Jiang W",
+                    "Sun Y",
+                    "Hu D",
+                    "Hu Y",
+                    "Yu J"
+                ],
+                "date": "2025-09-05T00:00:00Z",
+                "doi": "10.1021/acsnano.5c10123",
+                "meta_date_publication": "2025 Sep 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 274.7201,
+                "text_hl": "Meanwhile, the GelMA-ZC and GelMA-ZC-@CHEMICAL_yoda_1 @CHEMICAL_MESH:C000708435 @@@<m>Yoda1</m>@@@ groups significantly upregulated the expression levels of M2-type related genes (@GENE_TGFB1 @GENE_21803 @@@<m>TGF</m>-<m>beta</m>@@@, @GENE_IL10 @GENE_16153 @@@IL-10@@@, and @GENE_ARG1 @GENE_11846 @@@Arg-1@@@) in contrast to the @CHEMICAL_Lipopolysaccharides @CHEMICAL_MESH:D008070 @@@LPS@@@ group (Figure  G). ",
+                "citations": {
+                    "NLM": "Xiao Y, Xu M, Shi Y, Wang J, Li Z, Xiao T, Yu H, Lv N, Jiang W, Sun Y, Hu D, Hu Y, Yu J. ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation ACS Nano. 2025 Sep 5;():. PMID: 40911285",
+                    "BibTeX": "@article{40911285, title={ZnCe-LDO Nanozyme-Based Multifunctional Hydrogel Promotes Bone Regeneration by Inflammatory Macrophage Reprogramming and Piezo1 Activation}, author={Xiao Y and Xu M and Shi Y and Wang J and Li Z and Xiao T and Yu H and Lv N and Jiang W and Sun Y and Hu D and Hu Y and Yu J}, journal={ACS Nano}}"
+                }
+            },
+            {
+                "_id": "41850498",
+                "pmid": 41850498,
+                "title": "Electroacupuncture alleviates pain in rats with Cervical Spondylotic Radiculopathy by promoting M2 polarization of spinal macrophages through suppression of Piezo1 protein expression.",
+                "journal": "Brain Res Bull",
+                "authors": [
+                    "Huang W",
+                    "Wang T",
+                    "Su H",
+                    "Huang X",
+                    "Li X",
+                    "Zheng G",
+                    "Yin L",
+                    "Huang Y",
+                    "Xu Z",
+                    "Wei G",
+                    "Li X",
+                    "Su S"
+                ],
+                "date": "2026-03-17T00:00:00Z",
+                "doi": "10.1016/j.brainresbull.2026.111830",
+                "meta_date_publication": "2026 Mar 17",
+                "meta_volume": "237",
+                "meta_issue": "",
+                "meta_pages": "111830",
+                "score": 268.27832,
+                "text_hl": "It suppressed the expression of @GENE_PIEZO1 @GENE_361430 @@@Piezo1@@@ in the spinal cord, as well as the levels of @GENE_CD86 @GENE_56822 @@@CD86@@@, @GENE_NOS2 @GENE_24599 @@@iNOS@@@, @GENE_IL6 @GENE_24498 @@@IL-6@@@, NF-kappaB, and p-NF-kappaB, while promoting the expression of CD206, @GENE_ARG1 @GENE_29221 @@@Arg1@@@, @GENE_TGFB1 @GENE_59086 @@@<m>TGF</m>-<m>beta</m>@@@, and @GENE_IL10 @GENE_25325 @@@IL-10@@@. These effects were reversed by treatment with @CHEMICAL_yoda_1 @CHEMICAL_MESH:C000708435 @@@<m>Yoda1</m>@@@, suggesting that electroacupuncture alleviates @DISEASE_Neuralgia @DISEASE_MESH:D009437 @@@neuropathic pain@@@ in CSR @SPECIES_10116 @@@rats@@@ by downregulating @GENE_PIEZO1 @GENE_361430 @@@Piezo1@@@ expression and promoting macrophage polarization toward the M2 phenotype.",
+                "citations": {
+                    "NLM": "Huang W, Wang T, Su H, Huang X, Li X, Zheng G, Yin L, Huang Y, Xu Z, Wei G, Li X, Su S. Electroacupuncture alleviates pain in rats with Cervical Spondylotic Radiculopathy by promoting M2 polarization of spinal macrophages through suppression of Piezo1 protein expression. Brain Res Bull. 2026 Mar 17;237():111830. PMID: 41850498",
+                    "BibTeX": "@article{41850498, title={Electroacupuncture alleviates pain in rats with Cervical Spondylotic Radiculopathy by promoting M2 polarization of spinal macrophages through suppression of Piezo1 protein expression.}, author={Huang W and Wang T and Su H and Huang X and Li X and Zheng G and Yin L and Huang Y and Xu Z and Wei G and Li X and Su S}, journal={Brain Res Bull}, volume={237}, pages={111830}}"
+                }
+            },
+            {
+                "_id": "35461277",
+                "pmid": 35461277,
+                "pmcid": "PMC9035260",
+                "title": "Piezo1 promoted hepatocellular carcinoma progression and EMT through activating TGF-beta signaling by recruiting Rab5c",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Li YM",
+                    "Xu C",
+                    "Sun B",
+                    "Zhong FJ",
+                    "Cao M",
+                    "Yang LY"
+                ],
+                "date": "2022-04-23T00:00:00Z",
+                "doi": "10.1186/s12935-022-02574-2",
+                "meta_date_publication": "2022 Apr 23",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "162",
+                "score": 266.6181,
+                "text_hl": "@GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@ activates @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@/Smad2/3 signaling by recruiting Rab5c",
+                "citations": {
+                    "NLM": "Li YM, Xu C, Sun B, Zhong FJ, Cao M, Yang LY. Piezo1 promoted hepatocellular carcinoma progression and EMT through activating TGF-beta signaling by recruiting Rab5c Cancer Cell Int. 2022 Apr 23;22(1):162. PMID: 35461277",
+                    "BibTeX": "@article{35461277, title={Piezo1 promoted hepatocellular carcinoma progression and EMT through activating TGF-beta signaling by recruiting Rab5c}, author={Li YM and Xu C and Sun B and Zhong FJ and Cao M and Yang LY}, journal={Cancer Cell Int}, volume={22}, number={1}, pages={162}}"
+                }
+            },
+            {
+                "_id": "39305849",
+                "pmid": 39305849,
+                "title": "Piezo1 regulates TGF-beta1 induced epithelial-mesenchymal transition in chronic rhinosinusitis with nasal polyps.",
+                "journal": "Mol Immunol",
+                "authors": [
+                    "Shu L",
+                    "Zheng B",
+                    "Liu Y",
+                    "Wang J",
+                    "Li C",
+                    "Xiong P",
+                    "Gu Y",
+                    "Shen Y",
+                    "Yang Y"
+                ],
+                "date": "2024-09-20T00:00:00Z",
+                "doi": "10.1016/j.molimm.2024.09.004",
+                "meta_date_publication": "2024 Sep 20",
+                "meta_volume": "175",
+                "meta_issue": "",
+                "meta_pages": "63-73",
+                "score": 266.18408,
+                "text_hl": "@GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@, @GENE_VIM @GENE_7431 @@@vimentin@@@, and @GENE_ACTA1 @GENE_58 @@@<m>alpha</m>-SMA@@@ were upregulated in @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-beta1@@@-induced @CELLLINE_CVCL:0168 @@@BEAS-2B@@@ cells. ",
+                "citations": {
+                    "NLM": "Shu L, Zheng B, Liu Y, Wang J, Li C, Xiong P, Gu Y, Shen Y, Yang Y. Piezo1 regulates TGF-beta1 induced epithelial-mesenchymal transition in chronic rhinosinusitis with nasal polyps. Mol Immunol. 2024 Sep 20;175():63-73. PMID: 39305849",
+                    "BibTeX": "@article{39305849, title={Piezo1 regulates TGF-beta1 induced epithelial-mesenchymal transition in chronic rhinosinusitis with nasal polyps.}, author={Shu L and Zheng B and Liu Y and Wang J and Li C and Xiong P and Gu Y and Shen Y and Yang Y}, journal={Mol Immunol}, volume={175}, pages={63-73}}"
+                }
+            },
+            {
+                "_id": "39104594",
+                "pmid": 39104594,
+                "pmcid": "PMC11300091",
+                "title": "Promoting Articular Cartilage Regeneration through Microenvironmental Regulation",
+                "journal": "J Immunol Res",
+                "authors": [
+                    "Liu K",
+                    "Zhang B",
+                    "Zhang X"
+                ],
+                "date": "2024-07-26T00:00:00Z",
+                "doi": "10.1155/2024/4751168",
+                "meta_date_publication": "2024",
+                "meta_volume": "2024",
+                "meta_issue": "",
+                "meta_pages": "4751168",
+                "score": 262.51263,
+                "text_hl": "Blocking @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ renders cartilage more susceptible to damage. @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ is crucial for cartilage ECM synthesis. ",
+                "citations": {
+                    "NLM": "Liu K, Zhang B, Zhang X. Promoting Articular Cartilage Regeneration through Microenvironmental Regulation J Immunol Res. 2024;2024():4751168. PMID: 39104594",
+                    "BibTeX": "@article{39104594, title={Promoting Articular Cartilage Regeneration through Microenvironmental Regulation}, author={Liu K and Zhang B and Zhang X}, journal={J Immunol Res}, volume={2024}, pages={4751168}}"
+                }
+            },
+            {
+                "_id": "40643546",
+                "pmid": 40643546,
+                "pmcid": "PMC12249368",
+                "title": "Yoda1 Inhibits TGFbeta-Induced Cardiac Fibroblast Activation via a BRD4-Dependent Pathway",
+                "journal": "Cells",
+                "authors": [
+                    "Alam P",
+                    "Stiens SM",
+                    "Bowles HJ",
+                    "Bui H",
+                    "Bowles DK"
+                ],
+                "date": "2025-07-04T00:00:00Z",
+                "doi": "10.3390/cells14131028",
+                "meta_date_publication": "2025 Jul 4",
+                "meta_volume": "14",
+                "meta_issue": "13",
+                "meta_pages": "",
+                "score": 258.22293,
+                "text_hl": "A central player in this process is transforming growth factor-<m>beta</m> (@GENE_TGFB1 @GENE_21803 @@@TGFbeta@@@), which serves as a master regulator of fibroblast activation. ",
+                "citations": {
+                    "NLM": "Alam P, Stiens SM, Bowles HJ, Bui H, Bowles DK. Yoda1 Inhibits TGFbeta-Induced Cardiac Fibroblast Activation via a BRD4-Dependent Pathway Cells. 2025 Jul 4;14(13):. PMID: 40643546",
+                    "BibTeX": "@article{40643546, title={Yoda1 Inhibits TGFbeta-Induced Cardiac Fibroblast Activation via a BRD4-Dependent Pathway}, author={Alam P and Stiens SM and Bowles HJ and Bui H and Bowles DK}, journal={Cells}, volume={14}, number={13}}"
+                }
+            },
+            {
+                "_id": "42507160",
+                "pmid": 42507160,
+                "title": "Piezo1 promote macrophage-to-myofibroblast transition and bladder fibrosis in neurogenic bladder.",
+                "journal": "World J Urol",
+                "authors": [
+                    "Feng S",
+                    "Zhu Y",
+                    "Yang H",
+                    "Zhu D",
+                    "Chen C"
+                ],
+                "date": "2026-07-27T00:00:00Z",
+                "doi": "10.1007/s00345-026-06625-5",
+                "meta_date_publication": "2026 Jul 27",
+                "meta_volume": "44",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 256.64105,
+                "text_hl": "In vitro, @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-beta1@@@-induced MMT was enhanced by @CHEMICAL_yoda_1 @CHEMICAL_MESH:C000708435 @@@<m>Yoda1</m>@@@ and attenuated by GsMTx4 or @GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@ knockdown, as confirmed by immunofluorescence and flow cytometry. ",
+                "citations": {
+                    "NLM": "Feng S, Zhu Y, Yang H, Zhu D, Chen C. Piezo1 promote macrophage-to-myofibroblast transition and bladder fibrosis in neurogenic bladder. World J Urol. 2026 Jul 27;44(1):. PMID: 42507160",
+                    "BibTeX": "@article{42507160, title={Piezo1 promote macrophage-to-myofibroblast transition and bladder fibrosis in neurogenic bladder.}, author={Feng S and Zhu Y and Yang H and Zhu D and Chen C}, journal={World J Urol}, volume={44}, number={1}}"
+                }
+            },
+            {
+                "_id": "40537609",
+                "pmid": 40537609,
+                "pmcid": "PMC12179034",
+                "title": "Piezo1 selectively enhances TGF-beta1-induced IgA class switching by B cells",
+                "journal": "Cell Mol Life Sci",
+                "authors": [
+                    "Jung Y",
+                    "Han Y",
+                    "Kang J",
+                    "Yu SL",
+                    "Park SR"
+                ],
+                "date": "2025-06-19T00:00:00Z",
+                "doi": "10.1007/s00018-025-05789-4",
+                "meta_date_publication": "2025 Jun 19",
+                "meta_volume": "82",
+                "meta_issue": "1",
+                "meta_pages": "243",
+                "score": 255.59982,
+                "text_hl": "@CHEMICAL_LY2109761 @CHEMICAL_MESH:C530108 @@@LY2109761@@@ (MCE), a selective inhibitor of <m>TGF</m>-<m>beta</m> type I/II receptors, was used to block @GENE_TGFB1 @GENE_21803 @@@<m>TGF</m>-<m>beta</m>@@@ receptor signaling. ",
+                "citations": {
+                    "NLM": "Jung Y, Han Y, Kang J, Yu SL, Park SR. Piezo1 selectively enhances TGF-beta1-induced IgA class switching by B cells Cell Mol Life Sci. 2025 Jun 19;82(1):243. PMID: 40537609",
+                    "BibTeX": "@article{40537609, title={Piezo1 selectively enhances TGF-beta1-induced IgA class switching by B cells}, author={Jung Y and Han Y and Kang J and Yu SL and Park SR}, journal={Cell Mol Life Sci}, volume={82}, number={1}, pages={243}}"
+                }
+            },
+            {
+                "_id": "39334923",
+                "pmid": 39334923,
+                "pmcid": "PMC11429562",
+                "title": "Functional Role of Piezo1 in the Human Eosinophil Cell Line AML14.3D10: Implications for the Immune and Sensory Nervous Systems",
+                "journal": "Biomolecules",
+                "authors": [
+                    "Hwang SM",
+                    "Song JM",
+                    "Choi JJ",
+                    "Jung Y",
+                    "Park CK",
+                    "Kim YH"
+                ],
+                "date": "2024-09-14T00:00:00Z",
+                "doi": "10.3390/biom14091157",
+                "meta_date_publication": "2024 Sep 14",
+                "meta_volume": "14",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 248.16939,
+                "text_hl": "First-strand complementary DNA (cDNA) was utilized for the amplification of @GENE_GAPDH @GENE_2597 @@@glyceraldehyde-3-phosphate dehydrogenase@@@ (@GENE_GAPDH @GENE_2597 @@@GAPDH@@@), @GENE_POTEF @GENE_728378 @@@<m>beta</m>-actin@@@, @GENE_PIEZO1 @GENE_9780 @@@Piezo1@@@, and @GENE_PIEZO2 @GENE_63895 @@@Piezo2@@@ using PCR. ",
+                "citations": {
+                    "NLM": "Hwang SM, Song JM, Choi JJ, Jung Y, Park CK, Kim YH. Functional Role of Piezo1 in the Human Eosinophil Cell Line AML14.3D10: Implications for the Immune and Sensory Nervous Systems Biomolecules. 2024 Sep 14;14(9):. PMID: 39334923",
+                    "BibTeX": "@article{39334923, title={Functional Role of Piezo1 in the Human Eosinophil Cell Line AML14.3D10: Implications for the Immune and Sensory Nervous Systems}, author={Hwang SM and Song JM and Choi JJ and Jung Y and Park CK and Kim YH}, journal={Biomolecules}, volume={14}, number={9}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Front Cell Dev Biol",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Cell Mol Life Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Theranostics",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 117
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Published Erratum",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 118,
+        "total_pages": 12
+    }
+}

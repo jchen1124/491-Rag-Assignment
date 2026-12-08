@@ -1,0 +1,595 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=unc-10&page=1",
+    "retrieved_at": "2026-12-08T01:30:40.335327+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "37834736",
+                "pmid": 37834736,
+                "pmcid": "PMC10574064",
+                "title": "An Orthogonal Test Study on the Preparation of Self-Compacting Underwater Non-Dispersible Concrete",
+                "journal": "Materials (Basel)",
+                "authors": [
+                    "Geng H",
+                    "Wang H",
+                    "Li X",
+                    "Wang L",
+                    "Zhong H",
+                    "Li C"
+                ],
+                "date": "2023-10-08T00:00:00Z",
+                "doi": "10.3390/ma16196599",
+                "meta_date_publication": "2023 Oct 8",
+                "meta_volume": "16",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 272.2633,
+                "text_hl": "Based on the test results of this study, the <m>UNC</m> of numbers <m>10</m>, 13, 18, and 22 met the above requirements.",
+                "citations": {
+                    "NLM": "Geng H, Wang H, Li X, Wang L, Zhong H, Li C. An Orthogonal Test Study on the Preparation of Self-Compacting Underwater Non-Dispersible Concrete Materials (Basel). 2023 Oct 8;16(19):. PMID: 37834736",
+                    "BibTeX": "@article{37834736, title={An Orthogonal Test Study on the Preparation of Self-Compacting Underwater Non-Dispersible Concrete}, author={Geng H and Wang H and Li X and Wang L and Zhong H and Li C}, journal={Materials (Basel)}, volume={16}, number={19}}"
+                }
+            },
+            {
+                "_id": "33975919",
+                "pmid": 33975919,
+                "title": "UNC-2 CaV2 Channel Localization at Presynaptic Active Zones Depends on UNC-10/RIM and SYD-2/Liprin-alpha in Caenorhabditis elegans.",
+                "journal": "J Neurosci",
+                "authors": [
+                    "Oh KH",
+                    "Krout MD",
+                    "Richmond JE",
+                    "Kim H"
+                ],
+                "date": "2021-06-02T00:00:00Z",
+                "doi": "10.1523/JNEUROSCI.0076-21.2021",
+                "meta_date_publication": "2021 Jun 2",
+                "meta_volume": "41",
+                "meta_issue": "22",
+                "meta_pages": "4782-4794",
+                "score": 266.75446,
+                "text_hl": "@GENE_UNC_2 @GENE_180570 @@@<m>UNC</m>-2@@@ @GENE_CAV_2 @GENE_179838 @@@CaV2@@@ Channel Localization at Presynaptic Active Zones Depends on @GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@/RIM and @GENE_SYD_2 @GENE_181255 @@@SYD-2@@@/@GENE_SYD_2 @GENE_181255 @@@Liprin-alpha@@@ in @SPECIES_6239 @@@Caenorhabditis elegans@@@.",
+                "citations": {
+                    "NLM": "Oh KH, Krout MD, Richmond JE, Kim H. UNC-2 CaV2 Channel Localization at Presynaptic Active Zones Depends on UNC-10/RIM and SYD-2/Liprin-alpha in Caenorhabditis elegans. J Neurosci. 2021 Jun 2;41(22):4782-4794. PMID: 33975919",
+                    "BibTeX": "@article{33975919, title={UNC-2 CaV2 Channel Localization at Presynaptic Active Zones Depends on UNC-10/RIM and SYD-2/Liprin-alpha in Caenorhabditis elegans.}, author={Oh KH and Krout MD and Richmond JE and Kim H}, journal={J Neurosci}, volume={41}, number={22}, pages={4782-4794}}"
+                }
+            },
+            {
+                "_id": "41584454",
+                "pmid": 41584454,
+                "title": "Differential roles for CLA-1L and UNC-10 in endosomal maturation and peptide release at C. elegans synapses impacting lifespan.",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Krout M",
+                    "Miciulis E",
+                    "Lai PQ",
+                    "Richmond JE"
+                ],
+                "date": "2026-01-08T00:00:00Z",
+                "doi": "10.3389/fmolb.2025.1675073",
+                "meta_date_publication": "2025",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "1675073",
+                "score": 264.24646,
+                "text_hl": "Differential roles for CLA-1L and @GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@ in endosomal maturation and peptide release at @SPECIES_328850 @@@C. elegans@@@ synapses impacting lifespan.",
+                "citations": {
+                    "NLM": "Krout M, Miciulis E, Lai PQ, Richmond JE. Differential roles for CLA-1L and UNC-10 in endosomal maturation and peptide release at C. elegans synapses impacting lifespan. Front Mol Biosci. 2025;12():1675073. PMID: 41584454",
+                    "BibTeX": "@article{41584454, title={Differential roles for CLA-1L and UNC-10 in endosomal maturation and peptide release at C. elegans synapses impacting lifespan.}, author={Krout M and Miciulis E and Lai PQ and Richmond JE}, journal={Front Mol Biosci}, volume={12}, pages={1675073}}"
+                }
+            },
+            {
+                "_id": "39662532",
+                "pmid": 39662532,
+                "title": "UNC-10/SYD-2 links kinesin-3 to RAB-3-containing vesicles in the absence of the motor's PH domain.",
+                "journal": "Neurobiol Dis",
+                "authors": [
+                    "Bayansan O",
+                    "Bhan P",
+                    "Chang CY",
+                    "Barmaver SN",
+                    "Shen CP",
+                    "Wagner OI"
+                ],
+                "date": "2024-12-09T00:00:00Z",
+                "doi": "10.1016/j.nbd.2024.106766",
+                "meta_date_publication": "2024 Dec 9",
+                "meta_volume": "204",
+                "meta_issue": "",
+                "meta_pages": "106766",
+                "score": 259.73566,
+                "text_hl": "Also, neither @GENE_UNC_10 @GENE_180990 @@@<m>unc</m>-<m>10</m>@@@ nor @GENE_RAB_3 @GENE_173971 @@@rab-3@@@ affects @GENE_UNC_104 @GENE_174144 @@@<m>UNC</m>-104@@@ expression. ",
+                "citations": {
+                    "NLM": "Bayansan O, Bhan P, Chang CY, Barmaver SN, Shen CP, Wagner OI. UNC-10/SYD-2 links kinesin-3 to RAB-3-containing vesicles in the absence of the motor's PH domain. Neurobiol Dis. 2024 Dec 9;204():106766. PMID: 39662532",
+                    "BibTeX": "@article{39662532, title={UNC-10/SYD-2 links kinesin-3 to RAB-3-containing vesicles in the absence of the motor's PH domain.}, author={Bayansan O and Bhan P and Chang CY and Barmaver SN and Shen CP and Wagner OI}, journal={Neurobiol Dis}, volume={204}, pages={106766}}"
+                }
+            },
+            {
+                "_id": "39917001",
+                "pmid": 39917001,
+                "pmcid": "PMC11801649",
+                "title": "N-acetyltransferase 10 regulates UNC-51-like kinase 1 to reduce tubular cell injury and kidney stone formation",
+                "journal": "Cytojournal",
+                "authors": [
+                    "Wang L",
+                    "Huang J",
+                    "Song L",
+                    "Ke B"
+                ],
+                "date": "2024-12-20T00:00:00Z",
+                "doi": "10.25259/Cytojournal_72_2024",
+                "meta_date_publication": "2024",
+                "meta_volume": "21",
+                "meta_issue": "",
+                "meta_pages": "68",
+                "score": 257.1128,
+                "text_hl": "@GENE_NAT10 @GENE_98956 @@@N-acetyltransferase <m>10</m>@@@ regulates @GENE_ULK1 @GENE_22241 @@@<m>UNC</m>-51-like kinase 1@@@ to reduce @DISEASE_Adenoma @DISEASE_MESH:D000236 @@@tubular cell injury@@@ and @DISEASE_Kidney_Calculi @DISEASE_MESH:D007669 @@@kidney stone@@@ formation",
+                "citations": {
+                    "NLM": "Wang L, Huang J, Song L, Ke B. N-acetyltransferase 10 regulates UNC-51-like kinase 1 to reduce tubular cell injury and kidney stone formation Cytojournal. 2024;21():68. PMID: 39917001",
+                    "BibTeX": "@article{39917001, title={N-acetyltransferase 10 regulates UNC-51-like kinase 1 to reduce tubular cell injury and kidney stone formation}, author={Wang L and Huang J and Song L and Ke B}, journal={Cytojournal}, volume={21}, pages={68}}"
+                }
+            },
+            {
+                "_id": "34685250",
+                "pmid": 34685250,
+                "pmcid": "PMC8540767",
+                "title": "Prediction of the Ultimate Strength of Notched and Unnotched IM7/977-3 Laminated Composites Using a Micromechanics Approach",
+                "journal": "Polymers (Basel)",
+                "authors": [
+                    "Masud M",
+                    "Kharusi MSMA",
+                    "Ali MU",
+                    "Mubashar A",
+                    "Hussain SJ",
+                    "Tariq A",
+                    "Rehman GU",
+                    "Akhtar MH",
+                    "Javeed S"
+                ],
+                "date": "2021-10-11T00:00:00Z",
+                "doi": "10.3390/polym13203491",
+                "meta_date_publication": "2021 Oct 11",
+                "meta_volume": "13",
+                "meta_issue": "20",
+                "meta_pages": "",
+                "score": 256.25742,
+                "text_hl": "...Mesh adapted for UNT and <m>UNC</m> models.",
+                "citations": {
+                    "NLM": "Masud M, Kharusi MSMA, Ali MU, Mubashar A, Hussain SJ, Tariq A, Rehman GU, Akhtar MH, Javeed S. Prediction of the Ultimate Strength of Notched and Unnotched IM7/977-3 Laminated Composites Using a Micromechanics Approach Polymers (Basel). 2021 Oct 11;13(20):. PMID: 34685250",
+                    "BibTeX": "@article{34685250, title={Prediction of the Ultimate Strength of Notched and Unnotched IM7/977-3 Laminated Composites Using a Micromechanics Approach}, author={Masud M and Kharusi MSMA and Ali MU and Mubashar A and Hussain SJ and Tariq A and Rehman GU and Akhtar MH and Javeed S}, journal={Polymers (Basel)}, volume={13}, number={20}}"
+                }
+            },
+            {
+                "_id": "35399287",
+                "pmid": 35399287,
+                "pmcid": "PMC8990320",
+                "title": "An Optogenetic Arrhythmia Model:Insertion of Several Catecholaminergic Polymorphic Ventricular Tachycardia Mutations Into Caenorhabditis elegans UNC-68 Disturbs Calstabin-Mediated Stabilization of the Ryanodine Receptor Homolog",
+                "journal": "Front Physiol",
+                "authors": [
+                    "Engel MA",
+                    "W\u00f6rmann YR",
+                    "Kaestner H",
+                    "Sch\u00fcler C"
+                ],
+                "date": "2022-03-25T00:00:00Z",
+                "doi": "10.3389/fphys.2022.691829",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "691829",
+                "score": 249.50938,
+                "text_hl": "Several mutations of @GENE_UNC_68 @GENE_179080 @@@<m>UNC</m>-68@@@ led to a reduced ability to follow light stimulation. ",
+                "citations": {
+                    "NLM": "Engel MA, W\u00f6rmann YR, Kaestner H, Sch\u00fcler C. An Optogenetic Arrhythmia Model:Insertion of Several Catecholaminergic Polymorphic Ventricular Tachycardia Mutations Into Caenorhabditis elegans UNC-68 Disturbs Calstabin-Mediated Stabilization of the Ryanodine Receptor Homolog Front Physiol. 2022;13():691829. PMID: 35399287",
+                    "BibTeX": "@article{35399287, title={An Optogenetic Arrhythmia Model:Insertion of Several Catecholaminergic Polymorphic Ventricular Tachycardia Mutations Into Caenorhabditis elegans UNC-68 Disturbs Calstabin-Mediated Stabilization of the Ryanodine Receptor Homolog}, author={Engel MA and W\u00f6rmann YR and Kaestner H and Sch\u00fcler C}, journal={Front Physiol}, volume={13}, pages={691829}}"
+                }
+            },
+            {
+                "_id": "37711977",
+                "pmid": 37711977,
+                "pmcid": "PMC10501207",
+                "title": "Characteristics of olfactory dysfunction in patients with long-haul covid-19",
+                "journal": "Rhinol Online",
+                "authors": [
+                    "Lamb MM",
+                    "DeHority K",
+                    "Russel SM",
+                    "Kim S",
+                    "Stack T",
+                    "Mohammad I",
+                    "Zeatoun A",
+                    "Klatt-Cromwell C",
+                    "Ebert CS Jr",
+                    "Baratta JM",
+                    "Senior BA",
+                    "Kimple AJ"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "meta_date_publication": "2023",
+                "meta_volume": "6",
+                "meta_issue": "",
+                "meta_pages": "30-37",
+                "score": 249.03598,
+                "text_hl": "ETHICS APPROVAL AND CONSENT TO PARTICIPATE: Ethical approval for this study was obtained from the University of North Carolina-Chapel Hill (<m>UNC</m>) Institutional Review Board (IRB#: 22-1665).",
+                "citations": {
+                    "NLM": "Lamb MM, DeHority K, Russel SM, Kim S, Stack T, Mohammad I, Zeatoun A, Klatt-Cromwell C, Ebert CS Jr, Baratta JM, Senior BA, Kimple AJ. Characteristics of olfactory dysfunction in patients with long-haul covid-19 Rhinol Online. 2023;6():30-37. PMID: 37711977",
+                    "BibTeX": "@article{37711977, title={Characteristics of olfactory dysfunction in patients with long-haul covid-19}, author={Lamb MM and DeHority K and Russel SM and Kim S and Stack T and Mohammad I and Zeatoun A and Klatt-Cromwell C and Ebert CS Jr and Baratta JM and Senior BA and Kimple AJ}, journal={Rhinol Online}, volume={6}, pages={30-37}}"
+                }
+            },
+            {
+                "_id": "41959444",
+                "pmid": 41959444,
+                "title": "The nanoscale mobility of calcium channels is driven by readily releasable synaptic vesicles to support precise neurotransmission in live C. elegans.",
+                "journal": "bioRxiv",
+                "authors": [
+                    "Zhao Y",
+                    "Zhai D",
+                    "Pinaud F"
+                ],
+                "date": "2026-04-01T00:00:00Z",
+                "doi": "10.64898/2026.03.29.715107",
+                "meta_date_publication": "2026 Apr 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 244.8906,
+                "text_hl": "VGCCs diffuse slowly in multiple nanodomains (~100 nm) that spatially correlate with @GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@/RIM, and the channel mobility and nanodomain numbers are coupled to SNAREs assembly and SV priming levels via @GENE_RAB_3 @GENE_173971 @@@RAB-3@@@/@GENE_UNC_10 @GENE_180990 @@@<m>UNC</m>-<m>10</m>@@@/<m>UNC</m>-13L tripartite complexes. ",
+                "citations": {
+                    "NLM": "Zhao Y, Zhai D, Pinaud F. The nanoscale mobility of calcium channels is driven by readily releasable synaptic vesicles to support precise neurotransmission in live C. elegans. bioRxiv. 2026 Apr 1;():. PMID: 41959444",
+                    "BibTeX": "@article{41959444, title={The nanoscale mobility of calcium channels is driven by readily releasable synaptic vesicles to support precise neurotransmission in live C. elegans.}, author={Zhao Y and Zhai D and Pinaud F}, journal={bioRxiv}}"
+                }
+            },
+            {
+                "_id": "37186867",
+                "pmid": 37186867,
+                "pmcid": "PMC10214197",
+                "title": "C. elegans Clarinet/CLA-1 recruits RIMB-1/RIM-binding protein and UNC-13 to orchestrate presynaptic neurotransmitter release",
+                "journal": "Proc Natl Acad Sci U S A",
+                "authors": [
+                    "Krout M",
+                    "Oh KH",
+                    "Xiong A",
+                    "Frankel EB",
+                    "Kurshan PT",
+                    "Kim H",
+                    "Richmond JE"
+                ],
+                "date": "2023-05-23T00:00:00Z",
+                "doi": "10.1073/pnas.2220856120",
+                "meta_date_publication": "2023 May 23",
+                "meta_volume": "120",
+                "meta_issue": "21",
+                "meta_pages": "e2220856120",
+                "score": 244.84511,
+                "text_hl": "In the <m>unc</m>-<m>10</m> sensitized background, both the @GENE_SCARB1 @GENE_20778 @@@cla-1@@@(DeltaS/M/L);<m>unc</m>-<m>10</m> and @GENE_SCARB1 @GENE_20778 @@@cla-1@@@(DeltaL);<m>unc</m>-<m>10</m> double mutants exhibited more severe thrashing defects than <m>unc</m>-<m>10</m> alone, whereas @GENE_SCARB1 @GENE_20778 @@@cla-1@@@(DeltaS);<m>unc</m>-<m>10</m> mutants did not (Fig. 1B).",
+                "citations": {
+                    "NLM": "Krout M, Oh KH, Xiong A, Frankel EB, Kurshan PT, Kim H, Richmond JE. C. elegans Clarinet/CLA-1 recruits RIMB-1/RIM-binding protein and UNC-13 to orchestrate presynaptic neurotransmitter release Proc Natl Acad Sci U S A. 2023 May 23;120(21):e2220856120. PMID: 37186867",
+                    "BibTeX": "@article{37186867, title={C. elegans Clarinet/CLA-1 recruits RIMB-1/RIM-binding protein and UNC-13 to orchestrate presynaptic neurotransmitter release}, author={Krout M and Oh KH and Xiong A and Frankel EB and Kurshan PT and Kim H and Richmond JE}, journal={Proc Natl Acad Sci U S A}, volume={120}, number={21}, pages={e2220856120}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1277
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 831
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 825
+                    },
+                    {
+                        "name": "Elife",
+                        "type": "int",
+                        "value": 704
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 630
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 23387
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 3272
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 334
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 123
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 93
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 2856
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 2843
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2526
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 2028
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 2007
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1957
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1501
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1270
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1129
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1002
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 802
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 721
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 661
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 570
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 418
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 355
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 309
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 222
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 120
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 91
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 23862,
+        "total_pages": 2387
+    }
+}

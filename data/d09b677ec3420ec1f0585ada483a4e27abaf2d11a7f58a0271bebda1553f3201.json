@@ -1,0 +1,821 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ischemia&page=1",
+    "retrieved_at": "2026-12-08T01:31:02.357140+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39218167",
+                "pmid": 39218167,
+                "title": "Autophagy in myocardial ischemia and ischemia/reperfusion.",
+                "journal": "Cardiovasc Pathol",
+                "authors": [
+                    "Khan AA",
+                    "Sabatasso S"
+                ],
+                "date": "2024-08-30T00:00:00Z",
+                "doi": "10.1016/j.carpath.2024.107691",
+                "meta_date_publication": "2024 Aug 30",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "107691",
+                "score": 242.2143,
+                "text_hl": "Autophagy in @DISEASE_Myocardial_Ischemia @DISEASE_MESH:D017202 @@@myocardial <m>ischemia</m>@@@ and @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@/reperfusion.",
+                "citations": {
+                    "NLM": "Khan AA, Sabatasso S. Autophagy in myocardial ischemia and ischemia/reperfusion. Cardiovasc Pathol. 2024 Aug 30;():107691. PMID: 39218167",
+                    "BibTeX": "@article{39218167, title={Autophagy in myocardial ischemia and ischemia/reperfusion.}, author={Khan AA and Sabatasso S}, journal={Cardiovasc Pathol}, pages={107691}}"
+                }
+            },
+            {
+                "_id": "38976607",
+                "pmid": 38976607,
+                "title": "Ischemia Severity, Coronary Artery Disease Extent, and Exercise Capacity in ISCHEMIA.",
+                "journal": "Circulation",
+                "authors": [
+                    "Fleg JL",
+                    "Huang Z",
+                    "Reynolds HR",
+                    "Shaw LJ",
+                    "Chaitman BR",
+                    "O'Brien SM",
+                    "Berstein L",
+                    "Peteiro J",
+                    "Smanio PEP",
+                    "Wander GS",
+                    "Berger JS",
+                    "Berman DS",
+                    "Picard MH",
+                    "Kwong RY",
+                    "Min JK",
+                    "Phillips LM",
+                    "Bangalore S",
+                    "Maron DJ",
+                    "Hochman JS",
+                    "ISCHEMIA Research Group"
+                ],
+                "date": "2024-07-09T00:00:00Z",
+                "doi": "10.1161/CIRCULATIONAHA.123.066980",
+                "meta_date_publication": "2024 Jul 9",
+                "meta_volume": "150",
+                "meta_issue": "2",
+                "meta_pages": "165-167",
+                "score": 242.1263,
+                "text_hl": "<m>Ischemia</m> Severity, Coronary Artery Disease Extent, and Exercise Capacity in <m>ISCHEMIA</m>.",
+                "citations": {
+                    "NLM": "Fleg JL, Huang Z, Reynolds HR, Shaw LJ, Chaitman BR, O'Brien SM, Berstein L, Peteiro J, Smanio PEP, Wander GS, Berger JS, Berman DS, Picard MH, Kwong RY, Min JK, Phillips LM, Bangalore S, Maron DJ, Hochman JS, ISCHEMIA Research Group. Ischemia Severity, Coronary Artery Disease Extent, and Exercise Capacity in ISCHEMIA. Circulation. 2024 Jul 9;150(2):165-167. PMID: 38976607",
+                    "BibTeX": "@article{38976607, title={Ischemia Severity, Coronary Artery Disease Extent, and Exercise Capacity in ISCHEMIA.}, author={Fleg JL and Huang Z and Reynolds HR and Shaw LJ and Chaitman BR and O'Brien SM and Berstein L and Peteiro J and Smanio PEP and Wander GS and Berger JS and Berman DS and Picard MH and Kwong RY and Min JK and Phillips LM and Bangalore S and Maron DJ and Hochman JS and ISCHEMIA Research Group}, journal={Circulation}, volume={150}, number={2}, pages={165-167}}"
+                }
+            },
+            {
+                "_id": "34168551",
+                "pmid": 34168551,
+                "pmcid": "PMC8217453",
+                "title": "Mitophagy in Cerebral Ischemia and Ischemia/Reperfusion Injury",
+                "journal": "Front Aging Neurosci",
+                "authors": [
+                    "Shen L",
+                    "Gan Q",
+                    "Yang Y",
+                    "Reis C",
+                    "Zhang Z",
+                    "Xu S",
+                    "Zhang T",
+                    "Sun C"
+                ],
+                "date": "2021-06-08T00:00:00Z",
+                "doi": "10.3389/fnagi.2021.687246",
+                "meta_date_publication": "2021",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "687246",
+                "score": 241.13268,
+                "text_hl": "Mitophagy in @DISEASE_Brain_Ischemia @DISEASE_MESH:D002545 @@@Cerebral <m>Ischemia</m>@@@ and @DISEASE_Reperfusion_Injury @DISEASE_MESH:D015427 @@@<m>Ischemia</m>/Reperfusion Injury@@@",
+                "citations": {
+                    "NLM": "Shen L, Gan Q, Yang Y, Reis C, Zhang Z, Xu S, Zhang T, Sun C. Mitophagy in Cerebral Ischemia and Ischemia/Reperfusion Injury Front Aging Neurosci. 2021;13():687246. PMID: 34168551",
+                    "BibTeX": "@article{34168551, title={Mitophagy in Cerebral Ischemia and Ischemia/Reperfusion Injury}, author={Shen L and Gan Q and Yang Y and Reis C and Zhang Z and Xu S and Zhang T and Sun C}, journal={Front Aging Neurosci}, volume={13}, pages={687246}}"
+                }
+            },
+            {
+                "_id": "36472804",
+                "pmid": 36472804,
+                "pmcid": "PMC10066158",
+                "title": "Understanding CT imaging findings based on the underlying pathophysiology in patients with small bowel ischemia",
+                "journal": "Jpn J Radiol",
+                "authors": [
+                    "Nakamura Y",
+                    "Kondo S",
+                    "Narita K",
+                    "Maeda S",
+                    "Fonseca D",
+                    "Honda Y",
+                    "Tani C",
+                    "Fukumoto W",
+                    "Mitani H",
+                    "Ishibashi M",
+                    "Chosa K",
+                    "Tatsugami F",
+                    "Awai K"
+                ],
+                "date": "2022-12-06T00:00:00Z",
+                "doi": "10.1007/s11604-022-01367-x",
+                "meta_date_publication": "2022 Dec 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.9314,
+                "text_hl": "What is @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@bowel <m>ischemia</m>@@@?",
+                "citations": {
+                    "NLM": "Nakamura Y, Kondo S, Narita K, Maeda S, Fonseca D, Honda Y, Tani C, Fukumoto W, Mitani H, Ishibashi M, Chosa K, Tatsugami F, Awai K. Understanding CT imaging findings based on the underlying pathophysiology in patients with small bowel ischemia Jpn J Radiol. 2022 Dec 6;():. PMID: 36472804",
+                    "BibTeX": "@article{36472804, title={Understanding CT imaging findings based on the underlying pathophysiology in patients with small bowel ischemia}, author={Nakamura Y and Kondo S and Narita K and Maeda S and Fonseca D and Honda Y and Tani C and Fukumoto W and Mitani H and Ishibashi M and Chosa K and Tatsugami F and Awai K}, journal={Jpn J Radiol}}"
+                }
+            },
+            {
+                "_id": "28613722",
+                "pmid": 28613722,
+                "title": "Acute Mesenteric Ischemia",
+                "journal": "",
+                "authors": [
+                    "Monita MM",
+                    "Gonzalez L"
+                ],
+                "date": "2022-06-27T00:00:00Z",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.85623,
+                "text_hl": "Acute Mesenteric <m>Ischemia</m>",
+                "citations": {
+                    "NLM": "Monita MM, Gonzalez L. Acute Mesenteric Ischemia . 2022 Jan;():. PMID: 28613722",
+                    "BibTeX": "@article{28613722, title={Acute Mesenteric Ischemia}, author={Monita MM and Gonzalez L}}"
+                }
+            },
+            {
+                "_id": "32621060",
+                "pmid": 32621060,
+                "title": "Ferroptosis occurs in phase of reperfusion but not ischemia in rat heart following ischemia or ischemia/reperfusion.",
+                "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+                "authors": [
+                    "Tang LJ",
+                    "Luo XJ",
+                    "Tu H",
+                    "Chen H",
+                    "Xiong XM",
+                    "Li NS",
+                    "Peng J"
+                ],
+                "date": "2021-02-01T00:00:00Z",
+                "doi": "10.1007/s00210-020-01932-z",
+                "meta_date_publication": "2021 Feb",
+                "meta_volume": "394",
+                "meta_issue": "2",
+                "meta_pages": "401-410",
+                "score": 240.56674,
+                "text_hl": "Ferroptosis occurs in phase of reperfusion but not @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@ in @SPECIES_10116 @@@rat@@@ heart following @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@ or @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ischemia</m>@@@/reperfusion.",
+                "citations": {
+                    "NLM": "Tang LJ, Luo XJ, Tu H, Chen H, Xiong XM, Li NS, Peng J. Ferroptosis occurs in phase of reperfusion but not ischemia in rat heart following ischemia or ischemia/reperfusion. Naunyn Schmiedebergs Arch Pharmacol. 2021 Feb;394(2):401-410. PMID: 32621060",
+                    "BibTeX": "@article{32621060, title={Ferroptosis occurs in phase of reperfusion but not ischemia in rat heart following ischemia or ischemia/reperfusion.}, author={Tang LJ and Luo XJ and Tu H and Chen H and Xiong XM and Li NS and Peng J}, journal={Naunyn Schmiedebergs Arch Pharmacol}, volume={394}, number={2}, pages={401-410}}"
+                }
+            },
+            {
+                "_id": "34164444",
+                "pmid": 34164444,
+                "pmcid": "PMC8216080",
+                "title": "What Is the Clinical Impact of Stress CMR After the ISCHEMIA Trial?",
+                "journal": "Front Cardiovasc Med",
+                "authors": [
+                    "Pezel T",
+                    "Silva LM",
+                    "Bau AA",
+                    "Teixiera A",
+                    "Jerosch-Herold M",
+                    "Coelho-Filho OR"
+                ],
+                "date": "2021-06-04T00:00:00Z",
+                "doi": "10.3389/fcvm.2021.683434",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "683434",
+                "score": 240.39687,
+                "text_hl": "What Is the Clinical Impact of Stress CMR After the <m>ISCHEMIA</m> Trial?",
+                "citations": {
+                    "NLM": "Pezel T, Silva LM, Bau AA, Teixiera A, Jerosch-Herold M, Coelho-Filho OR. What Is the Clinical Impact of Stress CMR After the ISCHEMIA Trial? Front Cardiovasc Med. 2021;8():683434. PMID: 34164444",
+                    "BibTeX": "@article{34164444, title={What Is the Clinical Impact of Stress CMR After the ISCHEMIA Trial?}, author={Pezel T and Silva LM and Bau AA and Teixiera A and Jerosch-Herold M and Coelho-Filho OR}, journal={Front Cardiovasc Med}, volume={8}, pages={683434}}"
+                }
+            },
+            {
+                "_id": "39635627",
+                "pmid": 39635627,
+                "title": "Reassessing the Role of Ischemia Imaging: Insights from the ISCHEMIA Trial.",
+                "journal": "Nucl Med Mol Imaging",
+                "authors": [
+                    "Nayfeh M Jr",
+                    "Al-Mallah MH"
+                ],
+                "date": "2024-12-01T00:00:00Z",
+                "doi": "10.1007/s13139-023-00834-1",
+                "meta_date_publication": "2024 Dec",
+                "meta_volume": "58",
+                "meta_issue": "7",
+                "meta_pages": "392-399",
+                "score": 240.11925,
+                "text_hl": "Reassessing the Role of @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>Ischemia</m>@@@ Imaging: Insights from the @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@<m>ISCHEMIA</m>@@@ Trial.",
+                "citations": {
+                    "NLM": "Nayfeh M Jr, Al-Mallah MH. Reassessing the Role of Ischemia Imaging: Insights from the ISCHEMIA Trial. Nucl Med Mol Imaging. 2024 Dec;58(7):392-399. PMID: 39635627",
+                    "BibTeX": "@article{39635627, title={Reassessing the Role of Ischemia Imaging: Insights from the ISCHEMIA Trial.}, author={Nayfeh M Jr and Al-Mallah MH}, journal={Nucl Med Mol Imaging}, volume={58}, number={7}, pages={392-399}}"
+                }
+            },
+            {
+                "_id": "38558711",
+                "pmid": 38558711,
+                "pmcid": "PMC10979248",
+                "title": "Acute Gastric Ischemia in a Case of Small Bowel Obstruction",
+                "journal": "Cureus",
+                "authors": [
+                    "Almarri NT",
+                    "Elsaadawy RJ",
+                    "Alhumaidan AM"
+                ],
+                "date": "2024-02-27T00:00:00Z",
+                "doi": "10.7759/cureus.55113",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "16",
+                "meta_issue": "2",
+                "meta_pages": "e55113",
+                "score": 240.06293,
+                "text_hl": "Acute @DISEASE_Ischemia @DISEASE_MESH:D007511 @@@Gastric <m>Ischemia</m>@@@ in a Case of @DISEASE_Intestinal_Atresia @DISEASE_MESH:D007409 @@@Small Bowel Obstruction@@@",
+                "citations": {
+                    "NLM": "Almarri NT, Elsaadawy RJ, Alhumaidan AM. Acute Gastric Ischemia in a Case of Small Bowel Obstruction Cureus. 2024 Feb;16(2):e55113. PMID: 38558711",
+                    "BibTeX": "@article{38558711, title={Acute Gastric Ischemia in a Case of Small Bowel Obstruction}, author={Almarri NT and Elsaadawy RJ and Alhumaidan AM}, journal={Cureus}, volume={16}, number={2}, pages={e55113}}"
+                }
+            },
+            {
+                "_id": "38759037",
+                "pmid": 38759037,
+                "pmcid": "PMC11191480",
+                "title": "Myocardial ischemia simulation based on a multi-scale heart electrophysiology model",
+                "journal": "Technol Health Care",
+                "authors": [
+                    "Zhu J",
+                    "Li M",
+                    "Liu R"
+                ],
+                "date": "2024-04-18T00:00:00Z",
+                "doi": "10.3233/THC-248003",
+                "meta_date_publication": "2024 Apr 18",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 240.05762,
+                "text_hl": "@DISEASE_Myocardial_Ischemia @DISEASE_MESH:D017202 @@@Myocardial <m>ischemia</m>@@@ simulation based on a multi-scale heart electrophysiology model",
+                "citations": {
+                    "NLM": "Zhu J, Li M, Liu R. Myocardial ischemia simulation based on a multi-scale heart electrophysiology model Technol Health Care. 2024 Apr 18;():. PMID: 38759037",
+                    "BibTeX": "@article{38759037, title={Myocardial ischemia simulation based on a multi-scale heart electrophysiology model}, author={Zhu J and Li M and Liu R}, journal={Technol Health Care}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 9721
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 8171
+                    },
+                    {
+                        "name": "Cureus",
+                        "type": "int",
+                        "value": 7507
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7387
+                    },
+                    {
+                        "name": "J Clin Med",
+                        "type": "int",
+                        "value": 4289
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 426405
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 85371
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 7726
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 5694
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 5527
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 39811
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 36768
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 35079
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 27580
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 27099
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 25519
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 20363
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 18528
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 17422
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 15870
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 14924
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 13843
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 12894
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 11406
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 11049
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 9386
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 8052
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 7168
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 6644
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 5971
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5615
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5345
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 5083
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4879
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 4399
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 4248
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 4223
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 4187
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3968
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3749
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 3624
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 3323
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 3307
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 3241
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 3129
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 3077
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 2876
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 2670
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1997
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 1893
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 1639
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1469
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 1322
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 1193
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 949
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 946
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 810
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 734
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 727
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 665
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 627
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 601
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 264
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 209
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 196
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 161
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 144
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 49
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 37
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1940",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1938",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1943",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1934",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1937",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1939",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1942",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1909",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1920",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1921",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1941",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 454257,
+        "total_pages": 45426
+    }
+}

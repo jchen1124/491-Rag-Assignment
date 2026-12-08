@@ -1,0 +1,781 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=involuntary+movements&page=1",
+    "retrieved_at": "2026-12-08T01:31:01.532191+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41916774",
+                "pmid": 41916774,
+                "title": "Involuntary Jaw Movements During Eating.",
+                "journal": "Mov Disord Clin Pract",
+                "authors": [
+                    "Ando T",
+                    "Kunieda K",
+                    "Shimohata T"
+                ],
+                "date": "2026-03-31T00:00:00Z",
+                "doi": "10.1002/mdc3.70620",
+                "meta_date_publication": "2026 Mar 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 305.64618,
+                "text_hl": "<m>Involuntary</m> Jaw <m>Movements</m> During Eating.",
+                "citations": {
+                    "NLM": "Ando T, Kunieda K, Shimohata T. Involuntary Jaw Movements During Eating. Mov Disord Clin Pract. 2026 Mar 31;():. PMID: 41916774",
+                    "BibTeX": "@article{41916774, title={Involuntary Jaw Movements During Eating.}, author={Ando T and Kunieda K and Shimohata T}, journal={Mov Disord Clin Pract}}"
+                }
+            },
+            {
+                "_id": "39996989",
+                "pmid": 39996989,
+                "pmcid": "PMC11852619",
+                "title": "Differential Measurement of Involuntary Breathing Movements",
+                "journal": "Biosensors (Basel)",
+                "authors": [
+                    "Seman J",
+                    "Rodriguez Amaro C",
+                    "Tucker L",
+                    "Fleury JM",
+                    "Erickson K",
+                    "White G",
+                    "Santos TBR",
+                    "Mellenthin MM"
+                ],
+                "date": "2025-02-05T00:00:00Z",
+                "doi": "10.3390/bios15020087",
+                "meta_date_publication": "2025 Feb 5",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 301.2149,
+                "text_hl": "Differential Measurement of <m>Involuntary</m> Breathing <m>Movements</m>",
+                "citations": {
+                    "NLM": "Seman J, Rodriguez Amaro C, Tucker L, Fleury JM, Erickson K, White G, Santos TBR, Mellenthin MM. Differential Measurement of Involuntary Breathing Movements Biosensors (Basel). 2025 Feb 5;15(2):. PMID: 39996989",
+                    "BibTeX": "@article{39996989, title={Differential Measurement of Involuntary Breathing Movements}, author={Seman J and Rodriguez Amaro C and Tucker L and Fleury JM and Erickson K and White G and Santos TBR and Mellenthin MM}, journal={Biosensors (Basel)}, volume={15}, number={2}}"
+                }
+            },
+            {
+                "_id": "40654295",
+                "pmid": 40654295,
+                "pmcid": "PMC12999019",
+                "title": "Involuntary Eye Movements as a Clue to Diagnosis",
+                "journal": "Mov Disord Clin Pract",
+                "authors": [
+                    "Rebelo Procaci V",
+                    "da Hora RPC",
+                    "Tonholo Silva TY",
+                    "Barsottini OGP",
+                    "Pedroso JL"
+                ],
+                "date": "2025-07-14T00:00:00Z",
+                "doi": "10.1002/mdc3.70233",
+                "meta_date_publication": "2025 Jul 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 300.22937,
+                "text_hl": "<m>Involuntary</m> Eye <m>Movements</m> as a Clue to Diagnosis",
+                "citations": {
+                    "NLM": "Rebelo Procaci V, da Hora RPC, Tonholo Silva TY, Barsottini OGP, Pedroso JL. Involuntary Eye Movements as a Clue to Diagnosis Mov Disord Clin Pract. 2025 Jul 14;():. PMID: 40654295",
+                    "BibTeX": "@article{40654295, title={Involuntary Eye Movements as a Clue to Diagnosis}, author={Rebelo Procaci V and da Hora RPC and Tonholo Silva TY and Barsottini OGP and Pedroso JL}, journal={Mov Disord Clin Pract}}"
+                }
+            },
+            {
+                "_id": "36654998",
+                "pmid": 36654998,
+                "pmcid": "PMC9837088",
+                "title": "Involuntary Movements During Treatment for Hyperglycemia",
+                "journal": "AACE Clin Case Rep",
+                "authors": [
+                    "Ando Y",
+                    "Kadoya M",
+                    "Kodera T"
+                ],
+                "date": "2022-12-10T00:00:00Z",
+                "doi": "10.1016/j.aace.2022.11.006",
+                "meta_date_publication": "2023 Jan-Feb",
+                "meta_volume": "9",
+                "meta_issue": "1",
+                "meta_pages": "21-22",
+                "score": 296.1066,
+                "text_hl": "<m>Involuntary</m> <m>Movements</m> During Treatment for @DISEASE_Hyperglycemia @DISEASE_MESH:D006943 @@@Hyperglycemia@@@",
+                "citations": {
+                    "NLM": "Ando Y, Kadoya M, Kodera T. Involuntary Movements During Treatment for Hyperglycemia AACE Clin Case Rep. 2023 Jan-Feb;9(1):21-22. PMID: 36654998",
+                    "BibTeX": "@article{36654998, title={Involuntary Movements During Treatment for Hyperglycemia}, author={Ando Y and Kadoya M and Kodera T}, journal={AACE Clin Case Rep}, volume={9}, number={1}, pages={21-22}}"
+                }
+            },
+            {
+                "_id": "40638008",
+                "pmid": 40638008,
+                "title": "Involuntary Facial Movements with Elevated ASLO Titres in a Child.",
+                "journal": "Indian J Pediatr",
+                "authors": [
+                    "Vasanthan T",
+                    "Dinesh Kumar N",
+                    "Samvidhan Reddy P",
+                    "Devi J"
+                ],
+                "date": "2025-07-10T00:00:00Z",
+                "doi": "10.1007/s12098-025-05657-w",
+                "meta_date_publication": "2025 Jul 10",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 293.3358,
+                "text_hl": "<m>Involuntary</m> Facial <m>Movements</m> with Elevated ASLO Titres in a Child.",
+                "citations": {
+                    "NLM": "Vasanthan T, Dinesh Kumar N, Samvidhan Reddy P, Devi J. Involuntary Facial Movements with Elevated ASLO Titres in a Child. Indian J Pediatr. 2025 Jul 10;():. PMID: 40638008",
+                    "BibTeX": "@article{40638008, title={Involuntary Facial Movements with Elevated ASLO Titres in a Child.}, author={Vasanthan T and Dinesh Kumar N and Samvidhan Reddy P and Devi J}, journal={Indian J Pediatr}}"
+                }
+            },
+            {
+                "_id": "37380026",
+                "pmid": 37380026,
+                "title": "Involuntary Movements in Cobalamin Deficiency.",
+                "journal": "Klin Padiatr",
+                "authors": [
+                    "\u00d6zy\u00fcrek H",
+                    "Ince H",
+                    "Tasdemir HA",
+                    "Aydin OF"
+                ],
+                "date": "2023-06-28T00:00:00Z",
+                "doi": "10.1055/a-2085-8461",
+                "meta_date_publication": "2023 Jun 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 288.8012,
+                "text_hl": "@DISEASE_Dyskinesias @DISEASE_MESH:D020820 @@@<m>Involuntary</m> <m>Movements</m>@@@ in @DISEASE_Methylmalonic_Aciduria_and_Homocystinuria_CblF_Type @DISEASE_MESH:C564747 @@@Cobalamin Deficiency@@@.",
+                "citations": {
+                    "NLM": "\u00d6zy\u00fcrek H, Ince H, Tasdemir HA, Aydin OF. Involuntary Movements in Cobalamin Deficiency. Klin Padiatr. 2023 Jun 28;():. PMID: 37380026",
+                    "BibTeX": "@article{37380026, title={Involuntary Movements in Cobalamin Deficiency.}, author={\u00d6zy\u00fcrek H and Ince H and Tasdemir HA and Aydin OF}, journal={Klin Padiatr}}"
+                }
+            },
+            {
+                "_id": "39024744",
+                "pmid": 39024744,
+                "title": "COVID-19 vaccination and involuntary movements: A longitudinal panel study.",
+                "journal": "J Neurol Sci",
+                "authors": [
+                    "Nielsen CM",
+                    "Bech BH",
+                    "Hansen SN",
+                    "Jensen CB",
+                    "Hansen KT",
+                    "Nielsen H",
+                    "Dantoft TM",
+                    "J\u00f8rgensen T",
+                    "Rask CU",
+                    "Fink P",
+                    "Thysen SM",
+                    "Rytter D"
+                ],
+                "date": "2024-07-14T00:00:00Z",
+                "doi": "10.1016/j.jns.2024.123136",
+                "meta_date_publication": "2024 Jul 14",
+                "meta_volume": "463",
+                "meta_issue": "",
+                "meta_pages": "123136",
+                "score": 288.8012,
+                "text_hl": "COVID-19 vaccination and <m>involuntary</m> <m>movements</m>: A longitudinal panel study.",
+                "citations": {
+                    "NLM": "Nielsen CM, Bech BH, Hansen SN, Jensen CB, Hansen KT, Nielsen H, Dantoft TM, J\u00f8rgensen T, Rask CU, Fink P, Thysen SM, Rytter D. COVID-19 vaccination and involuntary movements: A longitudinal panel study. J Neurol Sci. 2024 Jul 14;463():123136. PMID: 39024744",
+                    "BibTeX": "@article{39024744, title={COVID-19 vaccination and involuntary movements: A longitudinal panel study.}, author={Nielsen CM and Bech BH and Hansen SN and Jensen CB and Hansen KT and Nielsen H and Dantoft TM and J\u00f8rgensen T and Rask CU and Fink P and Thysen SM and Rytter D}, journal={J Neurol Sci}, volume={463}, pages={123136}}"
+                }
+            },
+            {
+                "_id": "41902395",
+                "pmid": 41902395,
+                "title": "Arts Syndrome and Involuntary Eye Movements.",
+                "journal": "Mov Disord Clin Pract",
+                "authors": [
+                    "Procaci VR",
+                    "Camara VAV",
+                    "Filho FMR",
+                    "Pedroso JL",
+                    "Barsottini OGP"
+                ],
+                "date": "2026-03-27T00:00:00Z",
+                "doi": "10.1002/mdc3.70608",
+                "meta_date_publication": "2026 Mar 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 286.52612,
+                "text_hl": "@DISEASE_Arts_syndrome @DISEASE_MESH:C535388 @@@Arts Syndrome@@@ and @DISEASE_Dyskinesias @DISEASE_MESH:D020820 @@@<m>Involuntary</m> Eye <m>Movements</m>@@@.",
+                "citations": {
+                    "NLM": "Procaci VR, Camara VAV, Filho FMR, Pedroso JL, Barsottini OGP. Arts Syndrome and Involuntary Eye Movements. Mov Disord Clin Pract. 2026 Mar 27;():. PMID: 41902395",
+                    "BibTeX": "@article{41902395, title={Arts Syndrome and Involuntary Eye Movements.}, author={Procaci VR and Camara VAV and Filho FMR and Pedroso JL and Barsottini OGP}, journal={Mov Disord Clin Pract}}"
+                }
+            },
+            {
+                "_id": "37192263",
+                "pmid": 37192263,
+                "title": "Drug-Induced Abnormal Involuntary Movements: Prevalence and Treatment.",
+                "journal": "Prim Care Companion CNS Disord",
+                "authors": [
+                    "Paudel S",
+                    "Donovan AL",
+                    "Petriceks A",
+                    "Vyas CM",
+                    "Van MU",
+                    "Stern TA"
+                ],
+                "date": "2023-05-11T00:00:00Z",
+                "doi": "10.4088/PCC.22f03305",
+                "meta_date_publication": "2023 May 11",
+                "meta_volume": "25",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 286.33398,
+                "text_hl": "@DISEASE_Dyskinesia_Drug_Induced @DISEASE_MESH:D004409 @@@Drug-Induced Abnormal <m>Involuntary</m> <m>Movements</m>@@@: Prevalence and Treatment.",
+                "citations": {
+                    "NLM": "Paudel S, Donovan AL, Petriceks A, Vyas CM, Van MU, Stern TA. Drug-Induced Abnormal Involuntary Movements: Prevalence and Treatment. Prim Care Companion CNS Disord. 2023 May 11;25(3):. PMID: 37192263",
+                    "BibTeX": "@article{37192263, title={Drug-Induced Abnormal Involuntary Movements: Prevalence and Treatment.}, author={Paudel S and Donovan AL and Petriceks A and Vyas CM and Van MU and Stern TA}, journal={Prim Care Companion CNS Disord}, volume={25}, number={3}}"
+                }
+            },
+            {
+                "_id": "34470894",
+                "pmid": 34470894,
+                "title": "Acute Involuntary Movements in a 7-year-old Girl.",
+                "journal": "Pediatr Rev",
+                "authors": [
+                    "Lam K",
+                    "Au H"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1542/pir.2019-0243",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "42",
+                "meta_issue": "Suppl 2",
+                "meta_pages": "136-140",
+                "score": 286.0233,
+                "text_hl": "@DISEASE_Acute_Disease @DISEASE_MESH:D000208 @@@Acute <m>Involuntary</m> <m>Movements</m>@@@ in a 7-year-old Girl.",
+                "citations": {
+                    "NLM": "Lam K, Au H. Acute Involuntary Movements in a 7-year-old Girl. Pediatr Rev. 2021 Sep;42(Suppl 2):136-140. PMID: 34470894",
+                    "BibTeX": "@article{34470894, title={Acute Involuntary Movements in a 7-year-old Girl.}, author={Lam K and Au H}, journal={Pediatr Rev}, volume={42}, number={Suppl 2}, pages={136-140}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 785
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 605
+                    },
+                    {
+                        "name": "Cureus",
+                        "type": "int",
+                        "value": 564
+                    },
+                    {
+                        "name": "Front Neurol",
+                        "type": "int",
+                        "value": 485
+                    },
+                    {
+                        "name": "Front Psychol",
+                        "type": "int",
+                        "value": 467
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 21134
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 4252
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 378
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 299
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 164
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 2459
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 2316
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2046
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1844
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1752
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1552
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1187
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1089
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 955
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 911
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 766
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 759
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 665
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 556
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 424
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 405
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 323
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 264
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 185
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 136
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 120
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 114
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 111
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 110
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 73
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1908",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1928",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1847",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1912",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1913",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1915",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1921",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1922",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1925",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1934",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 22956,
+        "total_pages": 2296
+    }
+}

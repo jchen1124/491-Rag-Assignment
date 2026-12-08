@@ -1,0 +1,616 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=DR4&page=1",
+    "retrieved_at": "2026-12-08T01:30:47.375031+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39626097",
+                "pmid": 39626097,
+                "pmcid": "PMC11770152",
+                "title": "Genetic Discovery and Risk Prediction for Type 1 Diabetes in Individuals Without High-Risk HLA-DR3/DR4 Haplotypes",
+                "journal": "Diabetes Care",
+                "authors": [
+                    "McGrail C",
+                    "Chiou J",
+                    "Egamal R",
+                    "Luckett AM",
+                    "Oram RA",
+                    "Benaglio P",
+                    "Gaulton KJ"
+                ],
+                "date": "2024-12-03T00:00:00Z",
+                "doi": "10.2337/dc24-1251",
+                "meta_date_publication": "2024 Dec 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 268.53778,
+                "text_hl": "The non-@GENE_TNFRSF25 @GENE_8718 @@@DR3@@@/@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ group consisted of individuals without a @GENE_TNFRSF25 @GENE_8718 @@@DR3@@@ or @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ haplotype (DRX/DRX), and the @GENE_TNFRSF25 @GENE_8718 @@@DR3@@@/@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ group consisted of individuals with at least one @GENE_TNFRSF25 @GENE_8718 @@@DR3@@@ or @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ haplotype (@GENE_TNFRSF25 @GENE_8718 @@@DR3@@@/@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@, @GENE_TNFRSF25 @GENE_8718 @@@DR3@@@/@GENE_TNFRSF25 @GENE_8718 @@@DR3@@@, @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@/@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@, @GENE_TNFRSF25 @GENE_8718 @@@DR3@@@/DRX, @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@/DRX). ",
+                "citations": {
+                    "NLM": "McGrail C, Chiou J, Egamal R, Luckett AM, Oram RA, Benaglio P, Gaulton KJ. Genetic Discovery and Risk Prediction for Type 1 Diabetes in Individuals Without High-Risk HLA-DR3/DR4 Haplotypes Diabetes Care. 2024 Dec 3;():. PMID: 39626097",
+                    "BibTeX": "@article{39626097, title={Genetic Discovery and Risk Prediction for Type 1 Diabetes in Individuals Without High-Risk HLA-DR3/DR4 Haplotypes}, author={McGrail C and Chiou J and Egamal R and Luckett AM and Oram RA and Benaglio P and Gaulton KJ}, journal={Diabetes Care}}"
+                }
+            },
+            {
+                "_id": "40509916",
+                "pmid": 40509916,
+                "pmcid": "PMC12281979",
+                "title": "Rapid and Slow Progressors Toward beta-Cell Depletion and Their Predictors in Type 1 Diabetes: Prospective Longitudinal Study in Japanese Type 1 Diabetes (TIDE-J)",
+                "journal": "Diabetes Care",
+                "authors": [
+                    "Noso S",
+                    "Chujo D",
+                    "Imagawa A",
+                    "Kawasaki E",
+                    "Awata T",
+                    "Yasuda K",
+                    "Abiru N",
+                    "Kodani N",
+                    "Oikawa Y",
+                    "Fukui T",
+                    "Katsuki T",
+                    "Kozawa J",
+                    "Nagasawa K",
+                    "Osawa H",
+                    "Takahashi K",
+                    "Tsuchiya K",
+                    "Shimoda M",
+                    "Yasuda H",
+                    "Maeda N",
+                    "Shimada A",
+                    "Kobayashi T",
+                    "Hanafusa T",
+                    "Kajio H",
+                    "Ikegami H",
+                    "Japanese Type 1 Diabetes Database Study (TIDE-J) Genetics"
+                ],
+                "date": "2025-08-01T00:00:00Z",
+                "doi": "10.2337/dc25-0579",
+                "meta_date_publication": "2025 Aug 1",
+                "meta_volume": "48",
+                "meta_issue": "8",
+                "meta_pages": "1438-1445",
+                "score": 267.33203,
+                "text_hl": "\"Others\" refers to all @GENE_HLA_A @GENE_3105 @@@HLA@@@ genotypes other than @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@/@GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@, @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@/DR9, and @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@/DR8. ",
+                "citations": {
+                    "NLM": "Noso S, Chujo D, Imagawa A, Kawasaki E, Awata T, Yasuda K, Abiru N, Kodani N, Oikawa Y, Fukui T, Katsuki T, Kozawa J, Nagasawa K, Osawa H, Takahashi K, Tsuchiya K, Shimoda M, Yasuda H, Maeda N, Shimada A, Kobayashi T, Hanafusa T, Kajio H, Ikegami H, Japanese Type 1 Diabetes Database Study (TIDE-J) Genetics. Rapid and Slow Progressors Toward beta-Cell Depletion and Their Predictors in Type 1 Diabetes: Prospective Longitudinal Study in Japanese Type 1 Diabetes (TIDE-J) Diabetes Care. 2025 Aug 1;48(8):1438-1445. PMID: 40509916",
+                    "BibTeX": "@article{40509916, title={Rapid and Slow Progressors Toward beta-Cell Depletion and Their Predictors in Type 1 Diabetes: Prospective Longitudinal Study in Japanese Type 1 Diabetes (TIDE-J)}, author={Noso S and Chujo D and Imagawa A and Kawasaki E and Awata T and Yasuda K and Abiru N and Kodani N and Oikawa Y and Fukui T and Katsuki T and Kozawa J and Nagasawa K and Osawa H and Takahashi K and Tsuchiya K and Shimoda M and Yasuda H and Maeda N and Shimada A and Kobayashi T and Hanafusa T and Kajio H and Ikegami H and Japanese Type 1 Diabetes Database Study (TIDE-J) Genetics}, journal={Diabetes Care}, volume={48}, number={8}, pages={1438-1445}}"
+                }
+            },
+            {
+                "_id": "33710811",
+                "pmid": 33710811,
+                "pmcid": "PMC8185856",
+                "title": "CD13 inhibition augments DR4-induced tumor cell death in a p-ERK1/2-independent manner",
+                "journal": "Cancer Biol Med",
+                "authors": [
+                    "Ni J",
+                    "Wang X",
+                    "Shang Y",
+                    "Li Y",
+                    "Chen S"
+                ],
+                "date": "2021-03-12T00:00:00Z",
+                "doi": "10.20892/j.issn.2095-3941.2020.0196",
+                "meta_date_publication": "2021 Mar 12",
+                "meta_volume": "18",
+                "meta_issue": "2",
+                "meta_pages": "569-86",
+                "score": 264.95264,
+                "text_hl": "@GENE_ANPEP @GENE_290 @@@CD13@@@ inhibition increases the expression and cell surface of @GENE_TNFRSF10A @GENE_8797 @@@<m>DR4</m>@@@ protein through stabilizing <m>DR4</m>",
+                "citations": {
+                    "NLM": "Ni J, Wang X, Shang Y, Li Y, Chen S. CD13 inhibition augments DR4-induced tumor cell death in a p-ERK1/2-independent manner Cancer Biol Med. 2021 Mar 12;18(2):569-86. PMID: 33710811",
+                    "BibTeX": "@article{33710811, title={CD13 inhibition augments DR4-induced tumor cell death in a p-ERK1/2-independent manner}, author={Ni J and Wang X and Shang Y and Li Y and Chen S}, journal={Cancer Biol Med}, volume={18}, number={2}, pages={569-86}}"
+                }
+            },
+            {
+                "_id": "38791085",
+                "pmid": 38791085,
+                "pmcid": "PMC11117556",
+                "title": "The Association of Death Receptors and TGF-beta1 Expression in Urothelial Bladder Cancer and Their Prognostic Significance",
+                "journal": "Biomedicines",
+                "authors": [
+                    "Stojnev S",
+                    "Conic I",
+                    "Ristic Petrovic A",
+                    "Petkovic I",
+                    "Radic M",
+                    "Krstic M",
+                    "Jankovic Velickovic L"
+                ],
+                "date": "2024-05-18T00:00:00Z",
+                "doi": "10.3390/biomedicines12051123",
+                "meta_date_publication": "2024 May 18",
+                "meta_volume": "12",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 258.70465,
+                "text_hl": "High expression of @GENE_TNFRSF10A @GENE_8797 @@@<m>DR4</m>@@@ and @GENE_FAS @GENE_355 @@@FAS@@@ indicates longer overall survival. ",
+                "citations": {
+                    "NLM": "Stojnev S, Conic I, Ristic Petrovic A, Petkovic I, Radic M, Krstic M, Jankovic Velickovic L. The Association of Death Receptors and TGF-beta1 Expression in Urothelial Bladder Cancer and Their Prognostic Significance Biomedicines. 2024 May 18;12(5):. PMID: 38791085",
+                    "BibTeX": "@article{38791085, title={The Association of Death Receptors and TGF-beta1 Expression in Urothelial Bladder Cancer and Their Prognostic Significance}, author={Stojnev S and Conic I and Ristic Petrovic A and Petkovic I and Radic M and Krstic M and Jankovic Velickovic L}, journal={Biomedicines}, volume={12}, number={5}}"
+                }
+            },
+            {
+                "_id": "42905743",
+                "pmid": 42905743,
+                "title": "DuoBody -FAPalphaxDR4 is a novel DR4 agonist that induces potent antitumor activity through FAPalpha-dependent, DR4-transactivation-mediated apoptosis.",
+                "journal": "Clin Cancer Res",
+                "authors": [
+                    "Laoukili J",
+                    "Jongerius I",
+                    "de Goeij BECG",
+                    "Paauwe M",
+                    "Souteyrand E",
+                    "van Schelven S",
+                    "Andringa G",
+                    "Verheem A",
+                    "van de Loo A",
+                    "Luijten MNH",
+                    "van Asten SD",
+                    "Elstak EDR",
+                    "Plantinga TS",
+                    "Satijn D",
+                    "Breij ECW",
+                    "Kranenburg O",
+                    "Overdijk MB"
+                ],
+                "date": "2026-10-21T00:00:00Z",
+                "doi": "10.1158/1078-0432.CCR-26-0600",
+                "meta_date_publication": "2026 Oct 21",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.22293,
+                "text_hl": "DuoBody -FAPalphaxDR4 is a novel @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ agonist that induces potent antitumor activity through @GENE_FAP @GENE_2191 @@@FAPalpha@@@-dependent, @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@-transactivation-mediated apoptosis.",
+                "citations": {
+                    "NLM": "Laoukili J, Jongerius I, de Goeij BECG, Paauwe M, Souteyrand E, van Schelven S, Andringa G, Verheem A, van de Loo A, Luijten MNH, van Asten SD, Elstak EDR, Plantinga TS, Satijn D, Breij ECW, Kranenburg O, Overdijk MB. DuoBody -FAPalphaxDR4 is a novel DR4 agonist that induces potent antitumor activity through FAPalpha-dependent, DR4-transactivation-mediated apoptosis. Clin Cancer Res. 2026 Oct 21;():. PMID: 42905743",
+                    "BibTeX": "@article{42905743, title={DuoBody -FAPalphaxDR4 is a novel DR4 agonist that induces potent antitumor activity through FAPalpha-dependent, DR4-transactivation-mediated apoptosis.}, author={Laoukili J and Jongerius I and de Goeij BECG and Paauwe M and Souteyrand E and van Schelven S and Andringa G and Verheem A and van de Loo A and Luijten MNH and van Asten SD and Elstak EDR and Plantinga TS and Satijn D and Breij ECW and Kranenburg O and Overdijk MB}, journal={Clin Cancer Res}}"
+                }
+            },
+            {
+                "_id": "34198757",
+                "pmid": 34198757,
+                "pmcid": "PMC8229974",
+                "title": "Epigenetic Modification of Death Receptor Genes for TRAIL and TRAIL Resistance in Childhood B-Cell Precursor Acute Lymphoblastic Leukemia",
+                "journal": "Genes (Basel)",
+                "authors": [
+                    "Watanabe A",
+                    "Miyake K",
+                    "Akahane K",
+                    "Goi K",
+                    "Kagami K",
+                    "Yagita H",
+                    "Inukai T"
+                ],
+                "date": "2021-06-05T00:00:00Z",
+                "doi": "10.3390/genes12060864",
+                "meta_date_publication": "2021 Jun 5",
+                "meta_volume": "12",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 255.61612,
+                "text_hl": "Mean percent methylation of @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ gene showed a significant negative correlation, both with the gene expression level of @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ (R2 = 0.37) and with the cell-surface expression level of @GENE_HLA_DRB4 @GENE_3126 @@@<m>DR4</m>@@@ (R2 = 0.39) (Figure 2A). ",
+                "citations": {
+                    "NLM": "Watanabe A, Miyake K, Akahane K, Goi K, Kagami K, Yagita H, Inukai T. Epigenetic Modification of Death Receptor Genes for TRAIL and TRAIL Resistance in Childhood B-Cell Precursor Acute Lymphoblastic Leukemia Genes (Basel). 2021 Jun 5;12(6):. PMID: 34198757",
+                    "BibTeX": "@article{34198757, title={Epigenetic Modification of Death Receptor Genes for TRAIL and TRAIL Resistance in Childhood B-Cell Precursor Acute Lymphoblastic Leukemia}, author={Watanabe A and Miyake K and Akahane K and Goi K and Kagami K and Yagita H and Inukai T}, journal={Genes (Basel)}, volume={12}, number={6}}"
+                }
+            },
+            {
+                "_id": "33667637",
+                "pmid": 33667637,
+                "title": "The HLA-DR4-DQ8 phenotype of the recipient is associated with increased mortality after kidney transplantation.",
+                "journal": "Clin Immunol",
+                "authors": [
+                    "Lund KP",
+                    "Eriksson F",
+                    "Hauge AW",
+                    "Mora-Jensen HI",
+                    "S\u00f8rensen SS",
+                    "Bruunsgaard H"
+                ],
+                "date": "2021-05-01T00:00:00Z",
+                "doi": "10.1016/j.clim.2021.108711",
+                "meta_date_publication": "2021 May",
+                "meta_volume": "226",
+                "meta_issue": "",
+                "meta_pages": "108711",
+                "score": 254.83966,
+                "text_hl": "The HLA-<m>DR4</m>-DQ8 phenotype of the recipient is associated with increased mortality after kidney transplantation.",
+                "citations": {
+                    "NLM": "Lund KP, Eriksson F, Hauge AW, Mora-Jensen HI, S\u00f8rensen SS, Bruunsgaard H. The HLA-DR4-DQ8 phenotype of the recipient is associated with increased mortality after kidney transplantation. Clin Immunol. 2021 May;226():108711. PMID: 33667637",
+                    "BibTeX": "@article{33667637, title={The HLA-DR4-DQ8 phenotype of the recipient is associated with increased mortality after kidney transplantation.}, author={Lund KP and Eriksson F and Hauge AW and Mora-Jensen HI and S\u00f8rensen SS and Bruunsgaard H}, journal={Clin Immunol}, volume={226}, pages={108711}}"
+                }
+            },
+            {
+                "_id": "33863750",
+                "pmid": 33863750,
+                "title": "The shared susceptibility epitope of HLA-DR4 binds citrullinated self-antigens and the TCR.",
+                "journal": "Sci Immunol",
+                "authors": [
+                    "Lim JJ",
+                    "Jones CM",
+                    "Loh TJ",
+                    "Ting YT",
+                    "Zareie P",
+                    "Loh KL",
+                    "Felix NJ",
+                    "Suri A",
+                    "McKinnon M",
+                    "Stevenaert F",
+                    "Sharma RK",
+                    "Klareskog L",
+                    "Malmstr\u00f6m V",
+                    "Baker DG",
+                    "Purcell AW",
+                    "Reid HH",
+                    "La Gruta NL",
+                    "Rossjohn J"
+                ],
+                "date": "2021-04-16T00:00:00Z",
+                "doi": "10.1126/sciimmunol.abe0896",
+                "meta_date_publication": "2021 Apr 16",
+                "meta_volume": "6",
+                "meta_issue": "58",
+                "meta_pages": "",
+                "score": 254.69467,
+                "text_hl": "The shared susceptibility epitope of HLA-<m>DR4</m> binds citrullinated self-antigens and the TCR.",
+                "citations": {
+                    "NLM": "Lim JJ, Jones CM, Loh TJ, Ting YT, Zareie P, Loh KL, Felix NJ, Suri A, McKinnon M, Stevenaert F, Sharma RK, Klareskog L, Malmstr\u00f6m V, Baker DG, Purcell AW, Reid HH, La Gruta NL, Rossjohn J. The shared susceptibility epitope of HLA-DR4 binds citrullinated self-antigens and the TCR. Sci Immunol. 2021 Apr 16;6(58):. PMID: 33863750",
+                    "BibTeX": "@article{33863750, title={The shared susceptibility epitope of HLA-DR4 binds citrullinated self-antigens and the TCR.}, author={Lim JJ and Jones CM and Loh TJ and Ting YT and Zareie P and Loh KL and Felix NJ and Suri A and McKinnon M and Stevenaert F and Sharma RK and Klareskog L and Malmstr\u00f6m V and Baker DG and Purcell AW and Reid HH and La Gruta NL and Rossjohn J}, journal={Sci Immunol}, volume={6}, number={58}}"
+                }
+            },
+            {
+                "_id": "40596558",
+                "pmid": 40596558,
+                "pmcid": "PMC12214725",
+                "title": "Periplocin induces necroptosis in papillary thyroid carcinoma through DR4 mediated RIPK3 and MLKL signaling",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Ding L",
+                    "Wen F",
+                    "Zeng L",
+                    "Li Z",
+                    "Xie G"
+                ],
+                "date": "2025-07-01T00:00:00Z",
+                "doi": "10.1038/s41598-025-08977-1",
+                "meta_date_publication": "2025 Jul 1",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "20383",
+                "score": 254.42209,
+                "text_hl": "SiRNA sequences for @GENE_TNFRSF10A @GENE_8797 @@@<m>DR4</m>@@@ Silencing.",
+                "citations": {
+                    "NLM": "Ding L, Wen F, Zeng L, Li Z, Xie G. Periplocin induces necroptosis in papillary thyroid carcinoma through DR4 mediated RIPK3 and MLKL signaling Sci Rep. 2025 Jul 1;15(1):20383. PMID: 40596558",
+                    "BibTeX": "@article{40596558, title={Periplocin induces necroptosis in papillary thyroid carcinoma through DR4 mediated RIPK3 and MLKL signaling}, author={Ding L and Wen F and Zeng L and Li Z and Xie G}, journal={Sci Rep}, volume={15}, number={1}, pages={20383}}"
+                }
+            },
+            {
+                "_id": "36867571",
+                "pmid": 36867571,
+                "title": "Prurigo solar y su asociacion con el HLA-DR4 (DRB1*0407).",
+                "journal": "Bol Med Hosp Infant Mex",
+                "authors": [
+                    "Maga\u00f1a M",
+                    "Landeta-Sa AP"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.24875/BMHIM.22000102",
+                "meta_date_publication": "2023",
+                "meta_volume": "80",
+                "meta_issue": "1",
+                "meta_pages": "74-75",
+                "score": 253.30133,
+                "text_hl": "Prurigo solar y su asociacion con el HLA-<m>DR4</m> (DRB1*0407).",
+                "citations": {
+                    "NLM": "Maga\u00f1a M, Landeta-Sa AP. Prurigo solar y su asociacion con el HLA-DR4 (DRB1*0407). Bol Med Hosp Infant Mex. 2023;80(1):74-75. PMID: 36867571",
+                    "BibTeX": "@article{36867571, title={Prurigo solar y su asociacion con el HLA-DR4 (DRB1*0407).}, author={Maga\u00f1a M and Landeta-Sa AP}, journal={Bol Med Hosp Infant Mex}, volume={80}, number={1}, pages={74-75}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 371
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 364
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 354
+                    },
+                    {
+                        "name": "Hum Immunol",
+                        "type": "int",
+                        "value": 219
+                    },
+                    {
+                        "name": "Tissue Antigens",
+                        "type": "int",
+                        "value": 219
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 12211
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2942
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 62
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 864
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 827
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 826
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 610
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 542
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 491
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 488
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 476
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 462
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 461
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 413
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 404
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 382
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 344
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 316
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 285
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 236
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 197
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 192
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 187
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 180
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 173
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 171
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 167
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 165
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 159
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 159
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 156
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 152
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 146
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 132
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 131
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 108
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 3
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 12583,
+        "total_pages": 1259
+    }
+}

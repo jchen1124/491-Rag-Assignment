@@ -1,0 +1,743 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=K3&page=1",
+    "retrieved_at": "2026-12-08T01:30:50.297744+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41209630",
+                "pmid": 41209630,
+                "title": "New hydrated phases of potassium orthovanadate: K3(VO4)(H2O)0.56 and K3(VO4)(H2O)4.",
+                "journal": "Acta Crystallogr E Crystallogr Commun",
+                "authors": [
+                    "Wolflehner T",
+                    "Weil M"
+                ],
+                "date": "2025-10-09T00:00:00Z",
+                "doi": "10.1107/S2056989025008722",
+                "meta_date_publication": "2025 Nov 1",
+                "meta_volume": "81",
+                "meta_issue": "Pt 11",
+                "meta_pages": "1008-1013",
+                "score": 269.07007,
+                "text_hl": "New hydrated phases of potassium orthovanadate: <m>K3</m>(VO4)(H2O)0.56 and <m>K3</m>(VO4)(H2O)4.",
+                "citations": {
+                    "NLM": "Wolflehner T, Weil M. New hydrated phases of potassium orthovanadate: K3(VO4)(H2O)0.56 and K3(VO4)(H2O)4. Acta Crystallogr E Crystallogr Commun. 2025 Nov 1;81(Pt 11):1008-1013. PMID: 41209630",
+                    "BibTeX": "@article{41209630, title={New hydrated phases of potassium orthovanadate: K3(VO4)(H2O)0.56 and K3(VO4)(H2O)4.}, author={Wolflehner T and Weil M}, journal={Acta Crystallogr E Crystallogr Commun}, volume={81}, number={Pt 11}, pages={1008-1013}}"
+                }
+            },
+            {
+                "_id": "42597586",
+                "pmid": 42597586,
+                "title": "The curves of elliptic nodes on K3 surfaces.",
+                "journal": "Beitr Algebra Geom",
+                "authors": [
+                    "Huang J"
+                ],
+                "date": "2026-01-01T00:00:00Z",
+                "doi": "10.1007/s13366-026-00829-x",
+                "meta_date_publication": "2026",
+                "meta_volume": "67",
+                "meta_issue": "3",
+                "meta_pages": "733-742",
+                "score": 267.28046,
+                "text_hl": "The curves of elliptic nodes on <m>K3</m> surfaces.",
+                "citations": {
+                    "NLM": "Huang J. The curves of elliptic nodes on K3 surfaces. Beitr Algebra Geom. 2026;67(3):733-742. PMID: 42597586",
+                    "BibTeX": "@article{42597586, title={The curves of elliptic nodes on K3 surfaces.}, author={Huang J}, journal={Beitr Algebra Geom}, volume={67}, number={3}, pages={733-742}}"
+                }
+            },
+            {
+                "_id": "33901557",
+                "pmid": 33901557,
+                "pmcid": "PMC8064871",
+                "title": "Identification of Vitamin K3 and its analogues as covalent inhibitors of SARS-CoV-2 3CLpro",
+                "journal": "Int J Biol Macromol",
+                "authors": [
+                    "Wang R",
+                    "Hu Q",
+                    "Wang H",
+                    "Zhu G",
+                    "Wang M",
+                    "Zhang Q",
+                    "Zhao Y",
+                    "Li C",
+                    "Zhang Y",
+                    "Ge G",
+                    "Chen H",
+                    "Chen L"
+                ],
+                "date": "2021-07-31T00:00:00Z",
+                "doi": "10.1016/j.ijbiomac.2021.04.129",
+                "meta_date_publication": "2021 Jul 31",
+                "meta_volume": "183",
+                "meta_issue": "",
+                "meta_pages": "182-192",
+                "score": 263.70715,
+                "text_hl": "Identification of @CHEMICAL_Vitamin_K_3 @CHEMICAL_MESH:D024483 @@@Vitamin <m>K3</m>@@@ and its analogues as covalent inhibitors of @SPECIES_2697049 @@@SARS-CoV-2@@@ 3CLpro",
+                "citations": {
+                    "NLM": "Wang R, Hu Q, Wang H, Zhu G, Wang M, Zhang Q, Zhao Y, Li C, Zhang Y, Ge G, Chen H, Chen L. Identification of Vitamin K3 and its analogues as covalent inhibitors of SARS-CoV-2 3CLpro Int J Biol Macromol. 2021 Jul 31;183():182-192. PMID: 33901557",
+                    "BibTeX": "@article{33901557, title={Identification of Vitamin K3 and its analogues as covalent inhibitors of SARS-CoV-2 3CLpro}, author={Wang R and Hu Q and Wang H and Zhu G and Wang M and Zhang Q and Zhao Y and Li C and Zhang Y and Ge G and Chen H and Chen L}, journal={Int J Biol Macromol}, volume={183}, pages={182-192}}"
+                }
+            },
+            {
+                "_id": "38075839",
+                "pmid": 38075839,
+                "pmcid": "PMC10702323",
+                "title": "Theoretical Study of Dodecafluorophenylene-Based Superalkalides with Significantly High NLO Response",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sajjad A",
+                    "Sarfaraz S",
+                    "Ahsan A",
+                    "Bayach I",
+                    "Hamid MHSA",
+                    "Sheikh NS",
+                    "Ayub K"
+                ],
+                "date": "2023-11-21T00:00:00Z",
+                "doi": "10.1021/acsomega.3c05791",
+                "meta_date_publication": "2023 Dec 5",
+                "meta_volume": "8",
+                "meta_issue": "48",
+                "meta_pages": "45589-45598",
+                "score": 263.4268,
+                "text_hl": "Analogous trends are followed by the @CHEMICAL_Potassium @CHEMICAL_MESH:D011188 @@@K@@@ series for fo: <m>K3</m>-DDFP-Na3 (0.54) > <m>K3</m>-DDFP-Li3 (0.47) > <m>K3</m>-DDFP-<m>K3</m> (0.17), whereas the trend of @GENE_CHIC2 @GENE_26511 @@@betatl@@@ for the @CHEMICAL_KS_3 @CHEMICAL_MESH:C058433 @@@<m>K3</m>@@@ series is <m>K3</m>-DDFP-Na3 (-1.48 x 105 au) > <m>K3</m>-DDFP-Li3 (-9.76 x 103 au) > <m>K3</m>-DDFP-<m>K3</m> (-5.23 x 104 au).",
+                "citations": {
+                    "NLM": "Sajjad A, Sarfaraz S, Ahsan A, Bayach I, Hamid MHSA, Sheikh NS, Ayub K. Theoretical Study of Dodecafluorophenylene-Based Superalkalides with Significantly High NLO Response ACS Omega. 2023 Dec 5;8(48):45589-45598. PMID: 38075839",
+                    "BibTeX": "@article{38075839, title={Theoretical Study of Dodecafluorophenylene-Based Superalkalides with Significantly High NLO Response}, author={Sajjad A and Sarfaraz S and Ahsan A and Bayach I and Hamid MHSA and Sheikh NS and Ayub K}, journal={ACS Omega}, volume={8}, number={48}, pages={45589-45598}}"
+                }
+            },
+            {
+                "_id": "39713084",
+                "pmid": 39713084,
+                "pmcid": "PMC11655618",
+                "title": "Transcendental Brauer-Manin obstructions on singular K3 surfaces",
+                "journal": "Res Number Theory",
+                "authors": [
+                    "Alaa Tawfik M",
+                    "Newton R"
+                ],
+                "date": "2025-01-01T00:00:00Z",
+                "doi": "10.1007/s40993-024-00580-z",
+                "meta_date_publication": "2025",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "16",
+                "score": 261.97772,
+                "text_hl": "Transcendental Brauer-Manin obstructions on singular <m>K3</m> surfaces",
+                "citations": {
+                    "NLM": "Alaa Tawfik M, Newton R. Transcendental Brauer-Manin obstructions on singular K3 surfaces Res Number Theory. 2025;11(1):16. PMID: 39713084",
+                    "BibTeX": "@article{39713084, title={Transcendental Brauer-Manin obstructions on singular K3 surfaces}, author={Alaa Tawfik M and Newton R}, journal={Res Number Theory}, volume={11}, number={1}, pages={16}}"
+                }
+            },
+            {
+                "_id": "34039349",
+                "pmid": 34039349,
+                "pmcid": "PMC8157627",
+                "title": "Tubule-specific protein nanocages potentiate targeted renal fibrosis therapy",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Zhang X",
+                    "Chen Q",
+                    "Zhang L",
+                    "Zheng H",
+                    "Lin C",
+                    "Yang Q",
+                    "Liu T",
+                    "Zhang H",
+                    "Chen X",
+                    "Ren L",
+                    "Shan W"
+                ],
+                "date": "2021-05-26T00:00:00Z",
+                "doi": "10.1186/s12951-021-00900-w",
+                "meta_date_publication": "2021 May 26",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "156",
+                "score": 261.74042,
+                "text_hl": "C The hydrodynamic diameters of <m>K3</m>-HBc and <m>K3</m>-HBc/@CHEMICAL_celastrol @CHEMICAL_MESH:C050414 @@@CLT@@@ NCs. ",
+                "citations": {
+                    "NLM": "Zhang X, Chen Q, Zhang L, Zheng H, Lin C, Yang Q, Liu T, Zhang H, Chen X, Ren L, Shan W. Tubule-specific protein nanocages potentiate targeted renal fibrosis therapy J Nanobiotechnology. 2021 May 26;19(1):156. PMID: 34039349",
+                    "BibTeX": "@article{34039349, title={Tubule-specific protein nanocages potentiate targeted renal fibrosis therapy}, author={Zhang X and Chen Q and Zhang L and Zheng H and Lin C and Yang Q and Liu T and Zhang H and Chen X and Ren L and Shan W}, journal={J Nanobiotechnology}, volume={19}, number={1}, pages={156}}"
+                }
+            },
+            {
+                "_id": "34960226",
+                "pmid": 34960226,
+                "pmcid": "PMC8707324",
+                "title": "Adjuvant Activity of CpG-Oligonucleotide Administered Transcutaneously in Combination with Vaccination Using a Self-Dissolving Microneedle Patch in Mice",
+                "journal": "Vaccines (Basel)",
+                "authors": [
+                    "Hirobe S",
+                    "Kawakita T",
+                    "Yamasaki T",
+                    "Ito S",
+                    "Tachibana M",
+                    "Okada N"
+                ],
+                "date": "2021-12-14T00:00:00Z",
+                "doi": "10.3390/vaccines9121480",
+                "meta_date_publication": "2021 Dec 14",
+                "meta_volume": "9",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 261.2052,
+                "text_hl": "Effect of @CHEMICAL_KS_3 @CHEMICAL_MESH:C058433 @@@<m>K3</m>@@@ Combination on Primary Immune Response",
+                "citations": {
+                    "NLM": "Hirobe S, Kawakita T, Yamasaki T, Ito S, Tachibana M, Okada N. Adjuvant Activity of CpG-Oligonucleotide Administered Transcutaneously in Combination with Vaccination Using a Self-Dissolving Microneedle Patch in Mice Vaccines (Basel). 2021 Dec 14;9(12):. PMID: 34960226",
+                    "BibTeX": "@article{34960226, title={Adjuvant Activity of CpG-Oligonucleotide Administered Transcutaneously in Combination with Vaccination Using a Self-Dissolving Microneedle Patch in Mice}, author={Hirobe S and Kawakita T and Yamasaki T and Ito S and Tachibana M and Okada N}, journal={Vaccines (Basel)}, volume={9}, number={12}}"
+                }
+            },
+            {
+                "_id": "37293645",
+                "pmid": 37293645,
+                "pmcid": "PMC10246668",
+                "title": "From closed-shell edge-extended kekulenes to open-shell carbonylated cycloarene diradicaloid ",
+                "journal": "Chem Sci",
+                "authors": [
+                    "Chang D",
+                    "Zhu J",
+                    "Sun Y",
+                    "Chi K",
+                    "Qiao Y",
+                    "Wang T",
+                    "Zhao Y",
+                    "Liu Y",
+                    "Lu X"
+                ],
+                "date": "2023-05-15T00:00:00Z",
+                "doi": "10.1039/d3sc01295f",
+                "meta_date_publication": "2023 Jun 7",
+                "meta_volume": "14",
+                "meta_issue": "22",
+                "meta_pages": "6087-6094",
+                "score": 260.94785,
+                "text_hl": "Calculated 2D ICSSzz maps for (e) K1, (f) K2, (g) <m>K3</m>, and (h) <m>K3</m>-R.",
+                "citations": {
+                    "NLM": "Chang D, Zhu J, Sun Y, Chi K, Qiao Y, Wang T, Zhao Y, Liu Y, Lu X. From closed-shell edge-extended kekulenes to open-shell carbonylated cycloarene diradicaloid  Chem Sci. 2023 Jun 7;14(22):6087-6094. PMID: 37293645",
+                    "BibTeX": "@article{37293645, title={From closed-shell edge-extended kekulenes to open-shell carbonylated cycloarene diradicaloid }, author={Chang D and Zhu J and Sun Y and Chi K and Qiao Y and Wang T and Zhao Y and Liu Y and Lu X}, journal={Chem Sci}, volume={14}, number={22}, pages={6087-6094}}"
+                }
+            },
+            {
+                "_id": "38819789",
+                "pmid": 38819789,
+                "pmcid": "PMC11190978",
+                "title": "Optical and Electrical Properties of A3[VS4] (A = Na, K) Synthesized via a Straightforward and Scalable Solid-State Method",
+                "journal": "Inorg Chem",
+                "authors": [
+                    "Ghazanfari MR",
+                    "Vittadello L",
+                    "Bachmann S",
+                    "M\u00f6bs J",
+                    "Bertermann R",
+                    "Restel N",
+                    "Sauerwein F",
+                    "Vrijmoed JC",
+                    "Heine J",
+                    "P\u00f6ppler AC",
+                    "Imlau M",
+                    "Thiele G"
+                ],
+                "date": "2024-05-31T00:00:00Z",
+                "doi": "10.1021/acs.inorgchem.4c00551",
+                "meta_date_publication": "2024 May 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 260.3735,
+                "text_hl": "Two literature-known sulfido vanadates, Na3[VS4] and <m>K3</m>[VS4], were obtained through a straightforward and scalable synthetic method. ",
+                "citations": {
+                    "NLM": "Ghazanfari MR, Vittadello L, Bachmann S, M\u00f6bs J, Bertermann R, Restel N, Sauerwein F, Vrijmoed JC, Heine J, P\u00f6ppler AC, Imlau M, Thiele G. Optical and Electrical Properties of A3[VS4] (A = Na, K) Synthesized via a Straightforward and Scalable Solid-State Method Inorg Chem. 2024 May 31;():. PMID: 38819789",
+                    "BibTeX": "@article{38819789, title={Optical and Electrical Properties of A3[VS4] (A = Na, K) Synthesized via a Straightforward and Scalable Solid-State Method}, author={Ghazanfari MR and Vittadello L and Bachmann S and M\u00f6bs J and Bertermann R and Restel N and Sauerwein F and Vrijmoed JC and Heine J and P\u00f6ppler AC and Imlau M and Thiele G}, journal={Inorg Chem}}"
+                }
+            },
+            {
+                "_id": "38792774",
+                "pmid": 38792774,
+                "pmcid": "PMC11124277",
+                "title": "Establishment of an ELISA Based on a Recombinant Antigenic Protein Containing Multiple Prominent Epitopes for Detection of African Swine Fever Virus Antibodies",
+                "journal": "Microorganisms",
+                "authors": [
+                    "Afayibo DJA",
+                    "Zhang Z",
+                    "Sun H",
+                    "Fu J",
+                    "Zhao Y",
+                    "Amuda TO",
+                    "Wu M",
+                    "Du J",
+                    "Guan G",
+                    "Niu Q",
+                    "Yang J",
+                    "Yin H"
+                ],
+                "date": "2024-05-07T00:00:00Z",
+                "doi": "10.3390/microorganisms12050943",
+                "meta_date_publication": "2024 May 7",
+                "meta_volume": "12",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 260.26523,
+                "text_hl": "Purification of Multi-Epitope Protein <m>k3</m>",
+                "citations": {
+                    "NLM": "Afayibo DJA, Zhang Z, Sun H, Fu J, Zhao Y, Amuda TO, Wu M, Du J, Guan G, Niu Q, Yang J, Yin H. Establishment of an ELISA Based on a Recombinant Antigenic Protein Containing Multiple Prominent Epitopes for Detection of African Swine Fever Virus Antibodies Microorganisms. 2024 May 7;12(5):. PMID: 38792774",
+                    "BibTeX": "@article{38792774, title={Establishment of an ELISA Based on a Recombinant Antigenic Protein Containing Multiple Prominent Epitopes for Detection of African Swine Fever Virus Antibodies}, author={Afayibo DJA and Zhang Z and Sun H and Fu J and Zhao Y and Amuda TO and Wu M and Du J and Guan G and Niu Q and Yang J and Yin H}, journal={Microorganisms}, volume={12}, number={5}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 2159
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1602
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1425
+                    },
+                    {
+                        "name": "Poult Sci",
+                        "type": "int",
+                        "value": 854
+                    },
+                    {
+                        "name": "Animals (Basel)",
+                        "type": "int",
+                        "value": 843
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 34442
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 1766
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 232
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 100
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 85
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 4634
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 4632
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3591
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 3506
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 3480
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2649
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1812
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1481
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1167
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1064
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 896
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 881
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 738
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 676
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 517
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 404
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 310
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 251
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 237
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 132
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 129
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 63
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 60
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 34889,
+        "total_pages": 3489
+    }
+}

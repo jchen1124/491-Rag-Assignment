@@ -1,0 +1,391 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=cedrol+AND+acetylcholinesterase&page=1",
+    "retrieved_at": "2026-12-08T01:30:53.983506+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38668841",
+                "pmid": 38668841,
+                "title": "Ameliorative Effect of Natural Sesquiterpene Alcohol Cedrol Against Cerebral Ischemia Infarction-In Vitro and In Vivo Studies.",
+                "journal": "Appl Biochem Biotechnol",
+                "authors": [
+                    "Hu X",
+                    "Han M",
+                    "Liu J",
+                    "Li F",
+                    "Cui Y"
+                ],
+                "date": "2024-04-26T00:00:00Z",
+                "doi": "10.1007/s12010-024-04965-9",
+                "meta_date_publication": "2024 Apr 26",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 278.48907,
+                "text_hl": "The @GENE_ACHE @GENE_43 @@@<m>acetylcholinesterase</m>@@@ activity and inflammatory cytokines were quantified to analyze the anti-inflammatory potency of @CHEMICAL_cedrol @CHEMICAL_MESH:C078669 @@@<m>cedrol</m>@@@. ",
+                "citations": {
+                    "NLM": "Hu X, Han M, Liu J, Li F, Cui Y. Ameliorative Effect of Natural Sesquiterpene Alcohol Cedrol Against Cerebral Ischemia Infarction-In Vitro and In Vivo Studies. Appl Biochem Biotechnol. 2024 Apr 26;():. PMID: 38668841",
+                    "BibTeX": "@article{38668841, title={Ameliorative Effect of Natural Sesquiterpene Alcohol Cedrol Against Cerebral Ischemia Infarction-In Vitro and In Vivo Studies.}, author={Hu X and Han M and Liu J and Li F and Cui Y}, journal={Appl Biochem Biotechnol}}"
+                }
+            },
+            {
+                "_id": "38707398",
+                "pmid": 38707398,
+                "title": "Cedrol supplementation ameliorates memory deficits by regulating neuro-inflammation and cholinergic function in lipopolysaccharide-induced cognitive impairment in rats.",
+                "journal": "Heliyon",
+                "authors": [
+                    "Dabouri Farimani F",
+                    "Hosseini M",
+                    "Amirahmadi S",
+                    "Akbarian M",
+                    "Shirazinia M",
+                    "Barabady M",
+                    "Rajabian A"
+                ],
+                "date": "2024-04-25T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2024.e30356",
+                "meta_date_publication": "2024 May 15",
+                "meta_volume": "10",
+                "meta_issue": "9",
+                "meta_pages": "e30356",
+                "score": 265.12482,
+                "text_hl": "Background: @CHEMICAL_cedrol @CHEMICAL_MESH:C078669 @@@<m>Cedrol</m>@@@, a sesquiterpene alcohol, is found in a high amount in several conifers. ",
+                "citations": {
+                    "NLM": "Dabouri Farimani F, Hosseini M, Amirahmadi S, Akbarian M, Shirazinia M, Barabady M, Rajabian A. Cedrol supplementation ameliorates memory deficits by regulating neuro-inflammation and cholinergic function in lipopolysaccharide-induced cognitive impairment in rats. Heliyon. 2024 May 15;10(9):e30356. PMID: 38707398",
+                    "BibTeX": "@article{38707398, title={Cedrol supplementation ameliorates memory deficits by regulating neuro-inflammation and cholinergic function in lipopolysaccharide-induced cognitive impairment in rats.}, author={Dabouri Farimani F and Hosseini M and Amirahmadi S and Akbarian M and Shirazinia M and Barabady M and Rajabian A}, journal={Heliyon}, volume={10}, number={9}, pages={e30356}}"
+                }
+            },
+            {
+                "_id": "34595699",
+                "pmid": 34595699,
+                "title": "Bioactivity and safety evaluations of Cupressus sempervirens essential oil, its nanoemulsion and main terpenes against Culex quinquefasciatus Say.",
+                "journal": "Environ Sci Pollut Res Int",
+                "authors": [
+                    "Almadiy AA",
+                    "Nenaah GE"
+                ],
+                "date": "2022-02-01T00:00:00Z",
+                "doi": "10.1007/s11356-021-16634-z",
+                "meta_date_publication": "2022 Feb",
+                "meta_volume": "29",
+                "meta_issue": "9",
+                "meta_pages": "13417-13430",
+                "score": 258.93,
+                "text_hl": "The nanoemulsion showed superior activity, followed by the crude @CHEMICAL_Oils_Volatile @CHEMICAL_MESH:D009822 @@@EO@@@ and alpha-<m>cedrol</m>. At 40 mug/ml, the nanoemulsion caused 100% larval mortality, while the @CHEMICAL_Oils_Volatile @CHEMICAL_MESH:D009822 @@@EO@@@ and alpha-<m>cedrol</m> required twice this concentration to achieve the same larval mortality. ",
+                "citations": {
+                    "NLM": "Almadiy AA, Nenaah GE. Bioactivity and safety evaluations of Cupressus sempervirens essential oil, its nanoemulsion and main terpenes against Culex quinquefasciatus Say. Environ Sci Pollut Res Int. 2022 Feb;29(9):13417-13430. PMID: 34595699",
+                    "BibTeX": "@article{34595699, title={Bioactivity and safety evaluations of Cupressus sempervirens essential oil, its nanoemulsion and main terpenes against Culex quinquefasciatus Say.}, author={Almadiy AA and Nenaah GE}, journal={Environ Sci Pollut Res Int}, volume={29}, number={9}, pages={13417-13430}}"
+                }
+            },
+            {
+                "_id": "34451443",
+                "pmid": 34451443,
+                "pmcid": "PMC8401465",
+                "title": "In Vitro Testing of Alternative Synthetic and Natural Antiparasitic Compounds against the Monogenean Sparicotyle chrysophrii",
+                "journal": "Pathogens",
+                "authors": [
+                    "Mladineo I",
+                    "Trumbi\u0107 \u017d",
+                    "Ormad-Garc\u00eda A",
+                    "Palenzuela O",
+                    "Sitj\u00e0-Bobadilla A",
+                    "Manuguerra S",
+                    "Ruiz CE",
+                    "Messina CM"
+                ],
+                "date": "2021-08-03T00:00:00Z",
+                "doi": "10.3390/pathogens10080980",
+                "meta_date_publication": "2021 Aug 3",
+                "meta_volume": "10",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 230.30505,
+                "text_hl": "In comparison, target natural compounds were approximately 20 (<m>cedrol</m>) or up to 154 times (@CHEMICAL_Camphor @CHEMICAL_MESH:D002164 @@@camphor@@@) less toxic for the monogenean. ",
+                "citations": {
+                    "NLM": "Mladineo I, Trumbi\u0107 \u017d, Ormad-Garc\u00eda A, Palenzuela O, Sitj\u00e0-Bobadilla A, Manuguerra S, Ruiz CE, Messina CM. In Vitro Testing of Alternative Synthetic and Natural Antiparasitic Compounds against the Monogenean Sparicotyle chrysophrii Pathogens. 2021 Aug 3;10(8):. PMID: 34451443",
+                    "BibTeX": "@article{34451443, title={In Vitro Testing of Alternative Synthetic and Natural Antiparasitic Compounds against the Monogenean Sparicotyle chrysophrii}, author={Mladineo I and Trumbi\u0107 \u017d and Ormad-Garc\u00eda A and Palenzuela O and Sitj\u00e0-Bobadilla A and Manuguerra S and Ruiz CE and Messina CM}, journal={Pathogens}, volume={10}, number={8}}"
+                }
+            },
+            {
+                "_id": "41226260",
+                "pmid": 41226260,
+                "pmcid": "PMC12609730",
+                "title": "Advances in Naturally and Synthetically Derived Bioactive Sesquiterpenes and Their Derivatives: Applications in Targeting Cancer and Neurodegenerative Diseases",
+                "journal": "Molecules",
+                "authors": [
+                    "Cutter LR",
+                    "Ren AR",
+                    "Banerjee IA"
+                ],
+                "date": "2025-11-05T00:00:00Z",
+                "doi": "10.3390/molecules30214302",
+                "meta_date_publication": "2025 Nov 5",
+                "meta_volume": "30",
+                "meta_issue": "21",
+                "meta_pages": "",
+                "score": 228.56406,
+                "text_hl": "Additionally, @CHEMICAL_Sesquiterpenes @CHEMICAL_MESH:D012717 @@@sesquiterpenes@@@ such as @CHEMICAL_parthenolide @CHEMICAL_MESH:C002669 @@@parthenolide@@@ (20), pterosinsade A (176), and @CHEMICAL_cedrol @CHEMICAL_MESH:C078669 @@@<m>cedrol</m>@@@ (186) have demonstrated potential in mitigating @DISEASE_Neurodegenerative_Diseases @DISEASE_MESH:D019636 @@@neurodegeneration@@@ via anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ and antioxidant signaling pathway-modulation mechanisms, with potential applications in @DISEASE_Alzheimer_Disease @DISEASE_MESH:D000544 @@@Alzheimer's,@@@ @DISEASE_Parkinson_Disease @DISEASE_MESH:D010300 @@@Parkinson's,@@@ and @DISEASE_Amyotrophic_Lateral_Sclerosis @DISEASE_MESH:D000690 @@@ALS diseases@@@. ",
+                "citations": {
+                    "NLM": "Cutter LR, Ren AR, Banerjee IA. Advances in Naturally and Synthetically Derived Bioactive Sesquiterpenes and Their Derivatives: Applications in Targeting Cancer and Neurodegenerative Diseases Molecules. 2025 Nov 5;30(21):. PMID: 41226260",
+                    "BibTeX": "@article{41226260, title={Advances in Naturally and Synthetically Derived Bioactive Sesquiterpenes and Their Derivatives: Applications in Targeting Cancer and Neurodegenerative Diseases}, author={Cutter LR and Ren AR and Banerjee IA}, journal={Molecules}, volume={30}, number={21}}"
+                }
+            },
+            {
+                "_id": "38893362",
+                "pmid": 38893362,
+                "pmcid": "PMC11173541",
+                "title": "Screening the Efficacy and Safety of Molluscicides from Three Leaf Extracts of Chimonanthus against the Invasive Apple Snail, Pomacea canaliculata",
+                "journal": "Molecules",
+                "authors": [
+                    "He D",
+                    "Li C",
+                    "Su Q",
+                    "Lin Y",
+                    "Zou Z"
+                ],
+                "date": "2024-05-24T00:00:00Z",
+                "doi": "10.3390/molecules29112487",
+                "meta_date_publication": "2024 May 24",
+                "meta_volume": "29",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 220.28976,
+                "text_hl": "These sublethal concentrations caused the levels of alkaline phosphatase (ALP), alanine aminotransferase (ALT), and aspartate aminotransferase (AST) activity to increase, while <m>acetylcholinesterase</m> (AChE) activity decreased. Also, under LC50 treatment, several histological changes were observed in the hepatopancreas and foot of the snail compared with the control group. ",
+                "citations": {
+                    "NLM": "He D, Li C, Su Q, Lin Y, Zou Z. Screening the Efficacy and Safety of Molluscicides from Three Leaf Extracts of Chimonanthus against the Invasive Apple Snail, Pomacea canaliculata Molecules. 2024 May 24;29(11):. PMID: 38893362",
+                    "BibTeX": "@article{38893362, title={Screening the Efficacy and Safety of Molluscicides from Three Leaf Extracts of Chimonanthus against the Invasive Apple Snail, Pomacea canaliculata}, author={He D and Li C and Su Q and Lin Y and Zou Z}, journal={Molecules}, volume={29}, number={11}}"
+                }
+            },
+            {
+                "_id": "37130866",
+                "pmid": 37130866,
+                "pmcid": "PMC10154310",
+                "title": "Evaluation of the yield, chemical composition and biological properties of essential oil from bioreactor-grown cultures of Salvia apiana microshoots",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Krol A",
+                    "Kokotkiewicz A",
+                    "Gorniak M",
+                    "Naczk AM",
+                    "Zabiegala B",
+                    "Gebalski J",
+                    "Graczyk F",
+                    "Zaluski D",
+                    "Bucinski A",
+                    "Luczkiewicz M"
+                ],
+                "date": "2023-05-02T00:00:00Z",
+                "doi": "10.1038/s41598-023-33950-1",
+                "meta_date_publication": "2023 May 2",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "7141",
+                "score": 217.93091,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Krol A, Kokotkiewicz A, Gorniak M, Naczk AM, Zabiegala B, Gebalski J, Graczyk F, Zaluski D, Bucinski A, Luczkiewicz M. Evaluation of the yield, chemical composition and biological properties of essential oil from bioreactor-grown cultures of Salvia apiana microshoots Sci Rep. 2023 May 2;13(1):7141. PMID: 37130866",
+                    "BibTeX": "@article{37130866, title={Evaluation of the yield, chemical composition and biological properties of essential oil from bioreactor-grown cultures of Salvia apiana microshoots}, author={Krol A and Kokotkiewicz A and Gorniak M and Naczk AM and Zabiegala B and Gebalski J and Graczyk F and Zaluski D and Bucinski A and Luczkiewicz M}, journal={Sci Rep}, volume={13}, number={1}, pages={7141}}"
+                }
+            },
+            {
+                "_id": "36770673",
+                "pmid": 36770673,
+                "pmcid": "PMC9921792",
+                "title": "Essential Oils Composition and Biological Activity of Chamaecyparis obtusa, Chrysopogon nigritanus and Lavandula coronopifolia Grown Wild in Sudan",
+                "journal": "Molecules",
+                "authors": [
+                    "Eltayeb LMH",
+                    "Yagi S",
+                    "Mohamed HMM",
+                    "Zengin G",
+                    "Shariati MA",
+                    "Rebezov M",
+                    "Uba AI",
+                    "Lorenzo JM"
+                ],
+                "date": "2023-01-19T00:00:00Z",
+                "doi": "10.3390/molecules28031005",
+                "meta_date_publication": "2023 Jan 19",
+                "meta_volume": "28",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 217.262,
+                "text_hl": "The two @CHEMICAL_Oils_Volatile @CHEMICAL_MESH:D009822 @@@EOs@@@ significantly exhibited (p < 0.05) the highest anti-@GENE_ACHE @GENE_43 @@@<m>acetylcholinesterase</m>@@@ and -@GENE_BCHE @GENE_590 @@@butyrylcholinesterase@@@ activities, respectively, while EO of L. coronopifolia was the only @CHEMICAL_Oils @CHEMICAL_MESH:D009821 @@@oil@@@ to show a considerable inhibitory effect against the @GENE_TYR @GENE_7299 @@@tyrosinase@@@ and @GENE_SI @GENE_6476 @@@alpha-glucosidase@@@ enzymes. ",
+                "citations": {
+                    "NLM": "Eltayeb LMH, Yagi S, Mohamed HMM, Zengin G, Shariati MA, Rebezov M, Uba AI, Lorenzo JM. Essential Oils Composition and Biological Activity of Chamaecyparis obtusa, Chrysopogon nigritanus and Lavandula coronopifolia Grown Wild in Sudan Molecules. 2023 Jan 19;28(3):. PMID: 36770673",
+                    "BibTeX": "@article{36770673, title={Essential Oils Composition and Biological Activity of Chamaecyparis obtusa, Chrysopogon nigritanus and Lavandula coronopifolia Grown Wild in Sudan}, author={Eltayeb LMH and Yagi S and Mohamed HMM and Zengin G and Shariati MA and Rebezov M and Uba AI and Lorenzo JM}, journal={Molecules}, volume={28}, number={3}}"
+                }
+            },
+            {
+                "_id": "37894690",
+                "pmid": 37894690,
+                "pmcid": "PMC10609094",
+                "title": "Chemical Composition, Antibacterial Properties, and Anti-Enzymatic Effects of Eucalyptus Essential Oils Sourced from Tunisia",
+                "journal": "Molecules",
+                "authors": [
+                    "Khedhri S",
+                    "Polito F",
+                    "Caputo L",
+                    "De Feo V",
+                    "Khamassi M",
+                    "Kochti O",
+                    "Hamrouni L",
+                    "Mabrouk Y",
+                    "Nazzaro F",
+                    "Fratianni F",
+                    "Amri I"
+                ],
+                "date": "2023-10-21T00:00:00Z",
+                "doi": "10.3390/molecules28207211",
+                "meta_date_publication": "2023 Oct 21",
+                "meta_volume": "28",
+                "meta_issue": "20",
+                "meta_pages": "",
+                "score": 216.56604,
+                "text_hl": "Notably, the E. brevifolia, E. extensa, E. leptophylla, @SPECIES_1711459 @@@E. patellaris@@@, and @SPECIES_1955439 @@@E. woollsiana@@@ @CHEMICAL_Oils_Volatile @CHEMICAL_MESH:D009822 @@@EOs@@@ displayed potent @GENE_ACHE @GENE_83817 @@@<m>acetylcholinesterase</m>@@@ (@GENE_ACHE @GENE_43 @@@AChE@@@) inhibition (IC50: 0.25-0.60 mg/mL), with @SPECIES_179210 @@@E. lehmannii@@@ exhibiting lower activity (IC50: 1.2 mg/mL). ",
+                "citations": {
+                    "NLM": "Khedhri S, Polito F, Caputo L, De Feo V, Khamassi M, Kochti O, Hamrouni L, Mabrouk Y, Nazzaro F, Fratianni F, Amri I. Chemical Composition, Antibacterial Properties, and Anti-Enzymatic Effects of Eucalyptus Essential Oils Sourced from Tunisia Molecules. 2023 Oct 21;28(20):. PMID: 37894690",
+                    "BibTeX": "@article{37894690, title={Chemical Composition, Antibacterial Properties, and Anti-Enzymatic Effects of Eucalyptus Essential Oils Sourced from Tunisia}, author={Khedhri S and Polito F and Caputo L and De Feo V and Khamassi M and Kochti O and Hamrouni L and Mabrouk Y and Nazzaro F and Fratianni F and Amri I}, journal={Molecules}, volume={28}, number={20}}"
+                }
+            },
+            {
+                "_id": "41407768",
+                "pmid": 41407768,
+                "pmcid": "PMC12715221",
+                "title": "Repellent and insecticidal activities of Pinus halepensis and Cupressus sempervirens extracts against the West Nile virus vector Culex pipiens",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Baz MM",
+                    "Mohammed SH",
+                    "Mady HY",
+                    "Mohamed DL",
+                    "Alruhaili MH",
+                    "Gattan HS",
+                    "Alasmari SM",
+                    "Selim A",
+                    "Elhawary EA"
+                ],
+                "date": "2025-12-17T00:00:00Z",
+                "doi": "10.1038/s41598-025-30187-y",
+                "meta_date_publication": "2025 Dec 17",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "44037",
+                "score": 216.06006,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Baz MM, Mohammed SH, Mady HY, Mohamed DL, Alruhaili MH, Gattan HS, Alasmari SM, Selim A, Elhawary EA. Repellent and insecticidal activities of Pinus halepensis and Cupressus sempervirens extracts against the West Nile virus vector Culex pipiens Sci Rep. 2025 Dec 17;15(1):44037. PMID: 41407768",
+                    "BibTeX": "@article{41407768, title={Repellent and insecticidal activities of Pinus halepensis and Cupressus sempervirens extracts against the West Nile virus vector Culex pipiens}, author={Baz MM and Mohammed SH and Mady HY and Mohamed DL and Alruhaili MH and Gattan HS and Alasmari SM and Selim A and Elhawary EA}, journal={Sci Rep}, volume={15}, number={1}, pages={44037}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Plants (Basel)",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Evid Based Complement Alternat Med",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "Retracted Publication",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 45,
+        "total_pages": 5
+    }
+}

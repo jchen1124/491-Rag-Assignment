@@ -1,0 +1,843 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL-6&page=1",
+    "retrieved_at": "2026-12-08T01:30:46.324121+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41500783",
+                "pmid": 41500783,
+                "pmcid": "PMC12782942",
+                "title": "IL-6                    ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Xu D",
+                    "Qiao C",
+                    "Zhang X",
+                    "Kong Q",
+                    "Ji X"
+                ],
+                "date": "2025-10-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2025.101.18",
+                "meta_date_publication": "2025 Oct 20",
+                "meta_volume": "28",
+                "meta_issue": "10",
+                "meta_pages": "787-797",
+                "score": 274.25723,
+                "text_hl": "@GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@                    ",
+                "citations": {
+                    "NLM": "Xu D, Qiao C, Zhang X, Kong Q, Ji X. IL-6                     Zhongguo Fei Ai Za Zhi. 2025 Oct 20;28(10):787-797. PMID: 41500783",
+                    "BibTeX": "@article{41500783, title={IL-6                    }, author={Xu D and Qiao C and Zhang X and Kong Q and Ji X}, journal={Zhongguo Fei Ai Za Zhi}, volume={28}, number={10}, pages={787-797}}"
+                }
+            },
+            {
+                "_id": "34848990",
+                "pmid": 34848990,
+                "pmcid": "PMC8627317",
+                "title": "IL-6 Quotient (The Ratio of Cerebrospinal Fluid IL-6 to Serum IL-6) as a Biomarker of an Unruptured Intracranial Aneurysm",
+                "journal": "J Inflamm Res",
+                "authors": [
+                    "Kami\u0144ska J",
+                    "Dymicka-Piekarska V",
+                    "Chrzanowski R",
+                    "Sawicki K",
+                    "Milewska AJ",
+                    "Zi\u0144czuk J",
+                    "Tylicka M",
+                    "Jadeszko M",
+                    "Mariak Z",
+                    "Kratz EM",
+                    "Matowicka-Karna J",
+                    "Kornhuber J",
+                    "Lewczuk P",
+                    "Koper-Lenkiewicz OM"
+                ],
+                "date": "2021-11-23T00:00:00Z",
+                "doi": "10.2147/JIR.S335618",
+                "meta_date_publication": "2021",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "6103-6114",
+                "score": 271.45248,
+                "text_hl": "@GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ Quotient (The Ratio of Cerebrospinal Fluid @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ to Serum @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@) as a Biomarker of an Unruptured @DISEASE_Intracranial_Aneurysm @DISEASE_MESH:D002532 @@@Intracranial Aneurysm@@@",
+                "citations": {
+                    "NLM": "Kami\u0144ska J, Dymicka-Piekarska V, Chrzanowski R, Sawicki K, Milewska AJ, Zi\u0144czuk J, Tylicka M, Jadeszko M, Mariak Z, Kratz EM, Matowicka-Karna J, Kornhuber J, Lewczuk P, Koper-Lenkiewicz OM. IL-6 Quotient (The Ratio of Cerebrospinal Fluid IL-6 to Serum IL-6) as a Biomarker of an Unruptured Intracranial Aneurysm J Inflamm Res. 2021;14():6103-6114. PMID: 34848990",
+                    "BibTeX": "@article{34848990, title={IL-6 Quotient (The Ratio of Cerebrospinal Fluid IL-6 to Serum IL-6) as a Biomarker of an Unruptured Intracranial Aneurysm}, author={Kami\u0144ska J and Dymicka-Piekarska V and Chrzanowski R and Sawicki K and Milewska AJ and Zi\u0144czuk J and Tylicka M and Jadeszko M and Mariak Z and Kratz EM and Matowicka-Karna J and Kornhuber J and Lewczuk P and Koper-Lenkiewicz OM}, journal={J Inflamm Res}, volume={14}, pages={6103-6114}}"
+                }
+            },
+            {
+                "_id": "33874829",
+                "pmid": 33874829,
+                "title": "The role of IL-6 and IL-6 blockade in COVID-19.",
+                "journal": "Expert Rev Clin Immunol",
+                "authors": [
+                    "Potere N",
+                    "Batticciotto A",
+                    "Vecchi\u00e9 A",
+                    "Porreca E",
+                    "Cappelli A",
+                    "Abbate A",
+                    "Dentali F",
+                    "Bonaventura A"
+                ],
+                "date": "2021-06-01T00:00:00Z",
+                "doi": "10.1080/1744666X.2021.1919086",
+                "meta_date_publication": "2021 Jun",
+                "meta_volume": "17",
+                "meta_issue": "6",
+                "meta_pages": "601-618",
+                "score": 271.37262,
+                "text_hl": "The role of @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ and @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ blockade in @DISEASE_COVID_19 @DISEASE_MESH:D000086382 @@@COVID-19@@@.",
+                "citations": {
+                    "NLM": "Potere N, Batticciotto A, Vecchi\u00e9 A, Porreca E, Cappelli A, Abbate A, Dentali F, Bonaventura A. The role of IL-6 and IL-6 blockade in COVID-19. Expert Rev Clin Immunol. 2021 Jun;17(6):601-618. PMID: 33874829",
+                    "BibTeX": "@article{33874829, title={The role of IL-6 and IL-6 blockade in COVID-19.}, author={Potere N and Batticciotto A and Vecchi\u00e9 A and Porreca E and Cappelli A and Abbate A and Dentali F and Bonaventura A}, journal={Expert Rev Clin Immunol}, volume={17}, number={6}, pages={601-618}}"
+                }
+            },
+            {
+                "_id": "39596886",
+                "pmid": 39596886,
+                "title": "Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, IL-6, IL-8, and IL-10 Cytokines.",
+                "journal": "Biology (Basel)",
+                "authors": [
+                    "Klimina KM",
+                    "Dyachkova MS",
+                    "Veselovsky VA",
+                    "Zakharevich NV",
+                    "Strokach AA",
+                    "Selezneva OV",
+                    "Shitikov EA",
+                    "Bespiatykh DA",
+                    "Yunes RA",
+                    "Poluektova EU",
+                    "Odorskaya MV",
+                    "Ostroukhova PS",
+                    "Bruskin SA",
+                    "Danilenko VN",
+                    "Olekhnovich EI"
+                ],
+                "date": "2024-11-15T00:00:00Z",
+                "doi": "10.3390/biology13110931",
+                "meta_date_publication": "2024 Nov 15",
+                "meta_volume": "13",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 270.95465,
+                "text_hl": "Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, <m>IL</m>-<m>6</m>, <m>IL</m>-8, and <m>IL</m>-10 Cytokines.",
+                "citations": {
+                    "NLM": "Klimina KM, Dyachkova MS, Veselovsky VA, Zakharevich NV, Strokach AA, Selezneva OV, Shitikov EA, Bespiatykh DA, Yunes RA, Poluektova EU, Odorskaya MV, Ostroukhova PS, Bruskin SA, Danilenko VN, Olekhnovich EI. Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, IL-6, IL-8, and IL-10 Cytokines. Biology (Basel). 2024 Nov 15;13(11):. PMID: 39596886",
+                    "BibTeX": "@article{39596886, title={Transcriptional Responses of Lacticaseibacillus rhamnosus to TNFalpha, IL-6, IL-8, and IL-10 Cytokines.}, author={Klimina KM and Dyachkova MS and Veselovsky VA and Zakharevich NV and Strokach AA and Selezneva OV and Shitikov EA and Bespiatykh DA and Yunes RA and Poluektova EU and Odorskaya MV and Ostroukhova PS and Bruskin SA and Danilenko VN and Olekhnovich EI}, journal={Biology (Basel)}, volume={13}, number={11}}"
+                }
+            },
+            {
+                "_id": "37989892",
+                "pmid": 37989892,
+                "pmcid": "PMC10789669",
+                "title": "Targeting IL-6 or IL-6 Receptor in Rheumatoid Arthritis: What Have We Learned?",
+                "journal": "BioDrugs",
+                "authors": [
+                    "Avci AB",
+                    "Feist E",
+                    "Burmester GR"
+                ],
+                "date": "2023-11-21T00:00:00Z",
+                "doi": "10.1007/s40259-023-00634-1",
+                "meta_date_publication": "2023 Nov 21",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 269.8268,
+                "text_hl": "...<m>IL</m>-<m>6</m> interleukin-<m>6</m>, <m>IL</m>-6R interleukin-<m>6</m> receptor, IV intravenous, SC subcutaneous, w weeks",
+                "citations": {
+                    "NLM": "Avci AB, Feist E, Burmester GR. Targeting IL-6 or IL-6 Receptor in Rheumatoid Arthritis: What Have We Learned? BioDrugs. 2023 Nov 21;():. PMID: 37989892",
+                    "BibTeX": "@article{37989892, title={Targeting IL-6 or IL-6 Receptor in Rheumatoid Arthritis: What Have We Learned?}, author={Avci AB and Feist E and Burmester GR}, journal={BioDrugs}}"
+                }
+            },
+            {
+                "_id": "33471392",
+                "pmid": 33471392,
+                "title": "Increased IL-6 and Potential IL-6 trans-signalling in the airways after an allergen challenge.",
+                "journal": "Clin Exp Allergy",
+                "authors": [
+                    "Esnault S",
+                    "Khosravi M",
+                    "Kelly EA",
+                    "Liu LY",
+                    "Bochkov YA",
+                    "Tattersall MC",
+                    "Jarjour NN"
+                ],
+                "date": "2021-04-01T00:00:00Z",
+                "doi": "10.1111/cea.13832",
+                "meta_date_publication": "2021 Apr",
+                "meta_volume": "51",
+                "meta_issue": "4",
+                "meta_pages": "564-573",
+                "score": 269.75235,
+                "text_hl": "Increased @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ and Potential @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ trans-signalling in the airways after an allergen challenge.",
+                "citations": {
+                    "NLM": "Esnault S, Khosravi M, Kelly EA, Liu LY, Bochkov YA, Tattersall MC, Jarjour NN. Increased IL-6 and Potential IL-6 trans-signalling in the airways after an allergen challenge. Clin Exp Allergy. 2021 Apr;51(4):564-573. PMID: 33471392",
+                    "BibTeX": "@article{33471392, title={Increased IL-6 and Potential IL-6 trans-signalling in the airways after an allergen challenge.}, author={Esnault S and Khosravi M and Kelly EA and Liu LY and Bochkov YA and Tattersall MC and Jarjour NN}, journal={Clin Exp Allergy}, volume={51}, number={4}, pages={564-573}}"
+                }
+            },
+            {
+                "_id": "37594751",
+                "pmid": 37594751,
+                "title": "Role of IL-6 and IL-6 targeted therapy in systemic lupus erythematosus.",
+                "journal": "Rheumatology (Oxford)",
+                "authors": [
+                    "Nepal D",
+                    "Gazeley D"
+                ],
+                "date": "2023-08-18T00:00:00Z",
+                "doi": "10.1093/rheumatology/kead416",
+                "meta_date_publication": "2023 Aug 18",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 268.3094,
+                "text_hl": "Role of @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ and @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ targeted therapy in @DISEASE_Lupus_Erythematosus_Systemic @DISEASE_MESH:D008180 @@@systemic lupus erythematosus@@@.",
+                "citations": {
+                    "NLM": "Nepal D, Gazeley D. Role of IL-6 and IL-6 targeted therapy in systemic lupus erythematosus. Rheumatology (Oxford). 2023 Aug 18;():. PMID: 37594751",
+                    "BibTeX": "@article{37594751, title={Role of IL-6 and IL-6 targeted therapy in systemic lupus erythematosus.}, author={Nepal D and Gazeley D}, journal={Rheumatology (Oxford)}}"
+                }
+            },
+            {
+                "_id": "40589608",
+                "pmid": 40589608,
+                "pmcid": "PMC12208123",
+                "title": "The Association of Polymorphisms in Interleukin-6 (IL-6), Interleukin-10 (IL-10), IL-6 Receptor, and IL-10 Receptor Genes with the Risk of Pediatric Inflammatory Bowel Disease",
+                "journal": "J Inflamm Res",
+                "authors": [
+                    "Krawiec P",
+                    "Lejman M",
+                    "Pac-Ko\u017cuchowska E"
+                ],
+                "date": "2025-06-26T00:00:00Z",
+                "doi": "10.2147/JIR.S524632",
+                "meta_date_publication": "2025",
+                "meta_volume": "18",
+                "meta_issue": "",
+                "meta_pages": "8389-8397",
+                "score": 267.83838,
+                "text_hl": "The Association of Polymorphisms in @GENE_IL6 @GENE_3569 @@@Interleukin-<m>6</m>@@@ (@GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@), @GENE_IL10 @GENE_3586 @@@Interleukin-10@@@ (@GENE_IL10 @GENE_3586 @@@<m>IL</m>-10@@@), <m>IL</m>-<m>6</m> Receptor, and <m>IL</m>-10 Receptor Genes with the Risk of Pediatric @DISEASE_Inflammatory_Bowel_Diseases @DISEASE_MESH:D015212 @@@Inflammatory Bowel Disease@@@",
+                "citations": {
+                    "NLM": "Krawiec P, Lejman M, Pac-Ko\u017cuchowska E. The Association of Polymorphisms in Interleukin-6 (IL-6), Interleukin-10 (IL-10), IL-6 Receptor, and IL-10 Receptor Genes with the Risk of Pediatric Inflammatory Bowel Disease J Inflamm Res. 2025;18():8389-8397. PMID: 40589608",
+                    "BibTeX": "@article{40589608, title={The Association of Polymorphisms in Interleukin-6 (IL-6), Interleukin-10 (IL-10), IL-6 Receptor, and IL-10 Receptor Genes with the Risk of Pediatric Inflammatory Bowel Disease}, author={Krawiec P and Lejman M and Pac-Ko\u017cuchowska E}, journal={J Inflamm Res}, volume={18}, pages={8389-8397}}"
+                }
+            },
+            {
+                "_id": "39015561",
+                "pmid": 39015561,
+                "pmcid": "PMC11249726",
+                "title": "The impact of interleukin-6 (IL-6) and mesenchymal stem cell-derived IL-6 on neurological conditions",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Kerkis I",
+                    "da Silva \u00c1P",
+                    "Araldi RP"
+                ],
+                "date": "2024-06-24T00:00:00Z",
+                "doi": "10.3389/fimmu.2024.1400533",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1400533",
+                "score": 267.51038,
+                "text_hl": "The impact of @GENE_IL6 @GENE_3569 @@@interleukin-<m>6</m>@@@ (@GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@) and mesenchymal stem cell-derived @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ on @DISEASE_Neurodegenerative_Diseases @DISEASE_MESH:D019636 @@@neurological conditions@@@",
+                "citations": {
+                    "NLM": "Kerkis I, da Silva \u00c1P, Araldi RP. The impact of interleukin-6 (IL-6) and mesenchymal stem cell-derived IL-6 on neurological conditions Front Immunol. 2024;15():1400533. PMID: 39015561",
+                    "BibTeX": "@article{39015561, title={The impact of interleukin-6 (IL-6) and mesenchymal stem cell-derived IL-6 on neurological conditions}, author={Kerkis I and da Silva \u00c1P and Araldi RP}, journal={Front Immunol}, volume={15}, pages={1400533}}"
+                }
+            },
+            {
+                "_id": "39186833",
+                "pmid": 39186833,
+                "title": "Association between IL and 6 gene polymorphisms and circulating IL-6 levels in Behcet's disease: A meta-analysis.",
+                "journal": "Int Immunopharmacol",
+                "authors": [
+                    "Lee YH",
+                    "Song GG"
+                ],
+                "date": "2024-08-25T00:00:00Z",
+                "doi": "10.1016/j.intimp.2024.113003",
+                "meta_date_publication": "2024 Aug 25",
+                "meta_volume": "141",
+                "meta_issue": "",
+                "meta_pages": "113003",
+                "score": 267.0443,
+                "text_hl": "Association between <m>IL</m> and <m>6</m> gene polymorphisms and circulating @GENE_IL6 @GENE_3569 @@@<m>IL</m>-<m>6</m>@@@ levels in @DISEASE_Behcet_Syndrome @DISEASE_MESH:D001528 @@@Behcet's disease@@@: A meta-analysis.",
+                "citations": {
+                    "NLM": "Lee YH, Song GG. Association between IL and 6 gene polymorphisms and circulating IL-6 levels in Behcet's disease: A meta-analysis. Int Immunopharmacol. 2024 Aug 25;141():113003. PMID: 39186833",
+                    "BibTeX": "@article{39186833, title={Association between IL and 6 gene polymorphisms and circulating IL-6 levels in Behcet's disease: A meta-analysis.}, author={Lee YH and Song GG}, journal={Int Immunopharmacol}, volume={141}, pages={113003}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 46689
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 32686
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 31295
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 26797
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 9946
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 1083174
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 157550
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 20025
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 9418
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 8834
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 123319
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 111489
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 109930
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 85857
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 77752
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 74816
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 62807
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 54826
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 51313
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 45408
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 40420
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 36038
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 31461
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 26033
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 25995
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 19319
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 14937
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 11275
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 9159
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 7074
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 6177
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 5643
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 4756
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 4243
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 3942
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 3786
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 3715
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3682
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 3561
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 3469
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 2894
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2710
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 2571
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2225
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 2012
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1737
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 1393
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 1187
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 932
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 843
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 797
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 788
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 779
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 770
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 739
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 717
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 711
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 671
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 666
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 665
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 651
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 641
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 638
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 631
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 614
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 608
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 604
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 594
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 557
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 554
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 551
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 491
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 490
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 474
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 460
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 446
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 442
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 439
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 438
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 435
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 433
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 422
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 421
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 416
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 408
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 405
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 388
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 353
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1943",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1934",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1900",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1921",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1931",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1933",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1938",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1940",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1899",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1916",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1917",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1918",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1930",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1937",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1939",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 1103367,
+        "total_pages": 110337
+    }
+}

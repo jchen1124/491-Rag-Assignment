@@ -1,0 +1,820 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ascorbic+acid&page=1",
+    "retrieved_at": "2026-12-08T01:30:56.635486+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35497970",
+                "pmid": 35497970,
+                "pmcid": "PMC9047122",
+                "title": "The application of ascorbic acid as a therapeutic feed additive to boost immunity and antioxidant activity of poultry in heat stress environment",
+                "journal": "Vet World",
+                "authors": [
+                    "Hieu TV",
+                    "Guntoro B",
+                    "Qui NH",
+                    "Quyen NTK",
+                    "Hafiz FAA"
+                ],
+                "date": "2022-03-01T00:00:00Z",
+                "doi": "10.14202/vetworld.2022.685-693",
+                "meta_date_publication": "2022 Mar",
+                "meta_volume": "15",
+                "meta_issue": "3",
+                "meta_pages": "685-693",
+                "score": 274.43237,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>Acid</m>@@@ Sources",
+                "citations": {
+                    "NLM": "Hieu TV, Guntoro B, Qui NH, Quyen NTK, Hafiz FAA. The application of ascorbic acid as a therapeutic feed additive to boost immunity and antioxidant activity of poultry in heat stress environment Vet World. 2022 Mar;15(3):685-693. PMID: 35497970",
+                    "BibTeX": "@article{35497970, title={The application of ascorbic acid as a therapeutic feed additive to boost immunity and antioxidant activity of poultry in heat stress environment}, author={Hieu TV and Guntoro B and Qui NH and Quyen NTK and Hafiz FAA}, journal={Vet World}, volume={15}, number={3}, pages={685-693}}"
+                }
+            },
+            {
+                "_id": "39407535",
+                "pmid": 39407535,
+                "pmcid": "PMC11477482",
+                "title": "Persulfated Ascorbic Acid Glycoside as a Safe and Stable Derivative of Ascorbic Acid for Skin Care Application",
+                "journal": "Molecules",
+                "authors": [
+                    "Jesus A",
+                    "Correia-da-Silva M",
+                    "Confraria C",
+                    "Silva S",
+                    "Brites G",
+                    "Sebasti\u00e3o AI",
+                    "Carrascal M",
+                    "Pinto M",
+                    "Cidade H",
+                    "Costa P",
+                    "Cruz MT",
+                    "Sousa E",
+                    "Almeida IF"
+                ],
+                "date": "2024-09-27T00:00:00Z",
+                "doi": "10.3390/molecules29194604",
+                "meta_date_publication": "2024 Sep 27",
+                "meta_volume": "29",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 273.4668,
+                "text_hl": "Persulfated <m>Ascorbic</m> <m>Acid</m> Glycoside as a Safe and Stable Derivative of @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>Acid</m>@@@ for Skin Care Application",
+                "citations": {
+                    "NLM": "Jesus A, Correia-da-Silva M, Confraria C, Silva S, Brites G, Sebasti\u00e3o AI, Carrascal M, Pinto M, Cidade H, Costa P, Cruz MT, Sousa E, Almeida IF. Persulfated Ascorbic Acid Glycoside as a Safe and Stable Derivative of Ascorbic Acid for Skin Care Application Molecules. 2024 Sep 27;29(19):. PMID: 39407535",
+                    "BibTeX": "@article{39407535, title={Persulfated Ascorbic Acid Glycoside as a Safe and Stable Derivative of Ascorbic Acid for Skin Care Application}, author={Jesus A and Correia-da-Silva M and Confraria C and Silva S and Brites G and Sebasti\u00e3o AI and Carrascal M and Pinto M and Cidade H and Costa P and Cruz MT and Sousa E and Almeida IF}, journal={Molecules}, volume={29}, number={19}}"
+                }
+            },
+            {
+                "_id": "35052657",
+                "pmid": 35052657,
+                "pmcid": "PMC8773188",
+                "title": "Chemical Stability of Ascorbic Acid Integrated into Commercial Products: A Review on Bioactivity and Delivery Technology",
+                "journal": "Antioxidants (Basel)",
+                "authors": [
+                    "Yin X",
+                    "Chen K",
+                    "Cheng H",
+                    "Chen X",
+                    "Feng S",
+                    "Song Y",
+                    "Liang L"
+                ],
+                "date": "2022-01-13T00:00:00Z",
+                "doi": "10.3390/antiox11010153",
+                "meta_date_publication": "2022 Jan 13",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 273.34702,
+                "text_hl": "The review also includes the current strategies for stabilizing @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@ and the commercial applications of @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@.",
+                "citations": {
+                    "NLM": "Yin X, Chen K, Cheng H, Chen X, Feng S, Song Y, Liang L. Chemical Stability of Ascorbic Acid Integrated into Commercial Products: A Review on Bioactivity and Delivery Technology Antioxidants (Basel). 2022 Jan 13;11(1):. PMID: 35052657",
+                    "BibTeX": "@article{35052657, title={Chemical Stability of Ascorbic Acid Integrated into Commercial Products: A Review on Bioactivity and Delivery Technology}, author={Yin X and Chen K and Cheng H and Chen X and Feng S and Song Y and Liang L}, journal={Antioxidants (Basel)}, volume={11}, number={1}}"
+                }
+            },
+            {
+                "_id": "36707136",
+                "pmid": 36707136,
+                "title": "Ascorbic acid as antioxidant.",
+                "journal": "Vitam Horm",
+                "authors": [
+                    "G\u0119gotek A",
+                    "Skrzydlewska E"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1016/bs.vh.2022.10.008",
+                "meta_date_publication": "2023",
+                "meta_volume": "121",
+                "meta_issue": "",
+                "meta_pages": "247-270",
+                "score": 272.96198,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>acid</m>@@@ as antioxidant.",
+                "citations": {
+                    "NLM": "G\u0119gotek A, Skrzydlewska E. Ascorbic acid as antioxidant. Vitam Horm. 2023;121():247-270. PMID: 36707136",
+                    "BibTeX": "@article{36707136, title={Ascorbic acid as antioxidant.}, author={G\u0119gotek A and Skrzydlewska E}, journal={Vitam Horm}, volume={121}, pages={247-270}}"
+                }
+            },
+            {
+                "_id": "37020923",
+                "pmid": 37020923,
+                "pmcid": "PMC10070015",
+                "title": "Ascorbic Acid Content and Antioxidant Activities of White and Brown Teff [Eragrostic tef (Zucc.)Trotter] Grains and Injera",
+                "journal": "Int J Anal Chem",
+                "authors": [
+                    "Yisak H",
+                    "Belete A",
+                    "Chandravanshi BS",
+                    "Redi-Abshiro M",
+                    "Yaya EE"
+                ],
+                "date": "2023-03-27T00:00:00Z",
+                "doi": "10.1155/2023/4751207",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "4751207",
+                "score": 271.79767,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>Acid</m>@@@ Content and Antioxidant Activities of White and Brown Teff [Eragrostic tef (Zucc.)Trotter] Grains and Injera",
+                "citations": {
+                    "NLM": "Yisak H, Belete A, Chandravanshi BS, Redi-Abshiro M, Yaya EE. Ascorbic Acid Content and Antioxidant Activities of White and Brown Teff [Eragrostic tef (Zucc.)Trotter] Grains and Injera Int J Anal Chem. 2023;2023():4751207. PMID: 37020923",
+                    "BibTeX": "@article{37020923, title={Ascorbic Acid Content and Antioxidant Activities of White and Brown Teff [Eragrostic tef (Zucc.)Trotter] Grains and Injera}, author={Yisak H and Belete A and Chandravanshi BS and Redi-Abshiro M and Yaya EE}, journal={Int J Anal Chem}, volume={2023}, pages={4751207}}"
+                }
+            },
+            {
+                "_id": "37229026",
+                "pmid": 37229026,
+                "pmcid": "PMC10205226",
+                "title": "High-dose intravenous versus low-dose oral vitamin C in burn care: potential protective effects in the severely burned: a retrospective cohort study",
+                "journal": "Ann Med Surg (Lond)",
+                "authors": [
+                    "Malkoc A",
+                    "Jong S",
+                    "Fine K",
+                    "Wong DT"
+                ],
+                "date": "2023-04-11T00:00:00Z",
+                "doi": "10.1097/MS9.0000000000000615",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "85",
+                "meta_issue": "5",
+                "meta_pages": "1523-1526",
+                "score": 271.7763,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@.",
+                "citations": {
+                    "NLM": "Malkoc A, Jong S, Fine K, Wong DT. High-dose intravenous versus low-dose oral vitamin C in burn care: potential protective effects in the severely burned: a retrospective cohort study Ann Med Surg (Lond). 2023 May;85(5):1523-1526. PMID: 37229026",
+                    "BibTeX": "@article{37229026, title={High-dose intravenous versus low-dose oral vitamin C in burn care: potential protective effects in the severely burned: a retrospective cohort study}, author={Malkoc A and Jong S and Fine K and Wong DT}, journal={Ann Med Surg (Lond)}, volume={85}, number={5}, pages={1523-1526}}"
+                }
+            },
+            {
+                "_id": "41174213",
+                "pmid": 41174213,
+                "pmcid": "PMC12579229",
+                "title": "Induction of salinity tolerance in maize (Zea Mays L.) by exogenous application of ascorbic acid and gibberellic acid",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Fatima H",
+                    "Khan A",
+                    "Nadeem M",
+                    "Khalofah A",
+                    "Abbas T"
+                ],
+                "date": "2025-10-31T00:00:00Z",
+                "doi": "10.1038/s41598-025-22174-0",
+                "meta_date_publication": "2025 Oct 31",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "38273",
+                "score": 271.6243,
+                "text_hl": ".@@@) by exogenous application of @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@ and @CHEMICAL_gibberellic_acid @CHEMICAL_MESH:C007842 @@@gibberellic <m>acid</m>@@@",
+                "citations": {
+                    "NLM": "Fatima H, Khan A, Nadeem M, Khalofah A, Abbas T. Induction of salinity tolerance in maize (Zea Mays L.) by exogenous application of ascorbic acid and gibberellic acid Sci Rep. 2025 Oct 31;15(1):38273. PMID: 41174213",
+                    "BibTeX": "@article{41174213, title={Induction of salinity tolerance in maize (Zea Mays L.) by exogenous application of ascorbic acid and gibberellic acid}, author={Fatima H and Khan A and Nadeem M and Khalofah A and Abbas T}, journal={Sci Rep}, volume={15}, number={1}, pages={38273}}"
+                }
+            },
+            {
+                "_id": "33669142",
+                "pmid": 33669142,
+                "pmcid": "PMC7956759",
+                "title": "Synthesis of Fluorescent Carbon Dots and Their Application in Ascorbic Acid Detection",
+                "journal": "Molecules",
+                "authors": [
+                    "Wang T",
+                    "Luo H",
+                    "Jing X",
+                    "Yang J",
+                    "Huo M",
+                    "Wang Y"
+                ],
+                "date": "2021-02-25T00:00:00Z",
+                "doi": "10.3390/molecules26051246",
+                "meta_date_publication": "2021 Feb 25",
+                "meta_volume": "26",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 271.4422,
+                "text_hl": "Synthesis of Fluorescent @CHEMICAL_Carbon @CHEMICAL_MESH:D002244 @@@Carbon@@@ Dots and Their Application in @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>Acid</m>@@@ Detection",
+                "citations": {
+                    "NLM": "Wang T, Luo H, Jing X, Yang J, Huo M, Wang Y. Synthesis of Fluorescent Carbon Dots and Their Application in Ascorbic Acid Detection Molecules. 2021 Feb 25;26(5):. PMID: 33669142",
+                    "BibTeX": "@article{33669142, title={Synthesis of Fluorescent Carbon Dots and Their Application in Ascorbic Acid Detection}, author={Wang T and Luo H and Jing X and Yang J and Huo M and Wang Y}, journal={Molecules}, volume={26}, number={5}}"
+                }
+            },
+            {
+                "_id": "35647338",
+                "pmid": 35647338,
+                "pmcid": "PMC9136253",
+                "title": "The role of organic acid metabolites in geo-energy pipeline corrosion in a sulfate reducing bacteria environment",
+                "journal": "Heliyon",
+                "authors": [
+                    "Madirisha M",
+                    "Hack R",
+                    "van der Meer F"
+                ],
+                "date": "2022-05-20T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2022.e09420",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "8",
+                "meta_issue": "5",
+                "meta_pages": "e09420",
+                "score": 271.42468,
+                "text_hl": "Plot of 1/T vs ln (icorr/T) as a function of concentration of <m>acids</m> and exposure time: (a) @CHEMICAL_Acetic_Acid @CHEMICAL_MESH:D019342 @@@acetic <m>acid</m>@@@ (b) L-<m>ascorbic</m> <m>ascorbic</m>.",
+                "citations": {
+                    "NLM": "Madirisha M, Hack R, van der Meer F. The role of organic acid metabolites in geo-energy pipeline corrosion in a sulfate reducing bacteria environment Heliyon. 2022 May;8(5):e09420. PMID: 35647338",
+                    "BibTeX": "@article{35647338, title={The role of organic acid metabolites in geo-energy pipeline corrosion in a sulfate reducing bacteria environment}, author={Madirisha M and Hack R and van der Meer F}, journal={Heliyon}, volume={8}, number={5}, pages={e09420}}"
+                }
+            },
+            {
+                "_id": "35214077",
+                "pmid": 35214077,
+                "pmcid": "PMC8875152",
+                "title": "Investigation of Surface Properties and Free Volumes of Chitosan-Based Buccal Mucoadhesive Drug Delivery Films Containing Ascorbic Acid",
+                "journal": "Pharmaceutics",
+                "authors": [
+                    "Krist\u00f3 K",
+                    "M\u00f3dra S",
+                    "Hornok V",
+                    "S\u00fcvegh K",
+                    "Ludasi K",
+                    "Aigner Z",
+                    "Kelemen A",
+                    "Sov\u00e1ny T",
+                    "Pintye-H\u00f3di K",
+                    "Regdon G Jr"
+                ],
+                "date": "2022-02-01T00:00:00Z",
+                "doi": "10.3390/pharmaceutics14020345",
+                "meta_date_publication": "2022 Feb 1",
+                "meta_volume": "14",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 271.37866,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>acid</m>@@@, which provided the <m>acidic</m> pH, was used in different concentrations (2-5%). ",
+                "citations": {
+                    "NLM": "Krist\u00f3 K, M\u00f3dra S, Hornok V, S\u00fcvegh K, Ludasi K, Aigner Z, Kelemen A, Sov\u00e1ny T, Pintye-H\u00f3di K, Regdon G Jr. Investigation of Surface Properties and Free Volumes of Chitosan-Based Buccal Mucoadhesive Drug Delivery Films Containing Ascorbic Acid Pharmaceutics. 2022 Feb 1;14(2):. PMID: 35214077",
+                    "BibTeX": "@article{35214077, title={Investigation of Surface Properties and Free Volumes of Chitosan-Based Buccal Mucoadhesive Drug Delivery Films Containing Ascorbic Acid}, author={Krist\u00f3 K and M\u00f3dra S and Hornok V and S\u00fcvegh K and Ludasi K and Aigner Z and Kelemen A and Sov\u00e1ny T and Pintye-H\u00f3di K and Regdon G Jr}, journal={Pharmaceutics}, volume={14}, number={2}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 4758
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 4175
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 3746
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 3738
+                    },
+                    {
+                        "name": "Foods",
+                        "type": "int",
+                        "value": 2304
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 126675
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 15976
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1194
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 766
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 318
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 13744
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 13253
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11588
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 9312
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 9122
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 8076
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 6869
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 5665
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 5051
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 4280
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 3928
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 3706
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3068
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2533
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 2455
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1920
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1569
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1292
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1110
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 972
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 814
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 795
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 784
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 688
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 637
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 621
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 594
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 534
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 525
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 491
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 457
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 454
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 451
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 432
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 430
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 418
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 414
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 389
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 367
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 357
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 354
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 342
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 335
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 333
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 315
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 311
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 296
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 282
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 279
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 274
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 249
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 240
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 189
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 180
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 178
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 178
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 175
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 156
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 152
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 149
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 148
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 137
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 135
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 126
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 125
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 119
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 111
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 100
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "1936",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1938",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1941",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1937",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1943",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1934",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1942",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1944",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1940",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1933",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1939",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 128181,
+        "total_pages": 12819
+    }
+}

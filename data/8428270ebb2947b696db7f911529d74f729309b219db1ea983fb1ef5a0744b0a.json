@@ -1,0 +1,476 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=SLC6A13&page=1",
+    "retrieved_at": "2026-12-08T01:30:57.638478+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38780447",
+                "pmid": 38780447,
+                "pmcid": "PMC11496862",
+                "title": "Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling",
+                "journal": "Biomol Biomed",
+                "authors": [
+                    "Zhang H",
+                    "Zong R",
+                    "Wu H",
+                    "Jiang J",
+                    "Liu C",
+                    "Liu S"
+                ],
+                "date": "2024-05-21T00:00:00Z",
+                "doi": "10.17305/bb.2024.10328",
+                "meta_date_publication": "2024 May 21",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 280.14648,
+                "text_hl": "Prognostic impact and clinicopathological correlation of @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@ expression in LIHC. (A-D) KM survival curves of OS, PFS, RFS, and DSS of @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@. ",
+                "citations": {
+                    "NLM": "Zhang H, Zong R, Wu H, Jiang J, Liu C, Liu S. Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling Biomol Biomed. 2024 May 21;():. PMID: 38780447",
+                    "BibTeX": "@article{38780447, title={Transcription factor ASCL1 targets SLC6A13 to inhibit the progression of hepatocellular carcinoma via the glycine-inflammasome signaling}, author={Zhang H and Zong R and Wu H and Jiang J and Liu C and Liu S}, journal={Biomol Biomed}}"
+                }
+            },
+            {
+                "_id": "36755802",
+                "pmid": 36755802,
+                "pmcid": "PMC9902118",
+                "title": "Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression",
+                "journal": "Dis Markers",
+                "authors": [
+                    "Zhang HY",
+                    "Zong RQ",
+                    "Wu FX",
+                    "Li YR"
+                ],
+                "date": "2023-01-30T00:00:00Z",
+                "doi": "10.1155/2023/3560340",
+                "meta_date_publication": "2023",
+                "meta_volume": "2023",
+                "meta_issue": "",
+                "meta_pages": "3560340",
+                "score": 269.32376,
+                "text_hl": "The Common Binding Site Was Found between @GENE_ASCL1 @GENE_429 @@@ASCL1@@@ and <m>SLC6A13</m>",
+                "citations": {
+                    "NLM": "Zhang HY, Zong RQ, Wu FX, Li YR. Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression Dis Markers. 2023;2023():3560340. PMID: 36755802",
+                    "BibTeX": "@article{36755802, title={Bioinformatics Analysis Identifies ASCL1 as the Key Transcription Factor in Hepatocellular Carcinoma Progression}, author={Zhang HY and Zong RQ and Wu FX and Li YR}, journal={Dis Markers}, volume={2023}, pages={3560340}}"
+                }
+            },
+            {
+                "_id": "37138656",
+                "pmid": 37138656,
+                "pmcid": "PMC10150769",
+                "title": "NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing",
+                "journal": "Pharmgenomics Pers Med",
+                "authors": [
+                    "Zhang X",
+                    "Zhen D",
+                    "Li X",
+                    "Yi F",
+                    "Zhang Z",
+                    "Yang W",
+                    "Li X",
+                    "Sheng Y",
+                    "Liu X",
+                    "Jin T",
+                    "He Y"
+                ],
+                "date": "2023-04-27T00:00:00Z",
+                "doi": "10.2147/PGPM.S404438",
+                "meta_date_publication": "2023",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "389-400",
+                "score": 262.52063,
+                "text_hl": "Currently, there are few studies on the @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@ gene, not mention to the studies on its expression in the heart. ",
+                "citations": {
+                    "NLM": "Zhang X, Zhen D, Li X, Yi F, Zhang Z, Yang W, Li X, Sheng Y, Liu X, Jin T, He Y. NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing Pharmgenomics Pers Med. 2023;16():389-400. PMID: 37138656",
+                    "BibTeX": "@article{37138656, title={NOTCH2, ATIC, MRI1, SLC6A13, ATP13A2 Genetic Variations are Associated with Ventricular Septal Defect in the Chinese Tibetan Population Through Whole-Exome Sequencing}, author={Zhang X and Zhen D and Li X and Yi F and Zhang Z and Yang W and Li X and Sheng Y and Liu X and Jin T and He Y}, journal={Pharmgenomics Pers Med}, volume={16}, pages={389-400}}"
+                }
+            },
+            {
+                "_id": "35797984",
+                "pmid": 35797984,
+                "pmcid": "PMC10643921",
+                "title": "Slc6a13 Deficiency Attenuates Pasteurella multocida Infection-Induced Inflammation via Glycine-Inflammasome Signaling",
+                "journal": "J Innate Immun",
+                "authors": [
+                    "He F",
+                    "Qiu Y",
+                    "Wu X",
+                    "Xia Y",
+                    "Yang L",
+                    "Wu C",
+                    "Li P",
+                    "Zhang R",
+                    "Fang R",
+                    "Li N",
+                    "Peng Y"
+                ],
+                "date": "2022-07-07T00:00:00Z",
+                "doi": "10.1159/000525089",
+                "meta_date_publication": "2022 Jul 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-15",
+                "score": 260.84305,
+                "text_hl": "@GENE_SLC6A13 @GENE_14412 @@@<m>Slc6a13</m>@@@ Deficiency Attenuates Pasteurella multocida Infection-Induced @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@Inflammation@@@ via Glycine-Inflammasome Signaling",
+                "citations": {
+                    "NLM": "He F, Qiu Y, Wu X, Xia Y, Yang L, Wu C, Li P, Zhang R, Fang R, Li N, Peng Y. Slc6a13 Deficiency Attenuates Pasteurella multocida Infection-Induced Inflammation via Glycine-Inflammasome Signaling J Innate Immun. 2022 Jul 7;():1-15. PMID: 35797984",
+                    "BibTeX": "@article{35797984, title={Slc6a13 Deficiency Attenuates Pasteurella multocida Infection-Induced Inflammation via Glycine-Inflammasome Signaling}, author={He F and Qiu Y and Wu X and Xia Y and Yang L and Wu C and Li P and Zhang R and Fang R and Li N and Peng Y}, journal={J Innate Immun}, pages={1-15}}"
+                }
+            },
+            {
+                "_id": "38325050",
+                "pmid": 38325050,
+                "title": "Involvement of GAT2/Slc6a13 in hypotaurine uptake at fetal-facing plasma membrane of syncytiotrophoblasts at mid-to-late gestation in rats and mice.",
+                "journal": "Placenta",
+                "authors": [
+                    "Nishimura T",
+                    "Araki H",
+                    "Higuchi K",
+                    "Noguchi S",
+                    "Saito K",
+                    "Hara K",
+                    "Yagishita H",
+                    "Akashi R",
+                    "Obata S",
+                    "Tomi M"
+                ],
+                "date": "2024-02-01T00:00:00Z",
+                "doi": "10.1016/j.placenta.2024.01.017",
+                "meta_date_publication": "2024 Feb 1",
+                "meta_volume": "147",
+                "meta_issue": "",
+                "meta_pages": "59-67",
+                "score": 251.88176,
+                "text_hl": "Involvement of @GENE_SLC6A13 @GENE_14412 @@@GAT2@@@/@GENE_SLC6A13 @GENE_14412 @@@<m>Slc6a13</m>@@@ in @CHEMICAL_hypotaurine @CHEMICAL_MESH:C003949 @@@hypotaurine@@@ uptake at fetal-facing plasma membrane of syncytiotrophoblasts at mid-to-late gestation in @SPECIES_10116 @@@rats@@@ and @SPECIES_10090 @@@mice@@@.",
+                "citations": {
+                    "NLM": "Nishimura T, Araki H, Higuchi K, Noguchi S, Saito K, Hara K, Yagishita H, Akashi R, Obata S, Tomi M. Involvement of GAT2/Slc6a13 in hypotaurine uptake at fetal-facing plasma membrane of syncytiotrophoblasts at mid-to-late gestation in rats and mice. Placenta. 2024 Feb 1;147():59-67. PMID: 38325050",
+                    "BibTeX": "@article{38325050, title={Involvement of GAT2/Slc6a13 in hypotaurine uptake at fetal-facing plasma membrane of syncytiotrophoblasts at mid-to-late gestation in rats and mice.}, author={Nishimura T and Araki H and Higuchi K and Noguchi S and Saito K and Hara K and Yagishita H and Akashi R and Obata S and Tomi M}, journal={Placenta}, volume={147}, pages={59-67}}"
+                }
+            },
+            {
+                "_id": "36353514",
+                "pmid": 36353514,
+                "pmcid": "PMC9638416",
+                "title": "Transcriptomic analysis of the human placenta reveals trophoblast dysfunction and augmented Wnt signalling associated with spontaneous preterm birth",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Akram KM",
+                    "Kulkarni NS",
+                    "Brook A",
+                    "Wyles MD",
+                    "Anumba DOC"
+                ],
+                "date": "2022-10-24T00:00:00Z",
+                "doi": "10.3389/fcell.2022.987740",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "987740",
+                "score": 245.27228,
+                "text_hl": "Of the SLC family genes, @GENE_SLC26A8 @GENE_116369 @@@SLC26A8@@@, @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@ and @GENE_SLC25A41 @GENE_284427 @@@SLC25A41@@@ were amongst the highly overexpressed genes in the preterm placenta (Log2FC > 3.5, Padj < 5 x 10-3) (Table 2). ",
+                "citations": {
+                    "NLM": "Akram KM, Kulkarni NS, Brook A, Wyles MD, Anumba DOC. Transcriptomic analysis of the human placenta reveals trophoblast dysfunction and augmented Wnt signalling associated with spontaneous preterm birth Front Cell Dev Biol. 2022;10():987740. PMID: 36353514",
+                    "BibTeX": "@article{36353514, title={Transcriptomic analysis of the human placenta reveals trophoblast dysfunction and augmented Wnt signalling associated with spontaneous preterm birth}, author={Akram KM and Kulkarni NS and Brook A and Wyles MD and Anumba DOC}, journal={Front Cell Dev Biol}, volume={10}, pages={987740}}"
+                }
+            },
+            {
+                "_id": "34921896",
+                "pmid": 34921896,
+                "title": "SLC6A and SLC16A family of transporters: Contribution to transport of creatine and creatine precursors in creatine biosynthesis and distribution.",
+                "journal": "Biochim Biophys Acta Biomembr",
+                "authors": [
+                    "Jomura R",
+                    "Akanuma SI",
+                    "Tachikawa M",
+                    "Hosoya KI"
+                ],
+                "date": "2022-03-01T00:00:00Z",
+                "doi": "10.1016/j.bbamem.2021.183840",
+                "meta_date_publication": "2022 Mar 1",
+                "meta_volume": "1864",
+                "meta_issue": "3",
+                "meta_pages": "183840",
+                "score": 234.38573,
+                "text_hl": "Creatine transporter (@GENE_CALCR @GENE_799 @@@CRT@@@/@GENE_SLC6A8 @GENE_6535 @@@SLC6A8@@@) contributes to the influx transport of @CHEMICAL_Creatine @CHEMICAL_MESH:D003401 @@@Cr@@@ in @CHEMICAL_Creatine @CHEMICAL_MESH:D003401 @@@Cr@@@ distribution. gamma-Aminobutyric acid transporter 2 (@GENE_SLC6A13 @GENE_6540 @@@GAT2@@@/@GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@) mediates incorporation of @CHEMICAL_glycocyamine @CHEMICAL_MESH:C004946 @@@guanidinoacetate@@@ (@CHEMICAL_glycocyamine @CHEMICAL_MESH:C004946 @@@GAA@@@), a @CHEMICAL_Creatine @CHEMICAL_MESH:D003401 @@@Cr@@@ precursor, in the process of @CHEMICAL_Creatine @CHEMICAL_MESH:D003401 @@@Cr@@@ biosynthesis. ",
+                "citations": {
+                    "NLM": "Jomura R, Akanuma SI, Tachikawa M, Hosoya KI. SLC6A and SLC16A family of transporters: Contribution to transport of creatine and creatine precursors in creatine biosynthesis and distribution. Biochim Biophys Acta Biomembr. 2022 Mar 1;1864(3):183840. PMID: 34921896",
+                    "BibTeX": "@article{34921896, title={SLC6A and SLC16A family of transporters: Contribution to transport of creatine and creatine precursors in creatine biosynthesis and distribution.}, author={Jomura R and Akanuma SI and Tachikawa M and Hosoya KI}, journal={Biochim Biophys Acta Biomembr}, volume={1864}, number={3}, pages={183840}}"
+                }
+            },
+            {
+                "_id": "35839997",
+                "pmid": 35839997,
+                "pmcid": "PMC9283004",
+                "title": "Organ-specific host differential gene expression analysis in systemic candidiasis: A systems biology approach",
+                "journal": "Microb Pathog",
+                "authors": [
+                    "Miryala SK",
+                    "Anbarasu A",
+                    "Ramaiah S"
+                ],
+                "date": "2022-08-01T00:00:00Z",
+                "doi": "10.1016/j.micpath.2022.105677",
+                "meta_date_publication": "2022 Aug",
+                "meta_volume": "169",
+                "meta_issue": "",
+                "meta_pages": "105677",
+                "score": 233.04973,
+                "text_hl": "The deletion of the @GENE_SLC6A13 @GENE_6540 @@@<m>SLC6A13</m>@@@ gene impairs the @CHEMICAL_gamma_Aminobutyric_Acid @CHEMICAL_MESH:D005680 @@@GABA@@@ uptake and @CHEMICAL_gamma_Aminobutyric_Acid @CHEMICAL_MESH:D005680 @@@GABA@@@ shunt pathway in Th17 cells. ",
+                "citations": {
+                    "NLM": "Miryala SK, Anbarasu A, Ramaiah S. Organ-specific host differential gene expression analysis in systemic candidiasis: A systems biology approach Microb Pathog. 2022 Aug;169():105677. PMID: 35839997",
+                    "BibTeX": "@article{35839997, title={Organ-specific host differential gene expression analysis in systemic candidiasis: A systems biology approach}, author={Miryala SK and Anbarasu A and Ramaiah S}, journal={Microb Pathog}, volume={169}, pages={105677}}"
+                }
+            },
+            {
+                "_id": "38015636",
+                "pmid": 38015636,
+                "pmcid": "PMC10849760",
+                "title": "Histone methyltransferase Ezh2 coordinates mammalian axon regeneration via regulation of key regenerative pathways",
+                "journal": "J Clin Invest",
+                "authors": [
+                    "Wang XW",
+                    "Yang SG",
+                    "Hu MW",
+                    "Wang RY",
+                    "Zhang C",
+                    "Kosanam AR",
+                    "Ochuba AJ",
+                    "Jiang JJ",
+                    "Luo X",
+                    "Guan Y",
+                    "Qian J",
+                    "Liu CM",
+                    "Zhou FQ"
+                ],
+                "date": "2023-11-28T00:00:00Z",
+                "doi": "10.1172/JCI163145",
+                "meta_date_publication": "2023 Nov 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 232.92397,
+                "text_hl": "Based on these results, we wondered if downregulation of @GENE_SLC6A13 @GENE_6540 @@@<m>Slc6a13</m>@@@ could sufficiently induce optic nerve regeneration. We knocked down @GENE_SLC6A13 @GENE_6540 @@@<m>Slc6a13</m>@@@ in RGCs by intravitreal injection of AAV2 vectors encoding an shRNA against @GENE_SLC6A13 @GENE_6540 @@@<m>Slc6a13</m>@@@ mRNA. ",
+                "citations": {
+                    "NLM": "Wang XW, Yang SG, Hu MW, Wang RY, Zhang C, Kosanam AR, Ochuba AJ, Jiang JJ, Luo X, Guan Y, Qian J, Liu CM, Zhou FQ. Histone methyltransferase Ezh2 coordinates mammalian axon regeneration via regulation of key regenerative pathways J Clin Invest. 2023 Nov 28;():. PMID: 38015636",
+                    "BibTeX": "@article{38015636, title={Histone methyltransferase Ezh2 coordinates mammalian axon regeneration via regulation of key regenerative pathways}, author={Wang XW and Yang SG and Hu MW and Wang RY and Zhang C and Kosanam AR and Ochuba AJ and Jiang JJ and Luo X and Guan Y and Qian J and Liu CM and Zhou FQ}, journal={J Clin Invest}}"
+                }
+            },
+            {
+                "_id": "34490327",
+                "pmid": 34490327,
+                "pmcid": "PMC8416905",
+                "title": "Effects of Lactococcus lactis on the Intestinal Functions in Weaning Piglets",
+                "journal": "Front Nutr",
+                "authors": [
+                    "Yu D",
+                    "Xia Y",
+                    "Ge L",
+                    "Tan B",
+                    "Chen S"
+                ],
+                "date": "2021-08-19T00:00:00Z",
+                "doi": "10.3389/fnut.2021.713256",
+                "meta_date_publication": "2021",
+                "meta_volume": "8",
+                "meta_issue": "",
+                "meta_pages": "713256",
+                "score": 232.76334,
+                "text_hl": "The results showed that the expression of <m>SLC6A13</m> was inhibited (P < 0.05) due to @SPECIES_1358 @@@L.lactis@@@ treatment (Table 2). ",
+                "citations": {
+                    "NLM": "Yu D, Xia Y, Ge L, Tan B, Chen S. Effects of Lactococcus lactis on the Intestinal Functions in Weaning Piglets Front Nutr. 2021;8():713256. PMID: 34490327",
+                    "BibTeX": "@article{34490327, title={Effects of Lactococcus lactis on the Intestinal Functions in Weaning Piglets}, author={Yu D and Xia Y and Ge L and Tan B and Chen S}, journal={Front Nutr}, volume={8}, pages={713256}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Genes (Basel)",
+                        "type": "int",
+                        "value": 10
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 470
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 73
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 59
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 43
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 476,
+        "total_pages": 48
+    }
+}

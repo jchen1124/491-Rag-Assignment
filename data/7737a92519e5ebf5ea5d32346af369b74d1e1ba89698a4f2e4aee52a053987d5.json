@@ -1,0 +1,434 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=2-acetyl-1-methylpyrrole&page=1",
+    "retrieved_at": "2026-12-08T01:30:41.637394+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38514991",
+                "pmid": 38514991,
+                "title": "Some pyrroles as inhibitors of the pentose phosphate pathways enzymes: An in vitro and molecular docking study.",
+                "journal": "J Mol Recognit",
+                "authors": [
+                    "\u00d6zaslan MS"
+                ],
+                "date": "2024-05-01T00:00:00Z",
+                "doi": "10.1002/jmr.3083",
+                "meta_date_publication": "2024 May",
+                "meta_volume": "37",
+                "meta_issue": "3",
+                "meta_pages": "e3083",
+                "score": 253.76,
+                "text_hl": "The @CHEMICAL_2_acetyl_1_methylpyrrole @CHEMICAL_MESH:C549479 @@@<m>2</m>-<m>acetyl</m>-<m>1</m>-<m>methylpyrrole</m>@@@ (1g) showed the best inhibition value for @GENE_G6PD @GENE_2539 @@@G6PD@@@ and @GENE_PGD @GENE_5226 @@@6PGD@@@ enzymes. ",
+                "citations": {
+                    "NLM": "\u00d6zaslan MS. Some pyrroles as inhibitors of the pentose phosphate pathways enzymes: An in vitro and molecular docking study. J Mol Recognit. 2024 May;37(3):e3083. PMID: 38514991",
+                    "BibTeX": "@article{38514991, title={Some pyrroles as inhibitors of the pentose phosphate pathways enzymes: An in vitro and molecular docking study.}, author={\u00d6zaslan MS}, journal={J Mol Recognit}, volume={37}, number={3}, pages={e3083}}"
+                }
+            },
+            {
+                "_id": "37941793",
+                "pmid": 37941793,
+                "pmcid": "PMC10628855",
+                "title": "Plausible PEPPSI catalysts for direct C-H functionalization of five-membered heterocyclic bioactive motifs: synthesis, spectral, X-ray crystallographic characterizations and catalytic activity ",
+                "journal": "RSC Adv",
+                "authors": [
+                    "Bensalah D",
+                    "Mansour L",
+                    "Sauthier M",
+                    "Gurbuz N",
+                    "\u00d6zdemir I",
+                    "Beji L",
+                    "Gatri R",
+                    "Hamdi N"
+                ],
+                "date": "2023-11-07T00:00:00Z",
+                "doi": "10.1039/d3ra06334h",
+                "meta_date_publication": "2023 Oct 26",
+                "meta_volume": "13",
+                "meta_issue": "45",
+                "meta_pages": "31386-31410",
+                "score": 246.69917,
+                "text_hl": "Five membered heterocyclic compounds such as @CHEMICAL_2_acetylfuran @CHEMICAL_MESH:C039669 @@@<m>2</m>-<m>acetyl</m> furan@@@, furfuryl acetate <m>2</m>-acetylthiophene and N-<m>methylpyrrole</m>-<m>2</m>-carboxaldehyde were treated with numerous aryl bromides and arylchlorides under optimal catalytic reaction conditions. ",
+                "citations": {
+                    "NLM": "Bensalah D, Mansour L, Sauthier M, Gurbuz N, \u00d6zdemir I, Beji L, Gatri R, Hamdi N. Plausible PEPPSI catalysts for direct C-H functionalization of five-membered heterocyclic bioactive motifs: synthesis, spectral, X-ray crystallographic characterizations and catalytic activity  RSC Adv. 2023 Oct 26;13(45):31386-31410. PMID: 37941793",
+                    "BibTeX": "@article{37941793, title={Plausible PEPPSI catalysts for direct C-H functionalization of five-membered heterocyclic bioactive motifs: synthesis, spectral, X-ray crystallographic characterizations and catalytic activity }, author={Bensalah D and Mansour L and Sauthier M and Gurbuz N and \u00d6zdemir I and Beji L and Gatri R and Hamdi N}, journal={RSC Adv}, volume={13}, number={45}, pages={31386-31410}}"
+                }
+            },
+            {
+                "_id": "35745072",
+                "pmid": 35745072,
+                "pmcid": "PMC9230607",
+                "title": "The LAM of the Rings: Large Amplitude Motions in Aromatic Molecules Studied by Microwave Spectroscopy",
+                "journal": "Molecules",
+                "authors": [
+                    "Nguyen HVL",
+                    "Caminati W",
+                    "Grabow JU"
+                ],
+                "date": "2022-06-20T00:00:00Z",
+                "doi": "10.3390/molecules27123948",
+                "meta_date_publication": "2022 Jun 20",
+                "meta_volume": "27",
+                "meta_issue": "12",
+                "meta_pages": "",
+                "score": 211.86354,
+                "text_hl": "The C2v symmetry is broken in the cases of <m>2</m>- (18) and 3-<m>methylpyrrole</m> (19), leading to V3 potentials of 280 cm-<m>1</m> and 246 cm-<m>1</m>, respectively, without significant V6 contributions. ",
+                "citations": {
+                    "NLM": "Nguyen HVL, Caminati W, Grabow JU. The LAM of the Rings: Large Amplitude Motions in Aromatic Molecules Studied by Microwave Spectroscopy Molecules. 2022 Jun 20;27(12):. PMID: 35745072",
+                    "BibTeX": "@article{35745072, title={The LAM of the Rings: Large Amplitude Motions in Aromatic Molecules Studied by Microwave Spectroscopy}, author={Nguyen HVL and Caminati W and Grabow JU}, journal={Molecules}, volume={27}, number={12}}"
+                }
+            },
+            {
+                "_id": "40236483",
+                "pmid": 40236483,
+                "pmcid": "PMC11996796",
+                "title": "Cyclic dipeptides from endophytic bacterium Bacillus velezensis as potential flavor precursors",
+                "journal": "Front Microbiol",
+                "authors": [
+                    "Li T",
+                    "Fang Y",
+                    "Chai Z",
+                    "Ji L",
+                    "Jiang Z",
+                    "Meng D",
+                    "He B",
+                    "Hu X",
+                    "Xi H",
+                    "Jia X",
+                    "Li D"
+                ],
+                "date": "2025-04-01T00:00:00Z",
+                "doi": "10.3389/fmicb.2025.1565502",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1565502",
+                "score": 211.56154,
+                "text_hl": "@CHEMICAL_2_acetyl_1_pyrroline @CHEMICAL_MESH:C426303 @@@<m>2</m>-<m>Acetyl</m>-<m>1</m>-pyrroline@@@, <m>2</m>-<m>methylpyrrole</m>, @CHEMICAL_isovaleric_acid @CHEMICAL_MESH:C008216 @@@3-methyl-butanoic acid@@@, 4-methyl-<m>2</m>-oxo-pentanoic acid methyl ester, and N-acetylpyrrolidone could also be distinguished as key flavor compounds with great contributions to the overall aroma (ROAV >=1.00). ",
+                "citations": {
+                    "NLM": "Li T, Fang Y, Chai Z, Ji L, Jiang Z, Meng D, He B, Hu X, Xi H, Jia X, Li D. Cyclic dipeptides from endophytic bacterium Bacillus velezensis as potential flavor precursors Front Microbiol. 2025;16():1565502. PMID: 40236483",
+                    "BibTeX": "@article{40236483, title={Cyclic dipeptides from endophytic bacterium Bacillus velezensis as potential flavor precursors}, author={Li T and Fang Y and Chai Z and Ji L and Jiang Z and Meng D and He B and Hu X and Xi H and Jia X and Li D}, journal={Front Microbiol}, volume={16}, pages={1565502}}"
+                }
+            },
+            {
+                "_id": "35080910",
+                "pmid": 35080910,
+                "pmcid": "PMC8939327",
+                "title": "Functional Characterization of the GATA-Type Transcription Factor PaNsdD in the Filamentous Fungus Podospora anserina and Its Interplay with the Sterigmatocystin Pathway",
+                "journal": "Appl Environ Microbiol",
+                "authors": [
+                    "Shen L",
+                    "Gaslonde T",
+                    "Roullier C",
+                    "Wang H",
+                    "Bodin J",
+                    "Por\u00e9e FH",
+                    "Ruprich-Robert G",
+                    "Chapeland-Leclerc F"
+                ],
+                "date": "2022-03-22T00:00:00Z",
+                "doi": "10.1128/aem.02378-21",
+                "meta_date_publication": "2022 Mar 22",
+                "meta_volume": "88",
+                "meta_issue": "6",
+                "meta_pages": "e0237821",
+                "score": 210.80763,
+                "text_hl": "S6) allowed identification of 3-<m>acetyl</m>-4-<m>methylpyrrole</m> for the compound at 16.05 min. All of these data are in accordance with the literature. ",
+                "citations": {
+                    "NLM": "Shen L, Gaslonde T, Roullier C, Wang H, Bodin J, Por\u00e9e FH, Ruprich-Robert G, Chapeland-Leclerc F. Functional Characterization of the GATA-Type Transcription Factor PaNsdD in the Filamentous Fungus Podospora anserina and Its Interplay with the Sterigmatocystin Pathway Appl Environ Microbiol. 2022 Mar 22;88(6):e0237821. PMID: 35080910",
+                    "BibTeX": "@article{35080910, title={Functional Characterization of the GATA-Type Transcription Factor PaNsdD in the Filamentous Fungus Podospora anserina and Its Interplay with the Sterigmatocystin Pathway}, author={Shen L and Gaslonde T and Roullier C and Wang H and Bodin J and Por\u00e9e FH and Ruprich-Robert G and Chapeland-Leclerc F}, journal={Appl Environ Microbiol}, volume={88}, number={6}, pages={e0237821}}"
+                }
+            },
+            {
+                "_id": "39407651",
+                "pmid": 39407651,
+                "pmcid": "PMC11477549",
+                "title": "Effect of Roasting Level on the Development of Key Aroma-Active Compounds in Coffee",
+                "journal": "Molecules",
+                "authors": [
+                    "Obando AM",
+                    "Figueroa JG"
+                ],
+                "date": "2024-10-06T00:00:00Z",
+                "doi": "10.3390/molecules29194723",
+                "meta_date_publication": "2024 Oct 6",
+                "meta_volume": "29",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 209.49101,
+                "text_hl": "Compound Name\t(5%-Phenyl)-methylpolysiloxane\tPolyethyleneGlycol\tOdorDescription\tOdor Intensity\t \tC-LRI\tR-LRI\t\tC-LRI\tR-LRI\t\tRL85\tRL75\tRL55\tRL25\t \t<m>1</m>\tUndetermined (MW 46)\t588\t--\t\t938\t--\t\tRotten potato\t--\t--\t--\t3\t \t<m>2</m>\t2,3-Butanedione\t609\t599\t\t976\t977\t\tSweet burnt\t<m>1</m>\t<m>1</m>\t<m>1</m>\t<m>2</m>\t \t3\t2,3-Pentanedione\t659\t697\t\t1057\t1060\t\tSweet\t--\t--\t<m>1</m>\t--\t \t4\t2,5-Dimethylfuran\t675\t695\t\t952\t946\t\tRoasted poultry\t<m>1</m>\t<m>1</m>\t<m>1</m>\t<m>1</m>\t \t5\t4-Methylthiazole\t820\t823\t\t1286\t1278\t\tStinky (unpleasant smell)\t--\t--\t--\t3\t \t6\t<m>2</m>-Methylpyridine\t823\t830\t\t1225\t1214\t\tSulfurous\t<m>1</m>\t<m>1</m>\t<m>2</m>\t3\t \t7\t<m>2</m>-Furanmethanol\t858\t868\t\t1667\t1664\t\tUnpleasant roasted notes\t<m>2</m>\t3\t<m>2</m>\t<m>2</m>\t \t8\t<m>1</m>-(Acetyloxy)-<m>2</m>-propanone\t870\t870\t\t1465\t1477\t\tMedicinal note\t<m>2</m>\t<m>2</m>\t3\t3\t \t9\tFurfuryl formate\t906\t907\t\t1499\t1497\t\tBlackcurrant\t--\t--\t--\t<m>1</m>\t \t10\t<m>1</m>-(<m>2</m>-Furanyl) ethanone\t908\t910\t\t1512\t1512\t\tBlackcurrant\t--\t--\t<m>2</m>\t<m>2</m>\t \t11\t2,5-Dimethylpyrazine\t913\t917\t\t1328\t1320\t\tRoasted coffee\t<m>2</m>\t3\t<m>2</m>\t<m>2</m>\t \t12\tEthenyl pyrazine\t927\t938\t\t1445\t1438\t\tToasted bread\t<m>1</m>\t<m>2</m>\t<m>2</m>\t<m>1</m>\t \t13\t2,4-Dihydroxy-2,5-dimethyl-3(2H)-furan-3-one\t983\t977\t\t1562\t1542\t\tStrong blackcurrant\t<m>2</m>\t<m>2</m>\t3\t<m>2</m>\t \t14\tbeta-myrcene\t993\t994\t\t1161\t1156\t\tBlackcurrant\t<m>1</m>\t<m>2</m>\t<m>2</m>\t3\t \t15\t<m>2</m>-Ethyl-6-methylpyrazine\t1001\t1000\t\t1393\t1390\t\tRoasted hazelnut\t<m>2</m>\t--\t<m>2</m>\t--\t \t16\t<m>2</m>-Ethyl-3-methylpyrazine\t1006\t1004\t\t1413\t1402\t\tRoasted nutty\t<m>2</m>\t<m>2</m>\t<m>1</m>\t--\t \t17\t<m>2</m>-(n-Propyl) pyrazine\t1015\t1010\t\t1427\t1428\t\tRubber\t--\t--\t<m>1</m>\t<m>2</m>\t \t18\t<m>2</m>-Ethenyl-6-methylpyrazine\t1028\t1038\t\t1489\t1490\t\tHazelnut\t<m>2</m>\t<m>2</m>\t3\t<m>2</m>\t \t19\t<m>2</m>-<m>Acetyl</m>-5-methylfuran\t1037\t1042\t\t1627\t1608\t\tToasted\t--\t--\t--\t<m>2</m>\t \t20\t4-Hydroxy-2,5-dimethyl-3(2H)-furanone\t1071\t1061\t\t2059\t2060\t\tCaramel-like\t3\t3\t3\t3\t \t21\t3-Ethyl-2,5-dimethylpyrazine\t1092\t1093\t\t1455\t1449\t\tHazelnut toast\t<m>1</m>\t3\t--\t--\t \t22\tLinalool\t1120\t1102\t\t1550\t1552\t\tSweet\t<m>2</m>\t<m>2</m>\t<m>2</m>\t3\t \t23\tMaltol\t1112\t1112\t\t1996\t1981\t\tCaramel (sweet)\t<m>2</m>\t<m>2</m>\t<m>2</m>\t3\t \t24\t<m>1</m>-Furfuryl-<m>2</m>-<m>methylpyrrole</m>\t1142\t1148\t\t1832\t1834\t\tCrushed plant\t<m>1</m>\t--\t<m>1</m>\t--\t \t25\t<m>2</m>-Furfuryl-5-methylfuran\t1159\t1157\t\t1687\t1682\t\tGreen plant leaves\t<m>2</m>\t<m>2</m>\t<m>2</m>\t3\t \t",
+                "citations": {
+                    "NLM": "Obando AM, Figueroa JG. Effect of Roasting Level on the Development of Key Aroma-Active Compounds in Coffee Molecules. 2024 Oct 6;29(19):. PMID: 39407651",
+                    "BibTeX": "@article{39407651, title={Effect of Roasting Level on the Development of Key Aroma-Active Compounds in Coffee}, author={Obando AM and Figueroa JG}, journal={Molecules}, volume={29}, number={19}}"
+                }
+            },
+            {
+                "_id": "37457471",
+                "pmid": 37457471,
+                "pmcid": "PMC10339456",
+                "title": "Exploring the 5-Substituted 2-Aminobenzothiazole-Based DNA Gyrase B Inhibitors Active against ESKAPE Pathogens",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sterle M",
+                    "Durcik M",
+                    "Stevenson CEM",
+                    "Henderson SR",
+                    "Szili PE",
+                    "Czikkely M",
+                    "Lawson DM",
+                    "Maxwell A",
+                    "Cahard D",
+                    "Kikelj D",
+                    "Zidar N",
+                    "Pal C",
+                    "Ma\u0161i\u010d LP",
+                    "Ila\u0161 J",
+                    "Toma\u0161i\u010d T",
+                    "Cotman AE",
+                    "Zega A"
+                ],
+                "date": "2023-06-28T00:00:00Z",
+                "doi": "10.1021/acsomega.3c01930",
+                "meta_date_publication": "2023 Jul 11",
+                "meta_volume": "8",
+                "meta_issue": "27",
+                "meta_pages": "24387-24395",
+                "score": 209.1578,
+                "text_hl": "For the synthesis of inhibitors, one of the crucial synthetic steps was the formation of 5-substituted methyl <m>2</m>-aminobenzo[d]thiazole-6-carboxylates <m>2</m> from the corresponding <m>2</m>-substituted methyl 4-aminobenzoates <m>1</m> (Scheme <m>1</m>). ",
+                "citations": {
+                    "NLM": "Sterle M, Durcik M, Stevenson CEM, Henderson SR, Szili PE, Czikkely M, Lawson DM, Maxwell A, Cahard D, Kikelj D, Zidar N, Pal C, Ma\u0161i\u010d LP, Ila\u0161 J, Toma\u0161i\u010d T, Cotman AE, Zega A. Exploring the 5-Substituted 2-Aminobenzothiazole-Based DNA Gyrase B Inhibitors Active against ESKAPE Pathogens ACS Omega. 2023 Jul 11;8(27):24387-24395. PMID: 37457471",
+                    "BibTeX": "@article{37457471, title={Exploring the 5-Substituted 2-Aminobenzothiazole-Based DNA Gyrase B Inhibitors Active against ESKAPE Pathogens}, author={Sterle M and Durcik M and Stevenson CEM and Henderson SR and Szili PE and Czikkely M and Lawson DM and Maxwell A and Cahard D and Kikelj D and Zidar N and Pal C and Ma\u0161i\u010d LP and Ila\u0161 J and Toma\u0161i\u010d T and Cotman AE and Zega A}, journal={ACS Omega}, volume={8}, number={27}, pages={24387-24395}}"
+                }
+            },
+            {
+                "_id": "37673014",
+                "pmid": 37673014,
+                "pmcid": "PMC10483508",
+                "title": "Effect of organic acid-soaking and sonication on the formation of volatile compounds and alpha-dicarbonyl compounds in Robusta coffee",
+                "journal": "Ultrason Sonochem",
+                "authors": [
+                    "Lee H",
+                    "Yim J",
+                    "Lee Y",
+                    "Lee KG"
+                ],
+                "date": "2023-09-04T00:00:00Z",
+                "doi": "10.1016/j.ultsonch.2023.106580",
+                "meta_date_publication": "2023 Sep 4",
+                "meta_volume": "99",
+                "meta_issue": "",
+                "meta_pages": "106580",
+                "score": 208.12659,
+                "text_hl": "@CHEMICAL_Furaldehyde @CHEMICAL_MESH:D005662 @@@Furfural@@@, @CHEMICAL_5_methyl_2_furfural @CHEMICAL_MESH:C048065 @@@5-methyl furfural@@@, and <m>1</m>-furfuryl pyrrole were identified as major compounds in coffee samples (Table <m>1</m>, Table <m>2</m>, Table 3, Table 4). ",
+                "citations": {
+                    "NLM": "Lee H, Yim J, Lee Y, Lee KG. Effect of organic acid-soaking and sonication on the formation of volatile compounds and alpha-dicarbonyl compounds in Robusta coffee Ultrason Sonochem. 2023 Sep 4;99():106580. PMID: 37673014",
+                    "BibTeX": "@article{37673014, title={Effect of organic acid-soaking and sonication on the formation of volatile compounds and alpha-dicarbonyl compounds in Robusta coffee}, author={Lee H and Yim J and Lee Y and Lee KG}, journal={Ultrason Sonochem}, volume={99}, pages={106580}}"
+                }
+            },
+            {
+                "_id": "36766018",
+                "pmid": 36766018,
+                "pmcid": "PMC9914344",
+                "title": "Volatile Compounds in Green and Roasted Arabica Specialty Coffee: Discrimination of Origins, Post-Harvesting Processes, and Roasting Level",
+                "journal": "Foods",
+                "authors": [
+                    "Vezzulli F",
+                    "Lambri M",
+                    "Bertuzzi T"
+                ],
+                "date": "2023-01-20T00:00:00Z",
+                "doi": "10.3390/foods12030489",
+                "meta_date_publication": "2023 Jan 20",
+                "meta_volume": "12",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 207.93407,
+                "text_hl": "@CHEMICAL_Furans @CHEMICAL_MESH:D005663 @@@Furans@@@ and Derivatives\tLRI\tPyrazole\tLRI\t \tDihydro <m>2</m>-methyl-3-furanone\t820\tPyrazole-3,4-pyrimidine\t1227\t \tFurfural\t842\tPyridines\tLRI\t \tFurfuryl alcohol\t831\tPyridine\t776\t \tFurfuryl formate\t890\t<m>1</m>-<m>Acetyl</m>-1,4-dihydropyridine\t990\t \t3-Furanone-2,5-dimethyl-<m>2</m>-((hydroxy-<m>1</m>-<m>acetyl</m>) ethyl)\t930\tPyrazines\tLRI\t \t5-Methylfurfural\t942\tMethylpyrazine\t832\t \tFurfuryl acetate\t955\t4,6-Dimethylpyrimidine\t906\t \t<m>1</m>-Propanone-<m>2</m>-furanyl\t968\t<m>2</m>-Ethyl-6-methylpyrazine\t959\t \t2,2-Bifuran\t1023\t<m>2</m>-Ethyl-5-methylpyrazine\t962\t \tAlanine N ethyl furfuryl ester\t1072\t<m>2</m>-Methyl-6-@CHEMICAL_Polyvinyl_Chloride @CHEMICAL_MESH:D011143 @@@vinyl@@@ pyrazine\t982\t \tFuran, 2,2'-methylenebis\t1117\t<m>2</m>-<m>Acetyl</m> pyrazine\t998\t \t4-Hydroxy-2,5-dimethyl-3(2H)-furanone\t1128\t3-Ethyl-2,5-dimethyl pyrazine\t1112\t \t5-Methyl-2,2-dimethylene furan\t1217\t<m>1</m>-(6-Methyl-<m>2</m>-pyrazinyl) ethenone\t1163\t \tFurfuryl methyl disulfide\t1258\t<m>2</m>-<m>Acetyl</m>-3-methyl pyrazine\t1155\t \tFurfuryl-3-methylbutanoate\t1262\t5-Methyl-6,7-dihydro-5H-cyclopenta pyrazine\t1181\t \t3-Phenylfuran\t1272\t3,5-Diethyl-<m>2</m>-methylpyrazine\t1197\t \t6-(5-Methyl-furan-<m>2</m>-yl)-hexan-<m>2</m>-one\t1291\t<m>2</m>-Methyl-5(<m>1</m>-propenyl) pyrazine\t1242\t \t2,2'-Difurylmethane\t1130\t3,5-Dimethyl-<m>2</m>-<m>acetyl</m> pyrazine\t1265\t \tFurfuryl methylamine\t1401\t6-Methyl-<m>2</m>-isoamyl pyrazine\t1294\t \tKetones\tLRI\tAcids\tLRI\t \t2,3-Pentanedione\t590\tIsovaleric acid\t856\t \t3-Methyl-1,2-cyclopentanedione\t1013\t<m>2</m>-Methylene-4-hydroxy butyric acid\t1028\t \t2,4-Dimethyl-1,3-cyclopentanedione\t1050\tPyrroles\tLRI\t \tMethyl <m>acetyl</m> acetone\t1143\t<m>2</m>-Formyl-<m>1</m>-<m>methylpyrrole</m>\t965\t \t3-Ethyl-<m>2</m>-hydroxy-cyclopentene-<m>1</m>-one\t1135\tPyrrole-<m>2</m>-carboxyaldehyde\t1007\t \tTerpenes\tLRI\tPyrrole-<m>2</m>-acetonitrile-<m>1</m>-methyl\t1150\t \tLinalool\t1104\tAlcohols\tLRI\t \tDamascenone (2,6,6-trimethylcyclohexa-1,3-diene)\t1379\tMaltol\t1157\t \t4-Ethyl-<m>2</m>-methoxy phenol\t1320\t\t\t \t<m>2</m>-Methoxy-4-@CHEMICAL_Polyvinyl_Chloride @CHEMICAL_MESH:D011143 @@@vinyl@@@ phenol\t1353\t\t\t \t",
+                "citations": {
+                    "NLM": "Vezzulli F, Lambri M, Bertuzzi T. Volatile Compounds in Green and Roasted Arabica Specialty Coffee: Discrimination of Origins, Post-Harvesting Processes, and Roasting Level Foods. 2023 Jan 20;12(3):. PMID: 36766018",
+                    "BibTeX": "@article{36766018, title={Volatile Compounds in Green and Roasted Arabica Specialty Coffee: Discrimination of Origins, Post-Harvesting Processes, and Roasting Level}, author={Vezzulli F and Lambri M and Bertuzzi T}, journal={Foods}, volume={12}, number={3}}"
+                }
+            },
+            {
+                "_id": "36230042",
+                "pmid": 36230042,
+                "pmcid": "PMC9562860",
+                "title": "Comparative Profiling of Hot and Cold Brew Coffee Flavor Using Chromatographic and Sensory Approaches",
+                "journal": "Foods",
+                "authors": [
+                    "Cai Y",
+                    "Xu Z",
+                    "Pan X",
+                    "Gao M",
+                    "Wu M",
+                    "Wu J",
+                    "Lao F"
+                ],
+                "date": "2022-09-22T00:00:00Z",
+                "doi": "10.3390/foods11192968",
+                "meta_date_publication": "2022 Sep 22",
+                "meta_volume": "11",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 207.80652,
+                "text_hl": "@CHEMICAL_Aldehydes @CHEMICAL_MESH:D000447 @@@Aldehyde@@@          Benzaldehyde 100-52-7 sweet, bitter, @SPECIES_3755 @@@almond@@@  350  29.01 +- 1.49 44.22 +- 3.53 *     N-<m>Methylpyrrole</m>-<m>2</m>-carboxaldehyde 1192-58-<m>1</m> roasted, nutty  37  46.82 +- 0.32 58.00 +- 4.11 * 1.27 1.57   <m>2</m>-Phenyl-<m>2</m>-butenal 4411-89-6 sweet, narcissus, cortex  883.8  8.60 +- 0.34 11.07 +- 2.28     @CHEMICAL_pyrrole_2_carboxaldehyde @CHEMICAL_MESH:C051266 @@@1H-Pyrrole-<m>2</m>-carboxaldehyde@@@ 1003-29-8 musty, beefy, coffee  65000  19.72 +- 0.77 25.84 +- 2.07 *     @CHEMICAL_Ketones @CHEMICAL_MESH:D007659 @@@Ketone@@@          Maltol 118-71-8 sweet, caramel, cotton candy  5800  29.79 +- 1.10 43.62 +- 0.84 *     @CHEMICAL_3_ethyl_2_hydroxy_2_cyclopenten_1_one @CHEMICAL_MESH:C578030 @@@3-Ethyl-<m>2</m>-hydroxy-<m>2</m>-cyclopenten-<m>1</m>-one@@@ 21835-01-8 sweet, caramel, maple  53.35  10.99 +- 1.07 15.92 +- 1.27 *     4-Hydroxy-3-methylacetophenone 876-02-8 meidical, smoky  - 10.37 +- 1.15 15.48 +- 0.45 *     Others          Methyl salicylate 119-36-8 wintergreen, mint  40  n.d. 41.64 +- 9.20  1.04   3,4-Dimethoxystyrene 6380-23-0 green, floral, weedy  - 12.07 +- 0.59 14.35 +- 0.57 *     <m>1</m>-(1H-pyrrol-<m>2</m>-yl)-Ethanone 1072-83-9 musty, nut skin, maraschino  170000  44.15 +- 2.54 56.17 +- 8.66     <m>1</m>-<m>Acetyl</m>-1,4-dihydropyridine 67402-83-9 - - 10.85 +- 0.16 n.d.     ",
+                "citations": {
+                    "NLM": "Cai Y, Xu Z, Pan X, Gao M, Wu M, Wu J, Lao F. Comparative Profiling of Hot and Cold Brew Coffee Flavor Using Chromatographic and Sensory Approaches Foods. 2022 Sep 22;11(19):. PMID: 36230042",
+                    "BibTeX": "@article{36230042, title={Comparative Profiling of Hot and Cold Brew Coffee Flavor Using Chromatographic and Sensory Approaches}, author={Cai Y and Xu Z and Pan X and Gao M and Wu M and Wu J and Lao F}, journal={Foods}, volume={11}, number={19}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "Foods",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Beilstein J Org Chem",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "ACS Omega",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 4
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 42
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 128,
+        "total_pages": 13
+    }
+}

@@ -1,0 +1,517 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=GPRC5D&page=1",
+    "retrieved_at": "2026-12-08T01:30:43.325239+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39414618",
+                "pmid": 39414618,
+                "pmcid": "PMC11518913",
+                "title": "  GPRC5D             ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "An JY",
+                    "Pan MM",
+                    "Ouyang HY",
+                    "Mi JQ"
+                ],
+                "date": "2024-09-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20240322-00109",
+                "meta_date_publication": "2024 Sep 14",
+                "meta_volume": "45",
+                "meta_issue": "9",
+                "meta_pages": "883-888",
+                "score": 286.2125,
+                "text_hl": "  @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@             ",
+                "citations": {
+                    "NLM": "An JY, Pan MM, Ouyang HY, Mi JQ.   GPRC5D              Zhonghua Xue Ye Xue Za Zhi. 2024 Sep 14;45(9):883-888. PMID: 39414618",
+                    "BibTeX": "@article{39414618, title={  GPRC5D             }, author={An JY and Pan MM and Ouyang HY and Mi JQ}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={45}, number={9}, pages={883-888}}"
+                }
+            },
+            {
+                "_id": "40425453",
+                "pmid": 40425453,
+                "pmcid": "PMC12158800",
+                "title": "                  GPRC5D          ",
+                "journal": "Zhonghua Xue Ye Xue Za Zhi",
+                "authors": [
+                    "Jin CQ",
+                    "Yan F",
+                    "Ma A",
+                    "Xu KL",
+                    "Xia JY"
+                ],
+                "date": "2025-04-14T00:00:00Z",
+                "doi": "10.3760/cma.j.cn121090-20250220-00080",
+                "meta_date_publication": "2025 Apr 14",
+                "meta_volume": "46",
+                "meta_issue": "4",
+                "meta_pages": "321-327",
+                "score": 284.51965,
+                "text_hl": "                  @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@          ",
+                "citations": {
+                    "NLM": "Jin CQ, Yan F, Ma A, Xu KL, Xia JY.                   GPRC5D           Zhonghua Xue Ye Xue Za Zhi. 2025 Apr 14;46(4):321-327. PMID: 40425453",
+                    "BibTeX": "@article{40425453, title={                  GPRC5D          }, author={Jin CQ and Yan F and Ma A and Xu KL and Xia JY}, journal={Zhonghua Xue Ye Xue Za Zhi}, volume={46}, number={4}, pages={321-327}}"
+                }
+            },
+            {
+                "_id": "41917280",
+                "pmid": 41917280,
+                "title": "Loss of GPRC5D enhances the proliferative capacity and competitive fitness of myeloma upon anti-GPRC5D immunotherapy.",
+                "journal": "Leukemia",
+                "authors": [
+                    "Munawar U",
+                    "Thurner J",
+                    "Nerreter S",
+                    "Nerreter T",
+                    "Leipold AM",
+                    "Han S",
+                    "Verbruggen C",
+                    "Gerhard-Hartmann E",
+                    "Vogt C",
+                    "Grams B",
+                    "Kurian S",
+                    "Besant E",
+                    "Roth S",
+                    "Weingart J",
+                    "Eiring P",
+                    "Truger M",
+                    "Afrin N",
+                    "Steinbrunn T",
+                    "Tamamushi Y",
+                    "Zhou X",
+                    "Rein N",
+                    "Lehmann J",
+                    "K\u00f6ppel M",
+                    "Rosenwald A",
+                    "Haferlach C",
+                    "Hudecek M",
+                    "Saliba AE",
+                    "Rasche L",
+                    "Sauer M",
+                    "Einsele H",
+                    "Kuster B",
+                    "Waldschmidt J",
+                    "Kort\u00fcm KM"
+                ],
+                "date": "2026-03-31T00:00:00Z",
+                "doi": "10.1038/s41375-026-02920-7",
+                "meta_date_publication": "2026 Mar 31",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 273.02875,
+                "text_hl": "Loss of @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ enhances the proliferative capacity and competitive fitness of @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@myeloma@@@ upon anti-@GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ immunotherapy.",
+                "citations": {
+                    "NLM": "Munawar U, Thurner J, Nerreter S, Nerreter T, Leipold AM, Han S, Verbruggen C, Gerhard-Hartmann E, Vogt C, Grams B, Kurian S, Besant E, Roth S, Weingart J, Eiring P, Truger M, Afrin N, Steinbrunn T, Tamamushi Y, Zhou X, Rein N, Lehmann J, K\u00f6ppel M, Rosenwald A, Haferlach C, Hudecek M, Saliba AE, Rasche L, Sauer M, Einsele H, Kuster B, Waldschmidt J, Kort\u00fcm KM. Loss of GPRC5D enhances the proliferative capacity and competitive fitness of myeloma upon anti-GPRC5D immunotherapy. Leukemia. 2026 Mar 31;():. PMID: 41917280",
+                    "BibTeX": "@article{41917280, title={Loss of GPRC5D enhances the proliferative capacity and competitive fitness of myeloma upon anti-GPRC5D immunotherapy.}, author={Munawar U and Thurner J and Nerreter S and Nerreter T and Leipold AM and Han S and Verbruggen C and Gerhard-Hartmann E and Vogt C and Grams B and Kurian S and Besant E and Roth S and Weingart J and Eiring P and Truger M and Afrin N and Steinbrunn T and Tamamushi Y and Zhou X and Rein N and Lehmann J and K\u00f6ppel M and Rosenwald A and Haferlach C and Hudecek M and Saliba AE and Rasche L and Sauer M and Einsele H and Kuster B and Waldschmidt J and Kort\u00fcm KM}, journal={Leukemia}}"
+                }
+            },
+            {
+                "_id": "37574551",
+                "pmid": 37574551,
+                "pmcid": "PMC10424388",
+                "title": "GPRC5D as a promising therapeutic target in EGFR-wild and immuno-cold non-small cell lung cancer",
+                "journal": "J Transl Med",
+                "authors": [
+                    "Mei J",
+                    "Cai Y",
+                    "Jiang G",
+                    "He Z",
+                    "Wang R",
+                    "Song C",
+                    "Wan Y",
+                    "Mao W"
+                ],
+                "date": "2023-08-13T00:00:00Z",
+                "doi": "10.1186/s12967-023-04415-w",
+                "meta_date_publication": "2023 Aug 13",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "542",
+                "score": 272.61023,
+                "text_hl": "@GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ is a member of the @GENE_CXCR6 @GENE_10663 @@@G protein-coupled receptor@@@ family. ",
+                "citations": {
+                    "NLM": "Mei J, Cai Y, Jiang G, He Z, Wang R, Song C, Wan Y, Mao W. GPRC5D as a promising therapeutic target in EGFR-wild and immuno-cold non-small cell lung cancer J Transl Med. 2023 Aug 13;21(1):542. PMID: 37574551",
+                    "BibTeX": "@article{37574551, title={GPRC5D as a promising therapeutic target in EGFR-wild and immuno-cold non-small cell lung cancer}, author={Mei J and Cai Y and Jiang G and He Z and Wang R and Song C and Wan Y and Mao W}, journal={J Transl Med}, volume={21}, number={1}, pages={542}}"
+                }
+            },
+            {
+                "_id": "40309008",
+                "pmid": 40309008,
+                "pmcid": "PMC12040812",
+                "title": "Regulation of SLC7A11 by LncRNA GPRC5D-AS1 mediates ferroptosis in skeletal muscle: Mechanistic exploration of sarcopenia",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Gong W",
+                    "Wang Y",
+                    "Li Q",
+                    "Gao Y",
+                    "Li J"
+                ],
+                "date": "2025-04-16T00:00:00Z",
+                "doi": "10.3389/fmolb.2025.1557218",
+                "meta_date_publication": "2025",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "1557218",
+                "score": 272.4673,
+                "text_hl": "(A) Validation of <m>GPRC5D</m>-AS1 overexpression via qRT-PCR. (B) Cell viability post-transfection with the <m>GPRC5D</m>-AS1 plasmid. ",
+                "citations": {
+                    "NLM": "Gong W, Wang Y, Li Q, Gao Y, Li J. Regulation of SLC7A11 by LncRNA GPRC5D-AS1 mediates ferroptosis in skeletal muscle: Mechanistic exploration of sarcopenia Front Mol Biosci. 2025;12():1557218. PMID: 40309008",
+                    "BibTeX": "@article{40309008, title={Regulation of SLC7A11 by LncRNA GPRC5D-AS1 mediates ferroptosis in skeletal muscle: Mechanistic exploration of sarcopenia}, author={Gong W and Wang Y and Li Q and Gao Y and Li J}, journal={Front Mol Biosci}, volume={12}, pages={1557218}}"
+                }
+            },
+            {
+                "_id": "38481861",
+                "pmid": 38481861,
+                "pmcid": "PMC10932641",
+                "title": "Long noncoding RNA GPRC5D-AS1 in renal cell carcinoma: a molecular mechanism study",
+                "journal": "Transl Androl Urol",
+                "authors": [
+                    "Jia M",
+                    "Chen X",
+                    "Kang S",
+                    "Cao F",
+                    "Zhao Y",
+                    "Zhang L",
+                    "Bao X",
+                    "Wang L",
+                    "Li H",
+                    "Li C"
+                ],
+                "date": "2024-02-29T00:00:00Z",
+                "doi": "10.21037/tau-23-624",
+                "meta_date_publication": "2024 Feb 29",
+                "meta_volume": "13",
+                "meta_issue": "2",
+                "meta_pages": "230-244",
+                "score": 270.44598,
+                "text_hl": "Long noncoding RNA @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@-AS1 in @DISEASE_Carcinoma_Renal_Cell @DISEASE_MESH:D002292 @@@renal cell carcinoma@@@: a molecular mechanism study",
+                "citations": {
+                    "NLM": "Jia M, Chen X, Kang S, Cao F, Zhao Y, Zhang L, Bao X, Wang L, Li H, Li C. Long noncoding RNA GPRC5D-AS1 in renal cell carcinoma: a molecular mechanism study Transl Androl Urol. 2024 Feb 29;13(2):230-244. PMID: 38481861",
+                    "BibTeX": "@article{38481861, title={Long noncoding RNA GPRC5D-AS1 in renal cell carcinoma: a molecular mechanism study}, author={Jia M and Chen X and Kang S and Cao F and Zhao Y and Zhang L and Bao X and Wang L and Li H and Li C}, journal={Transl Androl Urol}, volume={13}, number={2}, pages={230-244}}"
+                }
+            },
+            {
+                "_id": "38307865",
+                "pmid": 38307865,
+                "pmcid": "PMC10837198",
+                "title": "GPRC5D as a novel target for the treatment of multiple myeloma: a narrative review",
+                "journal": "Blood Cancer J",
+                "authors": [
+                    "Rodriguez-Otero P",
+                    "van de Donk NWCJ",
+                    "Pillarisetti K",
+                    "Cornax I",
+                    "Vishwamitra D",
+                    "Gray K",
+                    "Hilder B",
+                    "Tolbert J",
+                    "Renaud T",
+                    "Masterson T",
+                    "Heuck C",
+                    "Kane C",
+                    "Verona R",
+                    "Moreau P",
+                    "Bahlis N",
+                    "Chari A"
+                ],
+                "date": "2024-02-02T00:00:00Z",
+                "doi": "10.1038/s41408-023-00966-9",
+                "meta_date_publication": "2024 Feb 2",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "24",
+                "score": 270.36676,
+                "text_hl": "Biology of @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@",
+                "citations": {
+                    "NLM": "Rodriguez-Otero P, van de Donk NWCJ, Pillarisetti K, Cornax I, Vishwamitra D, Gray K, Hilder B, Tolbert J, Renaud T, Masterson T, Heuck C, Kane C, Verona R, Moreau P, Bahlis N, Chari A. GPRC5D as a novel target for the treatment of multiple myeloma: a narrative review Blood Cancer J. 2024 Feb 2;14(1):24. PMID: 38307865",
+                    "BibTeX": "@article{38307865, title={GPRC5D as a novel target for the treatment of multiple myeloma: a narrative review}, author={Rodriguez-Otero P and van de Donk NWCJ and Pillarisetti K and Cornax I and Vishwamitra D and Gray K and Hilder B and Tolbert J and Renaud T and Masterson T and Heuck C and Kane C and Verona R and Moreau P and Bahlis N and Chari A}, journal={Blood Cancer J}, volume={14}, number={1}, pages={24}}"
+                }
+            },
+            {
+                "_id": "40090012",
+                "pmid": 40090012,
+                "title": "Genetic and epigenetic mechanisms of GPRC5D loss after anti-GPRC5D CAR T-cell therapy in multiple myeloma.",
+                "journal": "Blood",
+                "authors": [
+                    "Ma S",
+                    "Xia J",
+                    "Zhang M",
+                    "Li W",
+                    "Xiao M",
+                    "Sha Y",
+                    "Wang W",
+                    "Zhou J",
+                    "Wang Y",
+                    "Qi K",
+                    "Fu C",
+                    "Sun Z",
+                    "Zhou D",
+                    "Sun Q",
+                    "Qiu T",
+                    "Yan Z",
+                    "Zhu F",
+                    "Chen W",
+                    "Cheng H",
+                    "Sang W",
+                    "Cao J",
+                    "Li D",
+                    "Li ZZ",
+                    "Fulciniti M",
+                    "Yao Y",
+                    "Xu K",
+                    "Niu M"
+                ],
+                "date": "2025-03-16T00:00:00Z",
+                "doi": "10.1182/blood.2024026622",
+                "meta_date_publication": "2025 Mar 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 270.06232,
+                "text_hl": "Genetic and epigenetic mechanisms of @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ loss after anti-@GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ CAR T-cell therapy in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@multiple myeloma@@@.",
+                "citations": {
+                    "NLM": "Ma S, Xia J, Zhang M, Li W, Xiao M, Sha Y, Wang W, Zhou J, Wang Y, Qi K, Fu C, Sun Z, Zhou D, Sun Q, Qiu T, Yan Z, Zhu F, Chen W, Cheng H, Sang W, Cao J, Li D, Li ZZ, Fulciniti M, Yao Y, Xu K, Niu M. Genetic and epigenetic mechanisms of GPRC5D loss after anti-GPRC5D CAR T-cell therapy in multiple myeloma. Blood. 2025 Mar 16;():. PMID: 40090012",
+                    "BibTeX": "@article{40090012, title={Genetic and epigenetic mechanisms of GPRC5D loss after anti-GPRC5D CAR T-cell therapy in multiple myeloma.}, author={Ma S and Xia J and Zhang M and Li W and Xiao M and Sha Y and Wang W and Zhou J and Wang Y and Qi K and Fu C and Sun Z and Zhou D and Sun Q and Qiu T and Yan Z and Zhu F and Chen W and Cheng H and Sang W and Cao J and Li D and Li ZZ and Fulciniti M and Yao Y and Xu K and Niu M}, journal={Blood}}"
+                }
+            },
+            {
+                "_id": "38607646",
+                "pmid": 38607646,
+                "title": "Targeting GPRC5D in multiple myeloma.",
+                "journal": "Expert Rev Anticancer Ther",
+                "authors": [
+                    "Elemian S",
+                    "Al Hadidi S"
+                ],
+                "date": "2024-04-16T00:00:00Z",
+                "doi": "10.1080/14737140.2024.2343114",
+                "meta_date_publication": "2024 Apr 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-10",
+                "score": 268.75214,
+                "text_hl": "Targeting @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@multiple myeloma@@@.",
+                "citations": {
+                    "NLM": "Elemian S, Al Hadidi S. Targeting GPRC5D in multiple myeloma. Expert Rev Anticancer Ther. 2024 Apr 16;():1-10. PMID: 38607646",
+                    "BibTeX": "@article{38607646, title={Targeting GPRC5D in multiple myeloma.}, author={Elemian S and Al Hadidi S}, journal={Expert Rev Anticancer Ther}, pages={1-10}}"
+                }
+            },
+            {
+                "_id": "39228074",
+                "pmid": 39228074,
+                "title": "Metformin augments GPRC5D in multiple myeloma and enhances the efficacy of GPRC5D-CAR T cells.",
+                "journal": "Br J Haematol",
+                "authors": [
+                    "Hu X",
+                    "Zhou X",
+                    "Zhao Q",
+                    "Yang Y",
+                    "Liang Y",
+                    "Xiao Y",
+                    "Liu Z",
+                    "Liu L",
+                    "Zhang C",
+                    "Du J"
+                ],
+                "date": "2024-09-03T00:00:00Z",
+                "doi": "10.1111/bjh.19739",
+                "meta_date_publication": "2024 Sep 3",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 267.48074,
+                "text_hl": "@CHEMICAL_Metformin @CHEMICAL_MESH:D008687 @@@Metformin@@@ augments @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@ in @DISEASE_Multiple_Myeloma @DISEASE_MESH:D009101 @@@multiple myeloma@@@ and enhances the efficacy of @GENE_GPRC5D @GENE_55507 @@@<m>GPRC5D</m>@@@-@GENE_CXADRP1 @GENE_653108 @@@CAR@@@ T cells.",
+                "citations": {
+                    "NLM": "Hu X, Zhou X, Zhao Q, Yang Y, Liang Y, Xiao Y, Liu Z, Liu L, Zhang C, Du J. Metformin augments GPRC5D in multiple myeloma and enhances the efficacy of GPRC5D-CAR T cells. Br J Haematol. 2024 Sep 3;():. PMID: 39228074",
+                    "BibTeX": "@article{39228074, title={Metformin augments GPRC5D in multiple myeloma and enhances the efficacy of GPRC5D-CAR T cells.}, author={Hu X and Zhou X and Zhao Q and Yang Y and Liang Y and Xiao Y and Liu Z and Liu L and Zhang C and Du J}, journal={Br J Haematol}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "Blood Adv",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "Blood Cancer J",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 29
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 933
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 434
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 15
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 227
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 120
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 78
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 994,
+        "total_pages": 100
+    }
+}

@@ -1,0 +1,538 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=PKR&page=1",
+    "retrieved_at": "2026-12-08T01:30:50.522464+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "40444707",
+                "pmid": 40444707,
+                "pmcid": "PMC12128661",
+                "title": "Deciphering the multifaceted role of double-stranded RNA sensor protein kinase R: pathophysiological function beyond the antiviral response",
+                "journal": "RNA Biol",
+                "authors": [
+                    "Chung J",
+                    "Lee Y",
+                    "Yoon J",
+                    "Kim Y"
+                ],
+                "date": "2025-12-01T00:00:00Z",
+                "doi": "10.1080/15476286.2025.2512610",
+                "meta_date_publication": "2025 Dec",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "1-14",
+                "score": 269.9131,
+                "text_hl": "Not all @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@-interacting RNAs result in @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ activation. ",
+                "citations": {
+                    "NLM": "Chung J, Lee Y, Yoon J, Kim Y. Deciphering the multifaceted role of double-stranded RNA sensor protein kinase R: pathophysiological function beyond the antiviral response RNA Biol. 2025 Dec;22(1):1-14. PMID: 40444707",
+                    "BibTeX": "@article{40444707, title={Deciphering the multifaceted role of double-stranded RNA sensor protein kinase R: pathophysiological function beyond the antiviral response}, author={Chung J and Lee Y and Yoon J and Kim Y}, journal={RNA Biol}, volume={22}, number={1}, pages={1-14}}"
+                }
+            },
+            {
+                "_id": "34305942",
+                "pmid": 34305942,
+                "pmcid": "PMC8297547",
+                "title": "Protein Kinase R in Bacterial Infections: Friend or Foe?",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Smyth R",
+                    "Sun J"
+                ],
+                "date": "2021-07-08T00:00:00Z",
+                "doi": "10.3389/fimmu.2021.702142",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "702142",
+                "score": 266.65244,
+                "text_hl": "...@GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ in Immune Cell Function",
+                "citations": {
+                    "NLM": "Smyth R, Sun J. Protein Kinase R in Bacterial Infections: Friend or Foe? Front Immunol. 2021;12():702142. PMID: 34305942",
+                    "BibTeX": "@article{34305942, title={Protein Kinase R in Bacterial Infections: Friend or Foe?}, author={Smyth R and Sun J}, journal={Front Immunol}, volume={12}, pages={702142}}"
+                }
+            },
+            {
+                "_id": "39043346",
+                "pmid": 39043346,
+                "pmcid": "PMC11563030",
+                "title": "Sleep-wake behavior and responses to sleep deprivation and immune challenge of protein kinase RNA-activated knockout mice",
+                "journal": "Brain Behav Immun",
+                "authors": [
+                    "Valencia-Sanchez S",
+                    "Davis M",
+                    "Martensen J",
+                    "Hoeffer C",
+                    "Link C",
+                    "Opp MR"
+                ],
+                "date": "2024-07-21T00:00:00Z",
+                "doi": "10.1016/j.bbi.2024.07.027",
+                "meta_date_publication": "2024 Jul 21",
+                "meta_volume": "121",
+                "meta_issue": "",
+                "meta_pages": "74-86",
+                "score": 266.3841,
+                "text_hl": "@DISEASE_RNA_Virus_Infections @DISEASE_MESH:D012327 @@@<m>PKR</m> deficiency@@@ was introduced by homologous recombination that interferes with exon 12, resulting in the disruption of the @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@ catalytic domain. ",
+                "citations": {
+                    "NLM": "Valencia-Sanchez S, Davis M, Martensen J, Hoeffer C, Link C, Opp MR. Sleep-wake behavior and responses to sleep deprivation and immune challenge of protein kinase RNA-activated knockout mice Brain Behav Immun. 2024 Jul 21;121():74-86. PMID: 39043346",
+                    "BibTeX": "@article{39043346, title={Sleep-wake behavior and responses to sleep deprivation and immune challenge of protein kinase RNA-activated knockout mice}, author={Valencia-Sanchez S and Davis M and Martensen J and Hoeffer C and Link C and Opp MR}, journal={Brain Behav Immun}, volume={121}, pages={74-86}}"
+                }
+            },
+            {
+                "_id": "40070845",
+                "pmid": 40070845,
+                "pmcid": "PMC11893411",
+                "title": "PKR modulates sterile systemic inflammation-triggered neuroinflammation and brain glucose metabolism disturbances",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Cheng WY",
+                    "Lee XZ",
+                    "Lai MS",
+                    "Ho YS",
+                    "Chang RC"
+                ],
+                "date": "2025-02-25T00:00:00Z",
+                "doi": "10.3389/fimmu.2025.1469737",
+                "meta_date_publication": "2025",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "1469737",
+                "score": 264.93362,
+                "text_hl": "Given that @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@ regulates immune responses, we assessed whether genetic deletion of @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@ could abrogate laparotomy-induced @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammation@@@. ",
+                "citations": {
+                    "NLM": "Cheng WY, Lee XZ, Lai MS, Ho YS, Chang RC. PKR modulates sterile systemic inflammation-triggered neuroinflammation and brain glucose metabolism disturbances Front Immunol. 2025;16():1469737. PMID: 40070845",
+                    "BibTeX": "@article{40070845, title={PKR modulates sterile systemic inflammation-triggered neuroinflammation and brain glucose metabolism disturbances}, author={Cheng WY and Lee XZ and Lai MS and Ho YS and Chang RC}, journal={Front Immunol}, volume={16}, pages={1469737}}"
+                }
+            },
+            {
+                "_id": "33994991",
+                "pmid": 33994991,
+                "pmcid": "PMC8113420",
+                "title": "The Potential Role of Protein Kinase R as a Regulator of Age-Related Neurodegeneration",
+                "journal": "Front Aging Neurosci",
+                "authors": [
+                    "Martinez NW",
+                    "G\u00f3mez FE",
+                    "Matus S"
+                ],
+                "date": "2021-04-28T00:00:00Z",
+                "doi": "10.3389/fnagi.2021.638208",
+                "meta_date_publication": "2021",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "638208",
+                "score": 264.85974,
+                "text_hl": "...@GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ on Glial Cells",
+                "citations": {
+                    "NLM": "Martinez NW, G\u00f3mez FE, Matus S. The Potential Role of Protein Kinase R as a Regulator of Age-Related Neurodegeneration Front Aging Neurosci. 2021;13():638208. PMID: 33994991",
+                    "BibTeX": "@article{33994991, title={The Potential Role of Protein Kinase R as a Regulator of Age-Related Neurodegeneration}, author={Martinez NW and G\u00f3mez FE and Matus S}, journal={Front Aging Neurosci}, volume={13}, pages={638208}}"
+                }
+            },
+            {
+                "_id": "35493249",
+                "pmid": 35493249,
+                "pmcid": "PMC9044263",
+                "title": "Application of Pauson-Khand reaction in the total synthesis of terpenes",
+                "journal": "RSC Adv",
+                "authors": [
+                    "Heravi MM",
+                    "Mohammadi L"
+                ],
+                "date": "2021-11-29T00:00:00Z",
+                "doi": "10.1039/d1ra05673e",
+                "meta_date_publication": "2021 Nov 29",
+                "meta_volume": "11",
+                "meta_issue": "61",
+                "meta_pages": "38325-38373",
+                "score": 264.75635,
+                "text_hl": "...A <m>PKR</m> performed on solid state.",
+                "citations": {
+                    "NLM": "Heravi MM, Mohammadi L. Application of Pauson-Khand reaction in the total synthesis of terpenes RSC Adv. 2021 Nov 29;11(61):38325-38373. PMID: 35493249",
+                    "BibTeX": "@article{35493249, title={Application of Pauson-Khand reaction in the total synthesis of terpenes}, author={Heravi MM and Mohammadi L}, journal={RSC Adv}, volume={11}, number={61}, pages={38325-38373}}"
+                }
+            },
+            {
+                "_id": "34759908",
+                "pmid": 34759908,
+                "pmcid": "PMC8573351",
+                "title": "Inhibition of PKR by Viruses",
+                "journal": "Front Microbiol",
+                "authors": [
+                    "Cesaro T",
+                    "Michiels T"
+                ],
+                "date": "2021-10-25T00:00:00Z",
+                "doi": "10.3389/fmicb.2021.757238",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "757238",
+                "score": 263.65436,
+                "text_hl": "Inhibition of @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ by Viruses",
+                "citations": {
+                    "NLM": "Cesaro T, Michiels T. Inhibition of PKR by Viruses Front Microbiol. 2021;12():757238. PMID: 34759908",
+                    "BibTeX": "@article{34759908, title={Inhibition of PKR by Viruses}, author={Cesaro T and Michiels T}, journal={Front Microbiol}, volume={12}, pages={757238}}"
+                }
+            },
+            {
+                "_id": "34540200",
+                "pmid": 34540200,
+                "pmcid": "PMC8447110",
+                "title": "PKR deficiency alleviates pulmonary hypertension via inducing inflammasome adaptor ASC inactivation",
+                "journal": "Pulm Circ",
+                "authors": [
+                    "Li Y",
+                    "Li Y",
+                    "Li L",
+                    "Yin M",
+                    "Wang J",
+                    "Li X"
+                ],
+                "date": "2021-09-15T00:00:00Z",
+                "doi": "10.1177/20458940211046156",
+                "meta_date_publication": "2021 Oct-Dec",
+                "meta_volume": "11",
+                "meta_issue": "4",
+                "meta_pages": "20458940211046156",
+                "score": 262.66312,
+                "text_hl": "Deletion of @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@ or treatment with the @GENE_EIF2AK2 @GENE_19106 @@@<m>PKR</m>@@@ activation inhibitor C16 inhibited the development of @DISEASE_Hypertension_Pulmonary @DISEASE_MESH:D006976 @@@pulmonary hypertension@@@. ",
+                "citations": {
+                    "NLM": "Li Y, Li Y, Li L, Yin M, Wang J, Li X. PKR deficiency alleviates pulmonary hypertension via inducing inflammasome adaptor ASC inactivation Pulm Circ. 2021 Oct-Dec;11(4):20458940211046156. PMID: 34540200",
+                    "BibTeX": "@article{34540200, title={PKR deficiency alleviates pulmonary hypertension via inducing inflammasome adaptor ASC inactivation}, author={Li Y and Li Y and Li L and Yin M and Wang J and Li X}, journal={Pulm Circ}, volume={11}, number={4}, pages={20458940211046156}}"
+                }
+            },
+            {
+                "_id": "39066257",
+                "pmid": 39066257,
+                "pmcid": "PMC11281682",
+                "title": "Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion",
+                "journal": "Viruses",
+                "authors": [
+                    "Megawati D",
+                    "Stroup JN",
+                    "Park C",
+                    "Clarkson T",
+                    "Tazi L",
+                    "Brennan G",
+                    "Rothenburg S"
+                ],
+                "date": "2024-07-08T00:00:00Z",
+                "doi": "10.3390/v16071095",
+                "meta_date_publication": "2024 Jul 8",
+                "meta_volume": "16",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 262.48206,
+                "text_hl": "VACV K3 appeared to have a narrow range of @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ inhibition within primate species but efficiently inhibited @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@ from a wide range mammals @GENE_EIF2AK2 @GENE_5610 @@@<m>PKR</m>@@@. ",
+                "citations": {
+                    "NLM": "Megawati D, Stroup JN, Park C, Clarkson T, Tazi L, Brennan G, Rothenburg S. Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion Viruses. 2024 Jul 8;16(7):. PMID: 39066257",
+                    "BibTeX": "@article{39066257, title={Tanapox Virus and Yaba Monkey Tumor Virus K3 Orthologs Inhibit Primate Protein Kinase R in a Species-Specific Fashion}, author={Megawati D and Stroup JN and Park C and Clarkson T and Tazi L and Brennan G and Rothenburg S}, journal={Viruses}, volume={16}, number={7}}"
+                }
+            },
+            {
+                "_id": "34155273",
+                "pmid": 34155273,
+                "pmcid": "PMC8217483",
+                "title": "High fructose and streptozotocin induced diabetic impairments are mitigated by Indirubin-3-hydrazone via downregulation of PKR pathway in Wistar rats",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Udumula MP",
+                    "Mangali S",
+                    "Kalra J",
+                    "Dasari D",
+                    "Goyal S",
+                    "Krishna V",
+                    "Bollareddy SR",
+                    "Sriram D",
+                    "Dhar A",
+                    "Bhat A"
+                ],
+                "date": "2021-06-21T00:00:00Z",
+                "doi": "10.1038/s41598-021-92345-2",
+                "meta_date_publication": "2021 Jun 21",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "12924",
+                "score": 262.4729,
+                "text_hl": "(a.i,b) @GENE_EIF2AK2 @GENE_54287 @@@<m>PKR</m>@@@ expression levels in skeletal muscle as detected by immunohistochemistry. ",
+                "citations": {
+                    "NLM": "Udumula MP, Mangali S, Kalra J, Dasari D, Goyal S, Krishna V, Bollareddy SR, Sriram D, Dhar A, Bhat A. High fructose and streptozotocin induced diabetic impairments are mitigated by Indirubin-3-hydrazone via downregulation of PKR pathway in Wistar rats Sci Rep. 2021 Jun 21;11(1):12924. PMID: 34155273",
+                    "BibTeX": "@article{34155273, title={High fructose and streptozotocin induced diabetic impairments are mitigated by Indirubin-3-hydrazone via downregulation of PKR pathway in Wistar rats}, author={Udumula MP and Mangali S and Kalra J and Dasari D and Goyal S and Krishna V and Bollareddy SR and Sriram D and Dhar A and Bhat A}, journal={Sci Rep}, volume={11}, number={1}, pages={12924}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 705
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 684
+                    },
+                    {
+                        "name": "Viruses",
+                        "type": "int",
+                        "value": 523
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 493
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 412
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 16426
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 4978
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 45
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1805
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 1708
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1565
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1259
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1154
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 948
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 893
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 796
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 744
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 680
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 639
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 573
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 529
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 515
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 410
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 339
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 309
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 259
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 212
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 198
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 138
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 116
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 105
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 64
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 16681,
+        "total_pages": 1669
+    }
+}

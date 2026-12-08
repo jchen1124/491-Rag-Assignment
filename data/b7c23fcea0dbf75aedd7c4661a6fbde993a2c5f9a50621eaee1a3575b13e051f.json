@@ -1,0 +1,648 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=pancreatic+ductal+adenocarcinoma&page=1",
+    "retrieved_at": "2026-12-08T01:31:01.004100+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36949954",
+                "pmid": 36949954,
+                "pmcid": "PMC10025374",
+                "title": "Immune response and drug therapy based on ac4C-modified gene in pancreatic cancer typing",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Xu D",
+                    "Huang K",
+                    "Chen Y",
+                    "Yang F",
+                    "Xia C",
+                    "Yang H"
+                ],
+                "date": "2023-03-06T00:00:00Z",
+                "doi": "10.3389/fimmu.2023.1133166",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1133166",
+                "score": 324.02393,
+                "text_hl": "Multi-omics cohort of @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ from TCGA",
+                "citations": {
+                    "NLM": "Xu D, Huang K, Chen Y, Yang F, Xia C, Yang H. Immune response and drug therapy based on ac4C-modified gene in pancreatic cancer typing Front Immunol. 2023;14():1133166. PMID: 36949954",
+                    "BibTeX": "@article{36949954, title={Immune response and drug therapy based on ac4C-modified gene in pancreatic cancer typing}, author={Xu D and Huang K and Chen Y and Yang F and Xia C and Yang H}, journal={Front Immunol}, volume={14}, pages={1133166}}"
+                }
+            },
+            {
+                "_id": "36158906",
+                "pmid": 36158906,
+                "pmcid": "PMC9376784",
+                "title": "Hepatitis B virus markers in hepatitis B surface antigen negative patients with pancreatic cancer: Two case reports ",
+                "journal": "World J Hepatol",
+                "authors": [
+                    "Batskikh S",
+                    "Morozov S",
+                    "Kostyushev D"
+                ],
+                "date": "2022-07-27T00:00:00Z",
+                "doi": "10.4254/wjh.v14.i7.1512",
+                "meta_date_publication": "2022 Jul 27",
+                "meta_volume": "14",
+                "meta_issue": "7",
+                "meta_pages": "1512-1519",
+                "score": 313.05878,
+                "text_hl": "Both subjects were operated on due to @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ and serum HBsAg was not detected. ",
+                "citations": {
+                    "NLM": "Batskikh S, Morozov S, Kostyushev D. Hepatitis B virus markers in hepatitis B surface antigen negative patients with pancreatic cancer: Two case reports  World J Hepatol. 2022 Jul 27;14(7):1512-1519. PMID: 36158906",
+                    "BibTeX": "@article{36158906, title={Hepatitis B virus markers in hepatitis B surface antigen negative patients with pancreatic cancer: Two case reports }, author={Batskikh S and Morozov S and Kostyushev D}, journal={World J Hepatol}, volume={14}, number={7}, pages={1512-1519}}"
+                }
+            },
+            {
+                "_id": "33924363",
+                "pmid": 33924363,
+                "pmcid": "PMC8069159",
+                "title": "CT Simplified Radiomic Approach to Assess the Metastatic Ductal Adenocarcinoma of the Pancreas",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "D'Onofrio M",
+                    "De Robertis R",
+                    "Aluffi G",
+                    "Cadore C",
+                    "Bele\u00f9 A",
+                    "Cardobi N",
+                    "Malleo G",
+                    "Manfrin E",
+                    "Bassi C"
+                ],
+                "date": "2021-04-13T00:00:00Z",
+                "doi": "10.3390/cancers13081843",
+                "meta_date_publication": "2021 Apr 13",
+                "meta_volume": "13",
+                "meta_issue": "8",
+                "meta_pages": "",
+                "score": 312.38626,
+                "text_hl": "In the management of @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@, early detection and correct staging are key elements. ",
+                "citations": {
+                    "NLM": "D'Onofrio M, De Robertis R, Aluffi G, Cadore C, Bele\u00f9 A, Cardobi N, Malleo G, Manfrin E, Bassi C. CT Simplified Radiomic Approach to Assess the Metastatic Ductal Adenocarcinoma of the Pancreas Cancers (Basel). 2021 Apr 13;13(8):. PMID: 33924363",
+                    "BibTeX": "@article{33924363, title={CT Simplified Radiomic Approach to Assess the Metastatic Ductal Adenocarcinoma of the Pancreas}, author={D'Onofrio M and De Robertis R and Aluffi G and Cadore C and Bele\u00f9 A and Cardobi N and Malleo G and Manfrin E and Bassi C}, journal={Cancers (Basel)}, volume={13}, number={8}}"
+                }
+            },
+            {
+                "_id": "33912561",
+                "pmid": 33912561,
+                "pmcid": "PMC8074862",
+                "title": "Seven Glycolysis-Related Genes Predict the Prognosis of Patients With Pancreatic Cancer",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Nie H",
+                    "Luo C",
+                    "Liao K",
+                    "Xu J",
+                    "Cheng XX",
+                    "Wang X"
+                ],
+                "date": "2021-04-01T00:00:00Z",
+                "doi": "10.3389/fcell.2021.647106",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "647106",
+                "score": 310.70175,
+                "text_hl": "TCGA @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ samples were randomly divided into two groups: a training and verification set. ",
+                "citations": {
+                    "NLM": "Nie H, Luo C, Liao K, Xu J, Cheng XX, Wang X. Seven Glycolysis-Related Genes Predict the Prognosis of Patients With Pancreatic Cancer Front Cell Dev Biol. 2021;9():647106. PMID: 33912561",
+                    "BibTeX": "@article{33912561, title={Seven Glycolysis-Related Genes Predict the Prognosis of Patients With Pancreatic Cancer}, author={Nie H and Luo C and Liao K and Xu J and Cheng XX and Wang X}, journal={Front Cell Dev Biol}, volume={9}, pages={647106}}"
+                }
+            },
+            {
+                "_id": "33429865",
+                "pmid": 33429865,
+                "pmcid": "PMC7827324",
+                "title": "Clinical Significance of Germline Cancer Predisposing Variants in Unselected Patients with Pancreatic Adenocarcinoma",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Fountzilas E",
+                    "Eliades A",
+                    "Koliou GA",
+                    "Achilleos A",
+                    "Loizides C",
+                    "Tsangaras K",
+                    "Pectasides D",
+                    "Sgouros J",
+                    "Papakostas P",
+                    "Rallis G",
+                    "Psyrri A",
+                    "Papadimitriou C",
+                    "Oikonomopoulos G",
+                    "Ferentinos K",
+                    "Koumarianou A",
+                    "Zarkavelis G",
+                    "Dervenis C",
+                    "Aravantinos G",
+                    "Bafaloukos D",
+                    "Kosmidis P",
+                    "Papaxoinis G",
+                    "Theochari M",
+                    "Varthalitis I",
+                    "Kentepozidis N",
+                    "Rigakos G",
+                    "Saridaki Z",
+                    "Nikolaidi A",
+                    "Christopoulou A",
+                    "Fostira F",
+                    "Samantas E",
+                    "Kypri E",
+                    "Ioannides M",
+                    "Koumbaris G",
+                    "Fountzilas G",
+                    "Patsalis PC"
+                ],
+                "date": "2021-01-08T00:00:00Z",
+                "doi": "10.3390/cancers13020198",
+                "meta_date_publication": "2021 Jan 8",
+                "meta_volume": "13",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 310.40195,
+                "text_hl": "In conclusion, a significant proportion of unselected @SPECIES_9606 @@@patients@@@ with @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ carry clinically relevant germline pathogenic/likely pathogenic variants, irrespectively of age, family history or disease stage, while the median overall survival did not differ between @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@ carriers of pathogenic/likely pathogenic variants and non-carriers. ",
+                "citations": {
+                    "NLM": "Fountzilas E, Eliades A, Koliou GA, Achilleos A, Loizides C, Tsangaras K, Pectasides D, Sgouros J, Papakostas P, Rallis G, Psyrri A, Papadimitriou C, Oikonomopoulos G, Ferentinos K, Koumarianou A, Zarkavelis G, Dervenis C, Aravantinos G, Bafaloukos D, Kosmidis P, Papaxoinis G, Theochari M, Varthalitis I, Kentepozidis N, Rigakos G, Saridaki Z, Nikolaidi A, Christopoulou A, Fostira F, Samantas E, Kypri E, Ioannides M, Koumbaris G, Fountzilas G, Patsalis PC. Clinical Significance of Germline Cancer Predisposing Variants in Unselected Patients with Pancreatic Adenocarcinoma Cancers (Basel). 2021 Jan 8;13(2):. PMID: 33429865",
+                    "BibTeX": "@article{33429865, title={Clinical Significance of Germline Cancer Predisposing Variants in Unselected Patients with Pancreatic Adenocarcinoma}, author={Fountzilas E and Eliades A and Koliou GA and Achilleos A and Loizides C and Tsangaras K and Pectasides D and Sgouros J and Papakostas P and Rallis G and Psyrri A and Papadimitriou C and Oikonomopoulos G and Ferentinos K and Koumarianou A and Zarkavelis G and Dervenis C and Aravantinos G and Bafaloukos D and Kosmidis P and Papaxoinis G and Theochari M and Varthalitis I and Kentepozidis N and Rigakos G and Saridaki Z and Nikolaidi A and Christopoulou A and Fostira F and Samantas E and Kypri E and Ioannides M and Koumbaris G and Fountzilas G and Patsalis PC}, journal={Cancers (Basel)}, volume={13}, number={2}}"
+                }
+            },
+            {
+                "_id": "38817288",
+                "pmid": 38817288,
+                "title": "Neoadjuvant treatment of pancreatic ductal adenocarcinoma: Whom, when and how.",
+                "journal": "World J Gastrointest Surg",
+                "authors": [
+                    "Manojlovic N",
+                    "Savic G",
+                    "Manojlovic S"
+                ],
+                "date": "2024-05-27T00:00:00Z",
+                "doi": "10.4240/wjgs.v16.i5.1223",
+                "meta_date_publication": "2024 May 27",
+                "meta_volume": "16",
+                "meta_issue": "5",
+                "meta_pages": "1223-1230",
+                "score": 310.29694,
+                "text_hl": "Neoadjuvant treatment of <m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>: Whom, when and how.",
+                "citations": {
+                    "NLM": "Manojlovic N, Savic G, Manojlovic S. Neoadjuvant treatment of pancreatic ductal adenocarcinoma: Whom, when and how. World J Gastrointest Surg. 2024 May 27;16(5):1223-1230. PMID: 38817288",
+                    "BibTeX": "@article{38817288, title={Neoadjuvant treatment of pancreatic ductal adenocarcinoma: Whom, when and how.}, author={Manojlovic N and Savic G and Manojlovic S}, journal={World J Gastrointest Surg}, volume={16}, number={5}, pages={1223-1230}}"
+                }
+            },
+            {
+                "_id": "39376954",
+                "pmid": 39376954,
+                "pmcid": "PMC11456792",
+                "title": "Solitary metastasis to the head of the pancreas from lung adenocarcinoma mimicking pancreatic ductal adenocarcinoma: A case report",
+                "journal": "Radiol Case Rep",
+                "authors": [
+                    "Amor M",
+                    "Siddiqui MA",
+                    "Kazi IA",
+                    "Kabir A",
+                    "Nasrullah A"
+                ],
+                "date": "2024-09-23T00:00:00Z",
+                "doi": "10.1016/j.radcr.2024.09.010",
+                "meta_date_publication": "2024 Dec",
+                "meta_volume": "19",
+                "meta_issue": "12",
+                "meta_pages": "6193-6198",
+                "score": 308.7575,
+                "text_hl": "A majority of @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinomas</m>@@@ arise in the region of the head of the pancreas; however, specific neoplastic and non-neoplastic lesions can occur at or adjacent to the <m>pancreatic</m> head, which can mimic a @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>pancreatic</m> <m>ductal</m> <m>adenocarcinoma</m>@@@. ",
+                "citations": {
+                    "NLM": "Amor M, Siddiqui MA, Kazi IA, Kabir A, Nasrullah A. Solitary metastasis to the head of the pancreas from lung adenocarcinoma mimicking pancreatic ductal adenocarcinoma: A case report Radiol Case Rep. 2024 Dec;19(12):6193-6198. PMID: 39376954",
+                    "BibTeX": "@article{39376954, title={Solitary metastasis to the head of the pancreas from lung adenocarcinoma mimicking pancreatic ductal adenocarcinoma: A case report}, author={Amor M and Siddiqui MA and Kazi IA and Kabir A and Nasrullah A}, journal={Radiol Case Rep}, volume={19}, number={12}, pages={6193-6198}}"
+                }
+            },
+            {
+                "_id": "38016682",
+                "pmid": 38016682,
+                "pmcid": "PMC10701001",
+                "title": "Large Duct Pancreatic Ductal Adenocarcinoma: A Morphological Variant of Pancreatic Ductal Adenocarcinoma With Distinct CT and MRI Characteristics",
+                "journal": "Korean J Radiol",
+                "authors": [
+                    "Choi SJ",
+                    "Kim SJ",
+                    "Kim DW",
+                    "Lee SS",
+                    "Hong SM",
+                    "Kim KW",
+                    "Kim JH",
+                    "Kim HJ",
+                    "Byun JH"
+                ],
+                "date": "2023-12-01T00:00:00Z",
+                "doi": "10.3348/kjr.2023.0521",
+                "meta_date_publication": "2023 Dec",
+                "meta_volume": "24",
+                "meta_issue": "12",
+                "meta_pages": "1232-1240",
+                "score": 308.5499,
+                "text_hl": "Large <m>Duct</m> @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>Pancreatic</m> <m>Ductal</m> <m>Adenocarcinoma</m>@@@: A Morphological Variant of @DISEASE_Carcinoma_Pancreatic_Ductal @DISEASE_MESH:D021441 @@@<m>Pancreatic</m> <m>Ductal</m> <m>Adenocarcinoma</m>@@@ With Distinct CT and MRI Characteristics",
+                "citations": {
+                    "NLM": "Choi SJ, Kim SJ, Kim DW, Lee SS, Hong SM, Kim KW, Kim JH, Kim HJ, Byun JH. Large Duct Pancreatic Ductal Adenocarcinoma: A Morphological Variant of Pancreatic Ductal Adenocarcinoma With Distinct CT and MRI Characteristics Korean J Radiol. 2023 Dec;24(12):1232-1240. PMID: 38016682",
+                    "BibTeX": "@article{38016682, title={Large Duct Pancreatic Ductal Adenocarcinoma: A Morphological Variant of Pancreatic Ductal Adenocarcinoma With Distinct CT and MRI Characteristics}, author={Choi SJ and Kim SJ and Kim DW and Lee SS and Hong SM and Kim KW and Kim JH and Kim HJ and Byun JH}, journal={Korean J Radiol}, volume={24}, number={12}, pages={1232-1240}}"
+                }
+            },
+            {
+                "_id": "38888841",
+                "pmid": 38888841,
+                "title": "Clinical Relevance of Cancerization of Ducts in Resected Pancreatic Ductal Adenocarcinoma.",
+                "journal": "Pancreas",
+                "authors": [
+                    "Kinny-K\u00f6ster B",
+                    "Ahmad Y",
+                    "Pfl\u00fcger MJ",
+                    "Habib JR",
+                    "Fujikura K",
+                    "Hutchings D",
+                    "Cameron JL",
+                    "Shubert CR",
+                    "Lafaro KJ",
+                    "Burkhart RA",
+                    "Burns WR",
+                    "Javed AA",
+                    "Yu J",
+                    "Hruban RH",
+                    "Wood LD",
+                    "Thompson ED",
+                    "He J"
+                ],
+                "date": "2024-07-01T00:00:00Z",
+                "doi": "10.1097/MPA.0000000000002326",
+                "meta_date_publication": "2024 Jul 1",
+                "meta_volume": "53",
+                "meta_issue": "6",
+                "meta_pages": "e528-e536",
+                "score": 308.10147,
+                "text_hl": "Clinical Relevance of Cancerization of <m>Ducts</m> in Resected <m>Pancreatic</m> <m>Ductal</m> <m>Adenocarcinoma</m>.",
+                "citations": {
+                    "NLM": "Kinny-K\u00f6ster B, Ahmad Y, Pfl\u00fcger MJ, Habib JR, Fujikura K, Hutchings D, Cameron JL, Shubert CR, Lafaro KJ, Burkhart RA, Burns WR, Javed AA, Yu J, Hruban RH, Wood LD, Thompson ED, He J. Clinical Relevance of Cancerization of Ducts in Resected Pancreatic Ductal Adenocarcinoma. Pancreas. 2024 Jul 1;53(6):e528-e536. PMID: 38888841",
+                    "BibTeX": "@article{38888841, title={Clinical Relevance of Cancerization of Ducts in Resected Pancreatic Ductal Adenocarcinoma.}, author={Kinny-K\u00f6ster B and Ahmad Y and Pfl\u00fcger MJ and Habib JR and Fujikura K and Hutchings D and Cameron JL and Shubert CR and Lafaro KJ and Burkhart RA and Burns WR and Javed AA and Yu J and Hruban RH and Wood LD and Thompson ED and He J}, journal={Pancreas}, volume={53}, number={6}, pages={e528-e536}}"
+                }
+            },
+            {
+                "_id": "34219204",
+                "pmid": 34219204,
+                "pmcid": "PMC8732853",
+                "title": "The role of radiotherapy for pancreatic malignancies: a population-based analysis of the SEER database",
+                "journal": "Clin Transl Oncol",
+                "authors": [
+                    "Luo Y"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1007/s12094-021-02671-0",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "76-83",
+                "score": 307.52206,
+                "text_hl": "To date, @DISEASE_Pancreatic_Neoplasms @DISEASE_MESH:D010190 @@@<m>pancreatic</m> <m>adenocarcinoma</m>/carcinoma@@@ and @DISEASE_Carcinoma_Ductal_Breast @DISEASE_MESH:D018270 @@@infiltrating <m>duct</m> carcinoma@@@ are still the most difficult to treat. ",
+                "citations": {
+                    "NLM": "Luo Y. The role of radiotherapy for pancreatic malignancies: a population-based analysis of the SEER database Clin Transl Oncol. 2022 Jan;24(1):76-83. PMID: 34219204",
+                    "BibTeX": "@article{34219204, title={The role of radiotherapy for pancreatic malignancies: a population-based analysis of the SEER database}, author={Luo Y}, journal={Clin Transl Oncol}, volume={24}, number={1}, pages={76-83}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 2648
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1868
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1801
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1217
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1157
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 59105
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 17544
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 577
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 528
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 475
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 7513
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 7267
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 6904
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 5903
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5774
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5192
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3578
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 3251
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2820
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2530
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2059
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1655
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1410
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1065
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 890
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 645
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 494
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 386
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 281
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 193
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 177
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 160
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 149
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 144
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 111
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 87
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 58
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 56
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 53
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 41
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 61867,
+        "total_pages": 6187
+    }
+}

@@ -1,0 +1,443 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=SERGEF&page=1",
+    "retrieved_at": "2026-12-08T01:31:01.697757+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41331176",
+                "pmid": 41331176,
+                "pmcid": "PMC12775238",
+                "title": "Construction and validation of risk models of prognostic genes associated with parthanatos in papillary thyroid carcinoma based on bioinformatics",
+                "journal": "Discov Oncol",
+                "authors": [
+                    "Wang R",
+                    "Zhang L",
+                    "Wen S"
+                ],
+                "date": "2025-12-02T00:00:00Z",
+                "doi": "10.1007/s12672-025-04202-7",
+                "meta_date_publication": "2025 Dec 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 232.60077,
+                "text_hl": "Correlation analysis indicated that @GENE_SGPP2 @GENE_130367 @@@SGPP2@@@ and @GENE_SERGEF @GENE_26297 @@@<m>SERGEF</m>@@@ showed the highest negative correlation (Fig. 2I).",
+                "citations": {
+                    "NLM": "Wang R, Zhang L, Wen S. Construction and validation of risk models of prognostic genes associated with parthanatos in papillary thyroid carcinoma based on bioinformatics Discov Oncol. 2025 Dec 2;():. PMID: 41331176",
+                    "BibTeX": "@article{41331176, title={Construction and validation of risk models of prognostic genes associated with parthanatos in papillary thyroid carcinoma based on bioinformatics}, author={Wang R and Zhang L and Wen S}, journal={Discov Oncol}}"
+                }
+            },
+            {
+                "_id": "41021149",
+                "pmid": 41021149,
+                "title": "Single-cell RNA sequencing reveals NFATc1-mediated regulatory mechanisms of vascular smooth muscle cell osteogenic transformation in the osteosarcoma microenvironment.",
+                "journal": "Discov Oncol",
+                "authors": [
+                    "Yi X",
+                    "Fu S",
+                    "Zhang C",
+                    "Zhao T",
+                    "Feng H",
+                    "Qian D"
+                ],
+                "date": "2025-09-29T00:00:00Z",
+                "doi": "10.1007/s12672-025-03606-9",
+                "meta_date_publication": "2025 Sep 29",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "1754",
+                "score": 231.22296,
+                "text_hl": "In VSMCs, @GENE_NFATC1 @GENE_4772 @@@NFATc1@@@ co-varied with @GENE_SERGEF @GENE_26297 @@@<m>SERGEF</m>@@@, @GENE_APOE @GENE_348 @@@APOE@@@, and @GENE_CCS @GENE_9973 @@@CCS@@@, pointing to coordinated cytoskeletal remodeling, @CHEMICAL_Lipids @CHEMICAL_MESH:D008055 @@@lipid@@@ handling, and @CHEMICAL_Copper @CHEMICAL_MESH:D003300 @@@copper@@@ homeostasis during osteogenic reprogramming. ",
+                "citations": {
+                    "NLM": "Yi X, Fu S, Zhang C, Zhao T, Feng H, Qian D. Single-cell RNA sequencing reveals NFATc1-mediated regulatory mechanisms of vascular smooth muscle cell osteogenic transformation in the osteosarcoma microenvironment. Discov Oncol. 2025 Sep 29;16(1):1754. PMID: 41021149",
+                    "BibTeX": "@article{41021149, title={Single-cell RNA sequencing reveals NFATc1-mediated regulatory mechanisms of vascular smooth muscle cell osteogenic transformation in the osteosarcoma microenvironment.}, author={Yi X and Fu S and Zhang C and Zhao T and Feng H and Qian D}, journal={Discov Oncol}, volume={16}, number={1}, pages={1754}}"
+                }
+            },
+            {
+                "_id": "38485788",
+                "pmid": 38485788,
+                "title": "Elucidation of population stratifying markers and selective sweeps in crossbred Landlly pig population using genome-wide SNP data.",
+                "journal": "Mamm Genome",
+                "authors": [
+                    "Saini T",
+                    "Chauhan A",
+                    "Ahmad SF",
+                    "Kumar A",
+                    "Vaishnav S",
+                    "Singh S",
+                    "Mehrotra A",
+                    "Bhushan B",
+                    "Gaur GK",
+                    "Dutt T"
+                ],
+                "date": "2024-03-15T00:00:00Z",
+                "doi": "10.1007/s00335-024-10029-4",
+                "meta_date_publication": "2024 Mar 15",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 231.13583,
+                "text_hl": "The results from selective sweep analysis revealed the Landlly population to be under selection for mammary (NAV2), reproductive efficiency (JMY, @GENE_SERGEF @GENE_100511739 @@@<m>SERGEF</m>@@@, and @GENE_MAP3K20 @GENE_100152572 @@@MAP3K20@@@), body conformation (@GENE_FHIT @GENE_102159722 @@@FHIT@@@, @GENE_100125382 @GENE_100125382 @@@WNT2@@@, ASRB, @GENE_DMGDH @GENE_100525563 @@@DMGDH@@@, and @GENE_BHMT @GENE_397371 @@@BHMT@@@), feed efficiency (@GENE_CSRNP1 @GENE_100519275 @@@CSRNP1@@@ and @GENE_ADRA1A @GENE_100144471 @@@ADRA1A@@@), and immunity (U6, @GENE_MYO3B @GENE_100621555 @@@MYO3B@@@, @GENE_RBMS3 @GENE_100739397 @@@RBMS3@@@, and @GENE_FAM78B @GENE_100153010 @@@FAM78B@@@) traits. ",
+                "citations": {
+                    "NLM": "Saini T, Chauhan A, Ahmad SF, Kumar A, Vaishnav S, Singh S, Mehrotra A, Bhushan B, Gaur GK, Dutt T. Elucidation of population stratifying markers and selective sweeps in crossbred Landlly pig population using genome-wide SNP data. Mamm Genome. 2024 Mar 15;():. PMID: 38485788",
+                    "BibTeX": "@article{38485788, title={Elucidation of population stratifying markers and selective sweeps in crossbred Landlly pig population using genome-wide SNP data.}, author={Saini T and Chauhan A and Ahmad SF and Kumar A and Vaishnav S and Singh S and Mehrotra A and Bhushan B and Gaur GK and Dutt T}, journal={Mamm Genome}}"
+                }
+            },
+            {
+                "_id": "41300787",
+                "pmid": 41300787,
+                "title": "Genome-Wide Association Study of First-Parity Reproductive Traits in Suzi Pig.",
+                "journal": "Genes (Basel)",
+                "authors": [
+                    "Fu Y",
+                    "Li W",
+                    "Dai C",
+                    "Liao C",
+                    "Cheng J",
+                    "Li H",
+                    "Zhao W"
+                ],
+                "date": "2025-11-06T00:00:00Z",
+                "doi": "10.3390/genes16111335",
+                "meta_date_publication": "2025 Nov 6",
+                "meta_volume": "16",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 228.63315,
+                "text_hl": "These significantly associated SNPs annotated 20 candidate genes, including @GENE_ADAMTS19 @GENE_100518181 @@@ADAMTS19@@@, @GENE_PROP1 @GENE_397280 @@@PROP1@@@, ZNF354B, @GENE_PCARE @GENE_100622850 @@@PCARE@@@, @GENE_LUZP2 @GENE_100520176 @@@LUZP2@@@, @GENE_VIRMA @GENE_100512408 @@@VIRMA@@@, @GENE_EPHA5 @GENE_100511463 @@@EPHA5@@@, @GENE_AAAS @GENE_100154333 @@@AAAS@@@, @GENE_SLCO3A1 @GENE_100156054 @@@SLCO3A1@@@-@GENE_SV2B @GENE_100157784 @@@SV2B@@@, @GENE_KIF18A @GENE_100518110 @@@KIF18A@@@-@GENE_BDNF @GENE_397495 @@@BDNF@@@, @GENE_SERGEF @GENE_100511739 @@@<m>SERGEF</m>@@@, DYNLRB2, @GENE_100153753 @GENE_100153753 @@@HNF4G@@@, @GENE_CATSPERD @GENE_100516061 @@@CATSPERD@@@, @GENE_HSD11B1L @GENE_100512268 @@@HSD11B1L@@@, @GENE_DICER1 @GENE_100505387 @@@DICER1@@@, @GENE_ITGB7 @GENE_397221 @@@RARG@@@, PCDHAC2, @GENE_KRT79 @GENE_100152433 @@@KRT79@@@, and @GENE_HSD17B2 @GENE_100312973 @@@HSD17B2@@@. ",
+                "citations": {
+                    "NLM": "Fu Y, Li W, Dai C, Liao C, Cheng J, Li H, Zhao W. Genome-Wide Association Study of First-Parity Reproductive Traits in Suzi Pig. Genes (Basel). 2025 Nov 6;16(11):. PMID: 41300787",
+                    "BibTeX": "@article{41300787, title={Genome-Wide Association Study of First-Parity Reproductive Traits in Suzi Pig.}, author={Fu Y and Li W and Dai C and Liao C and Cheng J and Li H and Zhao W}, journal={Genes (Basel)}, volume={16}, number={11}}"
+                }
+            },
+            {
+                "_id": "34615840",
+                "pmid": 34615840,
+                "pmcid": "PMC8668374",
+                "title": "Neuronal activation modulates enhancer activity of genes for excitatory synaptogenesis through de novo DNA methylation",
+                "journal": "J Reprod Dev",
+                "authors": [
+                    "Kameda T",
+                    "Nakashima H",
+                    "Takizawa T",
+                    "Miura F",
+                    "Ito T",
+                    "Nakashima K",
+                    "Imamura T"
+                ],
+                "date": "2021-12-14T00:00:00Z",
+                "doi": "10.1262/jrd.2021-106",
+                "meta_date_publication": "2021 Dec 14",
+                "meta_volume": "67",
+                "meta_issue": "6",
+                "meta_pages": "369-379",
+                "score": 205.92143,
+                "text_hl": "Similar results were obtained when the hyperDMRs located in the gene bodies of three genes [@GENE_DPF1 @GENE_29861 @@@Dpf1@@@ (also known as @GENE_NEUROD4 @GENE_11923 @@@NeuroD4@@@), @GENE_KAT6B @GENE_54169 @@@Kat6B@@@, and @GENE_SERGEF @GENE_27414 @@@<m>Sergef</m>@@@] were tested in this enhancer assay (Supplementary Fig. 8). ",
+                "citations": {
+                    "NLM": "Kameda T, Nakashima H, Takizawa T, Miura F, Ito T, Nakashima K, Imamura T. Neuronal activation modulates enhancer activity of genes for excitatory synaptogenesis through de novo DNA methylation J Reprod Dev. 2021 Dec 14;67(6):369-379. PMID: 34615840",
+                    "BibTeX": "@article{34615840, title={Neuronal activation modulates enhancer activity of genes for excitatory synaptogenesis through de novo DNA methylation}, author={Kameda T and Nakashima H and Takizawa T and Miura F and Ito T and Nakashima K and Imamura T}, journal={J Reprod Dev}, volume={67}, number={6}, pages={369-379}}"
+                }
+            },
+            {
+                "_id": "36230363",
+                "pmid": 36230363,
+                "pmcid": "PMC9558965",
+                "title": "Syringohydromyelia in Dogs: The Genomic Component Underlying a Complex Neurological Disease",
+                "journal": "Animals (Basel)",
+                "authors": [
+                    "Andrino S",
+                    "Lorenzo V",
+                    "Dunner S",
+                    "Contreras E",
+                    "Ca\u00f1\u00f3n J",
+                    "Sevane N"
+                ],
+                "date": "2022-09-29T00:00:00Z",
+                "doi": "10.3390/ani12192622",
+                "meta_date_publication": "2022 Sep 29",
+                "meta_volume": "12",
+                "meta_issue": "19",
+                "meta_pages": "",
+                "score": 205.64294,
+                "text_hl": "The effect of intron candidate variants on gene splicing was investigated with the ESEfinder webtool, which predicted: a new branch-site sequence not present in the wild type DNA (TGGTAAG   CGGTAAG, matrix score = 0.86, threshold = 0) for the @GENE_PLXNA2 @GENE_5362 @@@PLXNA2@@@ variant (T/C, CFA7:7043294, Canfam 3.1 assembly); and the disruption of a branch-site sequence for the @GENE_SERGEF @GENE_26297 @@@<m>SERGEF</m>@@@ variant (C/A, CFA21:40329686, Canfam 3.1 assembly, AATCGAC   AATAGAC, matrix score = 1.76, threshold = 0). ",
+                "citations": {
+                    "NLM": "Andrino S, Lorenzo V, Dunner S, Contreras E, Ca\u00f1\u00f3n J, Sevane N. Syringohydromyelia in Dogs: The Genomic Component Underlying a Complex Neurological Disease Animals (Basel). 2022 Sep 29;12(19):. PMID: 36230363",
+                    "BibTeX": "@article{36230363, title={Syringohydromyelia in Dogs: The Genomic Component Underlying a Complex Neurological Disease}, author={Andrino S and Lorenzo V and Dunner S and Contreras E and Ca\u00f1\u00f3n J and Sevane N}, journal={Animals (Basel)}, volume={12}, number={19}}"
+                }
+            },
+            {
+                "_id": "36798402",
+                "pmid": 36798402,
+                "pmcid": "PMC9934785",
+                "title": "Cross-continental environmental and genome-wide association study on children and adolescent anxiety and depression",
+                "journal": "medRxiv",
+                "authors": [
+                    "Thapaliya B",
+                    "Ray B",
+                    "Farahdel B",
+                    "Suresh P",
+                    "Sapkota R",
+                    "IMAGEN consortium",
+                    "cVEDA consortium",
+                    "Holla B",
+                    "Mahadevan J",
+                    "Chen J",
+                    "Vaidya N",
+                    "Perrone-Bizzozero N",
+                    "Benegal V",
+                    "Schumann G",
+                    "Calhoun VD",
+                    "Liu J"
+                ],
+                "date": "2023-02-08T00:00:00Z",
+                "doi": "10.1101/2023.02.06.23285530",
+                "meta_date_publication": "2023 Feb 8",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 205.44106,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Thapaliya B, Ray B, Farahdel B, Suresh P, Sapkota R, IMAGEN consortium, cVEDA consortium, Holla B, Mahadevan J, Chen J, Vaidya N, Perrone-Bizzozero N, Benegal V, Schumann G, Calhoun VD, Liu J. Cross-continental environmental and genome-wide association study on children and adolescent anxiety and depression medRxiv. 2023 Feb 8;():. PMID: 36798402",
+                    "BibTeX": "@article{36798402, title={Cross-continental environmental and genome-wide association study on children and adolescent anxiety and depression}, author={Thapaliya B and Ray B and Farahdel B and Suresh P and Sapkota R and IMAGEN consortium and cVEDA consortium and Holla B and Mahadevan J and Chen J and Vaidya N and Perrone-Bizzozero N and Benegal V and Schumann G and Calhoun VD and Liu J}, journal={medRxiv}}"
+                }
+            },
+            {
+                "_id": "33995500",
+                "pmid": 33995500,
+                "pmcid": "PMC8113768",
+                "title": "Genome-Wide Analysis Reveals Selection Signatures Involved in Meat Traits and Local Adaptation in Semi-Feral Maremmana Cattle",
+                "journal": "Front Genet",
+                "authors": [
+                    "Ben-Jemaa S",
+                    "Senczuk G",
+                    "Ciani E",
+                    "Ciampolini R",
+                    "Catillo G",
+                    "Boussaha M",
+                    "Pilla F",
+                    "Portolano B",
+                    "Mastrangelo S"
+                ],
+                "date": "2021-04-28T00:00:00Z",
+                "doi": "10.3389/fgene.2021.675569",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "675569",
+                "score": 205.43315,
+                "text_hl": "Furthermore, two other candidate genes were also associated with adaptation to high altitude environmental condition (such as @DISEASE_Hypoxia @DISEASE_MESH:D000860 @@@hypoxia@@@) in several species: @GENE_SERGEF @GENE_534377 @@@<m>SERGEF</m>@@@ on BTA15 and @GENE_NDUFV2 @GENE_282290 @@@NDUFV2@@@ on BTA24. ",
+                "citations": {
+                    "NLM": "Ben-Jemaa S, Senczuk G, Ciani E, Ciampolini R, Catillo G, Boussaha M, Pilla F, Portolano B, Mastrangelo S. Genome-Wide Analysis Reveals Selection Signatures Involved in Meat Traits and Local Adaptation in Semi-Feral Maremmana Cattle Front Genet. 2021;12():675569. PMID: 33995500",
+                    "BibTeX": "@article{33995500, title={Genome-Wide Analysis Reveals Selection Signatures Involved in Meat Traits and Local Adaptation in Semi-Feral Maremmana Cattle}, author={Ben-Jemaa S and Senczuk G and Ciani E and Ciampolini R and Catillo G and Boussaha M and Pilla F and Portolano B and Mastrangelo S}, journal={Front Genet}, volume={12}, pages={675569}}"
+                }
+            },
+            {
+                "_id": "38927701",
+                "pmid": 38927701,
+                "pmcid": "PMC11202900",
+                "title": "Identifying Regions of the Genome Associated with Conception Rate to the First Service in Holstein Heifers Bred by Artificial Insemination and as Embryo Transfer Recipients",
+                "journal": "Genes (Basel)",
+                "authors": [
+                    "Kelson VC",
+                    "Kiser JN",
+                    "Davenport KM",
+                    "Suarez EM",
+                    "Murdoch BM",
+                    "Neibergs HL"
+                ],
+                "date": "2024-06-11T00:00:00Z",
+                "doi": "10.3390/genes15060765",
+                "meta_date_publication": "2024 Jun 11",
+                "meta_volume": "15",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 205.05455,
+                "text_hl": "Gene Set(Database ID) 1\t# Genes 2(# LEG) 3\tNES 4\tLeading Edge Genes 5\t \tHeifer Conception Rate to the First AI Service\t \tSodium Ion Transmembrane Transporter Activity (GO:0015081)\t25(13)\t3.0\tSCN4B, @GENE_ATP1B3 @GENE_532844 @@@ATP1B3@@@, @GENE_SLC1A1 @GENE_282353 @@@SLC1A1@@@, @GENE_SCNN1A @GENE_282348 @@@SCNN1A@@@, SLC6A3, @GENE_PKD2 @GENE_530393 @@@PKD2@@@, @GENE_ATP1A1 @GENE_282144 @@@ATP1A1@@@, SLC24A1, SLC6A17, SLC6A15, @GENE_SLC8A1 @GENE_337925 @@@SLC8A1@@@, SLC6A13, @GENE_SLC6A6 @GENE_282366 @@@SLC6A6@@@\t \tHeifer Conception Rate to the First ET Service\t \tRegulation of Protein Transport (GO:0051223)\t121(49)\t3.4\tF2RL1, @GENE_F2R @GENE_526585 @@@F2R@@@, DRD2, @GENE_KDELR1 @GENE_618184 @@@KDELR1@@@, @GENE_KDELR2 @GENE_531676 @@@KDELR2@@@, IL5, @GENE_HSPA5 @GENE_415113 @@@HSPA5@@@, HMGN3, @GENE_PDE2A @GENE_281971 @@@PDE2A@@@, PIK3R1, GCG, @GENE_TGFB2 @GENE_534069 @@@TGFB2@@@, TRIP6, FIS1, @GENE_GAPVD1 @GENE_539646 @@@GAPVD1@@@, ZPR1, @GENE_TLR2 @GENE_7097 @@@TLR2@@@, @GENE_OAZ1 @GENE_506973 @@@OAZ1@@@, @GENE_DNM1L @GENE_540892 @@@DNM1L@@@, @GENE_YWHAB @GENE_286863 @@@YWHAB@@@, @GENE_CASP4 @GENE_338039 @@@CASP4@@@, @GENE_TLR10 @GENE_539791 @@@TLR10@@@, @GENE_TLR6 @GENE_407237 @@@TLR6@@@, @GENE_CDK5 @GENE_281066 @@@CDK5@@@, @GENE_CABP1 @GENE_281653 @@@CABP1@@@, @GENE_PKD2 @GENE_530393 @@@PKD2@@@, @GENE_CYLD @GENE_536421 @@@CYLD@@@, @GENE_CLEC6A @GENE_514979 @@@CLEC6A@@@, @GENE_SLC51B @GENE_507185 @@@SLC51B@@@, @GENE_PBLD @GENE_504417 @@@PBLD@@@, @GENE_TGFBR1 @GENE_282382 @@@TGFBR1@@@, @GENE_ASPH @GENE_286771 @@@ASPH@@@, @GENE_ARRB1 @GENE_281637 @@@ARRB1@@@, @GENE_IL18 @GENE_281249 @@@IL18@@@, @GENE_NOD2 @GENE_444867 @@@NOD2@@@, @GENE_GPLD1 @GENE_287025 @@@GPLD1@@@, @GENE_SIRT4 @GENE_519328 @@@SIRT4@@@, @GENE_ANG @GENE_102657330 @@@ANG@@@, @GENE_PKIA @GENE_613524 @@@PKIA@@@, @GENE_ANKRD1 @GENE_510376 @@@ANKRD1@@@, @GENE_PRDX1 @GENE_281997 @@@PRDX1@@@, @GENE_IL1B @GENE_281251 @@@IL1B@@@, @GENE_DMTN @GENE_512981 @@@DMTN@@@, @GENE_SERGEF @GENE_534377 @@@<m>SERGEF</m>@@@, @GENE_APOA1 @GENE_281631 @@@APOA1@@@, @GENE_IFNG @GENE_281237 @@@IFNG@@@, @GENE_TGFB1 @GENE_282089 @@@TGFB1@@@, @GENE_RBM22 @GENE_512330 @@@RBM22@@@, @GENE_APOA2 @GENE_505394 @@@APOA2@@@\t \tRegulation of Establishment of Protein Localization (GO:0070201)\t125(53)\t3.23\tF2RL1, @GENE_F2R @GENE_526585 @@@F2R@@@, DRD2, @GENE_KDELR1 @GENE_618184 @@@KDELR1@@@, @GENE_KDELR2 @GENE_531676 @@@KDELR2@@@, IL5, @GENE_HSPA5 @GENE_415113 @@@HSPA5@@@, HMGN3, @GENE_PDE2A @GENE_281971 @@@PDE2A@@@, PIK3R1, GCG, @GENE_TGFB2 @GENE_534069 @@@TGFB2@@@, TRIP6, FIS1, @GENE_GAPVD1 @GENE_539646 @@@GAPVD1@@@, ZPR1, @GENE_TLR2 @GENE_7097 @@@TLR2@@@, @GENE_OAZ1 @GENE_506973 @@@OAZ1@@@, @GENE_DNM1L @GENE_540892 @@@DNM1L@@@, @GENE_YWHAB @GENE_286863 @@@YWHAB@@@, @GENE_CASP4 @GENE_338039 @@@CASP4@@@, @GENE_TLR10 @GENE_539791 @@@TLR10@@@, @GENE_TLR6 @GENE_407237 @@@TLR6@@@, @GENE_CDK5 @GENE_281066 @@@CDK5@@@, @GENE_CABP1 @GENE_281653 @@@CABP1@@@, @GENE_PKD2 @GENE_530393 @@@PKD2@@@, @GENE_CYLD @GENE_536421 @@@CYLD@@@, @GENE_CLEC6A @GENE_514979 @@@CLEC6A@@@, @GENE_SLC51B @GENE_507185 @@@SLC51B@@@, @GENE_PBLD @GENE_504417 @@@PBLD@@@, @GENE_TGFBR1 @GENE_282382 @@@TGFBR1@@@, @GENE_ASPH @GENE_286771 @@@ASPH@@@, @GENE_ARRB1 @GENE_281637 @@@ARRB1@@@, @GENE_IL18 @GENE_281249 @@@IL18@@@, @GENE_NOD2 @GENE_444867 @@@NOD2@@@, @GENE_GPLD1 @GENE_287025 @@@GPLD1@@@, @GENE_SIRT4 @GENE_519328 @@@SIRT4@@@, @GENE_ANG @GENE_102657330 @@@ANG@@@, @GENE_PKIA @GENE_613524 @@@PKIA@@@, @GENE_ANKRD1 @GENE_510376 @@@ANKRD1@@@, @GENE_PRDX1 @GENE_281997 @@@PRDX1@@@, @GENE_IL1B @GENE_281251 @@@IL1B@@@, @GENE_DMTN @GENE_512981 @@@DMTN@@@, @GENE_SERGEF @GENE_534377 @@@<m>SERGEF</m>@@@, @GENE_APOA1 @GENE_281631 @@@APOA1@@@, @GENE_IFNG @GENE_281237 @@@IFNG@@@, @GENE_TGFB1 @GENE_282089 @@@TGFB1@@@, @GENE_RBM22 @GENE_512330 @@@RBM22@@@, @GENE_APOA2 @GENE_505394 @@@APOA2@@@, @GENE_ANXA4 @GENE_281625 @@@ANXA4@@@, @GENE_APOD @GENE_613972 @@@APOD@@@, @GENE_SNAP25 @GENE_540853 @@@SNAP25@@@, @GENE_RBP4 @GENE_281444 @@@RBP4@@@\t \tLiposaccharide Metabolic Process and Glycolipid Metabolic Process (GO:1903509)\t18(5)\t3.05\tDPM3, ST6GALNAC6, BAX, PIGY, @GENE_GPLD1 @GENE_287025 @@@GPLD1@@@\t \tRegulation of Protein Secretion (GO:0050708)\t69(35)\t3.03\tF2RL1, @GENE_F2R @GENE_526585 @@@F2R@@@, DRD2, IL5, HMGN3, GCG, @GENE_TGFB2 @GENE_534069 @@@TGFB2@@@, @GENE_TLR2 @GENE_7097 @@@TLR2@@@, @GENE_DNM1L @GENE_540892 @@@DNM1L@@@, @GENE_CASP4 @GENE_338039 @@@CASP4@@@, @GENE_TLR10 @GENE_539791 @@@TLR10@@@, @GENE_TLR6 @GENE_407237 @@@TLR6@@@, @GENE_CLEC6A @GENE_514979 @@@CLEC6A@@@, @GENE_ARRB1 @GENE_281637 @@@ARRB1@@@, @GENE_NOD2 @GENE_444867 @@@NOD2@@@, @GENE_GPLD1 @GENE_287025 @@@GPLD1@@@, @GENE_SIRT4 @GENE_519328 @@@SIRT4@@@, @GENE_ANG @GENE_102657330 @@@ANG@@@, @GENE_ANKRD1 @GENE_510376 @@@ANKRD1@@@, @GENE_IL1B @GENE_281251 @@@IL1B@@@, @GENE_SERGEF @GENE_534377 @@@<m>SERGEF</m>@@@, @GENE_APOA1 @GENE_281631 @@@APOA1@@@, @GENE_IFNG @GENE_281237 @@@IFNG@@@, @GENE_TGFB1 @GENE_282089 @@@TGFB1@@@, @GENE_APOA2 @GENE_505394 @@@APOA2@@@, @GENE_ANXA4 @GENE_281625 @@@ANXA4@@@, @GENE_RBP4 @GENE_281444 @@@RBP4@@@, @GENE_FKBP1B @GENE_785179 @@@FKBP1B@@@, @GENE_IL10 @GENE_281246 @@@IL10@@@, @GENE_IL1A @GENE_281250 @@@IL1A@@@, NR1H3, @GENE_IFNAR1 @GENE_282257 @@@IFNAR1@@@, @GENE_GHRH @GENE_281191 @@@GHRH@@@, GHRL, @GENE_INHBB @GENE_530430 @@@INHBB@@@, CHGA\t \t",
+                "citations": {
+                    "NLM": "Kelson VC, Kiser JN, Davenport KM, Suarez EM, Murdoch BM, Neibergs HL. Identifying Regions of the Genome Associated with Conception Rate to the First Service in Holstein Heifers Bred by Artificial Insemination and as Embryo Transfer Recipients Genes (Basel). 2024 Jun 11;15(6):. PMID: 38927701",
+                    "BibTeX": "@article{38927701, title={Identifying Regions of the Genome Associated with Conception Rate to the First Service in Holstein Heifers Bred by Artificial Insemination and as Embryo Transfer Recipients}, author={Kelson VC and Kiser JN and Davenport KM and Suarez EM and Murdoch BM and Neibergs HL}, journal={Genes (Basel)}, volume={15}, number={6}}"
+                }
+            },
+            {
+                "_id": "37093907",
+                "pmid": 37093907,
+                "pmcid": "PMC10119448",
+                "title": "Genome-wide association studies on collagen contents trait for meat quality in Hanwoo",
+                "journal": "J Anim Sci Technol",
+                "authors": [
+                    "Won K",
+                    "Kim D",
+                    "Hwang I",
+                    "Lee HK",
+                    "Oh JD"
+                ],
+                "date": "2023-03-01T00:00:00Z",
+                "doi": "10.5187/jast.2022.e110",
+                "meta_date_publication": "2023 Mar",
+                "meta_volume": "65",
+                "meta_issue": "2",
+                "meta_pages": "311-323",
+                "score": 205.00893,
+                "text_hl": "GO ID\tDescription\t#Genes\tFold enrichment\tp-value\tGene name\t \tBiological process\t \t GO:1902309\tNegative regulation of peptidyl-serine dephosphorylation\t2\t181.846\t0.011\tPPP1R16B, SWAP70\t \t GO:0051444\tNegative regulation of ubiquitin-protein transferase activity\t2\t51.956\t0.037\tABL1, @GENE_PSEN1 @GENE_282705 @@@PSEN1@@@\t \t GO:0097120\tReceptor localization to synapse\t2\t40.410\t0.048\t@GENE_RELN @GENE_5649 @@@RELN@@@, SYNJ2BP\t \t GO:0050852\tT cell receptor signaling pathway\t3\t7.577\t0.059\tABL1, @GENE_PSEN1 @GENE_282705 @@@PSEN1@@@, @GENE_SKAP1 @GENE_506769 @@@SKAP1@@@\t \t GO:0007175\tNegative regulation of epidermal growth factor-activated receptor activity\t2\t30.308\t0.063\tZFYVE28, @GENE_PSEN1 @GENE_282705 @@@PSEN1@@@\t \t GO:0061053\tSomite development\t2\t25.978\t0.074\tRAD51B, MTHFD1\t \t GO:0032793\tPositive regulation of @GENE_CREB1 @GENE_1385 @@@CREB@@@ transcription factor activity\t2\t24.246\t0.079\t@GENE_CRTC3 @GENE_64784 @@@CRTC3@@@, @GENE_RELN @GENE_5649 @@@RELN@@@\t \t GO:0003333\tAmino acid transmembrane transport\t2\t20.205\t0.094\tSLC7A14, SLC38A6\t \tCellular component\t \t GO:0005829\tCytosol\t25\t1.881\t0.002\t@GENE_CRTC3 @GENE_64784 @@@CRTC3@@@, CALCOCO2, SLC7A14, GPHN, @GENE_SPATA7 @GENE_510352 @@@SPATA7@@@, GIGYF2, ZFYVE28, @GENE_DOCK10 @GENE_539421 @@@DOCK10@@@, POGZ, ABL1, DENND5A, @GENE_CERT1 @GENE_286797 @@@CERT1@@@, HERC6, PRKCH, PLEKHA5, YLPM1, @GENE_MED27 @GENE_525389 @@@MED27@@@, @GENE_PLEKHA7 @GENE_528261 @@@PLEKHA7@@@, DAAM1, MTHFD1, DPYD, <m>SERGEF</m>, SLC28A1, @GENE_SKAP1 @GENE_506769 @@@SKAP1@@@, RBMS3\t \t GO:0005654\tNucleoplasm\t20\t2.037\t0.003\tRNASEH2B, @GENE_CRTC3 @GENE_64784 @@@CRTC3@@@, SLC7A14, PLEKHA5, RSF1, EFCAB6, @GENE_PSEN1 @GENE_282705 @@@PSEN1@@@, @GENE_MED27 @GENE_525389 @@@MED27@@@, @GENE_PLEKHA7 @GENE_528261 @@@PLEKHA7@@@, @GENE_SPATA7 @GENE_510352 @@@SPATA7@@@, @GENE_DOCK10 @GENE_539421 @@@DOCK10@@@, @GENE_MYO1C @GENE_4641 @@@MYO1C@@@, @GENE_CUX1 @GENE_523683 @@@CUX1@@@, POGZ, @GENE_DPF3 @GENE_787359 @@@DPF3@@@, @GENE_MAML3 @GENE_540588 @@@MAML3@@@, <m>SERGEF</m>, @GENE_CERT1 @GENE_286797 @@@CERT1@@@, @GENE_SKAP1 @GENE_506769 @@@SKAP1@@@, HERC6\t \t GO:0015629\t@GENE_LOC528168 @GENE_528168 @@@Actin@@@ cytoskeleton\t5\t6.402\t0.008\tMACF1, ABLIM1, @GENE_MYO1C @GENE_4641 @@@MYO1C@@@, SWAP70, ABL1\t \t GO:0048471\tPerinuclear region of cytoplasm\t7\t3.399\t0.016\tPPP1R16B, CALCOCO2, ABL1, @GENE_PSEN1 @GENE_282705 @@@PSEN1@@@, SYNJ2BP, @GENE_CERT1 @GENE_286797 @@@CERT1@@@, FGFR3\t \t GO:0005737\tCytoplasm\t27\t1.547\t0.017\tMACF1, @GENE_CRTC3 @GENE_64784 @@@CRTC3@@@, NCAPG, FMN1, IQGAP2, GPHN, FARS2, ABLIM1, DACH1, @GENE_RELN @GENE_5649 @@@RELN@@@, GMDS, RSRC1, RNF150, TNS4, GABBR2, PRKCH, SWAP70, KLHL1, GAB2, CDYL, SERPINB6, PSMA3, @GENE_MYO1C @GENE_4641 @@@MYO1C@@@, DPYD, PPP1R12B, @GENE_SKAP1 @GENE_506769 @@@SKAP1@@@, GPHB5\t \t GO:0016607\tNuclear speck\t6\t3.853\t0.019\tPPP1R16B, RSRC1, YLPM1, @GENE_MAML3 @GENE_540588 @@@MAML3@@@, CDYL, SLC28A1\t \t GO:0042995\tCell projection\t3\t6.031\t0.087\tPPP1R16B, MACF1, STON1\t \t",
+                "citations": {
+                    "NLM": "Won K, Kim D, Hwang I, Lee HK, Oh JD. Genome-wide association studies on collagen contents trait for meat quality in Hanwoo J Anim Sci Technol. 2023 Mar;65(2):311-323. PMID: 37093907",
+                    "BibTeX": "@article{37093907, title={Genome-wide association studies on collagen contents trait for meat quality in Hanwoo}, author={Won K and Kim D and Hwang I and Lee HK and Oh JD}, journal={J Anim Sci Technol}, volume={65}, number={2}, pages={311-323}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "BMC Genomics",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "Genes (Basel)",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Front Genet",
+                        "type": "int",
+                        "value": 3
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 81
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Retracted Publication",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 84,
+        "total_pages": 9
+    }
+}

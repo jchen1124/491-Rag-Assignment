@@ -1,0 +1,628 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=prebiotics&page=1",
+    "retrieved_at": "2026-12-08T01:30:56.114767+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35910738",
+                "pmid": 35910738,
+                "pmcid": "PMC9326000",
+                "title": "Prebiotic Chemistry: The Role of Trimetaphosphate in Prebiotic Chemical Evolution",
+                "journal": "Front Chem",
+                "authors": [
+                    "Gan D",
+                    "Ying J",
+                    "Zhao Y"
+                ],
+                "date": "2022-07-13T00:00:00Z",
+                "doi": "10.3389/fchem.2022.941228",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "941228",
+                "score": 263.78073,
+                "text_hl": "<m>Prebiotic</m> Chemistry: The Role of Trimetaphosphate in <m>Prebiotic</m> Chemical Evolution",
+                "citations": {
+                    "NLM": "Gan D, Ying J, Zhao Y. Prebiotic Chemistry: The Role of Trimetaphosphate in Prebiotic Chemical Evolution Front Chem. 2022;10():941228. PMID: 35910738",
+                    "BibTeX": "@article{35910738, title={Prebiotic Chemistry: The Role of Trimetaphosphate in Prebiotic Chemical Evolution}, author={Gan D and Ying J and Zhao Y}, journal={Front Chem}, volume={10}, pages={941228}}"
+                }
+            },
+            {
+                "_id": "39699111",
+                "pmid": 39699111,
+                "pmcid": "PMC11713876",
+                "title": "Do-Nothing Prebiotic Chemistry: Chemical Kinetics as a Window into Prebiotic Plausibility",
+                "journal": "Acc Chem Res",
+                "authors": [
+                    "White SB",
+                    "Rimmer PB"
+                ],
+                "date": "2025-01-07T00:00:00Z",
+                "doi": "10.1021/acs.accounts.4c00247",
+                "meta_date_publication": "2025 Jan 7",
+                "meta_volume": "58",
+                "meta_issue": "1",
+                "meta_pages": "1-10",
+                "score": 262.78745,
+                "text_hl": "Do-Nothing <m>Prebiotic</m> Chemistry: Chemical Kinetics as a Window into <m>Prebiotic</m> Plausibility",
+                "citations": {
+                    "NLM": "White SB, Rimmer PB. Do-Nothing Prebiotic Chemistry: Chemical Kinetics as a Window into Prebiotic Plausibility Acc Chem Res. 2025 Jan 7;58(1):1-10. PMID: 39699111",
+                    "BibTeX": "@article{39699111, title={Do-Nothing Prebiotic Chemistry: Chemical Kinetics as a Window into Prebiotic Plausibility}, author={White SB and Rimmer PB}, journal={Acc Chem Res}, volume={58}, number={1}, pages={1-10}}"
+                }
+            },
+            {
+                "_id": "36295030",
+                "pmid": 36295030,
+                "pmcid": "PMC9604842",
+                "title": "A Physicochemical Consideration of Prebiotic Microenvironments for Self-Assembly and Prebiotic Chemistry",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Saha A",
+                    "Yi R",
+                    "Fahrenbach AC",
+                    "Wang A",
+                    "Jia TZ"
+                ],
+                "date": "2022-10-13T00:00:00Z",
+                "doi": "10.3390/life12101595",
+                "meta_date_publication": "2022 Oct 13",
+                "meta_volume": "12",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 262.2047,
+                "text_hl": "A Physicochemical Consideration of <m>Prebiotic</m> Microenvironments for Self-Assembly and <m>Prebiotic</m> Chemistry",
+                "citations": {
+                    "NLM": "Saha A, Yi R, Fahrenbach AC, Wang A, Jia TZ. A Physicochemical Consideration of Prebiotic Microenvironments for Self-Assembly and Prebiotic Chemistry Life (Basel). 2022 Oct 13;12(10):. PMID: 36295030",
+                    "BibTeX": "@article{36295030, title={A Physicochemical Consideration of Prebiotic Microenvironments for Self-Assembly and Prebiotic Chemistry}, author={Saha A and Yi R and Fahrenbach AC and Wang A and Jia TZ}, journal={Life (Basel)}, volume={12}, number={10}}"
+                }
+            },
+            {
+                "_id": "38703731",
+                "pmid": 38703731,
+                "title": "Paotianxiong polysaccharides potential prebiotics: Structural analysis and prebiotic properties.",
+                "journal": "Food Chem",
+                "authors": [
+                    "Fu Q",
+                    "Tian M",
+                    "Yang Y",
+                    "Zhu Y",
+                    "Zhou H",
+                    "Tan J",
+                    "Wang J",
+                    "Huang Q"
+                ],
+                "date": "2024-04-27T00:00:00Z",
+                "doi": "10.1016/j.foodchem.2024.139499",
+                "meta_date_publication": "2024 Apr 27",
+                "meta_volume": "451",
+                "meta_issue": "",
+                "meta_pages": "139499",
+                "score": 262.15994,
+                "text_hl": "Paotianxiong polysaccharides potential <m>prebiotics</m>: Structural analysis and <m>prebiotic</m> properties.",
+                "citations": {
+                    "NLM": "Fu Q, Tian M, Yang Y, Zhu Y, Zhou H, Tan J, Wang J, Huang Q. Paotianxiong polysaccharides potential prebiotics: Structural analysis and prebiotic properties. Food Chem. 2024 Apr 27;451():139499. PMID: 38703731",
+                    "BibTeX": "@article{38703731, title={Paotianxiong polysaccharides potential prebiotics: Structural analysis and prebiotic properties.}, author={Fu Q and Tian M and Yang Y and Zhu Y and Zhou H and Tan J and Wang J and Huang Q}, journal={Food Chem}, volume={451}, pages={139499}}"
+                }
+            },
+            {
+                "_id": "39481540",
+                "pmid": 39481540,
+                "pmcid": "PMC11616045",
+                "title": "Revisiting the Concepts of Prebiotic and Prebiotic Effect in Light of Scientific and Regulatory Progress:A Consensus Paper From the Global Prebiotic Association",
+                "journal": "Adv Nutr",
+                "authors": [
+                    "Deehan EC",
+                    "Al Antwan S",
+                    "Witwer RS",
+                    "Guerra P",
+                    "John T",
+                    "Monheit L"
+                ],
+                "date": "2024-10-29T00:00:00Z",
+                "doi": "10.1016/j.advnut.2024.100329",
+                "meta_date_publication": "2024 Oct 29",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "100329",
+                "score": 261.9588,
+                "text_hl": "Revisiting the Concepts of <m>Prebiotic</m> and <m>Prebiotic</m> Effect in Light of Scientific and Regulatory Progress:A Consensus Paper From the Global <m>Prebiotic</m> Association",
+                "citations": {
+                    "NLM": "Deehan EC, Al Antwan S, Witwer RS, Guerra P, John T, Monheit L. Revisiting the Concepts of Prebiotic and Prebiotic Effect in Light of Scientific and Regulatory Progress:A Consensus Paper From the Global Prebiotic Association Adv Nutr. 2024 Oct 29;():100329. PMID: 39481540",
+                    "BibTeX": "@article{39481540, title={Revisiting the Concepts of Prebiotic and Prebiotic Effect in Light of Scientific and Regulatory Progress:A Consensus Paper From the Global Prebiotic Association}, author={Deehan EC and Al Antwan S and Witwer RS and Guerra P and John T and Monheit L}, journal={Adv Nutr}, pages={100329}}"
+                }
+            },
+            {
+                "_id": "34585898",
+                "pmid": 34585898,
+                "title": "Probiotics & Prebiotics.",
+                "journal": "J Assoc Physicians India",
+                "authors": [
+                    "Pai-Dhungat JP"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "69",
+                "meta_issue": "9",
+                "meta_pages": "11-12",
+                "score": 261.45477,
+                "text_hl": "Probiotics & <m>Prebiotics</m>.",
+                "citations": {
+                    "NLM": "Pai-Dhungat JP. Probiotics & Prebiotics. J Assoc Physicians India. 2021 Sep;69(9):11-12. PMID: 34585898",
+                    "BibTeX": "@article{34585898, title={Probiotics & Prebiotics.}, author={Pai-Dhungat JP}, journal={J Assoc Physicians India}, volume={69}, number={9}, pages={11-12}}"
+                }
+            },
+            {
+                "_id": "42844159",
+                "pmid": 42844159,
+                "title": "Beyond the Prebiotic Soup: Solid Organic Films and Protocell-Like Formation in Prebiotic Discharge Experiments.",
+                "journal": "Astrobiology",
+                "authors": [
+                    "Jenewein C",
+                    "Rull-Perez F",
+                    "Veneranda M",
+                    "Garc\u00eda-Ruiz JM"
+                ],
+                "date": "2026-10-07T00:00:00Z",
+                "doi": "10.1177/15311074261493395",
+                "meta_date_publication": "2026 Oct 7",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "15311074261493395",
+                "score": 258.8873,
+                "text_hl": "Beyond the <m>Prebiotic</m> Soup: Solid Organic Films and Protocell-Like Formation in <m>Prebiotic</m> Discharge Experiments.",
+                "citations": {
+                    "NLM": "Jenewein C, Rull-Perez F, Veneranda M, Garc\u00eda-Ruiz JM. Beyond the Prebiotic Soup: Solid Organic Films and Protocell-Like Formation in Prebiotic Discharge Experiments. Astrobiology. 2026 Oct 7;():15311074261493395. PMID: 42844159",
+                    "BibTeX": "@article{42844159, title={Beyond the Prebiotic Soup: Solid Organic Films and Protocell-Like Formation in Prebiotic Discharge Experiments.}, author={Jenewein C and Rull-Perez F and Veneranda M and Garc\u00eda-Ruiz JM}, journal={Astrobiology}, pages={15311074261493395}}"
+                }
+            },
+            {
+                "_id": "36758074",
+                "pmid": 36758074,
+                "title": "A window into prebiotic worlds?",
+                "journal": "Science",
+                "authors": [
+                    "Rodriguez LE"
+                ],
+                "date": "2023-02-10T00:00:00Z",
+                "doi": "10.1126/science.adg2630",
+                "meta_date_publication": "2023 Feb 10",
+                "meta_volume": "379",
+                "meta_issue": "6632",
+                "meta_pages": "539-540",
+                "score": 258.58478,
+                "text_hl": "A window into <m>prebiotic</m> worlds?",
+                "citations": {
+                    "NLM": "Rodriguez LE. A window into prebiotic worlds? Science. 2023 Feb 10;379(6632):539-540. PMID: 36758074",
+                    "BibTeX": "@article{36758074, title={A window into prebiotic worlds?}, author={Rodriguez LE}, journal={Science}, volume={379}, number={6632}, pages={539-540}}"
+                }
+            },
+            {
+                "_id": "37073416",
+                "pmid": 37073416,
+                "title": "Gluco-oligosaccharides as potential prebiotics: Synthesis, purification, structural characterization, and evaluation of prebiotic effect.",
+                "journal": "Compr Rev Food Sci Food Saf",
+                "authors": [
+                    "Zeng M",
+                    "van Pijkeren JP",
+                    "Pan X"
+                ],
+                "date": "2023-04-18T00:00:00Z",
+                "doi": "10.1111/1541-4337.13156",
+                "meta_date_publication": "2023 Apr 18",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.96417,
+                "text_hl": "Gluco-oligosaccharides as potential <m>prebiotics</m>: Synthesis, purification, structural characterization, and evaluation of <m>prebiotic</m> effect.",
+                "citations": {
+                    "NLM": "Zeng M, van Pijkeren JP, Pan X. Gluco-oligosaccharides as potential prebiotics: Synthesis, purification, structural characterization, and evaluation of prebiotic effect. Compr Rev Food Sci Food Saf. 2023 Apr 18;():. PMID: 37073416",
+                    "BibTeX": "@article{37073416, title={Gluco-oligosaccharides as potential prebiotics: Synthesis, purification, structural characterization, and evaluation of prebiotic effect.}, author={Zeng M and van Pijkeren JP and Pan X}, journal={Compr Rev Food Sci Food Saf}}"
+                }
+            },
+            {
+                "_id": "34833097",
+                "pmid": 34833097,
+                "pmcid": "PMC8618940",
+                "title": "The Prebiotic Kitchen: A Guide to Composing Prebiotic Soup Recipes to Test Origins of Life Hypotheses",
+                "journal": "Life (Basel)",
+                "authors": [
+                    "Vincent L",
+                    "Col\u00f3n-Santos S",
+                    "Cleaves HJ 2nd",
+                    "Baum DA",
+                    "Maurer SE"
+                ],
+                "date": "2021-11-11T00:00:00Z",
+                "doi": "10.3390/life11111221",
+                "meta_date_publication": "2021 Nov 11",
+                "meta_volume": "11",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 257.57523,
+                "text_hl": "The <m>Prebiotic</m> Kitchen: A Guide to Composing <m>Prebiotic</m> Soup Recipes to Test Origins of Life Hypotheses",
+                "citations": {
+                    "NLM": "Vincent L, Col\u00f3n-Santos S, Cleaves HJ 2nd, Baum DA, Maurer SE. The Prebiotic Kitchen: A Guide to Composing Prebiotic Soup Recipes to Test Origins of Life Hypotheses Life (Basel). 2021 Nov 11;11(11):. PMID: 34833097",
+                    "BibTeX": "@article{34833097, title={The Prebiotic Kitchen: A Guide to Composing Prebiotic Soup Recipes to Test Origins of Life Hypotheses}, author={Vincent L and Col\u00f3n-Santos S and Cleaves HJ 2nd and Baum DA and Maurer SE}, journal={Life (Basel)}, volume={11}, number={11}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 2558
+                    },
+                    {
+                        "name": "Foods",
+                        "type": "int",
+                        "value": 1332
+                    },
+                    {
+                        "name": "Front Microbiol",
+                        "type": "int",
+                        "value": 1203
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1153
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 1017
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 44432
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 16035
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1290
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 569
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 461
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6022
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5921
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4898
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4855
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 4786
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 3479
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 2504
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2497
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1817
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1448
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1140
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 953
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 783
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 665
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 606
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 459
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 337
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 304
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 268
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 180
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 178
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 140
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 124
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 107
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 86
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 57
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 39
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 45450,
+        "total_pages": 4545
+    }
+}

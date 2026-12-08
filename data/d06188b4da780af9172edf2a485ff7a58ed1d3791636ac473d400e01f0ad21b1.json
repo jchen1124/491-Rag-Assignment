@@ -1,0 +1,467 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ascorbic+acid+AND+Klotho&page=1",
+    "retrieved_at": "2026-12-08T01:30:56.398917+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "35951355",
+                "pmid": 35951355,
+                "pmcid": "PMC9417236",
+                "title": "Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice",
+                "journal": "Aging (Albany NY)",
+                "authors": [
+                    "Toan NK",
+                    "Kim SA",
+                    "Ahn SG"
+                ],
+                "date": "2022-08-11T00:00:00Z",
+                "doi": "10.18632/aging.204213",
+                "meta_date_publication": "2022 Aug 11",
+                "meta_volume": "14",
+                "meta_issue": "15",
+                "meta_pages": "6028-6046",
+                "score": 279.9873,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>acid</m>@@@ induces salivary gland function through TET2/acetylcholine receptor signaling in aging @GENE_TMEM201 @GENE_230917 @@@SAMP1@@@/@GENE_KL @GENE_16591 @@@<m>Klotho</m>@@@ (-/-) mice",
+                "citations": {
+                    "NLM": "Toan NK, Kim SA, Ahn SG. Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice Aging (Albany NY). 2022 Aug 11;14(15):6028-6046. PMID: 35951355",
+                    "BibTeX": "@article{35951355, title={Ascorbic acid induces salivary gland function through TET2/acetylcholine receptor signaling in aging SAMP1/Klotho (-/-) mice}, author={Toan NK and Kim SA and Ahn SG}, journal={Aging (Albany NY)}, volume={14}, number={15}, pages={6028-6046}}"
+                }
+            },
+            {
+                "_id": "36518405",
+                "pmid": 36518405,
+                "pmcid": "PMC9742936",
+                "title": "Evaluating effect of acrylamide and ascorbic acid on oxidative stress and apoptosis in ovarian tissue of wistar rat",
+                "journal": "Toxicol Rep",
+                "authors": [
+                    "Firouzabadi AM",
+                    "Imani M",
+                    "Zakizadeh F",
+                    "Ghaderi N",
+                    "Zare F",
+                    "Yadegari M",
+                    "Pourentezari M",
+                    "Fesahat F"
+                ],
+                "date": "2022-07-28T00:00:00Z",
+                "doi": "10.1016/j.toxrep.2022.07.015",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "1580-1585",
+                "score": 266.41345,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>acid</m>@@@ has antioxidant properties and can be used to prevent oxidative stress damage. ",
+                "citations": {
+                    "NLM": "Firouzabadi AM, Imani M, Zakizadeh F, Ghaderi N, Zare F, Yadegari M, Pourentezari M, Fesahat F. Evaluating effect of acrylamide and ascorbic acid on oxidative stress and apoptosis in ovarian tissue of wistar rat Toxicol Rep. 2022;9():1580-1585. PMID: 36518405",
+                    "BibTeX": "@article{36518405, title={Evaluating effect of acrylamide and ascorbic acid on oxidative stress and apoptosis in ovarian tissue of wistar rat}, author={Firouzabadi AM and Imani M and Zakizadeh F and Ghaderi N and Zare F and Yadegari M and Pourentezari M and Fesahat F}, journal={Toxicol Rep}, volume={9}, pages={1580-1585}}"
+                }
+            },
+            {
+                "_id": "40481485",
+                "pmid": 40481485,
+                "pmcid": "PMC12144696",
+                "title": "The effects of Klotho delivering mesenchymal stem cell-derived small extracellular vesicles on acute kidney injury",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Deng XH",
+                    "Wu ZC",
+                    "Sun Q",
+                    "Huang LX",
+                    "Xie YC",
+                    "Lou DX",
+                    "Li CG",
+                    "Liu XQ",
+                    "Zhou ZR",
+                    "Tian T",
+                    "Lian CL",
+                    "Fu QL"
+                ],
+                "date": "2025-06-07T00:00:00Z",
+                "doi": "10.1186/s12951-025-03499-4",
+                "meta_date_publication": "2025 Jun 7",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "427",
+                "score": 262.47653,
+                "text_hl": "A mixture of 240 microM @GENE_MB @GENE_17189 @@@Myoglobin@@@ (M0630, Sigma-Aldrich) and 2.4 mM @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@ (A4544, Sigma-Aldrich) was prepared to obtain the ferrous @GENE_MB @GENE_17189 @@@myoglobin@@@ media. ",
+                "citations": {
+                    "NLM": "Deng XH, Wu ZC, Sun Q, Huang LX, Xie YC, Lou DX, Li CG, Liu XQ, Zhou ZR, Tian T, Lian CL, Fu QL. The effects of Klotho delivering mesenchymal stem cell-derived small extracellular vesicles on acute kidney injury J Nanobiotechnology. 2025 Jun 7;23(1):427. PMID: 40481485",
+                    "BibTeX": "@article{40481485, title={The effects of Klotho delivering mesenchymal stem cell-derived small extracellular vesicles on acute kidney injury}, author={Deng XH and Wu ZC and Sun Q and Huang LX and Xie YC and Lou DX and Li CG and Liu XQ and Zhou ZR and Tian T and Lian CL and Fu QL}, journal={J Nanobiotechnology}, volume={23}, number={1}, pages={427}}"
+                }
+            },
+            {
+                "_id": "36338347",
+                "pmid": 36338347,
+                "pmcid": "PMC9629936",
+                "title": "Klotho Ameliorates Vascular Calcification via Promoting Autophagy",
+                "journal": "Oxid Med Cell Longev",
+                "authors": [
+                    "Li L",
+                    "Liu W",
+                    "Mao Q",
+                    "Zhou D",
+                    "Ai K",
+                    "Zheng W",
+                    "Zhang J",
+                    "Huang L",
+                    "Xu S",
+                    "Zhao X"
+                ],
+                "date": "2022-10-26T00:00:00Z",
+                "doi": "10.1155/2022/7192507",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "7192507",
+                "score": 258.68948,
+                "text_hl": "At 80% confluence, the cells were transferred to a @DISEASE_Calcinosis @DISEASE_MESH:D002114 @@@calcification medium@@@ (@DISEASE_Calcinosis @DISEASE_MESH:D002114 @@@CM@@@) containing 5% FBS, 10 mM beta-GP (Sigma), 0.25 mM @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@L-<m>ascorbic</m> <m>acid</m>@@@ (Sigma), and 10-8 mM @CHEMICAL_Dexamethasone @CHEMICAL_MESH:D003907 @@@dexamethasone@@@ (Sigma), according to a previous report. ",
+                "citations": {
+                    "NLM": "Li L, Liu W, Mao Q, Zhou D, Ai K, Zheng W, Zhang J, Huang L, Xu S, Zhao X. Klotho Ameliorates Vascular Calcification via Promoting Autophagy Oxid Med Cell Longev. 2022;2022():7192507. PMID: 36338347",
+                    "BibTeX": "@article{36338347, title={Klotho Ameliorates Vascular Calcification via Promoting Autophagy}, author={Li L and Liu W and Mao Q and Zhou D and Ai K and Zheng W and Zhang J and Huang L and Xu S and Zhao X}, journal={Oxid Med Cell Longev}, volume={2022}, pages={7192507}}"
+                }
+            },
+            {
+                "_id": "35643076",
+                "pmid": 35643076,
+                "pmcid": "PMC9556162",
+                "title": "Effect of Ascorbic Acid on Cardiac Surgery-Associated Acute Kidney Injury Incidence",
+                "journal": "Thorac Cardiovasc Surg",
+                "authors": [
+                    "Djordjevic A",
+                    "Susak S",
+                    "Kotnik P",
+                    "Gorenjak M",
+                    "Knez Z",
+                    "Antonic M"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1055/s-0042-1744262",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "70",
+                "meta_issue": "7",
+                "meta_pages": "566-574",
+                "score": 254.51793,
+                "text_hl": "Effect of @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>Ascorbic</m> <m>Acid</m>@@@ on Cardiac Surgery-Associated @DISEASE_Acute_Kidney_Injury @DISEASE_MESH:D058186 @@@Acute Kidney Injury@@@ Incidence",
+                "citations": {
+                    "NLM": "Djordjevic A, Susak S, Kotnik P, Gorenjak M, Knez Z, Antonic M. Effect of Ascorbic Acid on Cardiac Surgery-Associated Acute Kidney Injury Incidence Thorac Cardiovasc Surg. 2022 Oct;70(7):566-574. PMID: 35643076",
+                    "BibTeX": "@article{35643076, title={Effect of Ascorbic Acid on Cardiac Surgery-Associated Acute Kidney Injury Incidence}, author={Djordjevic A and Susak S and Kotnik P and Gorenjak M and Knez Z and Antonic M}, journal={Thorac Cardiovasc Surg}, volume={70}, number={7}, pages={566-574}}"
+                }
+            },
+            {
+                "_id": "41540434",
+                "pmid": 41540434,
+                "pmcid": "PMC12892636",
+                "title": "Klotho protects the osteogenic function of human periodontal ligament stem cells in periodontitis by inhibiting NOX4-mediated ferroptosis",
+                "journal": "Stem Cell Res Ther",
+                "authors": [
+                    "Lin C",
+                    "Wei J",
+                    "Zhao T",
+                    "Chen L",
+                    "Rong S",
+                    "Zhan J",
+                    "Lai W",
+                    "Wang Y",
+                    "Xie Y",
+                    "Chen H"
+                ],
+                "date": "2026-01-16T00:00:00Z",
+                "doi": "10.1186/s13287-026-04894-w",
+                "meta_date_publication": "2026 Jan 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 252.46527,
+                "text_hl": "Cells were subsequently induced with osteogenic differentiation medium (@CHEMICAL_alpha_minimal_essential_medium @CHEMICAL_MESH:C420642 @@@alpha-MEM@@@ supplemented with 10% FBS, 10 mM @CHEMICAL_beta_glycerophosphoric_acid @CHEMICAL_MESH:C031463 @@@beta-glycerophosphate@@@, 10 nM @CHEMICAL_Dexamethasone @CHEMICAL_MESH:D003907 @@@dexamethasone@@@, and 50 microg/mL @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@). After 7 days of osteogenic induction, osteogenic markers were measured by RT-qPCR and Western blotting. ",
+                "citations": {
+                    "NLM": "Lin C, Wei J, Zhao T, Chen L, Rong S, Zhan J, Lai W, Wang Y, Xie Y, Chen H. Klotho protects the osteogenic function of human periodontal ligament stem cells in periodontitis by inhibiting NOX4-mediated ferroptosis Stem Cell Res Ther. 2026 Jan 16;():. PMID: 41540434",
+                    "BibTeX": "@article{41540434, title={Klotho protects the osteogenic function of human periodontal ligament stem cells in periodontitis by inhibiting NOX4-mediated ferroptosis}, author={Lin C and Wei J and Zhao T and Chen L and Rong S and Zhan J and Lai W and Wang Y and Xie Y and Chen H}, journal={Stem Cell Res Ther}}"
+                }
+            },
+            {
+                "_id": "34341344",
+                "pmid": 34341344,
+                "pmcid": "PMC8329278",
+                "title": "Klotho inhibits neuronal senescence in human brain organoids",
+                "journal": "NPJ Aging Mech Dis",
+                "authors": [
+                    "Shaker MR",
+                    "Aguado J",
+                    "Chaggar HK",
+                    "Wolvetang EJ"
+                ],
+                "date": "2021-08-02T00:00:00Z",
+                "doi": "10.1038/s41514-021-00070-x",
+                "meta_date_publication": "2021 Aug 2",
+                "meta_volume": "7",
+                "meta_issue": "1",
+                "meta_pages": "18",
+                "score": 249.02469,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Shaker MR, Aguado J, Chaggar HK, Wolvetang EJ. Klotho inhibits neuronal senescence in human brain organoids NPJ Aging Mech Dis. 2021 Aug 2;7(1):18. PMID: 34341344",
+                    "BibTeX": "@article{34341344, title={Klotho inhibits neuronal senescence in human brain organoids}, author={Shaker MR and Aguado J and Chaggar HK and Wolvetang EJ}, journal={NPJ Aging Mech Dis}, volume={7}, number={1}, pages={18}}"
+                }
+            },
+            {
+                "_id": "35056905",
+                "pmid": 35056905,
+                "pmcid": "PMC8778857",
+                "title": "Klotho and Mesenchymal Stem Cells: A Review on Cell and Gene Therapy for Chronic Kidney Disease and Acute Kidney Disease",
+                "journal": "Pharmaceutics",
+                "authors": [
+                    "Franco ML",
+                    "Beyerstedt S",
+                    "Rangel \u00c9B"
+                ],
+                "date": "2021-12-21T00:00:00Z",
+                "doi": "10.3390/pharmaceutics14010011",
+                "meta_date_publication": "2021 Dec 21",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 248.37413,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Franco ML, Beyerstedt S, Rangel \u00c9B. Klotho and Mesenchymal Stem Cells: A Review on Cell and Gene Therapy for Chronic Kidney Disease and Acute Kidney Disease Pharmaceutics. 2021 Dec 21;14(1):. PMID: 35056905",
+                    "BibTeX": "@article{35056905, title={Klotho and Mesenchymal Stem Cells: A Review on Cell and Gene Therapy for Chronic Kidney Disease and Acute Kidney Disease}, author={Franco ML and Beyerstedt S and Rangel \u00c9B}, journal={Pharmaceutics}, volume={14}, number={1}}"
+                }
+            },
+            {
+                "_id": "36627269",
+                "pmid": 36627269,
+                "pmcid": "PMC9832042",
+                "title": "Age-related matrix stiffening epigenetically regulates alpha-Klotho expression and compromises chondrocyte integrity",
+                "journal": "Nat Commun",
+                "authors": [
+                    "Iijima H",
+                    "Gilmer G",
+                    "Wang K",
+                    "Bean AC",
+                    "He Y",
+                    "Lin H",
+                    "Tang WY",
+                    "Lamont D",
+                    "Tai C",
+                    "Ito A",
+                    "Jones JJ",
+                    "Evans C",
+                    "Ambrosio F"
+                ],
+                "date": "2023-01-10T00:00:00Z",
+                "doi": "10.1038/s41467-022-35359-2",
+                "meta_date_publication": "2023 Jan 10",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "18",
+                "score": 248.07835,
+                "text_hl": "Several studies have shown that @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@, an essential cofactor for lysyl hydroxylase and prolyl hydroxylase, is required for collagen biosynthesis in vitro. ",
+                "citations": {
+                    "NLM": "Iijima H, Gilmer G, Wang K, Bean AC, He Y, Lin H, Tang WY, Lamont D, Tai C, Ito A, Jones JJ, Evans C, Ambrosio F. Age-related matrix stiffening epigenetically regulates alpha-Klotho expression and compromises chondrocyte integrity Nat Commun. 2023 Jan 10;14(1):18. PMID: 36627269",
+                    "BibTeX": "@article{36627269, title={Age-related matrix stiffening epigenetically regulates alpha-Klotho expression and compromises chondrocyte integrity}, author={Iijima H and Gilmer G and Wang K and Bean AC and He Y and Lin H and Tang WY and Lamont D and Tai C and Ito A and Jones JJ and Evans C and Ambrosio F}, journal={Nat Commun}, volume={14}, number={1}, pages={18}}"
+                }
+            },
+            {
+                "_id": "38231677",
+                "pmid": 38231677,
+                "pmcid": "PMC10706666",
+                "title": "Association of Dietary Vitamin C Consumption with Serum Klotho Concentrations",
+                "journal": "Foods",
+                "authors": [
+                    "Wang Y",
+                    "Wu M",
+                    "Xiang L",
+                    "Liu S",
+                    "Luo G",
+                    "Lin Q",
+                    "Xiao L"
+                ],
+                "date": "2023-11-23T00:00:00Z",
+                "doi": "10.3390/foods12234230",
+                "meta_date_publication": "2023 Nov 23",
+                "meta_volume": "12",
+                "meta_issue": "23",
+                "meta_pages": "",
+                "score": 245.63638,
+                "text_hl": "@CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@Vitamin C@@@, which is also referred to as @CHEMICAL_Ascorbic_Acid @CHEMICAL_MESH:D001205 @@@<m>ascorbic</m> <m>acid</m>@@@, is considered a vital nutrient for the @SPECIES_9606 @@@human@@@ body. ",
+                "citations": {
+                    "NLM": "Wang Y, Wu M, Xiang L, Liu S, Luo G, Lin Q, Xiao L. Association of Dietary Vitamin C Consumption with Serum Klotho Concentrations Foods. 2023 Nov 23;12(23):. PMID: 38231677",
+                    "BibTeX": "@article{38231677, title={Association of Dietary Vitamin C Consumption with Serum Klotho Concentrations}, author={Wang Y and Wu M and Xiang L and Liu S and Luo G and Lin Q and Xiao L}, journal={Foods}, volume={12}, number={23}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Antioxidants (Basel)",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Oxid Med Cell Longev",
+                        "type": "int",
+                        "value": 6
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 196
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 84
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Historical Article",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 27
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 197,
+        "total_pages": 20
+    }
+}

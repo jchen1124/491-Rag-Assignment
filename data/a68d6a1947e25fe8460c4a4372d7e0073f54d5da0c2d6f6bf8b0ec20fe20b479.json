@@ -1,0 +1,579 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=C8a&page=1",
+    "retrieved_at": "2026-12-08T01:30:42.684147+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34372110",
+                "pmid": 34372110,
+                "pmcid": "PMC8348004",
+                "title": "Features of Solution Behavior of Polymer Stars with Arms of Poly-2-alkyl-2-oxazolines Copolymers Grafted to the Upper Rim of Calix[8]arene",
+                "journal": "Polymers (Basel)",
+                "authors": [
+                    "Kirila T",
+                    "Amirova A",
+                    "Blokhin A",
+                    "Tenkovtsev A",
+                    "Filippov A"
+                ],
+                "date": "2021-07-29T00:00:00Z",
+                "doi": "10.3390/polym13152507",
+                "meta_date_publication": "2021 Jul 29",
+                "meta_volume": "13",
+                "meta_issue": "15",
+                "meta_pages": "",
+                "score": 279.42645,
+                "text_hl": "Figure 5 shows the structures of <m>C8A</m>-P(EtOx-grad-iPrOx) and star-shaped homopolymer <m>C8A</m>-PEtOx.",
+                "citations": {
+                    "NLM": "Kirila T, Amirova A, Blokhin A, Tenkovtsev A, Filippov A. Features of Solution Behavior of Polymer Stars with Arms of Poly-2-alkyl-2-oxazolines Copolymers Grafted to the Upper Rim of Calix[8]arene Polymers (Basel). 2021 Jul 29;13(15):. PMID: 34372110",
+                    "BibTeX": "@article{34372110, title={Features of Solution Behavior of Polymer Stars with Arms of Poly-2-alkyl-2-oxazolines Copolymers Grafted to the Upper Rim of Calix[8]arene}, author={Kirila T and Amirova A and Blokhin A and Tenkovtsev A and Filippov A}, journal={Polymers (Basel)}, volume={13}, number={15}}"
+                }
+            },
+            {
+                "_id": "35889502",
+                "pmid": 35889502,
+                "pmcid": "PMC9323032",
+                "title": "13C CP MAS NMR and DFT Studies of 6-Chromanyl Ethereal Derivatives  ",
+                "journal": "Molecules",
+                "authors": [
+                    "Wa\u0142ejko P",
+                    "Szeleszczuk \u0141",
+                    "Pisklak DM",
+                    "Wojtulewski S"
+                ],
+                "date": "2022-07-20T00:00:00Z",
+                "doi": "10.3390/molecules27144630",
+                "meta_date_publication": "2022 Jul 20",
+                "meta_volume": "27",
+                "meta_issue": "14",
+                "meta_pages": "",
+                "score": 261.4183,
+                "text_hl": "In the @CHEMICAL_Ethers @CHEMICAL_MESH:D004987 @@@ethers@@@, the bonds <m>C8a</m>-C4a, C4a-C5, C6-C7 and C8-<m>C8a</m> were noticeably longer (over 0.1 A), while the ethereal bond (<m>C8a</m>-O1) was shorter by c.a. 0.3 A. ",
+                "citations": {
+                    "NLM": "Wa\u0142ejko P, Szeleszczuk \u0141, Pisklak DM, Wojtulewski S. 13C CP MAS NMR and DFT Studies of 6-Chromanyl Ethereal Derivatives   Molecules. 2022 Jul 20;27(14):. PMID: 35889502",
+                    "BibTeX": "@article{35889502, title={13C CP MAS NMR and DFT Studies of 6-Chromanyl Ethereal Derivatives  }, author={Wa\u0142ejko P and Szeleszczuk \u0141 and Pisklak DM and Wojtulewski S}, journal={Molecules}, volume={27}, number={14}}"
+                }
+            },
+            {
+                "_id": "40211892",
+                "pmid": 40211892,
+                "pmcid": "PMC12173215",
+                "title": "Enantioselective Access to Decahydroquinolines Bearing a C4a or C8a Quaternary Stereocenter from a Common Intermediate Total Synthesis of (-)-Myrioxazine A",
+                "journal": "J Org Chem",
+                "authors": [
+                    "Calb\u00f3 A",
+                    "Piccich\u00e8 M",
+                    "Rubert L",
+                    "Comas-Iwasita E",
+                    "Griera R",
+                    "Estarellas C",
+                    "Luque FJ",
+                    "Bosch J",
+                    "Amat M"
+                ],
+                "date": "2025-04-11T00:00:00Z",
+                "doi": "10.1021/acs.joc.5c00321",
+                "meta_date_publication": "2025 Apr 11",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.54095,
+                "text_hl": "The absolute configuration of the C4a and <m>C8a</m> stereocenters of @CHEMICAL_Sulfones @CHEMICAL_MESH:D013450 @@@sulfone@@@ cis-15a was unambiguously determined by X-ray crystallography (Figure  ). ",
+                "citations": {
+                    "NLM": "Calb\u00f3 A, Piccich\u00e8 M, Rubert L, Comas-Iwasita E, Griera R, Estarellas C, Luque FJ, Bosch J, Amat M. Enantioselective Access to Decahydroquinolines Bearing a C4a or C8a Quaternary Stereocenter from a Common Intermediate Total Synthesis of (-)-Myrioxazine A J Org Chem. 2025 Apr 11;():. PMID: 40211892",
+                    "BibTeX": "@article{40211892, title={Enantioselective Access to Decahydroquinolines Bearing a C4a or C8a Quaternary Stereocenter from a Common Intermediate Total Synthesis of (-)-Myrioxazine A}, author={Calb\u00f3 A and Piccich\u00e8 M and Rubert L and Comas-Iwasita E and Griera R and Estarellas C and Luque FJ and Bosch J and Amat M}, journal={J Org Chem}}"
+                }
+            },
+            {
+                "_id": "36826712",
+                "pmid": 36826712,
+                "title": "Separation performance of the calix[8]arene functionalized with polyethylene glycol units for capillary gas chromatography.",
+                "journal": "Anal Sci",
+                "authors": [
+                    "Huang Q",
+                    "Cai Z",
+                    "Chen R",
+                    "Li W",
+                    "Zhang W",
+                    "Zhao Y",
+                    "Jin K",
+                    "Li Y",
+                    "Sun T",
+                    "Liu W"
+                ],
+                "date": "2023-02-24T00:00:00Z",
+                "doi": "10.1007/s44211-023-00307-7",
+                "meta_date_publication": "2023 Feb 24",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 253.58353,
+                "text_hl": "Compared with two columns corresponding to the construction units <m>C8A</m> and @CHEMICAL_Polyethylene_Glycols @CHEMICAL_MESH:D011092 @@@PEG@@@, the <m>C8A</m>-@CHEMICAL_Polyethylene_Glycols @CHEMICAL_MESH:D011092 @@@PEG@@@ column shows distinctly advantageous performance for the mixture of 22 components with diverse types. ",
+                "citations": {
+                    "NLM": "Huang Q, Cai Z, Chen R, Li W, Zhang W, Zhao Y, Jin K, Li Y, Sun T, Liu W. Separation performance of the calix[8]arene functionalized with polyethylene glycol units for capillary gas chromatography. Anal Sci. 2023 Feb 24;():. PMID: 36826712",
+                    "BibTeX": "@article{36826712, title={Separation performance of the calix[8]arene functionalized with polyethylene glycol units for capillary gas chromatography.}, author={Huang Q and Cai Z and Chen R and Li W and Zhang W and Zhao Y and Jin K and Li Y and Sun T and Liu W}, journal={Anal Sci}}"
+                }
+            },
+            {
+                "_id": "36420131",
+                "pmid": 36420131,
+                "pmcid": "PMC9677877",
+                "title": "Significance of urine complement proteins in monitoring lupus activity",
+                "journal": "PeerJ",
+                "authors": [
+                    "Zhao J",
+                    "Jiang J",
+                    "Wang Y",
+                    "Liu D",
+                    "Li T",
+                    "Zhang M"
+                ],
+                "date": "2022-11-18T00:00:00Z",
+                "doi": "10.7717/peerj.14383",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "e14383",
+                "score": 248.90982,
+                "text_hl": "...C9, @GENE_C8A @GENE_731 @@@<m>C8A</m>@@@, @GENE_C4B @GENE_721 @@@C4B@@@ and @GENE_C8G @GENE_733 @@@C8G@@@ play different roles in the complement pathway. ",
+                "citations": {
+                    "NLM": "Zhao J, Jiang J, Wang Y, Liu D, Li T, Zhang M. Significance of urine complement proteins in monitoring lupus activity PeerJ. 2022;10():e14383. PMID: 36420131",
+                    "BibTeX": "@article{36420131, title={Significance of urine complement proteins in monitoring lupus activity}, author={Zhao J and Jiang J and Wang Y and Liu D and Li T and Zhang M}, journal={PeerJ}, volume={10}, pages={e14383}}"
+                }
+            },
+            {
+                "_id": "39831920",
+                "pmid": 39831920,
+                "pmcid": "PMC12119775",
+                "title": "Three-dimensional genome architecture in intrahepatic cholangiocarcinoma",
+                "journal": "Cell Oncol (Dordr)",
+                "authors": [
+                    "Liang Y",
+                    "Li C",
+                    "Zou R",
+                    "Ying L",
+                    "Chen X",
+                    "Wang Z",
+                    "Zhang W",
+                    "Hao M",
+                    "Yang H",
+                    "Guo R",
+                    "Lei G",
+                    "Sun F",
+                    "Zhao K",
+                    "Zhang Y",
+                    "Dai J",
+                    "Feng S",
+                    "Zhang K",
+                    "Guo L",
+                    "Liu S",
+                    "Wan C",
+                    "Wang L",
+                    "Yang P",
+                    "Yang Z"
+                ],
+                "date": "2025-01-20T00:00:00Z",
+                "doi": "10.1007/s13402-024-01033-6",
+                "meta_date_publication": "2025 Jan 20",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 248.89133,
+                "text_hl": "Based on clinical and genomic data from (TCGA), it was observed that @GENE_C8A @GENE_731 @@@<m>C8A</m>@@@, @GENE_C8B @GENE_732 @@@C8B@@@, F7, F10, and @GENE_F13B @GENE_2165 @@@F13B@@@ exhibited low expression in @CELLLINE_CVCL:4Z42 @@@CHOL@@@ (Fig. 6D). ",
+                "citations": {
+                    "NLM": "Liang Y, Li C, Zou R, Ying L, Chen X, Wang Z, Zhang W, Hao M, Yang H, Guo R, Lei G, Sun F, Zhao K, Zhang Y, Dai J, Feng S, Zhang K, Guo L, Liu S, Wan C, Wang L, Yang P, Yang Z. Three-dimensional genome architecture in intrahepatic cholangiocarcinoma Cell Oncol (Dordr). 2025 Jan 20;():. PMID: 39831920",
+                    "BibTeX": "@article{39831920, title={Three-dimensional genome architecture in intrahepatic cholangiocarcinoma}, author={Liang Y and Li C and Zou R and Ying L and Chen X and Wang Z and Zhang W and Hao M and Yang H and Guo R and Lei G and Sun F and Zhao K and Zhang Y and Dai J and Feng S and Zhang K and Guo L and Liu S and Wan C and Wang L and Yang P and Yang Z}, journal={Cell Oncol (Dordr)}}"
+                }
+            },
+            {
+                "_id": "38013642",
+                "pmid": 38013642,
+                "pmcid": "PMC10826438",
+                "title": "Identification of hypoxia-related gene signatures based on multi-omics analysis in lung adenocarcinoma",
+                "journal": "J Cell Mol Med",
+                "authors": [
+                    "Luo Q",
+                    "Li X",
+                    "Meng Z",
+                    "Rong H",
+                    "Li Y",
+                    "Zhao G",
+                    "Zhu H",
+                    "Cen L",
+                    "Liao Q"
+                ],
+                "date": "2023-11-27T00:00:00Z",
+                "doi": "10.1111/jcmm.18032",
+                "meta_date_publication": "2023 Nov 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 246.52028,
+                "text_hl": "In short, the gene expression levels of AC012512.1, AL021395.1, AL133163.1, @GENE_BTBD16 @GENE_118663 @@@BTBD16@@@, @GENE_C8A @GENE_731 @@@<m>C8A</m>@@@, @GENE_EVX1 @GENE_2128 @@@EVX1@@@, @GENE_GRM7 @GENE_2917 @@@GRM7@@@, @GENE_KCNV1 @GENE_27012 @@@KCNV1@@@, @GENE_KYNU @GENE_8942 @@@KYNU@@@, @GENE_LDHAP7 @GENE_100190800 @@@LDHAP7@@@, @GENE_LINGO2 @GENE_158038 @@@LINGO2@@@, @GENE_NTSR1 @GENE_4923 @@@NTSR1@@@, @GENE_SCGB2A1 @GENE_4246 @@@SCGB2A1@@@, @GENE_SLC10A2 @GENE_6555 @@@SLC10A2@@@, @GENE_TTLL6 @GENE_284076 @@@TTLL6@@@ and @GENE_UNC5D @GENE_137970 @@@UNC5D@@@, the mutations of @GENE_COL22A1 @GENE_169044 @@@COL22A1@@@ and @GENE_EGFR @GENE_1956 @@@EGFR@@@ were significantly associated with worse prognosis. ",
+                "citations": {
+                    "NLM": "Luo Q, Li X, Meng Z, Rong H, Li Y, Zhao G, Zhu H, Cen L, Liao Q. Identification of hypoxia-related gene signatures based on multi-omics analysis in lung adenocarcinoma J Cell Mol Med. 2023 Nov 27;():. PMID: 38013642",
+                    "BibTeX": "@article{38013642, title={Identification of hypoxia-related gene signatures based on multi-omics analysis in lung adenocarcinoma}, author={Luo Q and Li X and Meng Z and Rong H and Li Y and Zhao G and Zhu H and Cen L and Liao Q}, journal={J Cell Mol Med}}"
+                }
+            },
+            {
+                "_id": "40474427",
+                "pmid": 40474427,
+                "title": "Universal Ion Migration Suppression Strategy Based on Supramolecular Host-Guest Interaction for High-Performance Perovskite Solar Cells.",
+                "journal": "Adv Mater",
+                "authors": [
+                    "He D",
+                    "Ma D",
+                    "Zhang J",
+                    "Yang Y",
+                    "Ding J",
+                    "Liu C",
+                    "Liu X",
+                    "Yu Y",
+                    "Liu T",
+                    "Chen C",
+                    "Li M",
+                    "Chen J"
+                ],
+                "date": "2025-06-05T00:00:00Z",
+                "doi": "10.1002/adma.202505115",
+                "meta_date_publication": "2025 Jun 5",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "e2505115",
+                "score": 245.47482,
+                "text_hl": "After incorporating 4-tert-butylcalix[8]arene (<m>C8A</m>), the interfacial defects are passivated, suppressing trap-assisted nonradiative recombination. ",
+                "citations": {
+                    "NLM": "He D, Ma D, Zhang J, Yang Y, Ding J, Liu C, Liu X, Yu Y, Liu T, Chen C, Li M, Chen J. Universal Ion Migration Suppression Strategy Based on Supramolecular Host-Guest Interaction for High-Performance Perovskite Solar Cells. Adv Mater. 2025 Jun 5;():e2505115. PMID: 40474427",
+                    "BibTeX": "@article{40474427, title={Universal Ion Migration Suppression Strategy Based on Supramolecular Host-Guest Interaction for High-Performance Perovskite Solar Cells.}, author={He D and Ma D and Zhang J and Yang Y and Ding J and Liu C and Liu X and Yu Y and Liu T and Chen C and Li M and Chen J}, journal={Adv Mater}, pages={e2505115}}"
+                }
+            },
+            {
+                "_id": "34612522",
+                "pmid": 34612522,
+                "title": "Macro- and micro-scale adaptations allow distinct Stylophora pistillata-symbiodiniaceae holobionts to optimize performance across a broad light habitat.",
+                "journal": "J Phycol",
+                "authors": [
+                    "Kaniewska P",
+                    "Sampayo EM"
+                ],
+                "date": "2022-02-01T00:00:00Z",
+                "doi": "10.1111/jpy.13215",
+                "meta_date_publication": "2022 Feb",
+                "meta_volume": "58",
+                "meta_issue": "1",
+                "meta_pages": "55-70",
+                "score": 244.0821,
+                "text_hl": "Corals with Cladocopium '<m>C8a</m>' have more \"open\" macro-morphology compared to colonies associating with depth-restricted @SPECIES_2486696 @@@Cladocopium@@@ 'C35a' or 'C78a' in the same shallow water habitat. ",
+                "citations": {
+                    "NLM": "Kaniewska P, Sampayo EM. Macro- and micro-scale adaptations allow distinct Stylophora pistillata-symbiodiniaceae holobionts to optimize performance across a broad light habitat. J Phycol. 2022 Feb;58(1):55-70. PMID: 34612522",
+                    "BibTeX": "@article{34612522, title={Macro- and micro-scale adaptations allow distinct Stylophora pistillata-symbiodiniaceae holobionts to optimize performance across a broad light habitat.}, author={Kaniewska P and Sampayo EM}, journal={J Phycol}, volume={58}, number={1}, pages={55-70}}"
+                }
+            },
+            {
+                "_id": "41372752",
+                "pmid": 41372752,
+                "pmcid": "PMC12690797",
+                "title": "Do microenvironmental changes in degenerative disc disease reflect in systemic circulation? A proteomic investigation",
+                "journal": "Clin Proteomics",
+                "authors": [
+                    "Nayagam SM",
+                    "Palraj ND",
+                    "Eswaran M",
+                    "Selvaraj G",
+                    "Rajendran S",
+                    "Ramachandran K",
+                    "Arunachalam D",
+                    "Tangavel C",
+                    "K S SA",
+                    "Raveendran M",
+                    "Rajasekaran S"
+                ],
+                "date": "2025-12-10T00:00:00Z",
+                "doi": "10.1186/s12014-025-09563-3",
+                "meta_date_publication": "2025 Dec 10",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "48",
+                "score": 241.76607,
+                "text_hl": "Other complement components, including @GENE_CFH @GENE_3075 @@@CFH@@@ (r = 0.26, p = 9.50E-17), @GENE_VTN @GENE_7448 @@@VTN@@@ (r = 0.25, p = 2.36E-18), C5 (r = 0.24, p = 2.71E-22), @GENE_C8A @GENE_731 @@@<m>C8A</m>@@@ (r = 0.19, p = 2.99E-13), and @GENE_C8B @GENE_732 @@@C8B@@@ (r = 0.18, p = 7.54E-20), demonstrated weak positive correlations, suggesting that plasma levels may reflect tissue levels.",
+                "citations": {
+                    "NLM": "Nayagam SM, Palraj ND, Eswaran M, Selvaraj G, Rajendran S, Ramachandran K, Arunachalam D, Tangavel C, K S SA, Raveendran M, Rajasekaran S. Do microenvironmental changes in degenerative disc disease reflect in systemic circulation? A proteomic investigation Clin Proteomics. 2025 Dec 10;22(1):48. PMID: 41372752",
+                    "BibTeX": "@article{41372752, title={Do microenvironmental changes in degenerative disc disease reflect in systemic circulation? A proteomic investigation}, author={Nayagam SM and Palraj ND and Eswaran M and Selvaraj G and Rajendran S and Ramachandran K and Arunachalam D and Tangavel C and K S SA and Raveendran M and Rajasekaran S}, journal={Clin Proteomics}, volume={22}, number={1}, pages={48}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Acta Crystallogr Sect E Struct Rep Online",
+                        "type": "int",
+                        "value": 841
+                    },
+                    {
+                        "name": "Acta Crystallogr E Crystallogr Commun",
+                        "type": "int",
+                        "value": 234
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 59
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 2463
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 5
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 214
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 210
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 179
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 177
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 163
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 149
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 145
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 131
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 130
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 102
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 99
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 96
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 76
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 2479,
+        "total_pages": 248
+    }
+}

@@ -1,0 +1,480 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ACSL5&page=1",
+    "retrieved_at": "2026-12-08T01:31:01.175760+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "36816310",
+                "pmid": 36816310,
+                "pmcid": "PMC9932481",
+                "title": "Role of ACSL5 in fatty acid metabolism",
+                "journal": "Heliyon",
+                "authors": [
+                    "Luo Q",
+                    "Das A",
+                    "Oldoni F",
+                    "Wu P",
+                    "Wang J",
+                    "Luo F",
+                    "Fang Z"
+                ],
+                "date": "2023-01-31T00:00:00Z",
+                "doi": "10.1016/j.heliyon.2023.e13316",
+                "meta_date_publication": "2023 Feb",
+                "meta_volume": "9",
+                "meta_issue": "2",
+                "meta_pages": "e13316",
+                "score": 278.29633,
+                "text_hl": "...Regulation of <m>ACSL5</m>",
+                "citations": {
+                    "NLM": "Luo Q, Das A, Oldoni F, Wu P, Wang J, Luo F, Fang Z. Role of ACSL5 in fatty acid metabolism Heliyon. 2023 Feb;9(2):e13316. PMID: 36816310",
+                    "BibTeX": "@article{36816310, title={Role of ACSL5 in fatty acid metabolism}, author={Luo Q and Das A and Oldoni F and Wu P and Wang J and Luo F and Fang Z}, journal={Heliyon}, volume={9}, number={2}, pages={e13316}}"
+                }
+            },
+            {
+                "_id": "38539505",
+                "pmid": 38539505,
+                "pmcid": "PMC10969076",
+                "title": "The Diagnostic Value of ACSL1, ACSL4, and ACSL5 and the Clinical Potential of an ACSL Inhibitor in Non-Small-Cell Lung Cancer",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Ma Y",
+                    "Nenkov M",
+                    "Berndt A",
+                    "Abubrig M",
+                    "Schmidt M",
+                    "Sandhaus T",
+                    "Huber O",
+                    "Clement JH",
+                    "Lang SM",
+                    "Chen Y",
+                    "Ga\u00dfler N"
+                ],
+                "date": "2024-03-16T00:00:00Z",
+                "doi": "10.3390/cancers16061170",
+                "meta_date_publication": "2024 Mar 16",
+                "meta_volume": "16",
+                "meta_issue": "6",
+                "meta_pages": "",
+                "score": 264.54913,
+                "text_hl": "The overexpression and knockdown of @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ were validated using WB and RT-qPCR (Figure S5A,B).",
+                "citations": {
+                    "NLM": "Ma Y, Nenkov M, Berndt A, Abubrig M, Schmidt M, Sandhaus T, Huber O, Clement JH, Lang SM, Chen Y, Ga\u00dfler N. The Diagnostic Value of ACSL1, ACSL4, and ACSL5 and the Clinical Potential of an ACSL Inhibitor in Non-Small-Cell Lung Cancer Cancers (Basel). 2024 Mar 16;16(6):. PMID: 38539505",
+                    "BibTeX": "@article{38539505, title={The Diagnostic Value of ACSL1, ACSL4, and ACSL5 and the Clinical Potential of an ACSL Inhibitor in Non-Small-Cell Lung Cancer}, author={Ma Y and Nenkov M and Berndt A and Abubrig M and Schmidt M and Sandhaus T and Huber O and Clement JH and Lang SM and Chen Y and Ga\u00dfler N}, journal={Cancers (Basel)}, volume={16}, number={6}}"
+                }
+            },
+            {
+                "_id": "39924494",
+                "pmid": 39924494,
+                "pmcid": "PMC11809057",
+                "title": "Bioinformatics insights into ACSL1 and ACSL5: prognostic and immune roles in low-grade glioma",
+                "journal": "BMC Cancer",
+                "authors": [
+                    "Zhang C",
+                    "Lv Z",
+                    "Liang H",
+                    "Hu F",
+                    "Bi H"
+                ],
+                "date": "2025-02-10T00:00:00Z",
+                "doi": "10.1186/s12885-025-13651-w",
+                "meta_date_publication": "2025 Feb 10",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "226",
+                "score": 262.84344,
+                "text_hl": "Bioinformatics insights into @GENE_ACSL1 @GENE_2180 @@@ACSL1@@@ and @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@: prognostic and immune roles in low-grade @DISEASE_Glioma @DISEASE_MESH:D005910 @@@glioma@@@",
+                "citations": {
+                    "NLM": "Zhang C, Lv Z, Liang H, Hu F, Bi H. Bioinformatics insights into ACSL1 and ACSL5: prognostic and immune roles in low-grade glioma BMC Cancer. 2025 Feb 10;25(1):226. PMID: 39924494",
+                    "BibTeX": "@article{39924494, title={Bioinformatics insights into ACSL1 and ACSL5: prognostic and immune roles in low-grade glioma}, author={Zhang C and Lv Z and Liang H and Hu F and Bi H}, journal={BMC Cancer}, volume={25}, number={1}, pages={226}}"
+                }
+            },
+            {
+                "_id": "42256738",
+                "pmid": 42256738,
+                "title": "Identification of a novel InDel locus within the ACSL5 gene and its association with body measurement traits in goats.",
+                "journal": "Arch Anim Breed",
+                "authors": [
+                    "Wang A",
+                    "Wu X",
+                    "Xu Q",
+                    "Wang B",
+                    "Xiao T",
+                    "Liu Y",
+                    "Li W"
+                ],
+                "date": "2025-03-03T00:00:00Z",
+                "doi": "10.5194/aab-68-171-2025",
+                "meta_date_publication": "2025",
+                "meta_volume": "68",
+                "meta_issue": "1",
+                "meta_pages": "171-181",
+                "score": 261.3981,
+                "text_hl": "Identification of a novel InDel locus within the @GENE_ACSL5 @GENE_102177304 @@@<m>ACSL5</m>@@@ gene and its association with body measurement traits in @SPECIES_9925 @@@goats@@@.",
+                "citations": {
+                    "NLM": "Wang A, Wu X, Xu Q, Wang B, Xiao T, Liu Y, Li W. Identification of a novel InDel locus within the ACSL5 gene and its association with body measurement traits in goats. Arch Anim Breed. 2025;68(1):171-181. PMID: 42256738",
+                    "BibTeX": "@article{42256738, title={Identification of a novel InDel locus within the ACSL5 gene and its association with body measurement traits in goats.}, author={Wang A and Wu X and Xu Q and Wang B and Xiao T and Liu Y and Li W}, journal={Arch Anim Breed}, volume={68}, number={1}, pages={171-181}}"
+                }
+            },
+            {
+                "_id": "41887172",
+                "pmid": 41887172,
+                "pmcid": "PMC13052080",
+                "title": "Integrated transcriptomic and metabolomic analysis reveals potential candidate genes and regulatory pathways associated with egg weight in geese",
+                "journal": "Poult Sci",
+                "authors": [
+                    "Cong K",
+                    "Liu Y",
+                    "Wang H",
+                    "Jiang K",
+                    "Yin J",
+                    "Miao X",
+                    "Yang W",
+                    "Xiao X",
+                    "Chen Z",
+                    "Liu S"
+                ],
+                "date": "2026-03-21T00:00:00Z",
+                "doi": "10.1016/j.psj.2026.106838",
+                "meta_date_publication": "2026 Mar 21",
+                "meta_volume": "105",
+                "meta_issue": "6",
+                "meta_pages": "106838",
+                "score": 261.0796,
+                "text_hl": "@GENE_ACSL5 @GENE_101801834 @@@<m>ACSL5</m>@@@ was co-expressed in both the liver and oviduct magnum of Zi geese. ",
+                "citations": {
+                    "NLM": "Cong K, Liu Y, Wang H, Jiang K, Yin J, Miao X, Yang W, Xiao X, Chen Z, Liu S. Integrated transcriptomic and metabolomic analysis reveals potential candidate genes and regulatory pathways associated with egg weight in geese Poult Sci. 2026 Mar 21;105(6):106838. PMID: 41887172",
+                    "BibTeX": "@article{41887172, title={Integrated transcriptomic and metabolomic analysis reveals potential candidate genes and regulatory pathways associated with egg weight in geese}, author={Cong K and Liu Y and Wang H and Jiang K and Yin J and Miao X and Yang W and Xiao X and Chen Z and Liu S}, journal={Poult Sci}, volume={105}, number={6}, pages={106838}}"
+                }
+            },
+            {
+                "_id": "40546938",
+                "pmid": 40546938,
+                "title": "Interferon gamma induced-ACSL5 shapes the lipidome of kidney tubular cells.",
+                "journal": "iScience",
+                "authors": [
+                    "Poindessous V",
+                    "Sampaio JL",
+                    "Bouidghaghen L",
+                    "Nemazanyy I",
+                    "Pallet A",
+                    "Naesens M",
+                    "Vaulet T",
+                    "Anglicheau D",
+                    "Pallet N"
+                ],
+                "date": "2025-05-23T00:00:00Z",
+                "doi": "10.1016/j.isci.2025.112742",
+                "meta_date_publication": "2025 Jun 20",
+                "meta_volume": "28",
+                "meta_issue": "6",
+                "meta_pages": "112742",
+                "score": 259.5459,
+                "text_hl": "@GENE_IFNG @GENE_3458 @@@Interferon gamma@@@ induced-@GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ shapes the lipidome of kidney tubular cells.",
+                "citations": {
+                    "NLM": "Poindessous V, Sampaio JL, Bouidghaghen L, Nemazanyy I, Pallet A, Naesens M, Vaulet T, Anglicheau D, Pallet N. Interferon gamma induced-ACSL5 shapes the lipidome of kidney tubular cells. iScience. 2025 Jun 20;28(6):112742. PMID: 40546938",
+                    "BibTeX": "@article{40546938, title={Interferon gamma induced-ACSL5 shapes the lipidome of kidney tubular cells.}, author={Poindessous V and Sampaio JL and Bouidghaghen L and Nemazanyy I and Pallet A and Naesens M and Vaulet T and Anglicheau D and Pallet N}, journal={iScience}, volume={28}, number={6}, pages={112742}}"
+                }
+            },
+            {
+                "_id": "39355870",
+                "pmid": 39355870,
+                "pmcid": "PMC11791544",
+                "title": "USP29 alleviates the progression of MASLD by stabilizing ACSL5 through K48 deubiquitination",
+                "journal": "Clin Mol Hepatol",
+                "authors": [
+                    "Hu S",
+                    "Wang Z",
+                    "Zhu K",
+                    "Shi H",
+                    "Qin F",
+                    "Zhang T",
+                    "Tian S",
+                    "Ji Y",
+                    "Zhang J",
+                    "Qin J",
+                    "She Z",
+                    "Zhang X",
+                    "Zhang P",
+                    "Li H"
+                ],
+                "date": "2024-10-02T00:00:00Z",
+                "doi": "10.3350/cmh.2024.0478",
+                "meta_date_publication": "2024 Oct 2",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.70877,
+                "text_hl": "@GENE_USP29 @GENE_57663 @@@USP29@@@ interacts with @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ and upregulates @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ expression",
+                "citations": {
+                    "NLM": "Hu S, Wang Z, Zhu K, Shi H, Qin F, Zhang T, Tian S, Ji Y, Zhang J, Qin J, She Z, Zhang X, Zhang P, Li H. USP29 alleviates the progression of MASLD by stabilizing ACSL5 through K48 deubiquitination Clin Mol Hepatol. 2024 Oct 2;():. PMID: 39355870",
+                    "BibTeX": "@article{39355870, title={USP29 alleviates the progression of MASLD by stabilizing ACSL5 through K48 deubiquitination}, author={Hu S and Wang Z and Zhu K and Shi H and Qin F and Zhang T and Tian S and Ji Y and Zhang J and Qin J and She Z and Zhang X and Zhang P and Li H}, journal={Clin Mol Hepatol}}"
+                }
+            },
+            {
+                "_id": "39635431",
+                "pmid": 39635431,
+                "pmcid": "PMC11614592",
+                "title": "Mulberry leaf ameliorate STZ induced diabetic rat by regulating hepatic glycometabolism and fatty acid beta-oxidation",
+                "journal": "Front Pharmacol",
+                "authors": [
+                    "Lv B",
+                    "Liu S",
+                    "Li Y",
+                    "Li Z",
+                    "An Y",
+                    "He C",
+                    "Zhang H",
+                    "Huang Y",
+                    "Fu W",
+                    "Ma Q",
+                    "Zhao B"
+                ],
+                "date": "2024-11-20T00:00:00Z",
+                "doi": "10.3389/fphar.2024.1428604",
+                "meta_date_publication": "2024",
+                "meta_volume": "15",
+                "meta_issue": "",
+                "meta_pages": "1428604",
+                "score": 257.53693,
+                "text_hl": "This was achieved by modulating the @CHEMICAL_Glucose @CHEMICAL_MESH:D005947 @@@glucose@@@-@CHEMICAL_Lipids @CHEMICAL_MESH:D008055 @@@lipid@@@ metabolism and amino-terminal pathways within the liver. @GENE_ACSL5 @GENE_94340 @@@<m>ACSL5</m>@@@, @GENE_DLAT @GENE_81654 @@@Dlat@@@, @GENE_PDHB @GENE_289950 @@@Pdhb@@@, @GENE_G6PC @GENE_25634 @@@G6pc@@@, @GENE_MDH2 @GENE_81829 @@@Mdh2@@@, @GENE_CS @GENE_170587 @@@Cs@@@, and other key enzymes in metabolic pathways regulated by ML may be the core targets of ML treatment for @DISEASE_Diabetes_Mellitus_Type_2 @DISEASE_MESH:D003924 @@@T2D",
+                "citations": {
+                    "NLM": "Lv B, Liu S, Li Y, Li Z, An Y, He C, Zhang H, Huang Y, Fu W, Ma Q, Zhao B. Mulberry leaf ameliorate STZ induced diabetic rat by regulating hepatic glycometabolism and fatty acid beta-oxidation Front Pharmacol. 2024;15():1428604. PMID: 39635431",
+                    "BibTeX": "@article{39635431, title={Mulberry leaf ameliorate STZ induced diabetic rat by regulating hepatic glycometabolism and fatty acid beta-oxidation}, author={Lv B and Liu S and Li Y and Li Z and An Y and He C and Zhang H and Huang Y and Fu W and Ma Q and Zhao B}, journal={Front Pharmacol}, volume={15}, pages={1428604}}"
+                }
+            },
+            {
+                "_id": "36466837",
+                "pmid": 36466837,
+                "pmcid": "PMC9716430",
+                "title": "Identification of fatty acid metabolism-related molecular subtype biomarkers and their correlation with immune checkpoints in cutaneous melanoma",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Xu Y",
+                    "Chen Y",
+                    "Jiang W",
+                    "Yin X",
+                    "Chen D",
+                    "Chi Y",
+                    "Wang Y",
+                    "Zhang J",
+                    "Zhang Q",
+                    "Han Y"
+                ],
+                "date": "2022-11-18T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.967277",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "967277",
+                "score": 255.68152,
+                "text_hl": "(B) Immunofluorescence show that @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@, @GENE_CD1D @GENE_912 @@@CD1D@@@, @GENE_CD74 @GENE_972 @@@CD74@@@, @GENE_IL4I1 @GENE_259307 @@@IL4I1@@@, and @GENE_TBXAS1 @GENE_6916 @@@TBXAS1@@@ are mainly located in the cytosol and nucleoplasm. ",
+                "citations": {
+                    "NLM": "Xu Y, Chen Y, Jiang W, Yin X, Chen D, Chi Y, Wang Y, Zhang J, Zhang Q, Han Y. Identification of fatty acid metabolism-related molecular subtype biomarkers and their correlation with immune checkpoints in cutaneous melanoma Front Immunol. 2022;13():967277. PMID: 36466837",
+                    "BibTeX": "@article{36466837, title={Identification of fatty acid metabolism-related molecular subtype biomarkers and their correlation with immune checkpoints in cutaneous melanoma}, author={Xu Y and Chen Y and Jiang W and Yin X and Chen D and Chi Y and Wang Y and Zhang J and Zhang Q and Han Y}, journal={Front Immunol}, volume={13}, pages={967277}}"
+                }
+            },
+            {
+                "_id": "36880305",
+                "pmid": 36880305,
+                "pmcid": "PMC10160229",
+                "title": "More than just a histone deacetylase: cytoplasmic SIRT6 facilitates fatty acid oxidation through ACSL5 deacetylation",
+                "journal": "Acta Biochim Biophys Sin (Shanghai)",
+                "authors": [
+                    "Li S",
+                    "Yuan Z"
+                ],
+                "date": "2023-03-25T00:00:00Z",
+                "doi": "10.3724/abbs.2023030",
+                "meta_date_publication": "2023 Mar 25",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.1886,
+                "text_hl": "In addition, they showed that hepatic overexpression of either @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@-WT or deacetylated <m>ACSL5</m>-3KR mimic, notably, the protective function of @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ that is missing in hepatic-specific @GENE_SIRT6 @GENE_51548 @@@SIRT6@@@-KO @SPECIES_10090 @@@mice@@@, emphasizing the necessity of deacetylation by @GENE_SIRT6 @GENE_51548 @@@SIRT6@@@ for @GENE_ACSL5 @GENE_51703 @@@<m>ACSL5</m>@@@ activity. ",
+                "citations": {
+                    "NLM": "Li S, Yuan Z. More than just a histone deacetylase: cytoplasmic SIRT6 facilitates fatty acid oxidation through ACSL5 deacetylation Acta Biochim Biophys Sin (Shanghai). 2023 Mar 25;():. PMID: 36880305",
+                    "BibTeX": "@article{36880305, title={More than just a histone deacetylase: cytoplasmic SIRT6 facilitates fatty acid oxidation through ACSL5 deacetylation}, author={Li S and Yuan Z}, journal={Acta Biochim Biophys Sin (Shanghai)}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 62
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "BMC Genomics",
+                        "type": "int",
+                        "value": 40
+                    },
+                    {
+                        "name": "Nat Commun",
+                        "type": "int",
+                        "value": 28
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 1289
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 180
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 170
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 153
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 145
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 124
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 106
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 75
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 51
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 32
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 1299,
+        "total_pages": 130
+    }
+}

@@ -1,0 +1,501 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=celecoxib&page=1",
+    "retrieved_at": "2026-12-08T01:30:43.804144+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33922284",
+                "pmid": 33922284,
+                "pmcid": "PMC8122835",
+                "title": "Celecoxib as a Valuable Adjuvant in Cutaneous Melanoma Treated with Trametinib",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Tudor DV",
+                    "B\u00e2ldea I",
+                    "Olteanu DE",
+                    "Fischer-Fodor E",
+                    "Piroska V",
+                    "Lupu M",
+                    "C\u0103linici T",
+                    "Decea RM",
+                    "Filip GA"
+                ],
+                "date": "2021-04-22T00:00:00Z",
+                "doi": "10.3390/ijms22094387",
+                "meta_date_publication": "2021 Apr 22",
+                "meta_volume": "22",
+                "meta_issue": "9",
+                "meta_pages": "",
+                "score": 260.47455,
+                "text_hl": "In our study, @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ did not impact on cell survival as a single compound. ",
+                "citations": {
+                    "NLM": "Tudor DV, B\u00e2ldea I, Olteanu DE, Fischer-Fodor E, Piroska V, Lupu M, C\u0103linici T, Decea RM, Filip GA. Celecoxib as a Valuable Adjuvant in Cutaneous Melanoma Treated with Trametinib Int J Mol Sci. 2021 Apr 22;22(9):. PMID: 33922284",
+                    "BibTeX": "@article{33922284, title={Celecoxib as a Valuable Adjuvant in Cutaneous Melanoma Treated with Trametinib}, author={Tudor DV and B\u00e2ldea I and Olteanu DE and Fischer-Fodor E and Piroska V and Lupu M and C\u0103linici T and Decea RM and Filip GA}, journal={Int J Mol Sci}, volume={22}, number={9}}"
+                }
+            },
+            {
+                "_id": "34447267",
+                "pmid": 34447267,
+                "pmcid": "PMC8382884",
+                "title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of the Efficacy, Tolerability, and Safety of Celecoxib Oral Solution (ELYXYB) in Acute Treatment of Episodic Migraine with or without Aura",
+                "journal": "J Pain Res",
+                "authors": [
+                    "Lipton RB",
+                    "Munjal S",
+                    "Tepper SJ",
+                    "Iaconangelo C",
+                    "Serrano D"
+                ],
+                "date": "2021-08-19T00:00:00Z",
+                "doi": "10.2147/JPR.S322292",
+                "meta_date_publication": "2021",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "2529-2542",
+                "score": 260.01813,
+                "text_hl": "@SPECIES_9606 @@@Patients@@@ were randomized 1:1 to receive the following: @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ oral solution (120 mg/4.8 mL @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@, liquid formulation with @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ 25 mg/mL) or matching placebo (0 mg/4.8 mL). ",
+                "citations": {
+                    "NLM": "Lipton RB, Munjal S, Tepper SJ, Iaconangelo C, Serrano D. A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of the Efficacy, Tolerability, and Safety of Celecoxib Oral Solution (ELYXYB) in Acute Treatment of Episodic Migraine with or without Aura J Pain Res. 2021;14():2529-2542. PMID: 34447267",
+                    "BibTeX": "@article{34447267, title={A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of the Efficacy, Tolerability, and Safety of Celecoxib Oral Solution (ELYXYB) in Acute Treatment of Episodic Migraine with or without Aura}, author={Lipton RB and Munjal S and Tepper SJ and Iaconangelo C and Serrano D}, journal={J Pain Res}, volume={14}, pages={2529-2542}}"
+                }
+            },
+            {
+                "_id": "42633333",
+                "pmid": 42633333,
+                "title": "Celecoxib: Not So Harmless?",
+                "journal": "Cureus",
+                "authors": [
+                    "Kaba O",
+                    "Chahboun B",
+                    "Idi Chazali M",
+                    "Bkiyar H",
+                    "Housni B"
+                ],
+                "date": "2026-07-23T00:00:00Z",
+                "doi": "10.7759/cureus.113247",
+                "meta_date_publication": "2026 Jul",
+                "meta_volume": "18",
+                "meta_issue": "7",
+                "meta_pages": "e113247",
+                "score": 259.32065,
+                "text_hl": "@CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@: Not So Harmless?",
+                "citations": {
+                    "NLM": "Kaba O, Chahboun B, Idi Chazali M, Bkiyar H, Housni B. Celecoxib: Not So Harmless? Cureus. 2026 Jul;18(7):e113247. PMID: 42633333",
+                    "BibTeX": "@article{42633333, title={Celecoxib: Not So Harmless?}, author={Kaba O and Chahboun B and Idi Chazali M and Bkiyar H and Housni B}, journal={Cureus}, volume={18}, number={7}, pages={e113247}}"
+                }
+            },
+            {
+                "_id": "36408833",
+                "pmid": 36408833,
+                "pmcid": "PMC9704104",
+                "title": "Towards safer anti-inflammatory therapy: synthesis of new thymol-pyrazole hybrids as dual COX-2/5-LOX inhibitors",
+                "journal": "J Enzyme Inhib Med Chem",
+                "authors": [
+                    "El-Miligy MMM",
+                    "Al-Kubeisi AK",
+                    "Bekhit MG",
+                    "El-Zemity SR",
+                    "Nassra RA",
+                    "Hazzaa AA"
+                ],
+                "date": "2023-12-01T00:00:00Z",
+                "doi": "10.1080/14756366.2022.2147164",
+                "meta_date_publication": "2023 Dec",
+                "meta_volume": "38",
+                "meta_issue": "1",
+                "meta_pages": "294-308",
+                "score": 258.7847,
+                "text_hl": "They elicited in vitro dual inhibition of COX-2/5-LOX higher than @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ and @CHEMICAL_Quercetin @CHEMICAL_MESH:D011794 @@@quercetin@@@, in vivo potent anti-@DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ activity higher than @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ and in vivo superior gastrointestinal safety profile (no ulceration) as @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@.",
+                "citations": {
+                    "NLM": "El-Miligy MMM, Al-Kubeisi AK, Bekhit MG, El-Zemity SR, Nassra RA, Hazzaa AA. Towards safer anti-inflammatory therapy: synthesis of new thymol-pyrazole hybrids as dual COX-2/5-LOX inhibitors J Enzyme Inhib Med Chem. 2023 Dec;38(1):294-308. PMID: 36408833",
+                    "BibTeX": "@article{36408833, title={Towards safer anti-inflammatory therapy: synthesis of new thymol-pyrazole hybrids as dual COX-2/5-LOX inhibitors}, author={El-Miligy MMM and Al-Kubeisi AK and Bekhit MG and El-Zemity SR and Nassra RA and Hazzaa AA}, journal={J Enzyme Inhib Med Chem}, volume={38}, number={1}, pages={294-308}}"
+                }
+            },
+            {
+                "_id": "36847164",
+                "pmid": 36847164,
+                "pmcid": "PMC10275282",
+                "title": "Jitteriness/anxiety syndrome caused by coadministration of celecoxib, a selective COX-2 inhibitor, with escitalopram and trazodone in a patient with depression and spondylolisthesis",
+                "journal": "Neuropsychopharmacol Rep",
+                "authors": [
+                    "Shirata T",
+                    "Yano S",
+                    "Noto K",
+                    "Kanno M",
+                    "Suzuki A"
+                ],
+                "date": "2023-02-27T00:00:00Z",
+                "doi": "10.1002/npr2.12325",
+                "meta_date_publication": "2023 Feb 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 258.10107,
+                "text_hl": "@CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@ administration was stopped. Subsequently, her symptoms continued. ",
+                "citations": {
+                    "NLM": "Shirata T, Yano S, Noto K, Kanno M, Suzuki A. Jitteriness/anxiety syndrome caused by coadministration of celecoxib, a selective COX-2 inhibitor, with escitalopram and trazodone in a patient with depression and spondylolisthesis Neuropsychopharmacol Rep. 2023 Feb 27;():. PMID: 36847164",
+                    "BibTeX": "@article{36847164, title={Jitteriness/anxiety syndrome caused by coadministration of celecoxib, a selective COX-2 inhibitor, with escitalopram and trazodone in a patient with depression and spondylolisthesis}, author={Shirata T and Yano S and Noto K and Kanno M and Suzuki A}, journal={Neuropsychopharmacol Rep}}"
+                }
+            },
+            {
+                "_id": "36158469",
+                "pmid": 36158469,
+                "pmcid": "PMC9372844",
+                "title": "Effect of celecoxib on improving depression: A systematic review and meta-analysis",
+                "journal": "World J Clin Cases",
+                "authors": [
+                    "Wang Z",
+                    "Wu Q",
+                    "Wang Q"
+                ],
+                "date": "2022-08-06T00:00:00Z",
+                "doi": "10.12998/wjcc.v10.i22.7872",
+                "meta_date_publication": "2022 Aug 6",
+                "meta_volume": "10",
+                "meta_issue": "22",
+                "meta_pages": "7872-7882",
+                "score": 257.8463,
+                "text_hl": "Retrieval fields included \"@CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@,\" \"@CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celebrex</m>@@@,\" \"@DISEASE_Depressive_Disorder @DISEASE_MESH:D003866 @@@depression@@@\" and so on. ",
+                "citations": {
+                    "NLM": "Wang Z, Wu Q, Wang Q. Effect of celecoxib on improving depression: A systematic review and meta-analysis World J Clin Cases. 2022 Aug 6;10(22):7872-7882. PMID: 36158469",
+                    "BibTeX": "@article{36158469, title={Effect of celecoxib on improving depression: A systematic review and meta-analysis}, author={Wang Z and Wu Q and Wang Q}, journal={World J Clin Cases}, volume={10}, number={22}, pages={7872-7882}}"
+                }
+            },
+            {
+                "_id": "37329440",
+                "pmid": 37329440,
+                "pmcid": "PMC10444713",
+                "title": "Celecoxib Oral Solution and the Benefits of Self-Microemulsifying Drug Delivery Systems (SMEDDS) Technology: A Narrative Review",
+                "journal": "Pain Ther",
+                "authors": [
+                    "Silberstein S",
+                    "Spierings ELH",
+                    "Kunkel T"
+                ],
+                "date": "2023-06-17T00:00:00Z",
+                "doi": "10.1007/s40122-023-00529-7",
+                "meta_date_publication": "2023 Jun 17",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 257.77155,
+                "text_hl": "The Tmax for the @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ oral solution (0.7 h) was much shorter than that of the @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@ capsule (2.5 h). ",
+                "citations": {
+                    "NLM": "Silberstein S, Spierings ELH, Kunkel T. Celecoxib Oral Solution and the Benefits of Self-Microemulsifying Drug Delivery Systems (SMEDDS) Technology: A Narrative Review Pain Ther. 2023 Jun 17;():. PMID: 37329440",
+                    "BibTeX": "@article{37329440, title={Celecoxib Oral Solution and the Benefits of Self-Microemulsifying Drug Delivery Systems (SMEDDS) Technology: A Narrative Review}, author={Silberstein S and Spierings ELH and Kunkel T}, journal={Pain Ther}}"
+                }
+            },
+            {
+                "_id": "36864461",
+                "pmid": 36864461,
+                "pmcid": "PMC9983215",
+                "title": "Low-dose celecoxib-loaded PCL fibers reverse intervertebral disc degeneration by up-regulating CHSY3 expression",
+                "journal": "J Nanobiotechnology",
+                "authors": [
+                    "Wang Y",
+                    "Zheng G",
+                    "Xie X",
+                    "Yu W",
+                    "Wang J",
+                    "Zang F",
+                    "Yang C",
+                    "Xiao Q",
+                    "Zhang R",
+                    "Wei L",
+                    "Wu X",
+                    "Liang L",
+                    "Cao P",
+                    "Xu C",
+                    "Li J",
+                    "Hu B",
+                    "Zhang T",
+                    "Wu J",
+                    "Chen H"
+                ],
+                "date": "2023-03-03T00:00:00Z",
+                "doi": "10.1186/s12951-023-01823-4",
+                "meta_date_publication": "2023 Mar 3",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "76",
+                "score": 257.75845,
+                "text_hl": "Notably, cell viability increased with @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@, most significantly with 2% @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@. ",
+                "citations": {
+                    "NLM": "Wang Y, Zheng G, Xie X, Yu W, Wang J, Zang F, Yang C, Xiao Q, Zhang R, Wei L, Wu X, Liang L, Cao P, Xu C, Li J, Hu B, Zhang T, Wu J, Chen H. Low-dose celecoxib-loaded PCL fibers reverse intervertebral disc degeneration by up-regulating CHSY3 expression J Nanobiotechnology. 2023 Mar 3;21(1):76. PMID: 36864461",
+                    "BibTeX": "@article{36864461, title={Low-dose celecoxib-loaded PCL fibers reverse intervertebral disc degeneration by up-regulating CHSY3 expression}, author={Wang Y and Zheng G and Xie X and Yu W and Wang J and Zang F and Yang C and Xiao Q and Zhang R and Wei L and Wu X and Liang L and Cao P and Xu C and Li J and Hu B and Zhang T and Wu J and Chen H}, journal={J Nanobiotechnology}, volume={21}, number={1}, pages={76}}"
+                }
+            },
+            {
+                "_id": "33447032",
+                "pmid": 33447032,
+                "pmcid": "PMC7802787",
+                "title": "Topical Nano-Vesicular Spanlastics of Celecoxib: Enhanced Anti-Inflammatory Effect and Down-Regulation of TNF-alpha, NF-kB and COX-2 in Complete Freund's Adjuvant-Induced Arthritis Model in Rats",
+                "journal": "Int J Nanomedicine",
+                "authors": [
+                    "Alaaeldin E",
+                    "Abou-Taleb HA",
+                    "Mohamad SA",
+                    "Elrehany M",
+                    "Gaber SS",
+                    "Mansour HF"
+                ],
+                "date": "2021-01-08T00:00:00Z",
+                "doi": "10.2147/IJN.S289828",
+                "meta_date_publication": "2021",
+                "meta_volume": "16",
+                "meta_issue": "",
+                "meta_pages": "133-145",
+                "score": 257.4918,
+                "text_hl": "Chronic Treatment with @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@ Formulations",
+                "citations": {
+                    "NLM": "Alaaeldin E, Abou-Taleb HA, Mohamad SA, Elrehany M, Gaber SS, Mansour HF. Topical Nano-Vesicular Spanlastics of Celecoxib: Enhanced Anti-Inflammatory Effect and Down-Regulation of TNF-alpha, NF-kB and COX-2 in Complete Freund's Adjuvant-Induced Arthritis Model in Rats Int J Nanomedicine. 2021;16():133-145. PMID: 33447032",
+                    "BibTeX": "@article{33447032, title={Topical Nano-Vesicular Spanlastics of Celecoxib: Enhanced Anti-Inflammatory Effect and Down-Regulation of TNF-alpha, NF-kB and COX-2 in Complete Freund's Adjuvant-Induced Arthritis Model in Rats}, author={Alaaeldin E and Abou-Taleb HA and Mohamad SA and Elrehany M and Gaber SS and Mansour HF}, journal={Int J Nanomedicine}, volume={16}, pages={133-145}}"
+                }
+            },
+            {
+                "_id": "37240605",
+                "pmid": 37240605,
+                "pmcid": "PMC10218898",
+                "title": "Celecoxib for Mood Disorders: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+                "journal": "J Clin Med",
+                "authors": [
+                    "G\u0119dek A",
+                    "Szular Z",
+                    "Antosik AZ",
+                    "Mierzejewski P",
+                    "Dominiak M"
+                ],
+                "date": "2023-05-16T00:00:00Z",
+                "doi": "10.3390/jcm12103497",
+                "meta_date_publication": "2023 May 16",
+                "meta_volume": "12",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 257.41794,
+                "text_hl": "Preclinical Studies:Safety of @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@ in Rodents",
+                "citations": {
+                    "NLM": "G\u0119dek A, Szular Z, Antosik AZ, Mierzejewski P, Dominiak M. Celecoxib for Mood Disorders: A Systematic Review and Meta-Analysis of Randomized Controlled Trials J Clin Med. 2023 May 16;12(10):. PMID: 37240605",
+                    "BibTeX": "@article{37240605, title={Celecoxib for Mood Disorders: A Systematic Review and Meta-Analysis of Randomized Controlled Trials}, author={G\u0119dek A and Szular Z and Antosik AZ and Mierzejewski P and Dominiak M}, journal={J Clin Med}, volume={12}, number={10}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 546
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 386
+                    },
+                    {
+                        "name": "Molecules",
+                        "type": "int",
+                        "value": 365
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 334
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 312
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 20757
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 5824
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 986
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 336
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 332
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 2105
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2040
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1961
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1594
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1455
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 1316
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1116
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1003
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 882
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 790
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 746
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 732
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 614
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 552
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 530
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 474
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 450
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 426
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 420
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 416
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 414
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 386
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 350
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 279
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 273
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 158
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 103
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 5
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 21651,
+        "total_pages": 2166
+    }
+}

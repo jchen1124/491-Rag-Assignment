@@ -1,0 +1,430 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=4%27-hydroxywogonin&page=1",
+    "retrieved_at": "2026-12-08T01:30:42.434913+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41137091",
+                "pmid": 41137091,
+                "title": "Construction of anti-tumor immune gene signature for HNSCC and identification of 4'-Hydroxywogonin as a potential immunotherapy combination drug.",
+                "journal": "Cancer Cell Int",
+                "authors": [
+                    "Qiang W",
+                    "Dai Y",
+                    "Wang L",
+                    "Wang J",
+                    "Ge W"
+                ],
+                "date": "2025-10-25T00:00:00Z",
+                "doi": "10.1186/s12935-025-03910-y",
+                "meta_date_publication": "2025 Oct 25",
+                "meta_volume": "25",
+                "meta_issue": "1",
+                "meta_pages": "377",
+                "score": 273.263,
+                "text_hl": "Meanwhile, @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>Hydroxywogonin</m>@@@ may provide a promising clinical treatment strategy.",
+                "citations": {
+                    "NLM": "Qiang W, Dai Y, Wang L, Wang J, Ge W. Construction of anti-tumor immune gene signature for HNSCC and identification of 4'-Hydroxywogonin as a potential immunotherapy combination drug. Cancer Cell Int. 2025 Oct 25;25(1):377. PMID: 41137091",
+                    "BibTeX": "@article{41137091, title={Construction of anti-tumor immune gene signature for HNSCC and identification of 4'-Hydroxywogonin as a potential immunotherapy combination drug.}, author={Qiang W and Dai Y and Wang L and Wang J and Ge W}, journal={Cancer Cell Int}, volume={25}, number={1}, pages={377}}"
+                }
+            },
+            {
+                "_id": "40654434",
+                "pmid": 40654434,
+                "title": "4'-hydroxywogonin inhibits oral squamous cell carcinoma progression by targeting Gas6/Axl signaling axis.",
+                "journal": "J Dent Sci",
+                "authors": [
+                    "Wang TH",
+                    "Chou LF",
+                    "Chen CC",
+                    "Yeh CT",
+                    "Liu YT",
+                    "Chu YD",
+                    "Lin HW",
+                    "Chen KY",
+                    "Yu CC",
+                    "Chen CY"
+                ],
+                "date": "2025-07-01T00:00:00Z",
+                "doi": "10.1016/j.jds.2025.03.012",
+                "meta_date_publication": "2025 Jul",
+                "meta_volume": "20",
+                "meta_issue": "3",
+                "meta_pages": "1639-1647",
+                "score": 269.64096,
+                "text_hl": "@CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@ inhibits @DISEASE_Squamous_Cell_Carcinoma_of_Head_and_Neck @DISEASE_MESH:D000077195 @@@oral squamous cell carcinoma@@@ progression by targeting @GENE_GAS6 @GENE_2621 @@@Gas6@@@/@GENE_AXL @GENE_558 @@@Axl@@@ signaling axis.",
+                "citations": {
+                    "NLM": "Wang TH, Chou LF, Chen CC, Yeh CT, Liu YT, Chu YD, Lin HW, Chen KY, Yu CC, Chen CY. 4'-hydroxywogonin inhibits oral squamous cell carcinoma progression by targeting Gas6/Axl signaling axis. J Dent Sci. 2025 Jul;20(3):1639-1647. PMID: 40654434",
+                    "BibTeX": "@article{40654434, title={4'-hydroxywogonin inhibits oral squamous cell carcinoma progression by targeting Gas6/Axl signaling axis.}, author={Wang TH and Chou LF and Chen CC and Yeh CT and Liu YT and Chu YD and Lin HW and Chen KY and Yu CC and Chen CY}, journal={J Dent Sci}, volume={20}, number={3}, pages={1639-1647}}"
+                }
+            },
+            {
+                "_id": "42949541",
+                "pmid": 42949541,
+                "title": "4'-Hydroxywogonin Attenuates Hepatocellular Carcinoma Progression by Suppressing Gas6/Axl-PI3K/AKT Signaling.",
+                "journal": "Phytother Res",
+                "authors": [
+                    "Chen CY",
+                    "Chen CC",
+                    "Yeh CT",
+                    "Chan CW",
+                    "Chu YD",
+                    "Leu YL",
+                    "Satange RB",
+                    "Chou LF",
+                    "Chuang WY",
+                    "Hsueh C",
+                    "Shieh TM",
+                    "Wang TH"
+                ],
+                "date": "2026-10-28T00:00:00Z",
+                "doi": "10.1002/ptr.70499",
+                "meta_date_publication": "2026 Oct 28",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 267.34253,
+                "text_hl": "Molecular docking predicted a potential interaction between @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@ and @GENE_AXL @GENE_558 @@@Axl@@@, which was supported by thermal shift analysis. ",
+                "citations": {
+                    "NLM": "Chen CY, Chen CC, Yeh CT, Chan CW, Chu YD, Leu YL, Satange RB, Chou LF, Chuang WY, Hsueh C, Shieh TM, Wang TH. 4'-Hydroxywogonin Attenuates Hepatocellular Carcinoma Progression by Suppressing Gas6/Axl-PI3K/AKT Signaling. Phytother Res. 2026 Oct 28;():. PMID: 42949541",
+                    "BibTeX": "@article{42949541, title={4'-Hydroxywogonin Attenuates Hepatocellular Carcinoma Progression by Suppressing Gas6/Axl-PI3K/AKT Signaling.}, author={Chen CY and Chen CC and Yeh CT and Chan CW and Chu YD and Leu YL and Satange RB and Chou LF and Chuang WY and Hsueh C and Shieh TM and Wang TH}, journal={Phytother Res}}"
+                }
+            },
+            {
+                "_id": "34445678",
+                "pmid": 34445678,
+                "pmcid": "PMC8396506",
+                "title": "Simple and Rapid Method for Wogonin Preparation and Its Biotransformation",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Tronina T",
+                    "Mrozowska M",
+                    "Bartma\u0144ska A",
+                    "Pop\u0142o\u0144ski J",
+                    "Sordon S",
+                    "Huszcza E"
+                ],
+                "date": "2021-08-20T00:00:00Z",
+                "doi": "10.3390/ijms22168973",
+                "meta_date_publication": "2021 Aug 20",
+                "meta_volume": "22",
+                "meta_issue": "16",
+                "meta_pages": "",
+                "score": 250.15869,
+                "text_hl": "@CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>Hydroxywogonin</m>@@@ (5,7,4'-Trihydroxy-8-Metoxyflavone) (5)",
+                "citations": {
+                    "NLM": "Tronina T, Mrozowska M, Bartma\u0144ska A, Pop\u0142o\u0144ski J, Sordon S, Huszcza E. Simple and Rapid Method for Wogonin Preparation and Its Biotransformation Int J Mol Sci. 2021 Aug 20;22(16):. PMID: 34445678",
+                    "BibTeX": "@article{34445678, title={Simple and Rapid Method for Wogonin Preparation and Its Biotransformation}, author={Tronina T and Mrozowska M and Bartma\u0144ska A and Pop\u0142o\u0144ski J and Sordon S and Huszcza E}, journal={Int J Mol Sci}, volume={22}, number={16}}"
+                }
+            },
+            {
+                "_id": "36689998",
+                "pmid": 36689998,
+                "title": "Combination of chemical profiling and network pharmacology analysis to investigate the potential mechanism of Li-Zhong-Xiao-Pi granules in the treatment of gastric precancerous lesions.",
+                "journal": "Biomed Chromatogr",
+                "authors": [
+                    "Liu C",
+                    "Chen H",
+                    "Zhang Y",
+                    "Li M",
+                    "Jiang Q",
+                    "Wang Z",
+                    "Yu L",
+                    "Wang Q",
+                    "Pan H",
+                    "Zhuo Y"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.1002/bmc.5589",
+                "meta_date_publication": "2023 Apr",
+                "meta_volume": "37",
+                "meta_issue": "4",
+                "meta_pages": "e5589",
+                "score": 242.78384,
+                "text_hl": "Through the network pharmacological analysis, six chemicals (@CHEMICAL_Quercetin @CHEMICAL_MESH:D011794 @@@quercetin@@@, @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@, @CHEMICAL_sinensetin @CHEMICAL_MESH:C059295 @@@sinensetin@@@, 5, 7, 8, 3', <m>4</m>'-pentamethoxyflavanone, 8-gingerdione and @CHEMICAL_Quercetin @CHEMICAL_MESH:D011794 @@@quercetin@@@) were identified as the active ingredients, and five LZXP targets (@GENE_AKT1 @GENE_207 @@@AKT1@@@, @GENE_CYP1B1 @GENE_1545 @@@CYP1B1@@@, @GENE_PTGS2 @GENE_5743 @@@PTGS2@@@, @GENE_MMP9 @GENE_4318 @@@MMP9@@@ and @GENE_EGFR @GENE_1956 @@@EGFR@@@) were found to be the crucial molecules in the treatment of @DISEASE_Precancerous_Conditions @DISEASE_MESH:D011230 @@@GPL@@@. ",
+                "citations": {
+                    "NLM": "Liu C, Chen H, Zhang Y, Li M, Jiang Q, Wang Z, Yu L, Wang Q, Pan H, Zhuo Y. Combination of chemical profiling and network pharmacology analysis to investigate the potential mechanism of Li-Zhong-Xiao-Pi granules in the treatment of gastric precancerous lesions. Biomed Chromatogr. 2023 Apr;37(4):e5589. PMID: 36689998",
+                    "BibTeX": "@article{36689998, title={Combination of chemical profiling and network pharmacology analysis to investigate the potential mechanism of Li-Zhong-Xiao-Pi granules in the treatment of gastric precancerous lesions.}, author={Liu C and Chen H and Zhang Y and Li M and Jiang Q and Wang Z and Yu L and Wang Q and Pan H and Zhuo Y}, journal={Biomed Chromatogr}, volume={37}, number={4}, pages={e5589}}"
+                }
+            },
+            {
+                "_id": "41731710",
+                "pmid": 41731710,
+                "title": "Chemical investigation, dereplication studies by UHPLC-ESI-HRMSMS/molecular networking, and antiproliferative activity of Symphyopappus cuneatus (Asteraceae).",
+                "journal": "Nat Prod Res",
+                "authors": [
+                    "Cabral MRP",
+                    "Porto C",
+                    "Areas DR",
+                    "Matos MG",
+                    "Baldoqui DC",
+                    "Carmo MRB",
+                    "Foglio MA",
+                    "Cecchetto M",
+                    "Ruiz ALTG",
+                    "Sarragiotto MH"
+                ],
+                "date": "2026-02-23T00:00:00Z",
+                "doi": "10.1080/14786419.2026.2633712",
+                "meta_date_publication": "2026 Feb 23",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "1-7",
+                "score": 241.80353,
+                "text_hl": "The chemical investigation of Symphyopappus cuneatus led to the isolation of a new clerodane-type diterpene, named cuneatin, besides the known @CHEMICAL_Flavonoids @CHEMICAL_MESH:D005419 @@@flavonoids@@@ <m>hydroxywogonin</m>, onopordin, @CHEMICAL_diosmetin @CHEMICAL_MESH:C039602 @@@diosmetin@@@, 5,6-dihydroxy-7,3`,<m>4</m>`-trimethoxy flavone, @CHEMICAL_Apigenin @CHEMICAL_MESH:D047310 @@@apigenin@@@, @CHEMICAL_Luteolin @CHEMICAL_MESH:D047311 @@@luteolin@@@, and quercetin 3-O-glycoside-7-O-ramnoside. ",
+                "citations": {
+                    "NLM": "Cabral MRP, Porto C, Areas DR, Matos MG, Baldoqui DC, Carmo MRB, Foglio MA, Cecchetto M, Ruiz ALTG, Sarragiotto MH. Chemical investigation, dereplication studies by UHPLC-ESI-HRMSMS/molecular networking, and antiproliferative activity of Symphyopappus cuneatus (Asteraceae). Nat Prod Res. 2026 Feb 23;():1-7. PMID: 41731710",
+                    "BibTeX": "@article{41731710, title={Chemical investigation, dereplication studies by UHPLC-ESI-HRMSMS/molecular networking, and antiproliferative activity of Symphyopappus cuneatus (Asteraceae).}, author={Cabral MRP and Porto C and Areas DR and Matos MG and Baldoqui DC and Carmo MRB and Foglio MA and Cecchetto M and Ruiz ALTG and Sarragiotto MH}, journal={Nat Prod Res}, pages={1-7}}"
+                }
+            },
+            {
+                "_id": "40955498",
+                "pmid": 40955498,
+                "title": "Targeted Screening for Active Flavonoids From Medicinal Extracts to Trap Methylglyoxal: Scutellaria barbata Herba as a Case Study.",
+                "journal": "Rapid Commun Mass Spectrom",
+                "authors": [
+                    "Zhang Q",
+                    "Zhang X",
+                    "Jiang Q",
+                    "Li X",
+                    "Jiang M"
+                ],
+                "date": "2025-12-30T00:00:00Z",
+                "doi": "10.1002/rcm.10129",
+                "meta_date_publication": "2025 Dec 30",
+                "meta_volume": "39",
+                "meta_issue": "24",
+                "meta_pages": "e10129",
+                "score": 235.6585,
+                "text_hl": "Among these, @CHEMICAL_Luteolin @CHEMICAL_MESH:D047311 @@@luteolin@@@, @CHEMICAL_Quercetin @CHEMICAL_MESH:D011794 @@@quercetin@@@, @CHEMICAL_naringenin @CHEMICAL_MESH:C005273 @@@naringenin@@@, and @CHEMICAL_Apigenin @CHEMICAL_MESH:D047310 @@@apigenin@@@ were already known @CHEMICAL_Pyruvaldehyde @CHEMICAL_MESH:D011765 @@@MGO@@@-trapping agents, while @CHEMICAL_scutellarein @CHEMICAL_MESH:C458179 @@@scutellarein@@@, @CHEMICAL_hispidulin @CHEMICAL_MESH:C055957 @@@hispidulin@@@, @CHEMICAL_eupafolin @CHEMICAL_MESH:C503624 @@@nepetin@@@, 6-methoxyerythrictyol, 6-methoxynaringenin, and @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@ were newly identified as @CHEMICAL_Pyruvaldehyde @CHEMICAL_MESH:D011765 @@@MGO@@@-trapping agents. ",
+                "citations": {
+                    "NLM": "Zhang Q, Zhang X, Jiang Q, Li X, Jiang M. Targeted Screening for Active Flavonoids From Medicinal Extracts to Trap Methylglyoxal: Scutellaria barbata Herba as a Case Study. Rapid Commun Mass Spectrom. 2025 Dec 30;39(24):e10129. PMID: 40955498",
+                    "BibTeX": "@article{40955498, title={Targeted Screening for Active Flavonoids From Medicinal Extracts to Trap Methylglyoxal: Scutellaria barbata Herba as a Case Study.}, author={Zhang Q and Zhang X and Jiang Q and Li X and Jiang M}, journal={Rapid Commun Mass Spectrom}, volume={39}, number={24}, pages={e10129}}"
+                }
+            },
+            {
+                "_id": "41839298",
+                "pmid": 41839298,
+                "title": "Antimalarial compounds from Solanum nigrum: In vitro antiplasmodial evaluation and network pharmacology-based investigation of host immunomodulatory mechanisms.",
+                "journal": "J Ethnopharmacol",
+                "authors": [
+                    "Tapche Fossouo A",
+                    "Happi GM",
+                    "Tadjong Tcho A",
+                    "Zemnou CT",
+                    "Kemayou GPM",
+                    "Wanlo Mbeck P",
+                    "Ngakam R",
+                    "Zanchi FB",
+                    "Happi EN",
+                    "Wansi JD"
+                ],
+                "date": "2026-03-14T00:00:00Z",
+                "doi": "10.1016/j.jep.2026.121535",
+                "meta_date_publication": "2026 Mar 14",
+                "meta_volume": "364",
+                "meta_issue": "",
+                "meta_pages": "121535",
+                "score": 232.81436,
+                "text_hl": "Among them, @CHEMICAL_Quercetin @CHEMICAL_MESH:D011794 @@@quercetin@@@ and @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@ exhibited the most promising antiplasmodial activities from the most active fraction, with IC50 values in the low micromolar range. ",
+                "citations": {
+                    "NLM": "Tapche Fossouo A, Happi GM, Tadjong Tcho A, Zemnou CT, Kemayou GPM, Wanlo Mbeck P, Ngakam R, Zanchi FB, Happi EN, Wansi JD. Antimalarial compounds from Solanum nigrum: In vitro antiplasmodial evaluation and network pharmacology-based investigation of host immunomodulatory mechanisms. J Ethnopharmacol. 2026 Mar 14;364():121535. PMID: 41839298",
+                    "BibTeX": "@article{41839298, title={Antimalarial compounds from Solanum nigrum: In vitro antiplasmodial evaluation and network pharmacology-based investigation of host immunomodulatory mechanisms.}, author={Tapche Fossouo A and Happi GM and Tadjong Tcho A and Zemnou CT and Kemayou GPM and Wanlo Mbeck P and Ngakam R and Zanchi FB and Happi EN and Wansi JD}, journal={J Ethnopharmacol}, volume={364}, pages={121535}}"
+                }
+            },
+            {
+                "_id": "42348584",
+                "pmid": 42348584,
+                "title": "In silico screening and molecular analyses identify apigenin from Scutellaria barbata as a potent AKT1 inhibitor in breast cancer.",
+                "journal": "PLoS One",
+                "authors": [
+                    "Khan MM",
+                    "Hossain MA",
+                    "Zohora F",
+                    "Sohel M",
+                    "Amin MF",
+                    "Evamoni FZ",
+                    "Hoque MN"
+                ],
+                "date": "2026-06-25T00:00:00Z",
+                "doi": "10.1371/journal.pone.0338874",
+                "meta_date_publication": "2026",
+                "meta_volume": "21",
+                "meta_issue": "6",
+                "meta_pages": "e0338874",
+                "score": 232.81436,
+                "text_hl": "From an initial set of 34 phytocompounds, three @CHEMICAL_Flavonoids @CHEMICAL_MESH:D005419 @@@flavonoids@@@ namely @CHEMICAL_Apigenin @CHEMICAL_MESH:D047310 @@@apigenin@@@, @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@, and @CHEMICAL_hispidulin @CHEMICAL_MESH:C055957 @@@hispidulin@@@ demonstrated favorable drug-likeness, high bioavailability, and low predicted acute oral @DISEASE_Drug_Related_Side_Effects_and_Adverse_Reactions @DISEASE_MESH:D064420 @@@toxicity@@@ (LD50 > 500 mg/kg) profiles. ",
+                "citations": {
+                    "NLM": "Khan MM, Hossain MA, Zohora F, Sohel M, Amin MF, Evamoni FZ, Hoque MN. In silico screening and molecular analyses identify apigenin from Scutellaria barbata as a potent AKT1 inhibitor in breast cancer. PLoS One. 2026;21(6):e0338874. PMID: 42348584",
+                    "BibTeX": "@article{42348584, title={In silico screening and molecular analyses identify apigenin from Scutellaria barbata as a potent AKT1 inhibitor in breast cancer.}, author={Khan MM and Hossain MA and Zohora F and Sohel M and Amin MF and Evamoni FZ and Hoque MN}, journal={PLoS One}, volume={21}, number={6}, pages={e0338874}}"
+                }
+            },
+            {
+                "_id": "41240412",
+                "pmid": 41240412,
+                "title": "Integrated multidimensional technology for optimized extraction, chemometric quantification, and mechanistic evaluation of anti-oral squamous cell carcinoma effects of aglycones from Scutellaria baicalensis Georgi.",
+                "journal": "J Pharm Biomed Anal",
+                "authors": [
+                    "Zhang Y",
+                    "Ge J",
+                    "Wu C",
+                    "Yao J",
+                    "Tian F",
+                    "Jiang M",
+                    "Liu M",
+                    "Zhao J"
+                ],
+                "date": "2026-02-15T00:00:00Z",
+                "doi": "10.1016/j.jpba.2025.117234",
+                "meta_date_publication": "2026 Feb 15",
+                "meta_volume": "269",
+                "meta_issue": "",
+                "meta_pages": "117234",
+                "score": 229.98561,
+                "text_hl": "Moreover, @CHEMICAL_baicalein @CHEMICAL_MESH:C006680 @@@baicalein@@@, @CHEMICAL_4'_hydroxywogonin @CHEMICAL_MESH:C501636 @@@<m>4</m>'-<m>hydroxywogonin</m>@@@, @CHEMICAL_norwogonin @CHEMICAL_MESH:C055505 @@@norwogonin@@@, @CHEMICAL_skullcapflavone_II @CHEMICAL_MESH:C047405 @@@skullcapflavone II@@@, and @CHEMICAL_Luteolin @CHEMICAL_MESH:D047311 @@@luteolin@@@ were identified as core active components that induce apoptosis in @CELLLINE_CVCL:1107 @@@CAL-27@@@ cells by regulating targets including EGFR, BCL-2, and BAX, and modulating the PI3K-AKT signaling pathway, thereby exerting anti-@DISEASE_Squamous_Cell_Carcinoma_of_Head_and_Neck @DISEASE_MESH:D000077195 @@@OSCC@@@ effects. ",
+                "citations": {
+                    "NLM": "Zhang Y, Ge J, Wu C, Yao J, Tian F, Jiang M, Liu M, Zhao J. Integrated multidimensional technology for optimized extraction, chemometric quantification, and mechanistic evaluation of anti-oral squamous cell carcinoma effects of aglycones from Scutellaria baicalensis Georgi. J Pharm Biomed Anal. 2026 Feb 15;269():117234. PMID: 41240412",
+                    "BibTeX": "@article{41240412, title={Integrated multidimensional technology for optimized extraction, chemometric quantification, and mechanistic evaluation of anti-oral squamous cell carcinoma effects of aglycones from Scutellaria baicalensis Georgi.}, author={Zhang Y and Ge J and Wu C and Yao J and Tian F and Jiang M and Liu M and Zhao J}, journal={J Pharm Biomed Anal}, volume={269}, pages={117234}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "J Ethnopharmacol",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "Evid Based Complement Alternat Med",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Front Plant Sci",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Nat Prod Res",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 7
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 48,
+        "total_pages": 5
+    }
+}

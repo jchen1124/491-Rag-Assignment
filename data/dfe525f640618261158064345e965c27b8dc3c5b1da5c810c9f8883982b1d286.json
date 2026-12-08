@@ -1,0 +1,12 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=4%2C15-epoxy-8+beta-hydroxyasterolide+AND+Nacad&page=1",
+    "retrieved_at": "2026-12-08T01:30:51.550118+00:00",
+    "response": {
+        "results": [],
+        "facets": {},
+        "page_size": 10,
+        "current": 1,
+        "count": 0,
+        "total_pages": 0
+    }
+}

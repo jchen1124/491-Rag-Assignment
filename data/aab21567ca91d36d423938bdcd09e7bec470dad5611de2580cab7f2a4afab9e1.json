@@ -1,0 +1,398 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=SIN+AND+BAP1&page=1",
+    "retrieved_at": "2026-12-08T01:30:50.828660+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "37199503",
+                "pmid": 37199503,
+                "pmcid": "PMC10324483",
+                "title": "The crystal structure of the killer fibre erionite from Tuzkoy (Cappadocia, Turkey)",
+                "journal": "IUCrJ",
+                "authors": [
+                    "Giacobbe C",
+                    "Moliterni A",
+                    "Di Giuseppe D",
+                    "Malferrari D",
+                    "Wright JP",
+                    "Mattioli M",
+                    "Ranieri S",
+                    "Giannini C",
+                    "Fornasini L",
+                    "Mugnaioli E",
+                    "Ballirano P",
+                    "Gualtieri AF"
+                ],
+                "date": "2023-07-01T00:00:00Z",
+                "doi": "10.1107/S2052252523003500",
+                "meta_date_publication": "2023 Jul 1",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 205.59734,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Giacobbe C, Moliterni A, Di Giuseppe D, Malferrari D, Wright JP, Mattioli M, Ranieri S, Giannini C, Fornasini L, Mugnaioli E, Ballirano P, Gualtieri AF. The crystal structure of the killer fibre erionite from Tuzkoy (Cappadocia, Turkey) IUCrJ. 2023 Jul 1;():. PMID: 37199503",
+                    "BibTeX": "@article{37199503, title={The crystal structure of the killer fibre erionite from Tuzkoy (Cappadocia, Turkey)}, author={Giacobbe C and Moliterni A and Di Giuseppe D and Malferrari D and Wright JP and Mattioli M and Ranieri S and Giannini C and Fornasini L and Mugnaioli E and Ballirano P and Gualtieri AF}, journal={IUCrJ}}"
+                }
+            },
+            {
+                "_id": "36597635",
+                "pmid": 36597635,
+                "pmcid": "PMC9816609",
+                "title": "Spinal Metastases and the Evolving Role of Molecular Targeted Therapy, Chemotherapy, and Immunotherapy",
+                "journal": "Neurospine",
+                "authors": [
+                    "Fomchenko EI",
+                    "Bayley JC",
+                    "Alvarez-Breckenridge C",
+                    "Rhines LD",
+                    "Tatsui CE"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.14245/ns.2244290.145",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "19",
+                "meta_issue": "4",
+                "meta_pages": "978-993",
+                "score": 203.21849,
+                "text_hl": "Several frameworks and scoring systems are available to aid with decision making while treating @SPECIES_9606 @@@patients@@@ with spinal @DISEASE_Calcinosis_Cutis @DISEASE_MESH:D000092182 @@@metastatic disease@@@, including the NOMS (@DISEASE_Neurologic_Manifestations @DISEASE_MESH:D009461 @@@neurologic@@@, @DISEASE_Cancer_Pain @DISEASE_MESH:D000072716 @@@oncologic@@@, mechanical stability and @DISEASE_Mastocytosis_Systemic @DISEASE_MESH:D034721 @@@systemic disease@@@) framework, Tomita score, <m>SINS</m> (@DISEASE_Spinal_Neoplasms @DISEASE_MESH:D013125 @@@spinal instability neoplastic@@@ score) score, and Tokuhashi score. ",
+                "citations": {
+                    "NLM": "Fomchenko EI, Bayley JC, Alvarez-Breckenridge C, Rhines LD, Tatsui CE. Spinal Metastases and the Evolving Role of Molecular Targeted Therapy, Chemotherapy, and Immunotherapy Neurospine. 2022 Dec;19(4):978-993. PMID: 36597635",
+                    "BibTeX": "@article{36597635, title={Spinal Metastases and the Evolving Role of Molecular Targeted Therapy, Chemotherapy, and Immunotherapy}, author={Fomchenko EI and Bayley JC and Alvarez-Breckenridge C and Rhines LD and Tatsui CE}, journal={Neurospine}, volume={19}, number={4}, pages={978-993}}"
+                }
+            },
+            {
+                "_id": "36673690",
+                "pmid": 36673690,
+                "pmcid": "PMC9858856",
+                "title": "The Italian Experience in the Development of Mesothelioma Registries: A Pathway for Other Countries to Address the Negative Legacy of Asbestos",
+                "journal": "Int J Environ Res Public Health",
+                "authors": [
+                    "Magnani C",
+                    "Mensi C",
+                    "Binazzi A",
+                    "Marsili D",
+                    "Grosso F",
+                    "Ramos-Bonilla JP",
+                    "Ferrante D",
+                    "Migliore E",
+                    "Mirabelli D",
+                    "Terracini B",
+                    "Consonni D",
+                    "Degiovanni D",
+                    "Lia M",
+                    "Cely-Garc\u00eda MF",
+                    "Giraldo M",
+                    "Lysaniuk B",
+                    "Comba P",
+                    "Marinaccio A"
+                ],
+                "date": "2023-01-04T00:00:00Z",
+                "doi": "10.3390/ijerph20020936",
+                "meta_date_publication": "2023 Jan 4",
+                "meta_volume": "20",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 202.98235,
+                "text_hl": "In 2002, the perimeter of the factory was included by law 388/2000 in a government list of environmentally contaminated sites (Siti di Interesse Nazionale, <m>SIN</m>) in Italy.",
+                "citations": {
+                    "NLM": "Magnani C, Mensi C, Binazzi A, Marsili D, Grosso F, Ramos-Bonilla JP, Ferrante D, Migliore E, Mirabelli D, Terracini B, Consonni D, Degiovanni D, Lia M, Cely-Garc\u00eda MF, Giraldo M, Lysaniuk B, Comba P, Marinaccio A. The Italian Experience in the Development of Mesothelioma Registries: A Pathway for Other Countries to Address the Negative Legacy of Asbestos Int J Environ Res Public Health. 2023 Jan 4;20(2):. PMID: 36673690",
+                    "BibTeX": "@article{36673690, title={The Italian Experience in the Development of Mesothelioma Registries: A Pathway for Other Countries to Address the Negative Legacy of Asbestos}, author={Magnani C and Mensi C and Binazzi A and Marsili D and Grosso F and Ramos-Bonilla JP and Ferrante D and Migliore E and Mirabelli D and Terracini B and Consonni D and Degiovanni D and Lia M and Cely-Garc\u00eda MF and Giraldo M and Lysaniuk B and Comba P and Marinaccio A}, journal={Int J Environ Res Public Health}, volume={20}, number={2}}"
+                }
+            },
+            {
+                "_id": "33934696",
+                "pmid": 33934696,
+                "pmcid": "PMC8091749",
+                "title": "Comprehensive analysis of prognostic value and immune infiltration of kindlin family members in non-small cell lung cancer",
+                "journal": "BMC Med Genomics",
+                "authors": [
+                    "Su X",
+                    "Liu N",
+                    "Wu W",
+                    "Zhu Z",
+                    "Xu Y",
+                    "He F",
+                    "Chen X",
+                    "Zeng Y"
+                ],
+                "date": "2021-05-02T00:00:00Z",
+                "doi": "10.1186/s12920-021-00967-2",
+                "meta_date_publication": "2021 May 2",
+                "meta_volume": "14",
+                "meta_issue": "1",
+                "meta_pages": "119",
+                "score": 202.58617,
+                "text_hl": "It was reported that @GENE_FERMT1 @GENE_55612 @@@FERMT1@@@ was overexpressed in @DISEASE_Carcinoma_Non_Small_Cell_Lung @DISEASE_MESH:D002289 @@@NSCLC@@@ and inhibited @DISEASE_Neoplasms @DISEASE_MESH:D009369 @@@tumor@@@ epithelial-mesenchymal transition, growth and invasion. Adversely, <m>Sin</m> et al. reported that @GENE_FERMT1 @GENE_55612 @@@FERMT1@@@ expression was related to a poor prognosis in @DISEASE_Hereditary_Breast_and_Ovarian_Cancer_Syndrome @DISEASE_MESH:D061325 @@@lung and breast adenocarcinoma@@@, and @GENE_FERMT1 @GENE_55612 @@@FERMT1@@@ may be a strategy for inhibiting @DISEASE_Neoplasm_Metastasis @DISEASE_MESH:D009362 @@@metastasis@@@. ",
+                "citations": {
+                    "NLM": "Su X, Liu N, Wu W, Zhu Z, Xu Y, He F, Chen X, Zeng Y. Comprehensive analysis of prognostic value and immune infiltration of kindlin family members in non-small cell lung cancer BMC Med Genomics. 2021 May 2;14(1):119. PMID: 33934696",
+                    "BibTeX": "@article{33934696, title={Comprehensive analysis of prognostic value and immune infiltration of kindlin family members in non-small cell lung cancer}, author={Su X and Liu N and Wu W and Zhu Z and Xu Y and He F and Chen X and Zeng Y}, journal={BMC Med Genomics}, volume={14}, number={1}, pages={119}}"
+                }
+            },
+            {
+                "_id": "34386422",
+                "pmid": 34386422,
+                "pmcid": "PMC8353320",
+                "title": "Carbon Nanotubes: A Summary of Beneficial and Dangerous Aspects of an Increasingly Popular Group of Nanomaterials",
+                "journal": "Front Oncol",
+                "authors": [
+                    "Zhang C",
+                    "Wu L",
+                    "de Perrot M",
+                    "Zhao X"
+                ],
+                "date": "2021-07-27T00:00:00Z",
+                "doi": "10.3389/fonc.2021.693814",
+                "meta_date_publication": "2021",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "693814",
+                "score": 202.2123,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Zhang C, Wu L, de Perrot M, Zhao X. Carbon Nanotubes: A Summary of Beneficial and Dangerous Aspects of an Increasingly Popular Group of Nanomaterials Front Oncol. 2021;11():693814. PMID: 34386422",
+                    "BibTeX": "@article{34386422, title={Carbon Nanotubes: A Summary of Beneficial and Dangerous Aspects of an Increasingly Popular Group of Nanomaterials}, author={Zhang C and Wu L and de Perrot M and Zhao X}, journal={Front Oncol}, volume={11}, pages={693814}}"
+                }
+            },
+            {
+                "_id": "39811092",
+                "pmid": 39811092,
+                "pmcid": "PMC11729483",
+                "title": "Calcium-binding site in AA10 LPMO from Vibrio cholerae suggests modulating effects during environmental survival and infection",
+                "journal": "QRB Discov",
+                "authors": [
+                    "Montserrat-Canals M",
+                    "Bjerregaard-Andersen K",
+                    "S\u00f8rensen HV",
+                    "Kommedal E",
+                    "Cordara G",
+                    "Vaaje-Kolstad G",
+                    "Krengel U"
+                ],
+                "date": "2024-12-26T00:00:00Z",
+                "doi": "10.1017/qrd.2024.14",
+                "meta_date_publication": "2024",
+                "meta_volume": "5",
+                "meta_issue": "",
+                "meta_pages": "e12",
+                "score": 202.18861,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Montserrat-Canals M, Bjerregaard-Andersen K, S\u00f8rensen HV, Kommedal E, Cordara G, Vaaje-Kolstad G, Krengel U. Calcium-binding site in AA10 LPMO from Vibrio cholerae suggests modulating effects during environmental survival and infection QRB Discov. 2024;5():e12. PMID: 39811092",
+                    "BibTeX": "@article{39811092, title={Calcium-binding site in AA10 LPMO from Vibrio cholerae suggests modulating effects during environmental survival and infection}, author={Montserrat-Canals M and Bjerregaard-Andersen K and S\u00f8rensen HV and Kommedal E and Cordara G and Vaaje-Kolstad G and Krengel U}, journal={QRB Discov}, volume={5}, pages={e12}}"
+                }
+            },
+            {
+                "_id": "25210967",
+                "pmid": 25210967,
+                "pmcid": "PMC4201175",
+                "title": "Overview of the biochemical and genetic processes in malignant mesothelioma* ",
+                "journal": "J Bras Pneumol",
+                "authors": [
+                    "Assis LV",
+                    "Isoldi MC"
+                ],
+                "date": "2014-07-01T00:00:00Z",
+                "doi": "10.1590/s1806-37132014000400012",
+                "meta_date_publication": "2014 Jul-Aug",
+                "meta_volume": "40",
+                "meta_issue": "4",
+                "meta_pages": "429-42",
+                "score": 34.37446,
+                "text_hl": "...<m>BAP1</m>",
+                "citations": {
+                    "NLM": "Assis LV, Isoldi MC. Overview of the biochemical and genetic processes in malignant mesothelioma*  J Bras Pneumol. 2014 Jul-Aug;40(4):429-42. PMID: 25210967",
+                    "BibTeX": "@article{25210967, title={Overview of the biochemical and genetic processes in malignant mesothelioma* }, author={Assis LV and Isoldi MC}, journal={J Bras Pneumol}, volume={40}, number={4}, pages={429-42}}"
+                }
+            },
+            {
+                "_id": "27439459",
+                "pmid": 27439459,
+                "pmcid": "PMC4955218",
+                "title": "Cold regulation of plastid ascorbate peroxidases serves as a priming hub controlling ROS signaling in Arabidopsis thaliana",
+                "journal": "BMC Plant Biol",
+                "authors": [
+                    "van Buer J",
+                    "Cvetkovic J",
+                    "Baier M"
+                ],
+                "date": "2016-07-20T00:00:00Z",
+                "doi": "10.1186/s12870-016-0856-7",
+                "meta_date_publication": "2016 Jul 20",
+                "meta_volume": "16",
+                "meta_issue": "1",
+                "meta_pages": "163",
+                "score": 32.310925,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "van Buer J, Cvetkovic J, Baier M. Cold regulation of plastid ascorbate peroxidases serves as a priming hub controlling ROS signaling in Arabidopsis thaliana BMC Plant Biol. 2016 Jul 20;16(1):163. PMID: 27439459",
+                    "BibTeX": "@article{27439459, title={Cold regulation of plastid ascorbate peroxidases serves as a priming hub controlling ROS signaling in Arabidopsis thaliana}, author={van Buer J and Cvetkovic J and Baier M}, journal={BMC Plant Biol}, volume={16}, number={1}, pages={163}}"
+                }
+            },
+            {
+                "_id": "30111295",
+                "pmid": 30111295,
+                "pmcid": "PMC6094911",
+                "title": "First case report of malignant peritoneal mesothelioma and oral verrucous carcinoma in a patient with a germline PTEN mutation: a combination of extremely rare diseases with probable further implications",
+                "journal": "BMC Med Genet",
+                "authors": [
+                    "L\u00f6ffler MW",
+                    "Steinhilber J",
+                    "Hilke FJ",
+                    "Haen SP",
+                    "B\u00f6sm\u00fcller H",
+                    "Montes-Mojarro IA",
+                    "Bonzheim I",
+                    "St\u00e4bler A",
+                    "Faust U",
+                    "Grasshoff U",
+                    "K\u00f6nigsrainer I",
+                    "Rammensee HG",
+                    "Kanz L",
+                    "K\u00f6nigsrainer A",
+                    "Beckert S",
+                    "Riess O",
+                    "Schroeder C"
+                ],
+                "date": "2018-08-15T00:00:00Z",
+                "doi": "10.1186/s12881-018-0651-4",
+                "meta_date_publication": "2018 Aug 15",
+                "meta_volume": "19",
+                "meta_issue": "1",
+                "meta_pages": "144",
+                "score": 7.457979,
+                "text_hl": "...<m>SIN</m>",
+                "citations": {
+                    "NLM": "L\u00f6ffler MW, Steinhilber J, Hilke FJ, Haen SP, B\u00f6sm\u00fcller H, Montes-Mojarro IA, Bonzheim I, St\u00e4bler A, Faust U, Grasshoff U, K\u00f6nigsrainer I, Rammensee HG, Kanz L, K\u00f6nigsrainer A, Beckert S, Riess O, Schroeder C. First case report of malignant peritoneal mesothelioma and oral verrucous carcinoma in a patient with a germline PTEN mutation: a combination of extremely rare diseases with probable further implications BMC Med Genet. 2018 Aug 15;19(1):144. PMID: 30111295",
+                    "BibTeX": "@article{30111295, title={First case report of malignant peritoneal mesothelioma and oral verrucous carcinoma in a patient with a germline PTEN mutation: a combination of extremely rare diseases with probable further implications}, author={L\u00f6ffler MW and Steinhilber J and Hilke FJ and Haen SP and B\u00f6sm\u00fcller H and Montes-Mojarro IA and Bonzheim I and St\u00e4bler A and Faust U and Grasshoff U and K\u00f6nigsrainer I and Rammensee HG and Kanz L and K\u00f6nigsrainer A and Beckert S and Riess O and Schroeder C}, journal={BMC Med Genet}, volume={19}, number={1}, pages={144}}"
+                }
+            },
+            {
+                "_id": "28285878",
+                "pmid": 28285878,
+                "pmcid": "PMC5390099",
+                "title": "Stem Cell Factor-Based Identification and Functional Properties of In Vitro-Selected Subpopulations of Malignant Mesothelioma Cells",
+                "journal": "Stem Cell Reports",
+                "authors": [
+                    "Blum W",
+                    "Pecze L",
+                    "Felley-Bosco E",
+                    "Wu L",
+                    "de Perrot M",
+                    "Schwaller B"
+                ],
+                "date": "2017-04-11T00:00:00Z",
+                "doi": "10.1016/j.stemcr.2017.02.005",
+                "meta_date_publication": "2017 Apr 11",
+                "meta_volume": "8",
+                "meta_issue": "4",
+                "meta_pages": "1005-1017",
+                "score": 2.8697696,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Blum W, Pecze L, Felley-Bosco E, Wu L, de Perrot M, Schwaller B. Stem Cell Factor-Based Identification and Functional Properties of In Vitro-Selected Subpopulations of Malignant Mesothelioma Cells Stem Cell Reports. 2017 Apr 11;8(4):1005-1017. PMID: 28285878",
+                    "BibTeX": "@article{28285878, title={Stem Cell Factor-Based Identification and Functional Properties of In Vitro-Selected Subpopulations of Malignant Mesothelioma Cells}, author={Blum W and Pecze L and Felley-Bosco E and Wu L and de Perrot M and Schwaller B}, journal={Stem Cell Reports}, volume={8}, number={4}, pages={1005-1017}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "BMC Med Genet",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "BMC Med Genomics",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "BMC Plant Biol",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Eur J Hum Genet",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 11,
+        "total_pages": 2
+    }
+}

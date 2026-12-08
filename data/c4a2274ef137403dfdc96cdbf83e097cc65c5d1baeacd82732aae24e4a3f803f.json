@@ -1,0 +1,609 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=IL-17&page=1",
+    "retrieved_at": "2026-12-08T01:30:53.746062+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38322537",
+                "pmid": 38322537,
+                "pmcid": "PMC10839503",
+                "title": "IL-17                        ",
+                "journal": "Sichuan Da Xue Xue Bao Yi Xue Ban",
+                "authors": [
+                    "Yong S",
+                    "Guo Y",
+                    "Chen X",
+                    "Xu Y",
+                    "Hu Y"
+                ],
+                "date": "2024-01-20T00:00:00Z",
+                "doi": "10.12182/20240160208",
+                "meta_date_publication": "2024 Jan 20",
+                "meta_volume": "55",
+                "meta_issue": "1",
+                "meta_pages": "118-124",
+                "score": 282.9438,
+                "text_hl": "@GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@                        ",
+                "citations": {
+                    "NLM": "Yong S, Guo Y, Chen X, Xu Y, Hu Y. IL-17                         Sichuan Da Xue Xue Bao Yi Xue Ban. 2024 Jan 20;55(1):118-124. PMID: 38322537",
+                    "BibTeX": "@article{38322537, title={IL-17                        }, author={Yong S and Guo Y and Chen X and Xu Y and Hu Y}, journal={Sichuan Da Xue Xue Bao Yi Xue Ban}, volume={55}, number={1}, pages={118-124}}"
+                }
+            },
+            {
+                "_id": "35790881",
+                "pmid": 35790881,
+                "pmcid": "PMC9255545",
+                "title": "IL-17 and IL-17-producing cells in protection versus pathology",
+                "journal": "Nat Rev Immunol",
+                "authors": [
+                    "Mills KHG"
+                ],
+                "date": "2023-01-01T00:00:00Z",
+                "doi": "10.1038/s41577-022-00746-9",
+                "meta_date_publication": "2023 Jan",
+                "meta_volume": "23",
+                "meta_issue": "1",
+                "meta_pages": "38-54",
+                "score": 281.56842,
+                "text_hl": "@GENE_IL17A @GENE_449530 @@@<m>IL</m>-<m>17</m>@@@ and @GENE_IL17A @GENE_449530 @@@<m>IL</m>-<m>17</m>@@@-producing cells in protection versus pathology",
+                "citations": {
+                    "NLM": "Mills KHG. IL-17 and IL-17-producing cells in protection versus pathology Nat Rev Immunol. 2023 Jan;23(1):38-54. PMID: 35790881",
+                    "BibTeX": "@article{35790881, title={IL-17 and IL-17-producing cells in protection versus pathology}, author={Mills KHG}, journal={Nat Rev Immunol}, volume={23}, number={1}, pages={38-54}}"
+                }
+            },
+            {
+                "_id": "39190390",
+                "pmid": 39190390,
+                "title": "\"Matters Arising\" on a Recent Biologic (Ab-IPL-IL-17 ) for IL-17-Mediated Diseases.",
+                "journal": "Discov Med",
+                "authors": [
+                    "Saviano A",
+                    "Mansour AA",
+                    "Grieco P",
+                    "Iqbal AJ",
+                    "Maione F"
+                ],
+                "date": "2024-08-01T00:00:00Z",
+                "doi": "10.24976/Discov.Med.202436187.161",
+                "meta_date_publication": "2024 Aug",
+                "meta_volume": "36",
+                "meta_issue": "187",
+                "meta_pages": "1758-1760",
+                "score": 279.75455,
+                "text_hl": "\"Matters Arising\" on a Recent Biologic (Ab-IPL-@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ ) for <m>IL</m>-<m>17</m>-Mediated Diseases.",
+                "citations": {
+                    "NLM": "Saviano A, Mansour AA, Grieco P, Iqbal AJ, Maione F. \"Matters Arising\" on a Recent Biologic (Ab-IPL-IL-17 ) for IL-17-Mediated Diseases. Discov Med. 2024 Aug;36(187):1758-1760. PMID: 39190390",
+                    "BibTeX": "@article{39190390, title={\"Matters Arising\" on a Recent Biologic (Ab-IPL-IL-17 ) for IL-17-Mediated Diseases.}, author={Saviano A and Mansour AA and Grieco P and Iqbal AJ and Maione F}, journal={Discov Med}, volume={36}, number={187}, pages={1758-1760}}"
+                }
+            },
+            {
+                "_id": "36260993",
+                "pmid": 36260993,
+                "pmcid": "PMC9637376",
+                "title": "IL-17-induced dimerization of IL-17RA drives the formation of the IL-17 signalosome to potentiate signaling",
+                "journal": "Cell Rep",
+                "authors": [
+                    "Goepfert A",
+                    "Barske C",
+                    "Lehmann S",
+                    "Wirth E",
+                    "Willemsen J",
+                    "Gudjonsson JE",
+                    "Ward NL",
+                    "Sarkar MK",
+                    "Hemmig R",
+                    "Kolbinger F",
+                    "Rondeau JM"
+                ],
+                "date": "2022-10-18T00:00:00Z",
+                "doi": "10.1016/j.celrep.2022.111489",
+                "meta_date_publication": "2022 Oct 18",
+                "meta_volume": "41",
+                "meta_issue": "3",
+                "meta_pages": "111489",
+                "score": 278.23373,
+                "text_hl": "@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@-induced dimerization of @GENE_IL17RA @GENE_23765 @@@<m>IL</m>-17RA@@@ drives the formation of the @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ signalosome to potentiate signaling",
+                "citations": {
+                    "NLM": "Goepfert A, Barske C, Lehmann S, Wirth E, Willemsen J, Gudjonsson JE, Ward NL, Sarkar MK, Hemmig R, Kolbinger F, Rondeau JM. IL-17-induced dimerization of IL-17RA drives the formation of the IL-17 signalosome to potentiate signaling Cell Rep. 2022 Oct 18;41(3):111489. PMID: 36260993",
+                    "BibTeX": "@article{36260993, title={IL-17-induced dimerization of IL-17RA drives the formation of the IL-17 signalosome to potentiate signaling}, author={Goepfert A and Barske C and Lehmann S and Wirth E and Willemsen J and Gudjonsson JE and Ward NL and Sarkar MK and Hemmig R and Kolbinger F and Rondeau JM}, journal={Cell Rep}, volume={41}, number={3}, pages={111489}}"
+                }
+            },
+            {
+                "_id": "37580108",
+                "pmid": 37580108,
+                "pmcid": "PMC10579190",
+                "title": "New biologic (Ab-IPL-IL-17) for IL-17-mediated diseases: identification of the bioactive sequence (nIL-17) for IL-17A/F function",
+                "journal": "Ann Rheum Dis",
+                "authors": [
+                    "Saviano A",
+                    "Manosour AA",
+                    "Raucci F",
+                    "Merlino F",
+                    "Marigliano N",
+                    "Schettino A",
+                    "Wahid M",
+                    "Begum J",
+                    "Filer A",
+                    "Manning JE",
+                    "Casillo GM",
+                    "Piccolo M",
+                    "Ferraro MG",
+                    "Marzano S",
+                    "Russomanno P",
+                    "Bellavita R",
+                    "Irace C",
+                    "Amato J",
+                    "Alfaifi M",
+                    "Rimmer P",
+                    "Iqbal T",
+                    "Pieretti S",
+                    "Vellecco V",
+                    "Caso F",
+                    "Costa L",
+                    "Giacomelli R",
+                    "Scarpa R",
+                    "Cirino G",
+                    "Bucci M",
+                    "McGettrick HM",
+                    "Grieco P",
+                    "Iqbal AJ",
+                    "Maione F"
+                ],
+                "date": "2023-08-14T00:00:00Z",
+                "doi": "10.1136/ard-2023-224479",
+                "meta_date_publication": "2023 Aug 14",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 277.62442,
+                "text_hl": "New biologic (Ab-@GENE_PHLDA2 @GENE_7262 @@@IPL@@@-@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@) for @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@-mediated diseases: identification of the bioactive sequence (nIL-<m>17</m>) for <m>IL</m>-17A/F function",
+                "citations": {
+                    "NLM": "Saviano A, Manosour AA, Raucci F, Merlino F, Marigliano N, Schettino A, Wahid M, Begum J, Filer A, Manning JE, Casillo GM, Piccolo M, Ferraro MG, Marzano S, Russomanno P, Bellavita R, Irace C, Amato J, Alfaifi M, Rimmer P, Iqbal T, Pieretti S, Vellecco V, Caso F, Costa L, Giacomelli R, Scarpa R, Cirino G, Bucci M, McGettrick HM, Grieco P, Iqbal AJ, Maione F. New biologic (Ab-IPL-IL-17) for IL-17-mediated diseases: identification of the bioactive sequence (nIL-17) for IL-17A/F function Ann Rheum Dis. 2023 Aug 14;():. PMID: 37580108",
+                    "BibTeX": "@article{37580108, title={New biologic (Ab-IPL-IL-17) for IL-17-mediated diseases: identification of the bioactive sequence (nIL-17) for IL-17A/F function}, author={Saviano A and Manosour AA and Raucci F and Merlino F and Marigliano N and Schettino A and Wahid M and Begum J and Filer A and Manning JE and Casillo GM and Piccolo M and Ferraro MG and Marzano S and Russomanno P and Bellavita R and Irace C and Amato J and Alfaifi M and Rimmer P and Iqbal T and Pieretti S and Vellecco V and Caso F and Costa L and Giacomelli R and Scarpa R and Cirino G and Bucci M and McGettrick HM and Grieco P and Iqbal AJ and Maione F}, journal={Ann Rheum Dis}}"
+                }
+            },
+            {
+                "_id": "36701075",
+                "pmid": 36701075,
+                "title": "Associations of IL-17 and IL-17 receptor polymorphisms with Behcet's disease in Denizli Province of Turkey.",
+                "journal": "Immunol Res",
+                "authors": [
+                    "Ar\u0131kan S",
+                    "\u00d6zt\u00fcrk O",
+                    "Duygulu \u015e",
+                    "Atalay E\u00d6",
+                    "Atalay A"
+                ],
+                "date": "2023-01-26T00:00:00Z",
+                "doi": "10.1007/s12026-023-09363-7",
+                "meta_date_publication": "2023 Jan 26",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 276.5791,
+                "text_hl": "Associations of @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ and <m>IL</m>-<m>17</m> receptor polymorphisms with @DISEASE_Behcet_Syndrome @DISEASE_MESH:D001528 @@@Behcet's disease@@@ in Denizli Province of Turkey.",
+                "citations": {
+                    "NLM": "Ar\u0131kan S, \u00d6zt\u00fcrk O, Duygulu \u015e, Atalay E\u00d6, Atalay A. Associations of IL-17 and IL-17 receptor polymorphisms with Behcet's disease in Denizli Province of Turkey. Immunol Res. 2023 Jan 26;():. PMID: 36701075",
+                    "BibTeX": "@article{36701075, title={Associations of IL-17 and IL-17 receptor polymorphisms with Behcet's disease in Denizli Province of Turkey.}, author={Ar\u0131kan S and \u00d6zt\u00fcrk O and Duygulu \u015e and Atalay E\u00d6 and Atalay A}, journal={Immunol Res}}"
+                }
+            },
+            {
+                "_id": "36736299",
+                "pmid": 36736299,
+                "title": "When IL-17 gets on your nerves.",
+                "journal": "Cell",
+                "authors": [
+                    "Iliev ID",
+                    "Lin WY",
+                    "Gaffen SL"
+                ],
+                "date": "2023-02-02T00:00:00Z",
+                "doi": "10.1016/j.cell.2022.12.048",
+                "meta_date_publication": "2023 Feb 2",
+                "meta_volume": "186",
+                "meta_issue": "3",
+                "meta_pages": "466-468",
+                "score": 276.13522,
+                "text_hl": "When @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ gets on your nerves.",
+                "citations": {
+                    "NLM": "Iliev ID, Lin WY, Gaffen SL. When IL-17 gets on your nerves. Cell. 2023 Feb 2;186(3):466-468. PMID: 36736299",
+                    "BibTeX": "@article{36736299, title={When IL-17 gets on your nerves.}, author={Iliev ID and Lin WY and Gaffen SL}, journal={Cell}, volume={186}, number={3}, pages={466-468}}"
+                }
+            },
+            {
+                "_id": "38455465",
+                "pmid": 38455465,
+                "pmcid": "PMC10917578",
+                "title": "IL-17 and IL-21: Their Immunobiology and Therapeutic Potentials",
+                "journal": "Immune Netw",
+                "authors": [
+                    "Koh CH",
+                    "Kim BS",
+                    "Kang CY",
+                    "Chung Y",
+                    "Seo H"
+                ],
+                "date": "2024-01-19T00:00:00Z",
+                "doi": "10.4110/in.2024.24.e2",
+                "meta_date_publication": "2024 Feb",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "e2",
+                "score": 273.78873,
+                "text_hl": "@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ and @GENE_IL21 @GENE_59067 @@@<m>IL</m>-21@@@: Their Immunobiology and Therapeutic Potentials",
+                "citations": {
+                    "NLM": "Koh CH, Kim BS, Kang CY, Chung Y, Seo H. IL-17 and IL-21: Their Immunobiology and Therapeutic Potentials Immune Netw. 2024 Feb;24(1):e2. PMID: 38455465",
+                    "BibTeX": "@article{38455465, title={IL-17 and IL-21: Their Immunobiology and Therapeutic Potentials}, author={Koh CH and Kim BS and Kang CY and Chung Y and Seo H}, journal={Immune Netw}, volume={24}, number={1}, pages={e2}}"
+                }
+            },
+            {
+                "_id": "33757802",
+                "pmid": 33757802,
+                "title": "Genome-wide identification of interleukin-17 (IL-17) / interleukin-17 receptor (IL- 17R) in turbot (Scophthalmus maximus) and expression pattern analysis after Vibrio anguillarum infection.",
+                "journal": "Dev Comp Immunol",
+                "authors": [
+                    "Xue T",
+                    "Liu Y",
+                    "Cao M",
+                    "Zhang X",
+                    "Fu Q",
+                    "Yang N",
+                    "Li C"
+                ],
+                "date": "2021-08-01T00:00:00Z",
+                "doi": "10.1016/j.dci.2021.104070",
+                "meta_date_publication": "2021 Aug",
+                "meta_volume": "121",
+                "meta_issue": "",
+                "meta_pages": "104070",
+                "score": 273.67615,
+                "text_hl": "<m>IL</m>-<m>17</m> usually activates downstream immune signaling pathway by binding to heterodimeric or homodimeric complex formed by <m>IL</m>-<m>17</m> receptors (<m>IL</m>-17R). ",
+                "citations": {
+                    "NLM": "Xue T, Liu Y, Cao M, Zhang X, Fu Q, Yang N, Li C. Genome-wide identification of interleukin-17 (IL-17) / interleukin-17 receptor (IL- 17R) in turbot (Scophthalmus maximus) and expression pattern analysis after Vibrio anguillarum infection. Dev Comp Immunol. 2021 Aug;121():104070. PMID: 33757802",
+                    "BibTeX": "@article{33757802, title={Genome-wide identification of interleukin-17 (IL-17) / interleukin-17 receptor (IL- 17R) in turbot (Scophthalmus maximus) and expression pattern analysis after Vibrio anguillarum infection.}, author={Xue T and Liu Y and Cao M and Zhang X and Fu Q and Yang N and Li C}, journal={Dev Comp Immunol}, volume={121}, pages={104070}}"
+                }
+            },
+            {
+                "_id": "35062060",
+                "pmid": 35062060,
+                "title": "Expression and activity of IL-17 receptor subunits in human cutaneous cells as targets for anti-IL-17 therapeutic antibodies.",
+                "journal": "Biomed Pharmacother",
+                "authors": [
+                    "Wohlrab J",
+                    "Gerloff D",
+                    "Gebhardt K"
+                ],
+                "date": "2022-02-01T00:00:00Z",
+                "doi": "10.1016/j.biopha.2021.112569",
+                "meta_date_publication": "2022 Feb",
+                "meta_volume": "146",
+                "meta_issue": "",
+                "meta_pages": "112569",
+                "score": 273.55084,
+                "text_hl": "Expression and activity of <m>IL</m>-<m>17</m> receptor subunits in @SPECIES_9606 @@@human@@@ cutaneous cells as targets for anti-@GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ therapeutic antibodies.",
+                "citations": {
+                    "NLM": "Wohlrab J, Gerloff D, Gebhardt K. Expression and activity of IL-17 receptor subunits in human cutaneous cells as targets for anti-IL-17 therapeutic antibodies. Biomed Pharmacother. 2022 Feb;146():112569. PMID: 35062060",
+                    "BibTeX": "@article{35062060, title={Expression and activity of IL-17 receptor subunits in human cutaneous cells as targets for anti-IL-17 therapeutic antibodies.}, author={Wohlrab J and Gerloff D and Gebhardt K}, journal={Biomed Pharmacother}, volume={146}, pages={112569}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 22750
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 14760
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 14653
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 13130
+                    },
+                    {
+                        "name": "J Clin Med",
+                        "type": "int",
+                        "value": 5103
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 453469
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 76282
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 9162
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 5788
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 3556
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 59322
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 54388
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 52651
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 40954
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 35475
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 32460
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 28564
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 24165
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 22407
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 19481
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 17115
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 15147
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 12852
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 10188
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7897
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 7550
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 5428
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 3772
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2641
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 1715
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 1195
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 921
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 716
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 529
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 510
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 475
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 444
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 420
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 400
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 397
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 189
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 184
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 164
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 147
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 131
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 98
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 72
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 50
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 31
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 461399,
+        "total_pages": 46140
+    }
+}

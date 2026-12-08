@@ -1,0 +1,395 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=celecoxib+AND+NLRP1&page=1",
+    "retrieved_at": "2026-12-08T01:30:43.608163+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38990306",
+                "pmid": 38990306,
+                "pmcid": "PMC11522188",
+                "title": "Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells",
+                "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+                "authors": [
+                    "Arzuk E",
+                    "Birim D",
+                    "Arma\u011fan G"
+                ],
+                "date": "2024-07-11T00:00:00Z",
+                "doi": "10.1007/s00210-024-03286-2",
+                "meta_date_publication": "2024 Jul 11",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 313.5005,
+                "text_hl": "@CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@ inhibits @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ inflammasome pathway in @CELLLINE_CVCL:0062 @@@MDA-MB-231@@@ Cells",
+                "citations": {
+                    "NLM": "Arzuk E, Birim D, Arma\u011fan G. Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells Naunyn Schmiedebergs Arch Pharmacol. 2024 Jul 11;():. PMID: 38990306",
+                    "BibTeX": "@article{38990306, title={Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells}, author={Arzuk E and Birim D and Arma\u011fan G}, journal={Naunyn Schmiedebergs Arch Pharmacol}}"
+                }
+            },
+            {
+                "_id": "39105800",
+                "pmid": 39105800,
+                "pmcid": "PMC11522160",
+                "title": "Correction: Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells",
+                "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+                "authors": [
+                    "Arzuk E",
+                    "Birim D",
+                    "Arma\u011fan G"
+                ],
+                "date": "2024-08-06T00:00:00Z",
+                "doi": "10.1007/s00210-024-03348-5",
+                "meta_date_publication": "2024 Aug 6",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 286.4953,
+                "text_hl": "Correction: @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>Celecoxib</m>@@@ inhibits @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ inflammasome pathway in @CELLLINE_CVCL:0062 @@@MDA-MB-231@@@ Cells",
+                "citations": {
+                    "NLM": "Arzuk E, Birim D, Arma\u011fan G. Correction: Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells Naunyn Schmiedebergs Arch Pharmacol. 2024 Aug 6;():. PMID: 39105800",
+                    "BibTeX": "@article{39105800, title={Correction: Celecoxib inhibits NLRP1 inflammasome pathway in MDA-MB-231 Cells}, author={Arzuk E and Birim D and Arma\u011fan G}, journal={Naunyn Schmiedebergs Arch Pharmacol}}"
+                }
+            },
+            {
+                "_id": "38540722",
+                "pmid": 38540722,
+                "pmcid": "PMC10968053",
+                "title": "Increased NLRP1 mRNA and Protein Expression Suggests Inflammasome Activation in the Dorsolateral Prefrontal and Medial Orbitofrontal Cortex in Schizophrenia",
+                "journal": "Biomolecules",
+                "authors": [
+                    "\u0160pani\u0107 Popova\u010dki E",
+                    "Vogrinc D",
+                    "Fuller HR",
+                    "Langer Horvat L",
+                    "Mayer D",
+                    "Kopi\u0107 J",
+                    "Pintari\u0107 K",
+                    "Babi\u0107 Leko M",
+                    "Pravica M",
+                    "Krsnik \u017d",
+                    "Mar\u010dinko D",
+                    "\u0160agud M",
+                    "Hof PR",
+                    "Mladinov M",
+                    "\u0160imi\u0107 G"
+                ],
+                "date": "2024-03-04T00:00:00Z",
+                "doi": "10.3390/biom14030302",
+                "meta_date_publication": "2024 Mar 4",
+                "meta_volume": "14",
+                "meta_issue": "3",
+                "meta_pages": "",
+                "score": 245.03625,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "\u0160pani\u0107 Popova\u010dki E, Vogrinc D, Fuller HR, Langer Horvat L, Mayer D, Kopi\u0107 J, Pintari\u0107 K, Babi\u0107 Leko M, Pravica M, Krsnik \u017d, Mar\u010dinko D, \u0160agud M, Hof PR, Mladinov M, \u0160imi\u0107 G. Increased NLRP1 mRNA and Protein Expression Suggests Inflammasome Activation in the Dorsolateral Prefrontal and Medial Orbitofrontal Cortex in Schizophrenia Biomolecules. 2024 Mar 4;14(3):. PMID: 38540722",
+                    "BibTeX": "@article{38540722, title={Increased NLRP1 mRNA and Protein Expression Suggests Inflammasome Activation in the Dorsolateral Prefrontal and Medial Orbitofrontal Cortex in Schizophrenia}, author={\u0160pani\u0107 Popova\u010dki E and Vogrinc D and Fuller HR and Langer Horvat L and Mayer D and Kopi\u0107 J and Pintari\u0107 K and Babi\u0107 Leko M and Pravica M and Krsnik \u017d and Mar\u010dinko D and \u0160agud M and Hof PR and Mladinov M and \u0160imi\u0107 G}, journal={Biomolecules}, volume={14}, number={3}}"
+                }
+            },
+            {
+                "_id": "35236262",
+                "pmid": 35236262,
+                "pmcid": "PMC9886837",
+                "title": "A Possible Causal Involvement of Neuroinflammatory, Purinergic P2X7 Receptors in Psychiatric Disorders",
+                "journal": "Curr Neuropharmacol",
+                "authors": [
+                    "Zhang Y",
+                    "Yin HY",
+                    "Rubini P",
+                    "Tang Y",
+                    "Illes P"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.2174/1570159X20666220302152400",
+                "meta_date_publication": "2022",
+                "meta_volume": "20",
+                "meta_issue": "11",
+                "meta_pages": "2142-2155",
+                "score": 227.94777,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Zhang Y, Yin HY, Rubini P, Tang Y, Illes P. A Possible Causal Involvement of Neuroinflammatory, Purinergic P2X7 Receptors in Psychiatric Disorders Curr Neuropharmacol. 2022;20(11):2142-2155. PMID: 35236262",
+                    "BibTeX": "@article{35236262, title={A Possible Causal Involvement of Neuroinflammatory, Purinergic P2X7 Receptors in Psychiatric Disorders}, author={Zhang Y and Yin HY and Rubini P and Tang Y and Illes P}, journal={Curr Neuropharmacol}, volume={20}, number={11}, pages={2142-2155}}"
+                }
+            },
+            {
+                "_id": "39710713",
+                "pmid": 39710713,
+                "pmcid": "PMC11665095",
+                "title": "Inflammasomes in neurodegenerative diseases",
+                "journal": "Transl Neurodegener",
+                "authors": [
+                    "Wang Q",
+                    "Yang S",
+                    "Zhang X",
+                    "Zhang S",
+                    "Chen L",
+                    "Wang W",
+                    "Chen N",
+                    "Yan J"
+                ],
+                "date": "2024-12-23T00:00:00Z",
+                "doi": "10.1186/s40035-024-00459-0",
+                "meta_date_publication": "2024 Dec 23",
+                "meta_volume": "13",
+                "meta_issue": "1",
+                "meta_pages": "65",
+                "score": 225.6614,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Wang Q, Yang S, Zhang X, Zhang S, Chen L, Wang W, Chen N, Yan J. Inflammasomes in neurodegenerative diseases Transl Neurodegener. 2024 Dec 23;13(1):65. PMID: 39710713",
+                    "BibTeX": "@article{39710713, title={Inflammasomes in neurodegenerative diseases}, author={Wang Q and Yang S and Zhang X and Zhang S and Chen L and Wang W and Chen N and Yan J}, journal={Transl Neurodegener}, volume={13}, number={1}, pages={65}}"
+                }
+            },
+            {
+                "_id": "38473997",
+                "pmid": 38473997,
+                "pmcid": "PMC10931665",
+                "title": "The Killer's Web: Interconnection between Inflammation, Epigenetics and Nutrition in Cancer",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Mecca M",
+                    "Picerno S",
+                    "Cortellino S"
+                ],
+                "date": "2024-02-27T00:00:00Z",
+                "doi": "10.3390/ijms25052750",
+                "meta_date_publication": "2024 Feb 27",
+                "meta_volume": "25",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 221.40013,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Mecca M, Picerno S, Cortellino S. The Killer's Web: Interconnection between Inflammation, Epigenetics and Nutrition in Cancer Int J Mol Sci. 2024 Feb 27;25(5):. PMID: 38473997",
+                    "BibTeX": "@article{38473997, title={The Killer's Web: Interconnection between Inflammation, Epigenetics and Nutrition in Cancer}, author={Mecca M and Picerno S and Cortellino S}, journal={Int J Mol Sci}, volume={25}, number={5}}"
+                }
+            },
+            {
+                "_id": "35370777",
+                "pmid": 35370777,
+                "pmcid": "PMC8969602",
+                "title": "The Multifaceted Neurotoxicity of Astrocytes in Ageing and Age-Related Neurodegenerative Diseases: A Translational Perspective",
+                "journal": "Front Physiol",
+                "authors": [
+                    "Bouvier DS",
+                    "Fixemer S",
+                    "Heurtaux T",
+                    "Jeannelle F",
+                    "Frauenknecht KBM",
+                    "Mittelbronn M"
+                ],
+                "date": "2022-03-17T00:00:00Z",
+                "doi": "10.3389/fphys.2022.814889",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "814889",
+                "score": 218.53503,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Bouvier DS, Fixemer S, Heurtaux T, Jeannelle F, Frauenknecht KBM, Mittelbronn M. The Multifaceted Neurotoxicity of Astrocytes in Ageing and Age-Related Neurodegenerative Diseases: A Translational Perspective Front Physiol. 2022;13():814889. PMID: 35370777",
+                    "BibTeX": "@article{35370777, title={The Multifaceted Neurotoxicity of Astrocytes in Ageing and Age-Related Neurodegenerative Diseases: A Translational Perspective}, author={Bouvier DS and Fixemer S and Heurtaux T and Jeannelle F and Frauenknecht KBM and Mittelbronn M}, journal={Front Physiol}, volume={13}, pages={814889}}"
+                }
+            },
+            {
+                "_id": "36703890",
+                "pmid": 36703890,
+                "pmcid": "PMC9871552",
+                "title": "Genotype-protein phenotype characterization of NOD2 and IL23R missense variants associated with inflammatory bowel disease: A paradigm from molecular modelling, dynamics, and docking simulations",
+                "journal": "Front Med (Lausanne)",
+                "authors": [
+                    "Nasser KK",
+                    "Shinawi T"
+                ],
+                "date": "2023-01-10T00:00:00Z",
+                "doi": "10.3389/fmed.2022.1090120",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "1090120",
+                "score": 215.40073,
+                "text_hl": "@GENE_NOD2 @GENE_64127 @@@NOD2@@@ is also seen to share Leucine Rich Repeat and CARD Domain Containing 2 domains with @GENE_CASP1 @GENE_834 @@@CASP1@@@, @GENE_CASP4 @GENE_837 @@@CASP4@@@, @GENE_CASP12 @GENE_100506742 @@@CASP12@@@, @GENE_CARD8 @GENE_22900 @@@CARD8@@@, @GENE_CARD9 @GENE_64170 @@@CARD9@@@, @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@, @GENE_NLRP4 @GENE_147945 @@@NLRP4@@@ and @GENE_RIPK2 @GENE_8767 @@@RIPK2@@@ genes. ",
+                "citations": {
+                    "NLM": "Nasser KK, Shinawi T. Genotype-protein phenotype characterization of NOD2 and IL23R missense variants associated with inflammatory bowel disease: A paradigm from molecular modelling, dynamics, and docking simulations Front Med (Lausanne). 2022;9():1090120. PMID: 36703890",
+                    "BibTeX": "@article{36703890, title={Genotype-protein phenotype characterization of NOD2 and IL23R missense variants associated with inflammatory bowel disease: A paradigm from molecular modelling, dynamics, and docking simulations}, author={Nasser KK and Shinawi T}, journal={Front Med (Lausanne)}, volume={9}, pages={1090120}}"
+                }
+            },
+            {
+                "_id": "36387275",
+                "pmid": 36387275,
+                "pmcid": "PMC9650081",
+                "title": "Inflammasomes and their roles in arthritic disease pathogenesis",
+                "journal": "Front Mol Biosci",
+                "authors": [
+                    "Yang G",
+                    "Kang HC",
+                    "Cho YY",
+                    "Lee HS",
+                    "Lee JY"
+                ],
+                "date": "2022-10-28T00:00:00Z",
+                "doi": "10.3389/fmolb.2022.1027917",
+                "meta_date_publication": "2022",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "1027917",
+                "score": 205.96227,
+                "text_hl": "The @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ complex is a protein complex consisting of @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@, @GENE_PYCARD @GENE_66824 @@@ASC@@@, and pro-caspase-1, was first identified in the NLR family. ",
+                "citations": {
+                    "NLM": "Yang G, Kang HC, Cho YY, Lee HS, Lee JY. Inflammasomes and their roles in arthritic disease pathogenesis Front Mol Biosci. 2022;9():1027917. PMID: 36387275",
+                    "BibTeX": "@article{36387275, title={Inflammasomes and their roles in arthritic disease pathogenesis}, author={Yang G and Kang HC and Cho YY and Lee HS and Lee JY}, journal={Front Mol Biosci}, volume={9}, pages={1027917}}"
+                }
+            },
+            {
+                "_id": "35655291",
+                "pmid": 35655291,
+                "pmcid": "PMC9164490",
+                "title": "Marine-derived microbes and molecules for drug discovery",
+                "journal": "Inflamm Regen",
+                "authors": [
+                    "Tanaka Y",
+                    "Nishikawa M",
+                    "Kamisaki K",
+                    "Hachiya S",
+                    "Nakamura M",
+                    "Kuwazuru T",
+                    "Tanimura S",
+                    "Soyano K",
+                    "Takeda K"
+                ],
+                "date": "2022-06-03T00:00:00Z",
+                "doi": "10.1186/s41232-022-00207-9",
+                "meta_date_publication": "2022 Jun 3",
+                "meta_volume": "42",
+                "meta_issue": "1",
+                "meta_pages": "18",
+                "score": 205.70357,
+                "text_hl": "In contrast, the @GENE_TNF @GENE_7124 @@@TNF-alpha@@@/@GENE_TNFRSF1A @GENE_7132 @@@TNFR@@@ complex has a significantly larger buried surface area than the conventional drug/receptor complex such as the @CHEMICAL_Celecoxib @CHEMICAL_MESH:D000068579 @@@<m>celecoxib</m>@@@/@GENE_COX2 @GENE_4513 @@@COX-2@@@ complex (Fig. 1). ",
+                "citations": {
+                    "NLM": "Tanaka Y, Nishikawa M, Kamisaki K, Hachiya S, Nakamura M, Kuwazuru T, Tanimura S, Soyano K, Takeda K. Marine-derived microbes and molecules for drug discovery Inflamm Regen. 2022 Jun 3;42(1):18. PMID: 35655291",
+                    "BibTeX": "@article{35655291, title={Marine-derived microbes and molecules for drug discovery}, author={Tanaka Y and Nishikawa M and Kamisaki K and Hachiya S and Nakamura M and Kuwazuru T and Tanimura S and Soyano K and Takeda K}, journal={Inflamm Regen}, volume={42}, number={1}, pages={18}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "Curr Neuropharmacol",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Naunyn Schmiedebergs Arch Pharmacol",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Pharmaceuticals (Basel)",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "BMC Cancer",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "Published Erratum",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 40,
+        "total_pages": 4
+    }
+}

@@ -1,0 +1,538 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=AMPK&page=1",
+    "retrieved_at": "2026-12-08T01:30:55.540947+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39552567",
+                "pmid": 39552567,
+                "pmcid": "PMC11576182",
+                "title": "A special issue of Essays in Biochemistry on AMPK and AMPK-related kinases",
+                "journal": "Essays Biochem",
+                "authors": [
+                    "Salt IP",
+                    "Carling D"
+                ],
+                "date": "2024-11-18T00:00:00Z",
+                "doi": "10.1042/EBC20240038",
+                "meta_date_publication": "2024 Nov 18",
+                "meta_volume": "68",
+                "meta_issue": "3",
+                "meta_pages": "269-271",
+                "score": 256.73676,
+                "text_hl": "A special issue of Essays in Biochemistry on <m>AMPK</m> and <m>AMPK</m>-related kinases",
+                "citations": {
+                    "NLM": "Salt IP, Carling D. A special issue of Essays in Biochemistry on AMPK and AMPK-related kinases Essays Biochem. 2024 Nov 18;68(3):269-271. PMID: 39552567",
+                    "BibTeX": "@article{39552567, title={A special issue of Essays in Biochemistry on AMPK and AMPK-related kinases}, author={Salt IP and Carling D}, journal={Essays Biochem}, volume={68}, number={3}, pages={269-271}}"
+                }
+            },
+            {
+                "_id": "37166284",
+                "pmid": 37166284,
+                "title": "Imaging Subcellular AMPK Activity Using an Excitation-Ratiometric AMPK Activity Reporter.",
+                "journal": "Curr Protoc",
+                "authors": [
+                    "Schmitt DL"
+                ],
+                "date": "2023-05-01T00:00:00Z",
+                "doi": "10.1002/cpz1.771",
+                "meta_date_publication": "2023 May",
+                "meta_volume": "3",
+                "meta_issue": "5",
+                "meta_pages": "e771",
+                "score": 255.15222,
+                "text_hl": "Imaging Subcellular <m>AMPK</m> Activity Using an Excitation-Ratiometric <m>AMPK</m> Activity Reporter.",
+                "citations": {
+                    "NLM": "Schmitt DL. Imaging Subcellular AMPK Activity Using an Excitation-Ratiometric AMPK Activity Reporter. Curr Protoc. 2023 May;3(5):e771. PMID: 37166284",
+                    "BibTeX": "@article{37166284, title={Imaging Subcellular AMPK Activity Using an Excitation-Ratiometric AMPK Activity Reporter.}, author={Schmitt DL}, journal={Curr Protoc}, volume={3}, number={5}, pages={e771}}"
+                }
+            },
+            {
+                "_id": "38322520",
+                "pmid": 38322520,
+                "pmcid": "PMC10839472",
+                "title": "         AMPK              ",
+                "journal": "Sichuan Da Xue Xue Bao Yi Xue Ban",
+                "authors": [
+                    "Duan P",
+                    "Liu Y",
+                    "Lin X",
+                    "Ren J",
+                    "He J",
+                    "Liu X",
+                    "Xie J"
+                ],
+                "date": "2024-01-20T00:00:00Z",
+                "doi": "10.12182/20240160504",
+                "meta_date_publication": "2024 Jan 20",
+                "meta_volume": "55",
+                "meta_issue": "1",
+                "meta_pages": "47-52",
+                "score": 253.55179,
+                "text_hl": "         @GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@              ",
+                "citations": {
+                    "NLM": "Duan P, Liu Y, Lin X, Ren J, He J, Liu X, Xie J.          AMPK               Sichuan Da Xue Xue Bao Yi Xue Ban. 2024 Jan 20;55(1):47-52. PMID: 38322520",
+                    "BibTeX": "@article{38322520, title={         AMPK              }, author={Duan P and Liu Y and Lin X and Ren J and He J and Liu X and Xie J}, journal={Sichuan Da Xue Xue Bao Yi Xue Ban}, volume={55}, number={1}, pages={47-52}}"
+                }
+            },
+            {
+                "_id": "36101419",
+                "pmid": 36101419,
+                "pmcid": "PMC9312068",
+                "title": "AMPK and Diseases: State of the Art Regulation by AMPK-Targeting Molecules",
+                "journal": "Biology (Basel)",
+                "authors": [
+                    "Tarasiuk O",
+                    "Miceli M",
+                    "Di Domizio A",
+                    "Nicolini G"
+                ],
+                "date": "2022-07-11T00:00:00Z",
+                "doi": "10.3390/biology11071041",
+                "meta_date_publication": "2022 Jul 11",
+                "meta_volume": "11",
+                "meta_issue": "7",
+                "meta_pages": "",
+                "score": 251.63705,
+                "text_hl": "@GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@ and Diseases: State of the Art Regulation by @GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@-Targeting Molecules",
+                "citations": {
+                    "NLM": "Tarasiuk O, Miceli M, Di Domizio A, Nicolini G. AMPK and Diseases: State of the Art Regulation by AMPK-Targeting Molecules Biology (Basel). 2022 Jul 11;11(7):. PMID: 36101419",
+                    "BibTeX": "@article{36101419, title={AMPK and Diseases: State of the Art Regulation by AMPK-Targeting Molecules}, author={Tarasiuk O and Miceli M and Di Domizio A and Nicolini G}, journal={Biology (Basel)}, volume={11}, number={7}}"
+                }
+            },
+            {
+                "_id": "38701743",
+                "pmid": 38701743,
+                "title": "Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha.",
+                "journal": "Mol Cell",
+                "authors": [
+                    "Zhou Q",
+                    "Hao B",
+                    "Cao X",
+                    "Gao L",
+                    "Yu Z",
+                    "Zhao Y",
+                    "Zhu M",
+                    "Zhong G",
+                    "Chi F",
+                    "Dai X",
+                    "Mao J",
+                    "Zhu Y",
+                    "Rong P",
+                    "Chen L",
+                    "Bai X",
+                    "Ye C",
+                    "Chen S",
+                    "Liang T",
+                    "Li L",
+                    "Feng XH",
+                    "Tan M",
+                    "Zhao B"
+                ],
+                "date": "2024-05-02T00:00:00Z",
+                "doi": "10.1016/j.molcel.2024.02.012",
+                "meta_date_publication": "2024 May 2",
+                "meta_volume": "84",
+                "meta_issue": "9",
+                "meta_pages": "1816",
+                "score": 250.43547,
+                "text_hl": "Energy sensor <m>AMPK</m> gamma regulates translation via phosphatase @GENE_PPP6C @GENE_5537 @@@PPP6C@@@ independent of <m>AMPK</m> alpha.",
+                "citations": {
+                    "NLM": "Zhou Q, Hao B, Cao X, Gao L, Yu Z, Zhao Y, Zhu M, Zhong G, Chi F, Dai X, Mao J, Zhu Y, Rong P, Chen L, Bai X, Ye C, Chen S, Liang T, Li L, Feng XH, Tan M, Zhao B. Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha. Mol Cell. 2024 May 2;84(9):1816. PMID: 38701743",
+                    "BibTeX": "@article{38701743, title={Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha.}, author={Zhou Q and Hao B and Cao X and Gao L and Yu Z and Zhao Y and Zhu M and Zhong G and Chi F and Dai X and Mao J and Zhu Y and Rong P and Chen L and Bai X and Ye C and Chen S and Liang T and Li L and Feng XH and Tan M and Zhao B}, journal={Mol Cell}, volume={84}, number={9}, pages={1816}}"
+                }
+            },
+            {
+                "_id": "36384136",
+                "pmid": 36384136,
+                "title": "Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha.",
+                "journal": "Mol Cell",
+                "authors": [
+                    "Zhou Q",
+                    "Hao B",
+                    "Cao X",
+                    "Gao L",
+                    "Yu Z",
+                    "Zhao Y",
+                    "Zhu M",
+                    "Zhong G",
+                    "Chi F",
+                    "Dai X",
+                    "Mao J",
+                    "Zhu Y",
+                    "Rong P",
+                    "Chen L",
+                    "Bai X",
+                    "Ye C",
+                    "Chen S",
+                    "Liang T",
+                    "Li L",
+                    "Feng XH",
+                    "Tan M",
+                    "Zhao B"
+                ],
+                "date": "2022-12-15T00:00:00Z",
+                "doi": "10.1016/j.molcel.2022.10.030",
+                "meta_date_publication": "2022 Dec 15",
+                "meta_volume": "82",
+                "meta_issue": "24",
+                "meta_pages": "4700-4711.e12",
+                "score": 250.1342,
+                "text_hl": "Energy sensor <m>AMPK</m> gamma regulates translation via phosphatase @GENE_PPP6C @GENE_5537 @@@PPP6C@@@ independent of <m>AMPK</m> alpha.",
+                "citations": {
+                    "NLM": "Zhou Q, Hao B, Cao X, Gao L, Yu Z, Zhao Y, Zhu M, Zhong G, Chi F, Dai X, Mao J, Zhu Y, Rong P, Chen L, Bai X, Ye C, Chen S, Liang T, Li L, Feng XH, Tan M, Zhao B. Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha. Mol Cell. 2022 Dec 15;82(24):4700-4711.e12. PMID: 36384136",
+                    "BibTeX": "@article{36384136, title={Energy sensor AMPK gamma regulates translation via phosphatase PPP6C independent of AMPK alpha.}, author={Zhou Q and Hao B and Cao X and Gao L and Yu Z and Zhao Y and Zhu M and Zhong G and Chi F and Dai X and Mao J and Zhu Y and Rong P and Chen L and Bai X and Ye C and Chen S and Liang T and Li L and Feng XH and Tan M and Zhao B}, journal={Mol Cell}, volume={82}, number={24}, pages={4700-4711.e12}}"
+                }
+            },
+            {
+                "_id": "42490903",
+                "pmid": 42490903,
+                "title": "Toward a gut-AMPK axis: the microbiome and AMPK signaling in nutrition and healthy aging.",
+                "journal": "Front Physiol",
+                "authors": [
+                    "Dassoff E",
+                    "Islam H",
+                    "Allen J"
+                ],
+                "date": "2026-07-03T00:00:00Z",
+                "doi": "10.3389/fphys.2026.1861013",
+                "meta_date_publication": "2026",
+                "meta_volume": "17",
+                "meta_issue": "",
+                "meta_pages": "1861013",
+                "score": 250.06111,
+                "text_hl": "Toward a gut-@GENE_PRKAB1 @GENE_5564 @@@<m>AMPK</m>@@@ axis: the microbiome and @GENE_PRKAB1 @GENE_5564 @@@<m>AMPK</m>@@@ signaling in nutrition and healthy aging.",
+                "citations": {
+                    "NLM": "Dassoff E, Islam H, Allen J. Toward a gut-AMPK axis: the microbiome and AMPK signaling in nutrition and healthy aging. Front Physiol. 2026;17():1861013. PMID: 42490903",
+                    "BibTeX": "@article{42490903, title={Toward a gut-AMPK axis: the microbiome and AMPK signaling in nutrition and healthy aging.}, author={Dassoff E and Islam H and Allen J}, journal={Front Physiol}, volume={17}, pages={1861013}}"
+                }
+            },
+            {
+                "_id": "33191271",
+                "pmid": 33191271,
+                "pmcid": "PMC7948462",
+                "title": "IQGAP1 binds AMPK and is required for maximum AMPK activation",
+                "journal": "J Biol Chem",
+                "authors": [
+                    "Hedman AC",
+                    "Li Z",
+                    "Gorisse L",
+                    "Parvathaneni S",
+                    "Morgan CJ",
+                    "Sacks DB"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1074/jbc.RA120.016193",
+                "meta_date_publication": "2021 Jan-Jun",
+                "meta_volume": "296",
+                "meta_issue": "",
+                "meta_pages": "100075",
+                "score": 250.05258,
+                "text_hl": "@GENE_IQGAP1 @GENE_8826 @@@IQGAP1@@@ binds @GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@ and is required for maximum @GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@ activation",
+                "citations": {
+                    "NLM": "Hedman AC, Li Z, Gorisse L, Parvathaneni S, Morgan CJ, Sacks DB. IQGAP1 binds AMPK and is required for maximum AMPK activation J Biol Chem. 2021 Jan-Jun;296():100075. PMID: 33191271",
+                    "BibTeX": "@article{33191271, title={IQGAP1 binds AMPK and is required for maximum AMPK activation}, author={Hedman AC and Li Z and Gorisse L and Parvathaneni S and Morgan CJ and Sacks DB}, journal={J Biol Chem}, volume={296}, pages={100075}}"
+                }
+            },
+            {
+                "_id": "35874603",
+                "pmid": 35874603,
+                "pmcid": "PMC9305316",
+                "title": " An AMPK biosensor for Caenorhabditis elegans ",
+                "journal": "MicroPubl Biol",
+                "authors": [
+                    "Carman L",
+                    "Schuck RJ",
+                    "Li E",
+                    "Nelson MD"
+                ],
+                "date": "2022-07-07T00:00:00Z",
+                "doi": "10.17912/micropub.biology.000596",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 249.16312,
+                "text_hl": " An <m>AMPK</m> biosensor for @SPECIES_6239 @@@Caenorhabditis elegans@@@ ",
+                "citations": {
+                    "NLM": "Carman L, Schuck RJ, Li E, Nelson MD.  An AMPK biosensor for Caenorhabditis elegans  MicroPubl Biol. 2022;2022():. PMID: 35874603",
+                    "BibTeX": "@article{35874603, title={ An AMPK biosensor for Caenorhabditis elegans }, author={Carman L and Schuck RJ and Li E and Nelson MD}, journal={MicroPubl Biol}, volume={2022}}"
+                }
+            },
+            {
+                "_id": "36505072",
+                "pmid": 36505072,
+                "pmcid": "PMC9732440",
+                "title": "Role of AMPK in autophagy",
+                "journal": "Front Physiol",
+                "authors": [
+                    "Wang S",
+                    "Li H",
+                    "Yuan M",
+                    "Fan H",
+                    "Cai Z"
+                ],
+                "date": "2022-11-25T00:00:00Z",
+                "doi": "10.3389/fphys.2022.1015500",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "1015500",
+                "score": 249.08011,
+                "text_hl": "Role of @GENE_PRKAA1 @GENE_5562 @@@<m>AMPK</m>@@@ in autophagy",
+                "citations": {
+                    "NLM": "Wang S, Li H, Yuan M, Fan H, Cai Z. Role of AMPK in autophagy Front Physiol. 2022;13():1015500. PMID: 36505072",
+                    "BibTeX": "@article{36505072, title={Role of AMPK in autophagy}, author={Wang S and Li H and Yuan M and Fan H and Cai Z}, journal={Front Physiol}, volume={13}, pages={1015500}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 4856
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2307
+                    },
+                    {
+                        "name": "Front Pharmacol",
+                        "type": "int",
+                        "value": 2296
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 2152
+                    },
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 1791
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 91415
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 30945
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 626
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 532
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 370
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 11651
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 11109
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 10090
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 9137
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 8545
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 7814
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 5512
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4603
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4375
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3922
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 3170
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2730
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 2279
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1943
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1570
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1208
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 909
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 672
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 496
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 342
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 280
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 192
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 101
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 69
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 46
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 34
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 14
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 93021,
+        "total_pages": 9303
+    }
+}

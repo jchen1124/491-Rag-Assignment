@@ -1,0 +1,718 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=hypogenitalism&page=1",
+    "retrieved_at": "2026-12-08T01:30:37.059737+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33613456",
+                "pmid": 33613456,
+                "pmcid": "PMC7887303",
+                "title": "Development and Validation of a Prediction Rule for Growth Hormone Deficiency Without Need for Pharmacological Stimulation Tests in Children With Risk Factors",
+                "journal": "Front Endocrinol (Lausanne)",
+                "authors": [
+                    "Cl\u00e9ment F",
+                    "Grinspon RP",
+                    "Yankelevich D",
+                    "Mart\u00edn Ben\u00edtez S",
+                    "De La Ossa Salgado MC",
+                    "Ropelato MG",
+                    "Ballerini MG",
+                    "Keselman AC",
+                    "Braslavsky D",
+                    "Pennisi P",
+                    "Bergad\u00e1 I",
+                    "Finkielstain GP",
+                    "Rey RA"
+                ],
+                "date": "2021-02-03T00:00:00Z",
+                "doi": "10.3389/fendo.2020.624684",
+                "meta_date_publication": "2020",
+                "meta_volume": "11",
+                "meta_issue": "",
+                "meta_pages": "624684",
+                "score": 235.47351,
+                "text_hl": "@DISEASE_Infant_Newborn_Diseases @DISEASE_MESH:D007232 @@@Neonatal symptoms@@@ of @DISEASE_Pituitary_Neoplasms @DISEASE_MESH:D010911 @@@pituitary deficiency@@@ (@DISEASE_Hypoglycemia @DISEASE_MESH:D007003 @@@hypoglycemia@@@ or @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@)",
+                "citations": {
+                    "NLM": "Cl\u00e9ment F, Grinspon RP, Yankelevich D, Mart\u00edn Ben\u00edtez S, De La Ossa Salgado MC, Ropelato MG, Ballerini MG, Keselman AC, Braslavsky D, Pennisi P, Bergad\u00e1 I, Finkielstain GP, Rey RA. Development and Validation of a Prediction Rule for Growth Hormone Deficiency Without Need for Pharmacological Stimulation Tests in Children With Risk Factors Front Endocrinol (Lausanne). 2020;11():624684. PMID: 33613456",
+                    "BibTeX": "@article{33613456, title={Development and Validation of a Prediction Rule for Growth Hormone Deficiency Without Need for Pharmacological Stimulation Tests in Children With Risk Factors}, author={Cl\u00e9ment F and Grinspon RP and Yankelevich D and Mart\u00edn Ben\u00edtez S and De La Ossa Salgado MC and Ropelato MG and Ballerini MG and Keselman AC and Braslavsky D and Pennisi P and Bergad\u00e1 I and Finkielstain GP and Rey RA}, journal={Front Endocrinol (Lausanne)}, volume={11}, pages={624684}}"
+                }
+            },
+            {
+                "_id": "36374067",
+                "pmid": 36374067,
+                "title": "[Bardet Biedl syndrome: a case report].",
+                "journal": "Arch Argent Pediatr",
+                "authors": [
+                    "Grimberg N",
+                    "Andres ME",
+                    "Ferraro M"
+                ],
+                "date": "2022-12-01T00:00:00Z",
+                "doi": "10.5546/aap.2022.e283",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "120",
+                "meta_issue": "6",
+                "meta_pages": "e283-e286",
+                "score": 234.38745,
+                "text_hl": "It is a pleiotropic disorder characterised by @DISEASE_Retinal_Dystrophies @DISEASE_MESH:D058499 @@@retinal dystrophy@@@, @DISEASE_Kidney_Diseases @DISEASE_MESH:D007674 @@@renal dysfunction@@@, @DISEASE_Polydactyly @DISEASE_MESH:D017689 @@@polydactyly@@@, @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity@@@, @DISEASE_Cognition_Disorders @DISEASE_MESH:D003072 @@@cognitive deficit@@@ and @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@. Diagnosis is based on clinical features. Molecular genetic testing is available. ",
+                "citations": {
+                    "NLM": "Grimberg N, Andres ME, Ferraro M. [Bardet Biedl syndrome: a case report]. Arch Argent Pediatr. 2022 Dec;120(6):e283-e286. PMID: 36374067",
+                    "BibTeX": "@article{36374067, title={[Bardet Biedl syndrome: a case report].}, author={Grimberg N and Andres ME and Ferraro M}, journal={Arch Argent Pediatr}, volume={120}, number={6}, pages={e283-e286}}"
+                }
+            },
+            {
+                "_id": "41207135",
+                "pmid": 41207135,
+                "title": "MEHMO syndrome: Review and proposed classification as an eIF2-related neuroendocrinopathy.",
+                "journal": "Mol Genet Metab",
+                "authors": [
+                    "Dang Do AN",
+                    "Navid F",
+                    "Young-Baird SK"
+                ],
+                "date": "2025-11-03T00:00:00Z",
+                "doi": "10.1016/j.ymgme.2025.109287",
+                "meta_date_publication": "2025 Nov 3",
+                "meta_volume": "146",
+                "meta_issue": "4",
+                "meta_pages": "109287",
+                "score": 232.39569,
+                "text_hl": "Initial naming of the syndrome emphasizes the presentation of @DISEASE_Mental_Disorders @DISEASE_MESH:D001523 @@@Mental disability@@@, @DISEASE_Epilepsy @DISEASE_MESH:D004827 @@@Epileptic seizures@@@, @DISEASE_Hypogonadism @DISEASE_MESH:D007006 @@@Hypogonadism@@@/@DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>Hypogenitalism</m>@@@, @DISEASE_Microcephaly @DISEASE_MESH:D008831 @@@Microcephaly@@@, and @DISEASE_Obesity @DISEASE_MESH:D009765 @@@Obesity@@@. ",
+                "citations": {
+                    "NLM": "Dang Do AN, Navid F, Young-Baird SK. MEHMO syndrome: Review and proposed classification as an eIF2-related neuroendocrinopathy. Mol Genet Metab. 2025 Nov 3;146(4):109287. PMID: 41207135",
+                    "BibTeX": "@article{41207135, title={MEHMO syndrome: Review and proposed classification as an eIF2-related neuroendocrinopathy.}, author={Dang Do AN and Navid F and Young-Baird SK}, journal={Mol Genet Metab}, volume={146}, number={4}, pages={109287}}"
+                }
+            },
+            {
+                "_id": "32964395",
+                "pmid": 32964395,
+                "title": "Laron syndrome - A historical perspective.",
+                "journal": "Rev Endocr Metab Disord",
+                "authors": [
+                    "Laron Z",
+                    "Werner H"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.1007/s11154-020-09595-0",
+                "meta_date_publication": "2021 Mar",
+                "meta_volume": "22",
+                "meta_issue": "1",
+                "meta_pages": "31-41",
+                "score": 232.22618,
+                "text_hl": "@DISEASE_Laron_Syndrome @DISEASE_MESH:D046150 @@@LS@@@ is characterized by a typical phenotype that includes @DISEASE_Dwarfism @DISEASE_MESH:D004392 @@@dwarfism@@@, @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity@@@ and @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@. The disease is caused by deletions or mutations of the @GENE_GHR @GENE_2690 @@@GH-receptor@@@ gene, causing high serum @GENE_GGH @GENE_8836 @@@GH@@@ and low @GENE_IGF1 @GENE_3479 @@@IGF-I@@@ serum levels. ",
+                "citations": {
+                    "NLM": "Laron Z, Werner H. Laron syndrome - A historical perspective. Rev Endocr Metab Disord. 2021 Mar;22(1):31-41. PMID: 32964395",
+                    "BibTeX": "@article{32964395, title={Laron syndrome - A historical perspective.}, author={Laron Z and Werner H}, journal={Rev Endocr Metab Disord}, volume={22}, number={1}, pages={31-41}}"
+                }
+            },
+            {
+                "_id": "38458231",
+                "pmid": 38458231,
+                "title": "[Improved Care and Treatment Options for Patients with Hyperphagia-Associated Obesity in Bardet-Biedl Syndrome].",
+                "journal": "Klin Padiatr",
+                "authors": [
+                    "Cetiner M",
+                    "Bergmann C",
+                    "Bettendorf M",
+                    "Faust J",
+                    "G\u00e4ckler A",
+                    "Gillissen B",
+                    "Hansen M",
+                    "Kerber M",
+                    "Klaus G",
+                    "K\u00f6nig J",
+                    "K\u00fchlewein L",
+                    "Oh J",
+                    "Richter-Unruh A",
+                    "von Schnurbein J",
+                    "Wabitsch M",
+                    "Weihrauch-Bl\u00fcher S",
+                    "Pape L"
+                ],
+                "date": "2024-03-08T00:00:00Z",
+                "doi": "10.1055/a-2251-5382",
+                "meta_date_publication": "2024 Mar 8",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 229.9443,
+                "text_hl": "Clinical symptoms are heterogeneous and variable: @DISEASE_Retinal_Dystrophies @DISEASE_MESH:D058499 @@@retinal dystrophy@@@, @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity@@@, @DISEASE_Polydactyly @DISEASE_MESH:D017689 @@@polydactyly@@@, @DISEASE_Kidney_Diseases @DISEASE_MESH:D007674 @@@kidney abnormalities@@@, @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@ and @DISEASE_Developmental_Disabilities @DISEASE_MESH:D002658 @@@developmental delays@@@ are the most common features. ",
+                "citations": {
+                    "NLM": "Cetiner M, Bergmann C, Bettendorf M, Faust J, G\u00e4ckler A, Gillissen B, Hansen M, Kerber M, Klaus G, K\u00f6nig J, K\u00fchlewein L, Oh J, Richter-Unruh A, von Schnurbein J, Wabitsch M, Weihrauch-Bl\u00fcher S, Pape L. [Improved Care and Treatment Options for Patients with Hyperphagia-Associated Obesity in Bardet-Biedl Syndrome]. Klin Padiatr. 2024 Mar 8;():. PMID: 38458231",
+                    "BibTeX": "@article{38458231, title={[Improved Care and Treatment Options for Patients with Hyperphagia-Associated Obesity in Bardet-Biedl Syndrome].}, author={Cetiner M and Bergmann C and Bettendorf M and Faust J and G\u00e4ckler A and Gillissen B and Hansen M and Kerber M and Klaus G and K\u00f6nig J and K\u00fchlewein L and Oh J and Richter-Unruh A and von Schnurbein J and Wabitsch M and Weihrauch-Bl\u00fcher S and Pape L}, journal={Klin Padiatr}}"
+                }
+            },
+            {
+                "_id": "36876345",
+                "pmid": 36876345,
+                "title": "Novel, homozygous RAB3GAP1 c.2606 + 1G>A, p.Glu830ValfsTer9 variant and chromosome 3q29 duplication in a Turkish individual with Warburg micro syndrome.",
+                "journal": "Clin Dysmorphol",
+                "authors": [
+                    "Geckinli B",
+                    "Turkyilmaz A",
+                    "Alavanda C",
+                    "Sager G",
+                    "Arslan Ates E",
+                    "Soylemez MA",
+                    "Arman A"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.1097/MCD.0000000000000454",
+                "meta_date_publication": "2023 Apr 1",
+                "meta_volume": "32",
+                "meta_issue": "2",
+                "meta_pages": "55-61",
+                "score": 227.82143,
+                "text_hl": "@DISEASE_Warburg_Sjo_Fledelius_syndrome @DISEASE_MESH:C536681 @@@Warburg micro syndrome@@@ (@DISEASE_Warburg_Sjo_Fledelius_syndrome @DISEASE_MESH:C536681 @@@WARBM@@@) is a rare, @DISEASE_Developmental_Disabilities @DISEASE_MESH:D002658 @@@autosomal recessive, neurodevelopmental disorder@@@ characterized by @DISEASE_Microcephaly @DISEASE_MESH:D008831 @@@microcephaly@@@, @DISEASE_Malformations_of_Cortical_Development @DISEASE_MESH:D054220 @@@cortical dysplasia@@@, @DISEASE_Agenesis_of_Corpus_Callosum @DISEASE_MESH:D061085 @@@corpus callosum hypoplasia@@@, @DISEASE_Muscle_Hypotonia @DISEASE_MESH:D009123 @@@congenital hypotonia@@@ leading to subsequent @DISEASE_Quadriplegia @DISEASE_MESH:D011782 @@@spastic quadriplegia@@@, severe @DISEASE_Developmental_Disabilities @DISEASE_MESH:D002658 @@@developmental delay@@@ and @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@. Ophthalmologic findings that may affect any ocular segment including characteristic, small, atonic pupils. ",
+                "citations": {
+                    "NLM": "Geckinli B, Turkyilmaz A, Alavanda C, Sager G, Arslan Ates E, Soylemez MA, Arman A. Novel, homozygous RAB3GAP1 c.2606 + 1G>A, p.Glu830ValfsTer9 variant and chromosome 3q29 duplication in a Turkish individual with Warburg micro syndrome. Clin Dysmorphol. 2023 Apr 1;32(2):55-61. PMID: 36876345",
+                    "BibTeX": "@article{36876345, title={Novel, homozygous RAB3GAP1 c.2606 + 1G>A, p.Glu830ValfsTer9 variant and chromosome 3q29 duplication in a Turkish individual with Warburg micro syndrome.}, author={Geckinli B and Turkyilmaz A and Alavanda C and Sager G and Arslan Ates E and Soylemez MA and Arman A}, journal={Clin Dysmorphol}, volume={32}, number={2}, pages={55-61}}"
+                }
+            },
+            {
+                "_id": "36340607",
+                "pmid": 36340607,
+                "pmcid": "PMC9627110",
+                "title": "Prenatal diagnosis of Bardet-Biedl syndrome due to novel variants in the BBS10 gene in a fetus with multiple anomalies: A case report",
+                "journal": "Exp Ther Med",
+                "authors": [
+                    "Dong X",
+                    "Li Z",
+                    "Wang D",
+                    "Xiong Y",
+                    "Li H",
+                    "Yang P",
+                    "Lao L",
+                    "Man T",
+                    "Gan Y"
+                ],
+                "date": "2022-10-18T00:00:00Z",
+                "doi": "10.3892/etm.2022.11657",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "24",
+                "meta_issue": "6",
+                "meta_pages": "721",
+                "score": 227.44572,
+                "text_hl": "@DISEASE_Bardet_Biedl_Syndrome @DISEASE_MESH:D020788 @@@Bardet-Biedl syndrome@@@ (@DISEASE_Bardet_Biedl_Syndrome @DISEASE_MESH:D020788 @@@BBS@@@) is an @DISEASE_Genetic_Diseases_Inborn @DISEASE_MESH:D030342 @@@autosomal recessive disorder@@@ characterized by @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity@@@, @DISEASE_Intellectual_Disability @DISEASE_MESH:D008607 @@@mental retardation@@@, @DISEASE_Retinal_Dystrophies @DISEASE_MESH:D058499 @@@retinal dystrophy@@@, @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@ and @DISEASE_Polydactyly @DISEASE_MESH:D017689 @@@renal and polydactyly malformations@@@. ",
+                "citations": {
+                    "NLM": "Dong X, Li Z, Wang D, Xiong Y, Li H, Yang P, Lao L, Man T, Gan Y. Prenatal diagnosis of Bardet-Biedl syndrome due to novel variants in the BBS10 gene in a fetus with multiple anomalies: A case report Exp Ther Med. 2022 Dec;24(6):721. PMID: 36340607",
+                    "BibTeX": "@article{36340607, title={Prenatal diagnosis of Bardet-Biedl syndrome due to novel variants in the BBS10 gene in a fetus with multiple anomalies: A case report}, author={Dong X and Li Z and Wang D and Xiong Y and Li H and Yang P and Lao L and Man T and Gan Y}, journal={Exp Ther Med}, volume={24}, number={6}, pages={721}}"
+                }
+            },
+            {
+                "_id": "34900151",
+                "pmid": 34900151,
+                "pmcid": "PMC8606112",
+                "title": "Identification of a Novel Homozygous Mutation in BBS10 Gene in an Iranian Family with Bardet-Biedl Syndrome",
+                "journal": "Avicenna J Med Biotechnol",
+                "authors": [
+                    "Dehani M",
+                    "Zare-Abdollahi D",
+                    "Bushehri A",
+                    "Dehghani A",
+                    "Effati J",
+                    "Miratashi SAM",
+                    "Khorram Khorshid HR"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "meta_date_publication": "2021 Oct-Dec",
+                "meta_volume": "13",
+                "meta_issue": "4",
+                "meta_pages": "230-233",
+                "score": 225.51923,
+                "text_hl": "@DISEASE_Bardet_Biedl_Syndrome @DISEASE_MESH:D020788 @@@BBS@@@ is a @DISEASE_Multiple_System_Atrophy @DISEASE_MESH:D019578 @@@multisystemic disorder@@@ with wide spectrum of manifestations including @DISEASE_Obesity @DISEASE_MESH:D009765 @@@truncal obesity@@@, @DISEASE_Retinal_Dystrophies @DISEASE_MESH:D058499 @@@retinal dystrophy@@@, @DISEASE_Genital_Diseases_Male @DISEASE_MESH:D005832 @@@male <m>hypogenitalism</m>@@@, @DISEASE_Polydactyly_Postaxial @DISEASE_MESH:C562429 @@@postaxial polydactyly@@@, @DISEASE_Learning_Disabilities @DISEASE_MESH:D007859 @@@learning difficulties@@@, and @DISEASE_Kidney_Diseases @DISEASE_MESH:D007674 @@@renal abnormalities@@@.",
+                "citations": {
+                    "NLM": "Dehani M, Zare-Abdollahi D, Bushehri A, Dehghani A, Effati J, Miratashi SAM, Khorram Khorshid HR. Identification of a Novel Homozygous Mutation in BBS10 Gene in an Iranian Family with Bardet-Biedl Syndrome Avicenna J Med Biotechnol. 2021 Oct-Dec;13(4):230-233. PMID: 34900151",
+                    "BibTeX": "@article{34900151, title={Identification of a Novel Homozygous Mutation in BBS10 Gene in an Iranian Family with Bardet-Biedl Syndrome}, author={Dehani M and Zare-Abdollahi D and Bushehri A and Dehghani A and Effati J and Miratashi SAM and Khorram Khorshid HR}, journal={Avicenna J Med Biotechnol}, volume={13}, number={4}, pages={230-233}}"
+                }
+            },
+            {
+                "_id": "35604373",
+                "pmid": 35604373,
+                "title": "The role of eIF2 phosphorylation in cell and organismal physiology: new roles for well-known actors.",
+                "journal": "Biochem J",
+                "authors": [
+                    "Wang X",
+                    "Proud CG"
+                ],
+                "date": "2022-05-27T00:00:00Z",
+                "doi": "10.1042/BCJ20220068",
+                "meta_date_publication": "2022 May 27",
+                "meta_volume": "479",
+                "meta_issue": "10",
+                "meta_pages": "1059-1082",
+                "score": 225.17117,
+                "text_hl": "Several @DISEASE_Genetic_Diseases_Inborn @DISEASE_MESH:D030342 @@@genetic disorders@@@ arise from mutations in genes for eIF2alpha kinases or @GENE_EIF2B1 @GENE_1967 @@@eIF2B@@@ (i.e. vanishing @DISEASE_Leukoencephalopathies @DISEASE_MESH:D056784 @@@white matter disease@@@, @DISEASE_Vanishing_White_Matter_Leukodystrophy_with_Ovarian_Failure @DISEASE_MESH:C565836 @@@VWM@@@ and @DISEASE_Microcephaly @DISEASE_MESH:D008831 @@@microcephaly@@@, @DISEASE_Epilepsy @DISEASE_MESH:D004827 @@@epileptic seizures@@@, @DISEASE_Microcephaly @DISEASE_MESH:D008831 @@@microcephaly@@@, @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@, @DISEASE_Diabetes_Mellitus @DISEASE_MESH:D003920 @@@diabetes@@@ and @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity@@@, @DISEASE_MEHMO_syndrome @DISEASE_MESH:C537451 @@@MEHMO@@@). ",
+                "citations": {
+                    "NLM": "Wang X, Proud CG. The role of eIF2 phosphorylation in cell and organismal physiology: new roles for well-known actors. Biochem J. 2022 May 27;479(10):1059-1082. PMID: 35604373",
+                    "BibTeX": "@article{35604373, title={The role of eIF2 phosphorylation in cell and organismal physiology: new roles for well-known actors.}, author={Wang X and Proud CG}, journal={Biochem J}, volume={479}, number={10}, pages={1059-1082}}"
+                }
+            },
+            {
+                "_id": "36901699",
+                "pmid": 36901699,
+                "pmcid": "PMC10002205",
+                "title": "Prader-Willi Syndrome and Chromosome 15q11.2 BP1-BP2 Region: A Review",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Butler MG"
+                ],
+                "date": "2023-02-21T00:00:00Z",
+                "doi": "10.3390/ijms24054271",
+                "meta_date_publication": "2023 Feb 21",
+                "meta_volume": "24",
+                "meta_issue": "5",
+                "meta_pages": "",
+                "score": 224.78645,
+                "text_hl": "This rare @DISEASE_Obesity @DISEASE_MESH:D009765 @@@obesity-related genetic disorder@@@ has severe @DISEASE_Muscle_Hypotonia @DISEASE_MESH:D009123 @@@infantile hypotonia@@@ accompanied by poor suck with swallowing problems, sticky saliva and failure to thrive along with @DISEASE_Hypogonadism @DISEASE_MESH:D007006 @@@hypogonadism@@@, @DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome @DISEASE_MESH:C566623 @@@<m>hypogenitalism</m>@@@ and @DISEASE_Developmental_Disabilities @DISEASE_MESH:D002658 @@@development delay@@@; many of these features compose the consensus diagnostic criteria triggering genetic testing for @DISEASE_Prader_Willi_Syndrome @DISEASE_MESH:D011218 @@@PWS@@@. ",
+                "citations": {
+                    "NLM": "Butler MG. Prader-Willi Syndrome and Chromosome 15q11.2 BP1-BP2 Region: A Review Int J Mol Sci. 2023 Feb 21;24(5):. PMID: 36901699",
+                    "BibTeX": "@article{36901699, title={Prader-Willi Syndrome and Chromosome 15q11.2 BP1-BP2 Region: A Review}, author={Butler MG}, journal={Int J Mol Sci}, volume={24}, number={5}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Am J Med Genet",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "Am J Med Genet A",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "Orphanet J Rare Dis",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "Clin Genet",
+                        "type": "int",
+                        "value": 9
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 446
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 105
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 38
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1929",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1935",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1941",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 485,
+        "total_pages": 49
+    }
+}

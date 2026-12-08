@@ -1,0 +1,550 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=TGF-beta&page=1",
+    "retrieved_at": "2026-12-08T01:30:58.938567+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34096672",
+                "pmid": 34096672,
+                "title": "Tgf-beta superfamily and limb regeneration: Tgf-beta to start and Bmp to end.",
+                "journal": "Dev Dyn",
+                "authors": [
+                    "Sader F",
+                    "Roy S"
+                ],
+                "date": "2022-06-01T00:00:00Z",
+                "doi": "10.1002/dvdy.379",
+                "meta_date_publication": "2022 Jun",
+                "meta_volume": "251",
+                "meta_issue": "6",
+                "meta_pages": "973-987",
+                "score": 289.58496,
+                "text_hl": "<m>Tgf</m>-<m>beta</m> superfamily and limb regeneration: <m>Tgf</m>-<m>beta</m> to start and Bmp to end.",
+                "citations": {
+                    "NLM": "Sader F, Roy S. Tgf-beta superfamily and limb regeneration: Tgf-beta to start and Bmp to end. Dev Dyn. 2022 Jun;251(6):973-987. PMID: 34096672",
+                    "BibTeX": "@article{34096672, title={Tgf-beta superfamily and limb regeneration: Tgf-beta to start and Bmp to end.}, author={Sader F and Roy S}, journal={Dev Dyn}, volume={251}, number={6}, pages={973-987}}"
+                }
+            },
+            {
+                "_id": "35197550",
+                "pmid": 35197550,
+                "pmcid": "PMC8866402",
+                "title": "Fortilin interacts with TGF-beta1 and prevents TGF-beta receptor activation",
+                "journal": "Commun Biol",
+                "authors": [
+                    "Pinkaew D",
+                    "Martinez-Hackert E",
+                    "Jia W",
+                    "King MD",
+                    "Miao F",
+                    "Enger NR",
+                    "Silakit R",
+                    "Ramana K",
+                    "Chen SY",
+                    "Fujise K"
+                ],
+                "date": "2022-02-23T00:00:00Z",
+                "doi": "10.1038/s42003-022-03112-6",
+                "meta_date_publication": "2022 Feb 23",
+                "meta_volume": "5",
+                "meta_issue": "1",
+                "meta_pages": "157",
+                "score": 283.8894,
+                "text_hl": "@GENE_TPT1 @GENE_7178 @@@Fortilin@@@ interacts with @GENE_TGFB1 @GENE_100033900 @@@<m>TGF</m>-beta1@@@ and prevents <m>TGF</m>-<m>beta</m> receptor activation",
+                "citations": {
+                    "NLM": "Pinkaew D, Martinez-Hackert E, Jia W, King MD, Miao F, Enger NR, Silakit R, Ramana K, Chen SY, Fujise K. Fortilin interacts with TGF-beta1 and prevents TGF-beta receptor activation Commun Biol. 2022 Feb 23;5(1):157. PMID: 35197550",
+                    "BibTeX": "@article{35197550, title={Fortilin interacts with TGF-beta1 and prevents TGF-beta receptor activation}, author={Pinkaew D and Martinez-Hackert E and Jia W and King MD and Miao F and Enger NR and Silakit R and Ramana K and Chen SY and Fujise K}, journal={Commun Biol}, volume={5}, number={1}, pages={157}}"
+                }
+            },
+            {
+                "_id": "42400024",
+                "pmid": 42400024,
+                "title": "SHP2 negatively regulates TGF-beta signaling by destabilizing the TGF-beta type I receptor.",
+                "journal": "Cell Commun Signal",
+                "authors": [
+                    "Zhao C",
+                    "Yakymovych I",
+                    "Yakymovych M",
+                    "Xing P",
+                    "Heldin CH"
+                ],
+                "date": "2026-07-03T00:00:00Z",
+                "doi": "10.1186/s12964-026-03043-3",
+                "meta_date_publication": "2026 Jul 3",
+                "meta_volume": "24",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 280.86908,
+                "text_hl": "@GENE_PTPN11 @GENE_5781 @@@SHP2@@@ negatively regulates @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ signaling by destabilizing the @GENE_TGFBR1 @GENE_7046 @@@<m>TGF</m>-<m>beta</m> type I receptor@@@.",
+                "citations": {
+                    "NLM": "Zhao C, Yakymovych I, Yakymovych M, Xing P, Heldin CH. SHP2 negatively regulates TGF-beta signaling by destabilizing the TGF-beta type I receptor. Cell Commun Signal. 2026 Jul 3;24(1):. PMID: 42400024",
+                    "BibTeX": "@article{42400024, title={SHP2 negatively regulates TGF-beta signaling by destabilizing the TGF-beta type I receptor.}, author={Zhao C and Yakymovych I and Yakymovych M and Xing P and Heldin CH}, journal={Cell Commun Signal}, volume={24}, number={1}}"
+                }
+            },
+            {
+                "_id": "35152715",
+                "pmid": 35152715,
+                "title": "Targeting TGF-beta: triumphs and challenges.",
+                "journal": "Future Med Chem",
+                "authors": [
+                    "Acharya B",
+                    "Miah S",
+                    "Frett B"
+                ],
+                "date": "2022-04-01T00:00:00Z",
+                "doi": "10.4155/fmc-2021-0344",
+                "meta_date_publication": "2022 Apr",
+                "meta_volume": "14",
+                "meta_issue": "7",
+                "meta_pages": "455-458",
+                "score": 280.74826,
+                "text_hl": "Targeting @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@: triumphs and challenges.",
+                "citations": {
+                    "NLM": "Acharya B, Miah S, Frett B. Targeting TGF-beta: triumphs and challenges. Future Med Chem. 2022 Apr;14(7):455-458. PMID: 35152715",
+                    "BibTeX": "@article{35152715, title={Targeting TGF-beta: triumphs and challenges.}, author={Acharya B and Miah S and Frett B}, journal={Future Med Chem}, volume={14}, number={7}, pages={455-458}}"
+                }
+            },
+            {
+                "_id": "35347686",
+                "pmid": 35347686,
+                "title": "Optogenetic Control of TGF-beta Signaling.",
+                "journal": "Methods Mol Biol",
+                "authors": [
+                    "Li Y",
+                    "Zi Z"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1007/978-1-0716-2277-3_9",
+                "meta_date_publication": "2022",
+                "meta_volume": "2488",
+                "meta_issue": "",
+                "meta_pages": "113-124",
+                "score": 280.74826,
+                "text_hl": "Optogenetic Control of @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ Signaling.",
+                "citations": {
+                    "NLM": "Li Y, Zi Z. Optogenetic Control of TGF-beta Signaling. Methods Mol Biol. 2022;2488():113-124. PMID: 35347686",
+                    "BibTeX": "@article{35347686, title={Optogenetic Control of TGF-beta Signaling.}, author={Li Y and Zi Z}, journal={Methods Mol Biol}, volume={2488}, pages={113-124}}"
+                }
+            },
+            {
+                "_id": "35774793",
+                "pmid": 35774793,
+                "pmcid": "PMC9237220",
+                "title": "Different Immunoregulation Roles of Activin A Compared With TGF-beta",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Li F",
+                    "Long Y",
+                    "Yu X",
+                    "Tong Y",
+                    "Gong L"
+                ],
+                "date": "2022-06-14T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.921366",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "921366",
+                "score": 280.61932,
+                "text_hl": "Different Immunoregulation Roles of Activin A Compared With <m>TGF</m>-<m>beta</m>",
+                "citations": {
+                    "NLM": "Li F, Long Y, Yu X, Tong Y, Gong L. Different Immunoregulation Roles of Activin A Compared With TGF-beta Front Immunol. 2022;13():921366. PMID: 35774793",
+                    "BibTeX": "@article{35774793, title={Different Immunoregulation Roles of Activin A Compared With TGF-beta}, author={Li F and Long Y and Yu X and Tong Y and Gong L}, journal={Front Immunol}, volume={13}, pages={921366}}"
+                }
+            },
+            {
+                "_id": "37714133",
+                "pmid": 37714133,
+                "pmcid": "PMC10772989",
+                "title": "TGF-beta Signaling in Health and Disease",
+                "journal": "Cell",
+                "authors": [
+                    "Massagu\u00e9 J",
+                    "Sheppard D"
+                ],
+                "date": "2023-09-14T00:00:00Z",
+                "doi": "10.1016/j.cell.2023.07.036",
+                "meta_date_publication": "2023 Sep 14",
+                "meta_volume": "186",
+                "meta_issue": "19",
+                "meta_pages": "4007-4037",
+                "score": 280.5528,
+                "text_hl": "@GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@ Signaling in Health and Disease",
+                "citations": {
+                    "NLM": "Massagu\u00e9 J, Sheppard D. TGF-beta Signaling in Health and Disease Cell. 2023 Sep 14;186(19):4007-4037. PMID: 37714133",
+                    "BibTeX": "@article{37714133, title={TGF-beta Signaling in Health and Disease}, author={Massagu\u00e9 J and Sheppard D}, journal={Cell}, volume={186}, number={19}, pages={4007-4037}}"
+                }
+            },
+            {
+                "_id": "35875336",
+                "pmid": 35875336,
+                "pmcid": "PMC9273153",
+                "title": "Regulation and Signaling of TGF-beta Autoinduction",
+                "journal": "Int J Mol Cell Med",
+                "authors": [
+                    "Hariyanto NI",
+                    "Yo EC",
+                    "Wanandi SI"
+                ],
+                "date": "2021-10-01T00:00:00Z",
+                "doi": "10.22088/IJMCM.BUMS.10.4.234",
+                "meta_date_publication": "2021 Fall",
+                "meta_volume": "10",
+                "meta_issue": "4",
+                "meta_pages": "234-247",
+                "score": 280.4217,
+                "text_hl": "...  <m>TGF</m>-<m>beta</m> receptors  ",
+                "citations": {
+                    "NLM": "Hariyanto NI, Yo EC, Wanandi SI. Regulation and Signaling of TGF-beta Autoinduction Int J Mol Cell Med. 2021 Fall;10(4):234-247. PMID: 35875336",
+                    "BibTeX": "@article{35875336, title={Regulation and Signaling of TGF-beta Autoinduction}, author={Hariyanto NI and Yo EC and Wanandi SI}, journal={Int J Mol Cell Med}, volume={10}, number={4}, pages={234-247}}"
+                }
+            },
+            {
+                "_id": "33723426",
+                "pmid": 33723426,
+                "title": "Condensing and constraining WNT by TGF-beta.",
+                "journal": "Nat Cell Biol",
+                "authors": [
+                    "Patel KD",
+                    "Nguyen DX"
+                ],
+                "date": "2021-03-01T00:00:00Z",
+                "doi": "10.1038/s41556-021-00649-2",
+                "meta_date_publication": "2021 Mar",
+                "meta_volume": "23",
+                "meta_issue": "3",
+                "meta_pages": "213-214",
+                "score": 280.41895,
+                "text_hl": "Condensing and constraining WNT by @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m>-<m>beta</m>@@@.",
+                "citations": {
+                    "NLM": "Patel KD, Nguyen DX. Condensing and constraining WNT by TGF-beta. Nat Cell Biol. 2021 Mar;23(3):213-214. PMID: 33723426",
+                    "BibTeX": "@article{33723426, title={Condensing and constraining WNT by TGF-beta.}, author={Patel KD and Nguyen DX}, journal={Nat Cell Biol}, volume={23}, number={3}, pages={213-214}}"
+                }
+            },
+            {
+                "_id": "33742701",
+                "pmid": 33742701,
+                "title": "The role of LTBPs in TGF beta signaling.",
+                "journal": "Dev Dyn",
+                "authors": [
+                    "Rifkin D",
+                    "Sachan N",
+                    "Singh K",
+                    "Sauber E",
+                    "Tellides G",
+                    "Ramirez F"
+                ],
+                "date": "2022-01-01T00:00:00Z",
+                "doi": "10.1002/dvdy.331",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "251",
+                "meta_issue": "1",
+                "meta_pages": "95-104",
+                "score": 280.41772,
+                "text_hl": "The role of LTBPs in @GENE_TGFB1 @GENE_7040 @@@<m>TGF</m> <m>beta</m>@@@ signaling.",
+                "citations": {
+                    "NLM": "Rifkin D, Sachan N, Singh K, Sauber E, Tellides G, Ramirez F. The role of LTBPs in TGF beta signaling. Dev Dyn. 2022 Jan;251(1):95-104. PMID: 33742701",
+                    "BibTeX": "@article{33742701, title={The role of LTBPs in TGF beta signaling.}, author={Rifkin D and Sachan N and Singh K and Sauber E and Tellides G and Ramirez F}, journal={Dev Dyn}, volume={251}, number={1}, pages={95-104}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 11231
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 9148
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 8313
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 7043
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 3929
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 260970
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 75523
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1193
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 1085
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 1057
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 28972
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 26896
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 26115
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 20333
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 19980
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 19373
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 14030
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 11925
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 11013
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 9331
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 8363
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7960
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 7350
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 6554
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 5975
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 4512
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 3576
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 2961
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 2567
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 2213
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 2001
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 1816
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 1807
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 1628
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 1583
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 1530
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 1518
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 1502
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 1447
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 1447
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 1432
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 1419
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 1320
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 1073
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 949
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 799
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 642
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 422
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 284
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 162
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 6
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 264956,
+        "total_pages": 26496
+    }
+}

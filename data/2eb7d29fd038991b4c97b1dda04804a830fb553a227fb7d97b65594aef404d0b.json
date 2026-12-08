@@ -1,0 +1,445 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=NLRP1&page=1",
+    "retrieved_at": "2026-12-08T01:30:44.037925+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "41106373",
+                "pmid": 41106373,
+                "title": "NLRP1 under pressure: An overview of the NLRP1 inflammasome as a sensor of cellular stress.",
+                "journal": "Mol Cell",
+                "authors": [
+                    "Yap JKY",
+                    "Duszyc K",
+                    "Schroder K"
+                ],
+                "date": "2025-10-16T00:00:00Z",
+                "doi": "10.1016/j.molcel.2025.09.018",
+                "meta_date_publication": "2025 Oct 16",
+                "meta_volume": "85",
+                "meta_issue": "20",
+                "meta_pages": "3853-3861",
+                "score": 273.33707,
+                "text_hl": "@GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ under pressure: An overview of the @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ inflammasome as a sensor of cellular stress.",
+                "citations": {
+                    "NLM": "Yap JKY, Duszyc K, Schroder K. NLRP1 under pressure: An overview of the NLRP1 inflammasome as a sensor of cellular stress. Mol Cell. 2025 Oct 16;85(20):3853-3861. PMID: 41106373",
+                    "BibTeX": "@article{41106373, title={NLRP1 under pressure: An overview of the NLRP1 inflammasome as a sensor of cellular stress.}, author={Yap JKY and Duszyc K and Schroder K}, journal={Mol Cell}, volume={85}, number={20}, pages={3853-3861}}"
+                }
+            },
+            {
+                "_id": "38104185",
+                "pmid": 38104185,
+                "pmcid": "PMC10725483",
+                "title": "NLRP1- A CINDERELLA STORY: a perspective of recent advances in NLRP1 and the questions they raise",
+                "journal": "Commun Biol",
+                "authors": [
+                    "Barry K",
+                    "Murphy C",
+                    "Mansell A"
+                ],
+                "date": "2023-12-16T00:00:00Z",
+                "doi": "10.1038/s42003-023-05684-3",
+                "meta_date_publication": "2023 Dec 16",
+                "meta_volume": "6",
+                "meta_issue": "1",
+                "meta_pages": "1274",
+                "score": 271.85077,
+                "text_hl": "@GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@- A CINDERELLA STORY: a perspective of recent advances in @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ and the questions they raise",
+                "citations": {
+                    "NLM": "Barry K, Murphy C, Mansell A. NLRP1- A CINDERELLA STORY: a perspective of recent advances in NLRP1 and the questions they raise Commun Biol. 2023 Dec 16;6(1):1274. PMID: 38104185",
+                    "BibTeX": "@article{38104185, title={NLRP1- A CINDERELLA STORY: a perspective of recent advances in NLRP1 and the questions they raise}, author={Barry K and Murphy C and Mansell A}, journal={Commun Biol}, volume={6}, number={1}, pages={1274}}"
+                }
+            },
+            {
+                "_id": "34910085",
+                "pmid": 34910085,
+                "pmcid": "PMC8679799",
+                "title": "Human NLRP1: From the shadows to center stage",
+                "journal": "J Exp Med",
+                "authors": [
+                    "Bauernfried S",
+                    "Hornung V"
+                ],
+                "date": "2022-01-03T00:00:00Z",
+                "doi": "10.1084/jem.20211405",
+                "meta_date_publication": "2022 Jan 3",
+                "meta_volume": "219",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 270.84955,
+                "text_hl": "@SPECIES_9606 @@@Human@@@ @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@: From the shadows to center stage",
+                "citations": {
+                    "NLM": "Bauernfried S, Hornung V. Human NLRP1: From the shadows to center stage J Exp Med. 2022 Jan 3;219(1):. PMID: 34910085",
+                    "BibTeX": "@article{34910085, title={Human NLRP1: From the shadows to center stage}, author={Bauernfried S and Hornung V}, journal={J Exp Med}, volume={219}, number={1}}"
+                }
+            },
+            {
+                "_id": "34490257",
+                "pmid": 34490257,
+                "pmcid": "PMC8417576",
+                "title": "The Ferroptosis-NLRP1 Inflammasome: The Vicious Cycle of an Adverse Pregnancy",
+                "journal": "Front Cell Dev Biol",
+                "authors": [
+                    "Meihe L",
+                    "Shan G",
+                    "Minchao K",
+                    "Xiaoling W",
+                    "Peng A",
+                    "Xili W",
+                    "Jin Z",
+                    "Huimin D"
+                ],
+                "date": "2021-08-20T00:00:00Z",
+                "doi": "10.3389/fcell.2021.707959",
+                "meta_date_publication": "2021",
+                "meta_volume": "9",
+                "meta_issue": "",
+                "meta_pages": "707959",
+                "score": 269.80902,
+                "text_hl": "...Overexpression of <m>NLRP1</m>",
+                "citations": {
+                    "NLM": "Meihe L, Shan G, Minchao K, Xiaoling W, Peng A, Xili W, Jin Z, Huimin D. The Ferroptosis-NLRP1 Inflammasome: The Vicious Cycle of an Adverse Pregnancy Front Cell Dev Biol. 2021;9():707959. PMID: 34490257",
+                    "BibTeX": "@article{34490257, title={The Ferroptosis-NLRP1 Inflammasome: The Vicious Cycle of an Adverse Pregnancy}, author={Meihe L and Shan G and Minchao K and Xiaoling W and Peng A and Xili W and Jin Z and Huimin D}, journal={Front Cell Dev Biol}, volume={9}, pages={707959}}"
+                }
+            },
+            {
+                "_id": "39318060",
+                "pmid": 39318060,
+                "pmcid": "PMC11422451",
+                "title": "Clinical signature and associated immune metabolism of NLRP1 in pan-cancer",
+                "journal": "J Cell Mol Med",
+                "authors": [
+                    "Liao Y",
+                    "Yang P",
+                    "Yang C",
+                    "Zhuang K",
+                    "Fahira A",
+                    "Wang J",
+                    "Liu Z",
+                    "Yan L",
+                    "Huang Z"
+                ],
+                "date": "2024-09-01T00:00:00Z",
+                "doi": "10.1111/jcmm.70100",
+                "meta_date_publication": "2024 Sep",
+                "meta_volume": "28",
+                "meta_issue": "18",
+                "meta_pages": "e70100",
+                "score": 269.02118,
+                "text_hl": "The distinctive expression pattern of @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@. (A) Protein expression levels of @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ in different normal tissues. ",
+                "citations": {
+                    "NLM": "Liao Y, Yang P, Yang C, Zhuang K, Fahira A, Wang J, Liu Z, Yan L, Huang Z. Clinical signature and associated immune metabolism of NLRP1 in pan-cancer J Cell Mol Med. 2024 Sep;28(18):e70100. PMID: 39318060",
+                    "BibTeX": "@article{39318060, title={Clinical signature and associated immune metabolism of NLRP1 in pan-cancer}, author={Liao Y and Yang P and Yang C and Zhuang K and Fahira A and Wang J and Liu Z and Yan L and Huang Z}, journal={J Cell Mol Med}, volume={28}, number={18}, pages={e70100}}"
+                }
+            },
+            {
+                "_id": "36541912",
+                "pmid": 36541912,
+                "pmcid": "PMC9831740",
+                "title": "The prognostic value of NLRP1/NLRP3 and its relationship with immune infiltration in human gastric cancer",
+                "journal": "Aging (Albany NY)",
+                "authors": [
+                    "Wang P",
+                    "Gu Y",
+                    "Yang J",
+                    "Qiu J",
+                    "Xu Y",
+                    "Xu Z",
+                    "Gao J",
+                    "Wan C"
+                ],
+                "date": "2022-12-19T00:00:00Z",
+                "doi": "10.18632/aging.204438",
+                "meta_date_publication": "2022 Dec 19",
+                "meta_volume": "14",
+                "meta_issue": "24",
+                "meta_pages": "9980-10008",
+                "score": 267.97736,
+                "text_hl": "Analysis of @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@/@GENE_DFNA34 @GENE_114548 @@@NLRP3@@@ mRNA expression",
+                "citations": {
+                    "NLM": "Wang P, Gu Y, Yang J, Qiu J, Xu Y, Xu Z, Gao J, Wan C. The prognostic value of NLRP1/NLRP3 and its relationship with immune infiltration in human gastric cancer Aging (Albany NY). 2022 Dec 19;14(24):9980-10008. PMID: 36541912",
+                    "BibTeX": "@article{36541912, title={The prognostic value of NLRP1/NLRP3 and its relationship with immune infiltration in human gastric cancer}, author={Wang P and Gu Y and Yang J and Qiu J and Xu Y and Xu Z and Gao J and Wan C}, journal={Aging (Albany NY)}, volume={14}, number={24}, pages={9980-10008}}"
+                }
+            },
+            {
+                "_id": "36027676",
+                "pmid": 36027676,
+                "pmcid": "PMC9425076",
+                "title": "Ubiquitination as a key regulatory mechanism for O3-induced cutaneous redox inflammasome activation",
+                "journal": "Redox Biol",
+                "authors": [
+                    "Ferrara F",
+                    "Cordone V",
+                    "Pecorelli A",
+                    "Benedusi M",
+                    "Pambianchi E",
+                    "Guiotto A",
+                    "Vallese A",
+                    "Cervellati F",
+                    "Valacchi G"
+                ],
+                "date": "2022-10-01T00:00:00Z",
+                "doi": "10.1016/j.redox.2022.102440",
+                "meta_date_publication": "2022 Oct",
+                "meta_volume": "56",
+                "meta_issue": "",
+                "meta_pages": "102440",
+                "score": 267.7355,
+                "text_hl": "O3 triggers @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ inflammasome activation via its ubiquitination.",
+                "citations": {
+                    "NLM": "Ferrara F, Cordone V, Pecorelli A, Benedusi M, Pambianchi E, Guiotto A, Vallese A, Cervellati F, Valacchi G. Ubiquitination as a key regulatory mechanism for O3-induced cutaneous redox inflammasome activation Redox Biol. 2022 Oct;56():102440. PMID: 36027676",
+                    "BibTeX": "@article{36027676, title={Ubiquitination as a key regulatory mechanism for O3-induced cutaneous redox inflammasome activation}, author={Ferrara F and Cordone V and Pecorelli A and Benedusi M and Pambianchi E and Guiotto A and Vallese A and Cervellati F and Valacchi G}, journal={Redox Biol}, volume={56}, pages={102440}}"
+                }
+            },
+            {
+                "_id": "38566883",
+                "pmid": 38566883,
+                "pmcid": "PMC10986417",
+                "title": "A Prospective Cohort Study of Elevated Serum NLRP1 Levels to Prognosticate Neurological Outcome After Acute Intracerebral Hemorrhage at a Single Academic Institution",
+                "journal": "Neuropsychiatr Dis Treat",
+                "authors": [
+                    "Li W",
+                    "Wang J",
+                    "Tang C",
+                    "Lv X",
+                    "Zhu S"
+                ],
+                "date": "2024-03-29T00:00:00Z",
+                "doi": "10.2147/NDT.S455049",
+                "meta_date_publication": "2024",
+                "meta_volume": "20",
+                "meta_issue": "",
+                "meta_pages": "737-753",
+                "score": 267.3949,
+                "text_hl": "Measurements of Serum @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ Levels",
+                "citations": {
+                    "NLM": "Li W, Wang J, Tang C, Lv X, Zhu S. A Prospective Cohort Study of Elevated Serum NLRP1 Levels to Prognosticate Neurological Outcome After Acute Intracerebral Hemorrhage at a Single Academic Institution Neuropsychiatr Dis Treat. 2024;20():737-753. PMID: 38566883",
+                    "BibTeX": "@article{38566883, title={A Prospective Cohort Study of Elevated Serum NLRP1 Levels to Prognosticate Neurological Outcome After Acute Intracerebral Hemorrhage at a Single Academic Institution}, author={Li W and Wang J and Tang C and Lv X and Zhu S}, journal={Neuropsychiatr Dis Treat}, volume={20}, pages={737-753}}"
+                }
+            },
+            {
+                "_id": "38178196",
+                "pmid": 38178196,
+                "pmcid": "PMC10765763",
+                "title": "Autophagy dysfunction contributes to NLRP1 inflammasome-linked depressive-like behaviors in mice",
+                "journal": "J Neuroinflammation",
+                "authors": [
+                    "Zhu YJ",
+                    "Huang J",
+                    "Chen R",
+                    "Zhang Y",
+                    "He X",
+                    "Duan WX",
+                    "Zou YL",
+                    "Sun MM",
+                    "Sun HL",
+                    "Cheng SM",
+                    "Wang HC",
+                    "Zhang H",
+                    "Wu WN"
+                ],
+                "date": "2024-01-04T00:00:00Z",
+                "doi": "10.1186/s12974-023-02995-4",
+                "meta_date_publication": "2024 Jan 4",
+                "meta_volume": "21",
+                "meta_issue": "1",
+                "meta_pages": "6",
+                "score": 267.19528,
+                "text_hl": "Autophagy dysfunction contributes to @GENE_NLRP1A @GENE_195046 @@@<m>NLRP1</m>@@@ inflammasome-linked @DISEASE_Depressive_Disorder @DISEASE_MESH:D003866 @@@depressive@@@-like behaviors in mice",
+                "citations": {
+                    "NLM": "Zhu YJ, Huang J, Chen R, Zhang Y, He X, Duan WX, Zou YL, Sun MM, Sun HL, Cheng SM, Wang HC, Zhang H, Wu WN. Autophagy dysfunction contributes to NLRP1 inflammasome-linked depressive-like behaviors in mice J Neuroinflammation. 2024 Jan 4;21(1):6. PMID: 38178196",
+                    "BibTeX": "@article{38178196, title={Autophagy dysfunction contributes to NLRP1 inflammasome-linked depressive-like behaviors in mice}, author={Zhu YJ and Huang J and Chen R and Zhang Y and He X and Duan WX and Zou YL and Sun MM and Sun HL and Cheng SM and Wang HC and Zhang H and Wu WN}, journal={J Neuroinflammation}, volume={21}, number={1}, pages={6}}"
+                }
+            },
+            {
+                "_id": "36293159",
+                "pmid": 36293159,
+                "pmcid": "PMC9603439",
+                "title": "NLRP1 in Cutaneous SCCs: An Example of the Complex Roles of Inflammasomes in Cancer Development",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Di Filippo M",
+                    "Hennig P",
+                    "Karakaya T",
+                    "Slaufova M",
+                    "Beer HD"
+                ],
+                "date": "2022-10-14T00:00:00Z",
+                "doi": "10.3390/ijms232012308",
+                "meta_date_publication": "2022 Oct 14",
+                "meta_volume": "23",
+                "meta_issue": "20",
+                "meta_pages": "",
+                "score": 266.21765,
+                "text_hl": "The @GENE_NLRP1 @GENE_22861 @@@<m>NLRP1</m>@@@ Inflammasome",
+                "citations": {
+                    "NLM": "Di Filippo M, Hennig P, Karakaya T, Slaufova M, Beer HD. NLRP1 in Cutaneous SCCs: An Example of the Complex Roles of Inflammasomes in Cancer Development Int J Mol Sci. 2022 Oct 14;23(20):. PMID: 36293159",
+                    "BibTeX": "@article{36293159, title={NLRP1 in Cutaneous SCCs: An Example of the Complex Roles of Inflammasomes in Cancer Development}, author={Di Filippo M and Hennig P and Karakaya T and Slaufova M and Beer HD}, journal={Int J Mol Sci}, volume={23}, number={20}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 461
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 283
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 139
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "Cells",
+                        "type": "int",
+                        "value": 108
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 5436
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 2235
+                    },
+                    {
+                        "name": "Comment",
+                        "type": "int",
+                        "value": 30
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 25
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 934
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 816
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 667
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 571
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 463
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 449
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 300
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 247
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 197
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 163
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 153
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 141
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 125
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 116
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 85
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 55
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 9
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 5549,
+        "total_pages": 555
+    }
+}

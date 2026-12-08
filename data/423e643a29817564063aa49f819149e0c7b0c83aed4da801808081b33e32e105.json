@@ -1,0 +1,538 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=BsAb&page=1",
+    "retrieved_at": "2026-12-08T01:30:43.142942+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39023866",
+                "pmid": 39023866,
+                "title": "BsAbs before CD19 CAR-T: full speed ahead!",
+                "journal": "Blood",
+                "authors": [
+                    "Riedell PA"
+                ],
+                "date": "2024-07-18T00:00:00Z",
+                "doi": "10.1182/blood.2024025048",
+                "meta_date_publication": "2024 Jul 18",
+                "meta_volume": "144",
+                "meta_issue": "3",
+                "meta_pages": "249-251",
+                "score": 272.5924,
+                "text_hl": "<m>BsAbs</m> before @GENE_CD19 @GENE_930 @@@CD19@@@ CAR-T: full speed ahead!",
+                "citations": {
+                    "NLM": "Riedell PA. BsAbs before CD19 CAR-T: full speed ahead! Blood. 2024 Jul 18;144(3):249-251. PMID: 39023866",
+                    "BibTeX": "@article{39023866, title={BsAbs before CD19 CAR-T: full speed ahead!}, author={Riedell PA}, journal={Blood}, volume={144}, number={3}, pages={249-251}}"
+                }
+            },
+            {
+                "_id": "36341333",
+                "pmid": 36341333,
+                "pmcid": "PMC9630604",
+                "title": "Immunotherapeutic progress and application of bispecific antibody in cancer",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Kang J",
+                    "Sun T",
+                    "Zhang Y"
+                ],
+                "date": "2022-10-20T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.1020003",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "1020003",
+                "score": 268.6535,
+                "text_hl": "...Timeline of <m>bsAb</m> development.",
+                "citations": {
+                    "NLM": "Kang J, Sun T, Zhang Y. Immunotherapeutic progress and application of bispecific antibody in cancer Front Immunol. 2022;13():1020003. PMID: 36341333",
+                    "BibTeX": "@article{36341333, title={Immunotherapeutic progress and application of bispecific antibody in cancer}, author={Kang J and Sun T and Zhang Y}, journal={Front Immunol}, volume={13}, pages={1020003}}"
+                }
+            },
+            {
+                "_id": "36848213",
+                "pmid": 36848213,
+                "pmcid": "PMC10106182",
+                "title": "Current status and future perspectives of bispecific antibodies in the treatment of lung cancer",
+                "journal": "Chin Med J (Engl)",
+                "authors": [
+                    "Wang W",
+                    "Qiu T",
+                    "Li F",
+                    "Ren S"
+                ],
+                "date": "2023-02-20T00:00:00Z",
+                "doi": "10.1097/CM9.0000000000002460",
+                "meta_date_publication": "2023 Feb 20",
+                "meta_volume": "136",
+                "meta_issue": "4",
+                "meta_pages": "379-393",
+                "score": 268.4162,
+                "text_hl": "...<m>bsAbs</m> for targeted therapy",
+                "citations": {
+                    "NLM": "Wang W, Qiu T, Li F, Ren S. Current status and future perspectives of bispecific antibodies in the treatment of lung cancer Chin Med J (Engl). 2023 Feb 20;136(4):379-393. PMID: 36848213",
+                    "BibTeX": "@article{36848213, title={Current status and future perspectives of bispecific antibodies in the treatment of lung cancer}, author={Wang W and Qiu T and Li F and Ren S}, journal={Chin Med J (Engl)}, volume={136}, number={4}, pages={379-393}}"
+                }
+            },
+            {
+                "_id": "37441075",
+                "pmid": 37441075,
+                "pmcid": "PMC10333476",
+                "title": "Bispecific antibodies targeting CTLA-4: game-changer troopers in cancer immunotherapy",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Farhangnia P",
+                    "Ghomi SM",
+                    "Akbarpour M",
+                    "Delbandi AA"
+                ],
+                "date": "2023-06-27T00:00:00Z",
+                "doi": "10.3389/fimmu.2023.1155778",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1155778",
+                "score": 267.80057,
+                "text_hl": "...CTLA-4xPD-1 <m>BsAbs</m>",
+                "citations": {
+                    "NLM": "Farhangnia P, Ghomi SM, Akbarpour M, Delbandi AA. Bispecific antibodies targeting CTLA-4: game-changer troopers in cancer immunotherapy Front Immunol. 2023;14():1155778. PMID: 37441075",
+                    "BibTeX": "@article{37441075, title={Bispecific antibodies targeting CTLA-4: game-changer troopers in cancer immunotherapy}, author={Farhangnia P and Ghomi SM and Akbarpour M and Delbandi AA}, journal={Front Immunol}, volume={14}, pages={1155778}}"
+                }
+            },
+            {
+                "_id": "35225874",
+                "pmid": 35225874,
+                "pmcid": "PMC8883977",
+                "title": "The Role of Bispecific Antibodies in Non-Hodgkin's Lymphoma: From Structure to Prospective Clinical Use",
+                "journal": "Antibodies (Basel)",
+                "authors": [
+                    "Tavarozzi R",
+                    "Manzato E"
+                ],
+                "date": "2022-02-21T00:00:00Z",
+                "doi": "10.3390/antib11010016",
+                "meta_date_publication": "2022 Feb 21",
+                "meta_volume": "11",
+                "meta_issue": "1",
+                "meta_pages": "",
+                "score": 266.39166,
+                "text_hl": "...1.2. IgG-Like <m>bsAbs</m>",
+                "citations": {
+                    "NLM": "Tavarozzi R, Manzato E. The Role of Bispecific Antibodies in Non-Hodgkin's Lymphoma: From Structure to Prospective Clinical Use Antibodies (Basel). 2022 Feb 21;11(1):. PMID: 35225874",
+                    "BibTeX": "@article{35225874, title={The Role of Bispecific Antibodies in Non-Hodgkin's Lymphoma: From Structure to Prospective Clinical Use}, author={Tavarozzi R and Manzato E}, journal={Antibodies (Basel)}, volume={11}, number={1}}"
+                }
+            },
+            {
+                "_id": "38428724",
+                "pmid": 38428724,
+                "title": "Improved antitumor effects elicited by an oncolytic HSV-1 expressing a novel B7H3nb/CD3 BsAb.",
+                "journal": "Cancer Lett",
+                "authors": [
+                    "Zhang Z",
+                    "Yang N",
+                    "Lu H",
+                    "Chen Y",
+                    "Xu L",
+                    "Wang Z",
+                    "Lu Q",
+                    "Zhong K",
+                    "Zhu Z",
+                    "Wang G",
+                    "Li H",
+                    "Zheng M",
+                    "Zhang W",
+                    "Yang H",
+                    "Peng X",
+                    "Zhou L",
+                    "Tong A"
+                ],
+                "date": "2024-02-29T00:00:00Z",
+                "doi": "10.1016/j.canlet.2024.216760",
+                "meta_date_publication": "2024 Feb 29",
+                "meta_volume": "588",
+                "meta_issue": "",
+                "meta_pages": "216760",
+                "score": 266.2459,
+                "text_hl": "Improved antitumor effects elicited by an oncolytic @SPECIES_10298 @@@HSV-1@@@ expressing a novel B7H3nb/CD3 <m>BsAb</m>.",
+                "citations": {
+                    "NLM": "Zhang Z, Yang N, Lu H, Chen Y, Xu L, Wang Z, Lu Q, Zhong K, Zhu Z, Wang G, Li H, Zheng M, Zhang W, Yang H, Peng X, Zhou L, Tong A. Improved antitumor effects elicited by an oncolytic HSV-1 expressing a novel B7H3nb/CD3 BsAb. Cancer Lett. 2024 Feb 29;588():216760. PMID: 38428724",
+                    "BibTeX": "@article{38428724, title={Improved antitumor effects elicited by an oncolytic HSV-1 expressing a novel B7H3nb/CD3 BsAb.}, author={Zhang Z and Yang N and Lu H and Chen Y and Xu L and Wang Z and Lu Q and Zhong K and Zhu Z and Wang G and Li H and Zheng M and Zhang W and Yang H and Peng X and Zhou L and Tong A}, journal={Cancer Lett}, volume={588}, pages={216760}}"
+                }
+            },
+            {
+                "_id": "34025638",
+                "pmid": 34025638,
+                "pmcid": "PMC8131538",
+                "title": "Bispecific Antibodies: From Research to Clinical Application",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Ma J",
+                    "Mo Y",
+                    "Tang M",
+                    "Shen J",
+                    "Qi Y",
+                    "Zhao W",
+                    "Huang Y",
+                    "Xu Y",
+                    "Qian C"
+                ],
+                "date": "2021-05-05T00:00:00Z",
+                "doi": "10.3389/fimmu.2021.626616",
+                "meta_date_publication": "2021",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "626616",
+                "score": 265.624,
+                "text_hl": "...<m>BsAb</m> Molecular Platforms",
+                "citations": {
+                    "NLM": "Ma J, Mo Y, Tang M, Shen J, Qi Y, Zhao W, Huang Y, Xu Y, Qian C. Bispecific Antibodies: From Research to Clinical Application Front Immunol. 2021;12():626616. PMID: 34025638",
+                    "BibTeX": "@article{34025638, title={Bispecific Antibodies: From Research to Clinical Application}, author={Ma J and Mo Y and Tang M and Shen J and Qi Y and Zhao W and Huang Y and Xu Y and Qian C}, journal={Front Immunol}, volume={12}, pages={626616}}"
+                }
+            },
+            {
+                "_id": "38333084",
+                "pmid": 38333084,
+                "pmcid": "PMC10850309",
+                "title": "Design and engineering of bispecific antibodies: insights and practical considerations",
+                "journal": "Front Bioeng Biotechnol",
+                "authors": [
+                    "Madsen AV",
+                    "Pedersen LE",
+                    "Kristensen P",
+                    "Goletz S"
+                ],
+                "date": "2024-01-25T00:00:00Z",
+                "doi": "10.3389/fbioe.2024.1352014",
+                "meta_date_publication": "2024",
+                "meta_volume": "12",
+                "meta_issue": "",
+                "meta_pages": "1352014",
+                "score": 265.56207,
+                "text_hl": "The therapeutic potential of <m>bsAbs</m> has made the <m>bsAb</m> space very crowded and extremely competitive but it has also fostered truly ingenious feats of engineering as illustrated by the diversity of the clinical-stage <m>bsAb</m> landscape.",
+                "citations": {
+                    "NLM": "Madsen AV, Pedersen LE, Kristensen P, Goletz S. Design and engineering of bispecific antibodies: insights and practical considerations Front Bioeng Biotechnol. 2024;12():1352014. PMID: 38333084",
+                    "BibTeX": "@article{38333084, title={Design and engineering of bispecific antibodies: insights and practical considerations}, author={Madsen AV and Pedersen LE and Kristensen P and Goletz S}, journal={Front Bioeng Biotechnol}, volume={12}, pages={1352014}}"
+                }
+            },
+            {
+                "_id": "34069573",
+                "pmid": 34069573,
+                "pmcid": "PMC8160952",
+                "title": "Bioassay Development for Bispecific Antibodies:Challenges and Opportunities",
+                "journal": "Int J Mol Sci",
+                "authors": [
+                    "Register AC",
+                    "Tarighat SS",
+                    "Lee HY"
+                ],
+                "date": "2021-05-19T00:00:00Z",
+                "doi": "10.3390/ijms22105350",
+                "meta_date_publication": "2021 May 19",
+                "meta_volume": "22",
+                "meta_issue": "10",
+                "meta_pages": "",
+                "score": 264.91727,
+                "text_hl": "...1.1. Diverse Formats of <m>BsAb</m>",
+                "citations": {
+                    "NLM": "Register AC, Tarighat SS, Lee HY. Bioassay Development for Bispecific Antibodies:Challenges and Opportunities Int J Mol Sci. 2021 May 19;22(10):. PMID: 34069573",
+                    "BibTeX": "@article{34069573, title={Bioassay Development for Bispecific Antibodies:Challenges and Opportunities}, author={Register AC and Tarighat SS and Lee HY}, journal={Int J Mol Sci}, volume={22}, number={10}}"
+                }
+            },
+            {
+                "_id": "39997328",
+                "pmid": 39997328,
+                "pmcid": "PMC11856678",
+                "title": "The Development and Application of Bispecific Antibodies in B-Cell Non-Hodgkin Lymphoma",
+                "journal": "J Pers Med",
+                "authors": [
+                    "Sun L",
+                    "Romancik JT"
+                ],
+                "date": "2025-01-28T00:00:00Z",
+                "doi": "10.3390/jpm15020051",
+                "meta_date_publication": "2025 Jan 28",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 264.8329,
+                "text_hl": "Table 3 summarizes ongoing clinical trials involving CD20xCD3 <m>BsAbs</m>.",
+                "citations": {
+                    "NLM": "Sun L, Romancik JT. The Development and Application of Bispecific Antibodies in B-Cell Non-Hodgkin Lymphoma J Pers Med. 2025 Jan 28;15(2):. PMID: 39997328",
+                    "BibTeX": "@article{39997328, title={The Development and Application of Bispecific Antibodies in B-Cell Non-Hodgkin Lymphoma}, author={Sun L and Romancik JT}, journal={J Pers Med}, volume={15}, number={2}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 189
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 132
+                    },
+                    {
+                        "name": "MAbs",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 82
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 65
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 3175
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 1350
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 33
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 25
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 25
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 527
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 449
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 414
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 347
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 313
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 275
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 177
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 113
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 87
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 83
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 54
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 36
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 20
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 16
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 11
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 3253,
+        "total_pages": 326
+    }
+}

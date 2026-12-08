@@ -1,0 +1,551 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=PD-L1&page=1",
+    "retrieved_at": "2026-12-08T01:30:48.986069+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "38665824",
+                "pmid": 38665824,
+                "title": "Beyond inhibition against the PD-1/PD-L1 pathway: development of PD-L1 inhibitors targeting internalization and degradation of PD-L1.",
+                "journal": "RSC Med Chem",
+                "authors": [
+                    "Guo J",
+                    "Yu F",
+                    "Zhang K",
+                    "Jiang S",
+                    "Zhang X",
+                    "Wang T"
+                ],
+                "date": "2023-12-21T00:00:00Z",
+                "doi": "10.1039/d3md00636k",
+                "meta_date_publication": "2024 Apr 24",
+                "meta_volume": "15",
+                "meta_issue": "4",
+                "meta_pages": "1096-1108",
+                "score": 293.85327,
+                "text_hl": "Beyond inhibition against the <m>PD</m>-1/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@ pathway: development of @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@ inhibitors targeting internalization and degradation of @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@.",
+                "citations": {
+                    "NLM": "Guo J, Yu F, Zhang K, Jiang S, Zhang X, Wang T. Beyond inhibition against the PD-1/PD-L1 pathway: development of PD-L1 inhibitors targeting internalization and degradation of PD-L1. RSC Med Chem. 2024 Apr 24;15(4):1096-1108. PMID: 38665824",
+                    "BibTeX": "@article{38665824, title={Beyond inhibition against the PD-1/PD-L1 pathway: development of PD-L1 inhibitors targeting internalization and degradation of PD-L1.}, author={Guo J and Yu F and Zhang K and Jiang S and Zhang X and Wang T}, journal={RSC Med Chem}, volume={15}, number={4}, pages={1096-1108}}"
+                }
+            },
+            {
+                "_id": "34455735",
+                "pmid": 34455735,
+                "pmcid": "PMC8503983",
+                "title": "      PD-1/PD-L1                    ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Chen Q",
+                    "Li Y",
+                    "Zhang W",
+                    "Yang S",
+                    "Wang C",
+                    "Guo Q",
+                    "Shi W"
+                ],
+                "date": "2021-09-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.102.26",
+                "meta_date_publication": "2021 Sep 20",
+                "meta_volume": "24",
+                "meta_issue": "9",
+                "meta_pages": "605-612",
+                "score": 293.435,
+                "text_hl": "      <m>PD</m>-1/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@                    ",
+                "citations": {
+                    "NLM": "Chen Q, Li Y, Zhang W, Yang S, Wang C, Guo Q, Shi W.       PD-1/PD-L1                     Zhongguo Fei Ai Za Zhi. 2021 Sep 20;24(9):605-612. PMID: 34455735",
+                    "BibTeX": "@article{34455735, title={      PD-1/PD-L1                    }, author={Chen Q and Li Y and Zhang W and Yang S and Wang C and Guo Q and Shi W}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={9}, pages={605-612}}"
+                }
+            },
+            {
+                "_id": "34157799",
+                "pmid": 34157799,
+                "pmcid": "PMC8246393",
+                "title": " PD-L1                     ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Chen Z",
+                    "Wang M",
+                    "Gao S",
+                    "Guo H",
+                    "Wang G",
+                    "Zhou G"
+                ],
+                "date": "2021-06-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.102.23",
+                "meta_date_publication": "2021 Jun 20",
+                "meta_volume": "24",
+                "meta_issue": "6",
+                "meta_pages": "394-403",
+                "score": 290.4537,
+                "text_hl": " @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@                     ",
+                "citations": {
+                    "NLM": "Chen Z, Wang M, Gao S, Guo H, Wang G, Zhou G.  PD-L1                      Zhongguo Fei Ai Za Zhi. 2021 Jun 20;24(6):394-403. PMID: 34157799",
+                    "BibTeX": "@article{34157799, title={ PD-L1                     }, author={Chen Z and Wang M and Gao S and Guo H and Wang G and Zhou G}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={6}, pages={394-403}}"
+                }
+            },
+            {
+                "_id": "38880924",
+                "pmid": 38880924,
+                "pmcid": "PMC11183317",
+                "title": "    NSCLC  PD-1/PD-L1               ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Mao Y",
+                    "Sheng S",
+                    "Wang A",
+                    "Zhai J",
+                    "Ge X",
+                    "Lu D",
+                    "Wang J"
+                ],
+                "date": "2024-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2024.106.10",
+                "meta_date_publication": "2024 May 20",
+                "meta_volume": "27",
+                "meta_issue": "5",
+                "meta_pages": "367-375",
+                "score": 290.31354,
+                "text_hl": "    NSCLC  <m>PD</m>-1/@GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@               ",
+                "citations": {
+                    "NLM": "Mao Y, Sheng S, Wang A, Zhai J, Ge X, Lu D, Wang J.     NSCLC  PD-1/PD-L1                Zhongguo Fei Ai Za Zhi. 2024 May 20;27(5):367-375. PMID: 38880924",
+                    "BibTeX": "@article{38880924, title={    NSCLC  PD-1/PD-L1               }, author={Mao Y and Sheng S and Wang A and Zhai J and Ge X and Lu D and Wang J}, journal={Zhongguo Fei Ai Za Zhi}, volume={27}, number={5}, pages={367-375}}"
+                }
+            },
+            {
+                "_id": "35570146",
+                "pmid": 35570146,
+                "pmcid": "PMC9127754",
+                "title": "              PD-L1        ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Huang X",
+                    "Wu J",
+                    "Zhou L",
+                    "Song Z",
+                    "Xu W",
+                    "Jia L",
+                    "Diao X",
+                    "Wu Q",
+                    "Lin D"
+                ],
+                "date": "2022-05-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.102.14",
+                "meta_date_publication": "2022 May 20",
+                "meta_volume": "25",
+                "meta_issue": "5",
+                "meta_pages": "303-310",
+                "score": 290.0554,
+                "text_hl": "              @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@        ",
+                "citations": {
+                    "NLM": "Huang X, Wu J, Zhou L, Song Z, Xu W, Jia L, Diao X, Wu Q, Lin D.               PD-L1         Zhongguo Fei Ai Za Zhi. 2022 May 20;25(5):303-310. PMID: 35570146",
+                    "BibTeX": "@article{35570146, title={              PD-L1        }, author={Huang X and Wu J and Zhou L and Song Z and Xu W and Jia L and Diao X and Wu Q and Lin D}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={5}, pages={303-310}}"
+                }
+            },
+            {
+                "_id": "33819965",
+                "pmid": 33819965,
+                "pmcid": "PMC8143966",
+                "title": "PD-L1                              ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Li H",
+                    "Qin N",
+                    "Yu M",
+                    "Ma L",
+                    "Wu Y",
+                    "Zhang H",
+                    "Zhang X",
+                    "Li X",
+                    "Wang J"
+                ],
+                "date": "2021-03-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.103.02",
+                "meta_date_publication": "2021 Mar 20",
+                "meta_volume": "24",
+                "meta_issue": "3",
+                "meta_pages": "161-166",
+                "score": 290.0252,
+                "text_hl": "@GENE_CD274 @GENE_60533 @@@<m>PD</m>-<m>L1</m>@@@                              ",
+                "citations": {
+                    "NLM": "Li H, Qin N, Yu M, Ma L, Wu Y, Zhang H, Zhang X, Li X, Wang J. PD-L1                               Zhongguo Fei Ai Za Zhi. 2021 Mar 20;24(3):161-166. PMID: 33819965",
+                    "BibTeX": "@article{33819965, title={PD-L1                              }, author={Li H and Qin N and Yu M and Ma L and Wu Y and Zhang H and Zhang X and Li X and Wang J}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={3}, pages={161-166}}"
+                }
+            },
+            {
+                "_id": "36172735",
+                "pmid": 36172735,
+                "pmcid": "PMC9549428",
+                "title": "   PD-L1                ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Wang N",
+                    "Song X"
+                ],
+                "date": "2022-09-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2022.102.33",
+                "meta_date_publication": "2022 Sep 20",
+                "meta_volume": "25",
+                "meta_issue": "9",
+                "meta_pages": "689-695",
+                "score": 289.6666,
+                "text_hl": "   @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@                ",
+                "citations": {
+                    "NLM": "Wang N, Song X.    PD-L1                 Zhongguo Fei Ai Za Zhi. 2022 Sep 20;25(9):689-695. PMID: 36172735",
+                    "BibTeX": "@article{36172735, title={   PD-L1                }, author={Wang N and Song X}, journal={Zhongguo Fei Ai Za Zhi}, volume={25}, number={9}, pages={689-695}}"
+                }
+            },
+            {
+                "_id": "33478196",
+                "pmid": 33478196,
+                "pmcid": "PMC7936084",
+                "title": "       PD-L1                                ",
+                "journal": "Zhongguo Fei Ai Za Zhi",
+                "authors": [
+                    "Zhang H",
+                    "Yang X",
+                    "Li K",
+                    "Wang J",
+                    "Lv J",
+                    "Li X",
+                    "Zhang X",
+                    "Qin N",
+                    "Zhang Q",
+                    "Wu Y",
+                    "Ma L",
+                    "Gai F",
+                    "Hu Y",
+                    "Zhang S"
+                ],
+                "date": "2021-02-20T00:00:00Z",
+                "doi": "10.3779/j.issn.1009-3419.2021.104.02",
+                "meta_date_publication": "2021 Feb 20",
+                "meta_volume": "24",
+                "meta_issue": "2",
+                "meta_pages": "78-87",
+                "score": 289.6666,
+                "text_hl": "       @GENE_CD274 @GENE_574058 @@@<m>PD</m>-<m>L1</m>@@@                                ",
+                "citations": {
+                    "NLM": "Zhang H, Yang X, Li K, Wang J, Lv J, Li X, Zhang X, Qin N, Zhang Q, Wu Y, Ma L, Gai F, Hu Y, Zhang S.        PD-L1                                 Zhongguo Fei Ai Za Zhi. 2021 Feb 20;24(2):78-87. PMID: 33478196",
+                    "BibTeX": "@article{33478196, title={       PD-L1                                }, author={Zhang H and Yang X and Li K and Wang J and Lv J and Li X and Zhang X and Qin N and Zhang Q and Wu Y and Ma L and Gai F and Hu Y and Zhang S}, journal={Zhongguo Fei Ai Za Zhi}, volume={24}, number={2}, pages={78-87}}"
+                }
+            },
+            {
+                "_id": "35990664",
+                "pmid": 35990664,
+                "pmcid": "PMC9382880",
+                "title": "From rough to precise: PD-L1 evaluation for predicting the efficacy of PD-1/PD-L1 blockades",
+                "journal": "Front Immunol",
+                "authors": [
+                    "Zhao X",
+                    "Bao Y",
+                    "Meng B",
+                    "Xu Z",
+                    "Li S",
+                    "Wang X",
+                    "Hou R",
+                    "Ma W",
+                    "Liu D",
+                    "Zheng J",
+                    "Shi M"
+                ],
+                "date": "2022-08-03T00:00:00Z",
+                "doi": "10.3389/fimmu.2022.920021",
+                "meta_date_publication": "2022",
+                "meta_volume": "13",
+                "meta_issue": "",
+                "meta_pages": "920021",
+                "score": 289.59323,
+                "text_hl": "From rough to precise: @GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ evaluation for predicting the efficacy of <m>PD</m>-1/@GENE_CD274 @GENE_29126 @@@<m>PD</m>-<m>L1</m>@@@ blockades",
+                "citations": {
+                    "NLM": "Zhao X, Bao Y, Meng B, Xu Z, Li S, Wang X, Hou R, Ma W, Liu D, Zheng J, Shi M. From rough to precise: PD-L1 evaluation for predicting the efficacy of PD-1/PD-L1 blockades Front Immunol. 2022;13():920021. PMID: 35990664",
+                    "BibTeX": "@article{35990664, title={From rough to precise: PD-L1 evaluation for predicting the efficacy of PD-1/PD-L1 blockades}, author={Zhao X and Bao Y and Meng B and Xu Z and Li S and Wang X and Hou R and Ma W and Liu D and Zheng J and Shi M}, journal={Front Immunol}, volume={13}, pages={920021}}"
+                }
+            },
+            {
+                "_id": "35384279",
+                "pmid": 35384279,
+                "pmcid": "PMC9097848",
+                "title": "Overexpression of PD-L1 causes germ cells to slough from mouse seminiferous tubules via the PD-L1/PD-L1 interaction",
+                "journal": "J Cell Mol Med",
+                "authors": [
+                    "Fang L",
+                    "Feng R",
+                    "Liang W",
+                    "Liu FF",
+                    "Bian GL",
+                    "Yu C",
+                    "Guo H",
+                    "Cao Y",
+                    "Liu M",
+                    "Zuo J",
+                    "Peng Y",
+                    "Zhao J",
+                    "Sun RX",
+                    "Shan J",
+                    "Wang J"
+                ],
+                "date": "2022-05-01T00:00:00Z",
+                "doi": "10.1111/jcmm.17305",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "26",
+                "meta_issue": "10",
+                "meta_pages": "2908-2920",
+                "score": 288.12906,
+                "text_hl": "Overexpression of @GENE_CD274 @GENE_60533 @@@<m>PD</m>-<m>L1</m>@@@ causes germ cells to slough from @SPECIES_10090 @@@mouse@@@ seminiferous tubules via the @GENE_CD274 @GENE_60533 @@@<m>PD</m>-<m>L1</m>@@@/@GENE_CD274 @GENE_60533 @@@<m>PD</m>-<m>L1</m>@@@ interaction",
+                "citations": {
+                    "NLM": "Fang L, Feng R, Liang W, Liu FF, Bian GL, Yu C, Guo H, Cao Y, Liu M, Zuo J, Peng Y, Zhao J, Sun RX, Shan J, Wang J. Overexpression of PD-L1 causes germ cells to slough from mouse seminiferous tubules via the PD-L1/PD-L1 interaction J Cell Mol Med. 2022 May;26(10):2908-2920. PMID: 35384279",
+                    "BibTeX": "@article{35384279, title={Overexpression of PD-L1 causes germ cells to slough from mouse seminiferous tubules via the PD-L1/PD-L1 interaction}, author={Fang L and Feng R and Liang W and Liu FF and Bian GL and Yu C and Guo H and Cao Y and Liu M and Zuo J and Peng Y and Zhao J and Sun RX and Shan J and Wang J}, journal={J Cell Mol Med}, volume={26}, number={10}, pages={2908-2920}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 7680
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 5840
+                    },
+                    {
+                        "name": "Front Oncol",
+                        "type": "int",
+                        "value": 5723
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 3737
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2677
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 123932
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 40472
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 1713
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 1673
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 1330
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 20597
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 20188
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 16784
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 16782
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 15879
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 11309
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 7370
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 6920
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 4839
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 3512
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2118
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1345
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 819
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 599
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 416
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 311
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 224
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 146
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 136
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 109
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 70
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 45
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 22
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 130665,
+        "total_pages": 13067
+    }
+}

@@ -1,0 +1,436 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=prebiotics+AND+IL-17&page=1",
+    "retrieved_at": "2026-12-08T01:30:55.885100+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "33726643",
+                "pmid": 33726643,
+                "title": "The Role of Probiotics and Prebiotics in Osteolastogenesis and Immune Relevance.",
+                "journal": "Curr Med Chem",
+                "authors": [
+                    "Li D",
+                    "Liu Y",
+                    "Yang X",
+                    "Kong L"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.2174/0929867328666210316115126",
+                "meta_date_publication": "2021",
+                "meta_volume": "28",
+                "meta_issue": "25",
+                "meta_pages": "5228-5247",
+                "score": 268.7382,
+                "text_hl": "Besides that, T helper cells, lymphocytes, @GENE_TNF @GENE_7124 @@@TNF@@@, @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@, and the @GENE_TNFSF11 @GENE_8600 @@@RANKL@@@ system play a key role. ",
+                "citations": {
+                    "NLM": "Li D, Liu Y, Yang X, Kong L. The Role of Probiotics and Prebiotics in Osteolastogenesis and Immune Relevance. Curr Med Chem. 2021;28(25):5228-5247. PMID: 33726643",
+                    "BibTeX": "@article{33726643, title={The Role of Probiotics and Prebiotics in Osteolastogenesis and Immune Relevance.}, author={Li D and Liu Y and Yang X and Kong L}, journal={Curr Med Chem}, volume={28}, number={25}, pages={5228-5247}}"
+                }
+            },
+            {
+                "_id": "33509277",
+                "pmid": 33509277,
+                "pmcid": "PMC7845053",
+                "title": "The pleiotropic effects of prebiotic galacto-oligosaccharides on the aging gut",
+                "journal": "Microbiome",
+                "authors": [
+                    "Arnold JW",
+                    "Roach J",
+                    "Fabela S",
+                    "Moorfield E",
+                    "Ding S",
+                    "Blue E",
+                    "Dagher S",
+                    "Magness S",
+                    "Tamayo R",
+                    "Bruno-Barcena JM",
+                    "Azcarate-Peril MA"
+                ],
+                "date": "2021-01-28T00:00:00Z",
+                "doi": "10.1186/s40168-020-00980-0",
+                "meta_date_publication": "2021 Jan 28",
+                "meta_volume": "9",
+                "meta_issue": "1",
+                "meta_pages": "31",
+                "score": 267.6395,
+                "text_hl": "Overall, the antibiotics groups had higher @GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@ and @GENE_IL6 @GENE_16193 @@@<m>IL</m>-6@@@ levels in both control and GOS diets. ",
+                "citations": {
+                    "NLM": "Arnold JW, Roach J, Fabela S, Moorfield E, Ding S, Blue E, Dagher S, Magness S, Tamayo R, Bruno-Barcena JM, Azcarate-Peril MA. The pleiotropic effects of prebiotic galacto-oligosaccharides on the aging gut Microbiome. 2021 Jan 28;9(1):31. PMID: 33509277",
+                    "BibTeX": "@article{33509277, title={The pleiotropic effects of prebiotic galacto-oligosaccharides on the aging gut}, author={Arnold JW and Roach J and Fabela S and Moorfield E and Ding S and Blue E and Dagher S and Magness S and Tamayo R and Bruno-Barcena JM and Azcarate-Peril MA}, journal={Microbiome}, volume={9}, number={1}, pages={31}}"
+                }
+            },
+            {
+                "_id": "35935051",
+                "pmid": 35935051,
+                "pmcid": "PMC9348531",
+                "title": "Combination of Probiotics and Natural Compounds to Treat Multiple Sclerosis via Warburg Effect",
+                "journal": "Adv Pharm Bull",
+                "authors": [
+                    "Ravi AK",
+                    "Muthukrishnan SK"
+                ],
+                "date": "2022-05-01T00:00:00Z",
+                "doi": "10.34172/apb.2022.057",
+                "meta_date_publication": "2022 May",
+                "meta_volume": "12",
+                "meta_issue": "3",
+                "meta_pages": "515-523",
+                "score": 265.2838,
+                "text_hl": "Scrophulariamegalantha extract inhibits the secretion of @GENE_IFNG @GENE_3458 @@@IFN-gamma@@@ and @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@ and increases the formation of @GENE_IL10 @GENE_16153 @@@<m>IL</m>-10@@@.   ",
+                "citations": {
+                    "NLM": "Ravi AK, Muthukrishnan SK. Combination of Probiotics and Natural Compounds to Treat Multiple Sclerosis via Warburg Effect Adv Pharm Bull. 2022 May;12(3):515-523. PMID: 35935051",
+                    "BibTeX": "@article{35935051, title={Combination of Probiotics and Natural Compounds to Treat Multiple Sclerosis via Warburg Effect}, author={Ravi AK and Muthukrishnan SK}, journal={Adv Pharm Bull}, volume={12}, number={3}, pages={515-523}}"
+                }
+            },
+            {
+                "_id": "42277386",
+                "pmid": 42277386,
+                "title": "Modulating the Gut-Liver Axis: Anti-Inflammatory Mechanisms of Probiotics and Prebiotics in MASLD.",
+                "journal": "Probiotics Antimicrob Proteins",
+                "authors": [
+                    "Ullah A",
+                    "Shen B"
+                ],
+                "date": "2026-06-12T00:00:00Z",
+                "doi": "10.1007/s12602-026-11099-3",
+                "meta_date_publication": "2026 Jun 12",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 263.44873,
+                "text_hl": "This review synthesizes preclinical and clinical findings on how probiotics and @CHEMICAL_Prebiotics @CHEMICAL_MESH:D056692 @@@<m>prebiotics</m>@@@ modulate key @DISEASE_Inflammation @DISEASE_MESH:D007249 @@@inflammatory@@@ cytokines-including @GENE_TNF @GENE_7124 @@@TNF-alpha@@@, @GENE_IL6 @GENE_3569 @@@<m>IL</m>-6@@@, @GENE_IL1B @GENE_3553 @@@<m>IL</m>-1beta@@@, @GENE_IL10 @GENE_3586 @@@<m>IL</m>-10@@@, @GENE_IL17A @GENE_3605 @@@<m>IL</m>-<m>17</m>@@@, and @GENE_TGFB1 @GENE_7040 @@@TGF-beta@@@-to ameliorate @DISEASE_Liver_Diseases @DISEASE_MESH:D008107 @@@MASLD@@@. ",
+                "citations": {
+                    "NLM": "Ullah A, Shen B. Modulating the Gut-Liver Axis: Anti-Inflammatory Mechanisms of Probiotics and Prebiotics in MASLD. Probiotics Antimicrob Proteins. 2026 Jun 12;():. PMID: 42277386",
+                    "BibTeX": "@article{42277386, title={Modulating the Gut-Liver Axis: Anti-Inflammatory Mechanisms of Probiotics and Prebiotics in MASLD.}, author={Ullah A and Shen B}, journal={Probiotics Antimicrob Proteins}}"
+                }
+            },
+            {
+                "_id": "37447363",
+                "pmid": 37447363,
+                "pmcid": "PMC10346238",
+                "title": "Inulin Prebiotic Protects against Lethal Pseudomonas aeruginosa Acute Infection via gammadelta T Cell Activation",
+                "journal": "Nutrients",
+                "authors": [
+                    "Boucher E",
+                    "Plazy C",
+                    "Le Gouellec A",
+                    "Toussaint B",
+                    "Hannani D"
+                ],
+                "date": "2023-07-05T00:00:00Z",
+                "doi": "10.3390/nu15133037",
+                "meta_date_publication": "2023 Jul 5",
+                "meta_volume": "15",
+                "meta_issue": "13",
+                "meta_pages": "",
+                "score": 261.8864,
+                "text_hl": "The immune system and Interleukin (<m>IL</m>)-<m>17</m>-producing gammadelta T cells (gammadelta T) are critical in controlling these infections in @SPECIES_10090 @@@mice@@@. ",
+                "citations": {
+                    "NLM": "Boucher E, Plazy C, Le Gouellec A, Toussaint B, Hannani D. Inulin Prebiotic Protects against Lethal Pseudomonas aeruginosa Acute Infection via gammadelta T Cell Activation Nutrients. 2023 Jul 5;15(13):. PMID: 37447363",
+                    "BibTeX": "@article{37447363, title={Inulin Prebiotic Protects against Lethal Pseudomonas aeruginosa Acute Infection via gammadelta T Cell Activation}, author={Boucher E and Plazy C and Le Gouellec A and Toussaint B and Hannani D}, journal={Nutrients}, volume={15}, number={13}}"
+                }
+            },
+            {
+                "_id": "35656377",
+                "pmid": 35656377,
+                "pmcid": "PMC9152085",
+                "title": "Evaluation of Risk and Preventive Factors for Necrotizing Enterocolitis in Premature Newborns. A Systematic Review of the Literature",
+                "journal": "Front Pediatr",
+                "authors": [
+                    "Campos-Martinez AM",
+                    "Exp\u00f3sito-Herrera J",
+                    "Gonzalez-Bol\u00edvar M",
+                    "Fern\u00e1ndez-Marin E",
+                    "Uberos J"
+                ],
+                "date": "2022-05-17T00:00:00Z",
+                "doi": "10.3389/fped.2022.874976",
+                "meta_date_publication": "2022",
+                "meta_volume": "10",
+                "meta_issue": "",
+                "meta_pages": "874976",
+                "score": 261.48532,
+                "text_hl": "A better understanding of new biomarkers, such as <m>IL</m> 6 or <m>IL</m> <m>17</m>, would facilitate the early identification of @DISEASE_Enterocolitis_Necrotizing @DISEASE_MESH:D020345 @@@NEC@@@ and thus reduce its incidence.",
+                "citations": {
+                    "NLM": "Campos-Martinez AM, Exp\u00f3sito-Herrera J, Gonzalez-Bol\u00edvar M, Fern\u00e1ndez-Marin E, Uberos J. Evaluation of Risk and Preventive Factors for Necrotizing Enterocolitis in Premature Newborns. A Systematic Review of the Literature Front Pediatr. 2022;10():874976. PMID: 35656377",
+                    "BibTeX": "@article{35656377, title={Evaluation of Risk and Preventive Factors for Necrotizing Enterocolitis in Premature Newborns. A Systematic Review of the Literature}, author={Campos-Martinez AM and Exp\u00f3sito-Herrera J and Gonzalez-Bol\u00edvar M and Fern\u00e1ndez-Marin E and Uberos J}, journal={Front Pediatr}, volume={10}, pages={874976}}"
+                }
+            },
+            {
+                "_id": "38046578",
+                "pmid": 38046578,
+                "pmcid": "PMC10690603",
+                "title": "Advances in the study of IL-17 in neurological diseases and mental disorders",
+                "journal": "Front Neurol",
+                "authors": [
+                    "Lu Y",
+                    "Zhang P",
+                    "Xu F",
+                    "Zheng Y",
+                    "Zhao H"
+                ],
+                "date": "2023-11-16T00:00:00Z",
+                "doi": "10.3389/fneur.2023.1284304",
+                "meta_date_publication": "2023",
+                "meta_volume": "14",
+                "meta_issue": "",
+                "meta_pages": "1284304",
+                "score": 260.95438,
+                "text_hl": null,
+                "citations": {
+                    "NLM": "Lu Y, Zhang P, Xu F, Zheng Y, Zhao H. Advances in the study of IL-17 in neurological diseases and mental disorders Front Neurol. 2023;14():1284304. PMID: 38046578",
+                    "BibTeX": "@article{38046578, title={Advances in the study of IL-17 in neurological diseases and mental disorders}, author={Lu Y and Zhang P and Xu F and Zheng Y and Zhao H}, journal={Front Neurol}, volume={14}, pages={1284304}}"
+                }
+            },
+            {
+                "_id": "35684019",
+                "pmid": 35684019,
+                "pmcid": "PMC9182621",
+                "title": "Intestinal Mucosal Barrier Improvement with Prebiotics: Histological Evaluation of Longish Glucomannan Hydrolysates-Induced Innate T Lymphocyte Activities in Mice",
+                "journal": "Nutrients",
+                "authors": [
+                    "Chang SC",
+                    "Chiang HH",
+                    "Liu CY",
+                    "Li YJ",
+                    "Lu CL",
+                    "Lee YP",
+                    "Huang CJ",
+                    "Lai CL"
+                ],
+                "date": "2022-05-26T00:00:00Z",
+                "doi": "10.3390/nu14112220",
+                "meta_date_publication": "2022 May 26",
+                "meta_volume": "14",
+                "meta_issue": "11",
+                "meta_pages": "",
+                "score": 258.23047,
+                "text_hl": "Moreover, @GENE_FOXP3 @GENE_20371 @@@forkhead box P3@@@ (@GENE_FOXP3 @GENE_20371 @@@Foxp3@@@) and @GENE_IL17A @GENE_16171 @@@interleukin <m>17</m>@@@ (@GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@) are observed in these ILFs. ",
+                "citations": {
+                    "NLM": "Chang SC, Chiang HH, Liu CY, Li YJ, Lu CL, Lee YP, Huang CJ, Lai CL. Intestinal Mucosal Barrier Improvement with Prebiotics: Histological Evaluation of Longish Glucomannan Hydrolysates-Induced Innate T Lymphocyte Activities in Mice Nutrients. 2022 May 26;14(11):. PMID: 35684019",
+                    "BibTeX": "@article{35684019, title={Intestinal Mucosal Barrier Improvement with Prebiotics: Histological Evaluation of Longish Glucomannan Hydrolysates-Induced Innate T Lymphocyte Activities in Mice}, author={Chang SC and Chiang HH and Liu CY and Li YJ and Lu CL and Lee YP and Huang CJ and Lai CL}, journal={Nutrients}, volume={14}, number={11}}"
+                }
+            },
+            {
+                "_id": "35296330",
+                "pmid": 35296330,
+                "pmcid": "PMC8925173",
+                "title": "Study effect of probiotics and prebiotics on treatment of OVA-LPS-induced of allergic asthma inflammation and pneumonia by regulating the TLR4/NF-kB signaling pathway",
+                "journal": "J Transl Med",
+                "authors": [
+                    "Wu Z",
+                    "Mehrabi Nasab E",
+                    "Arora P",
+                    "Athari SS"
+                ],
+                "date": "2022-03-16T00:00:00Z",
+                "doi": "10.1186/s12967-022-03337-3",
+                "meta_date_publication": "2022 Mar 16",
+                "meta_volume": "20",
+                "meta_issue": "1",
+                "meta_pages": "130",
+                "score": 256.8024,
+                "text_hl": "The level of @GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@ was significantly decreased only in probiotics treated group, and treatment with @CHEMICAL_Prebiotics @CHEMICAL_MESH:D056692 @@@<m>prebiotics</m>@@@ had no significant (p > 0.05) effect on decreasing of @GENE_IL17A @GENE_16171 @@@<m>IL</m>-<m>17</m>@@@ level. ",
+                "citations": {
+                    "NLM": "Wu Z, Mehrabi Nasab E, Arora P, Athari SS. Study effect of probiotics and prebiotics on treatment of OVA-LPS-induced of allergic asthma inflammation and pneumonia by regulating the TLR4/NF-kB signaling pathway J Transl Med. 2022 Mar 16;20(1):130. PMID: 35296330",
+                    "BibTeX": "@article{35296330, title={Study effect of probiotics and prebiotics on treatment of OVA-LPS-induced of allergic asthma inflammation and pneumonia by regulating the TLR4/NF-kB signaling pathway}, author={Wu Z and Mehrabi Nasab E and Arora P and Athari SS}, journal={J Transl Med}, volume={20}, number={1}, pages={130}}"
+                }
+            },
+            {
+                "_id": "35685517",
+                "pmid": 35685517,
+                "pmcid": "PMC9159122",
+                "title": "Effects of Pro/Prebiotics Alone over Pro/Prebiotics Combined with Conventional Antibiotic Therapy to Treat Bacterial Vaginosis: A Systematic Review",
+                "journal": "Int J Clin Pract",
+                "authors": [
+                    "Afifirad R",
+                    "Darb Emamie A",
+                    "Golmoradi Zadeh R",
+                    "Asadollahi P",
+                    "Ghanavati R",
+                    "Darbandi A"
+                ],
+                "date": "2022-04-21T00:00:00Z",
+                "doi": "10.1155/2022/4774783",
+                "meta_date_publication": "2022",
+                "meta_volume": "2022",
+                "meta_issue": "",
+                "meta_pages": "4774783",
+                "score": 255.16147,
+                "text_hl": "Lactobacilli reduced @GENE_IL1B @GENE_3553 @@@<m>IL</m>-1beta@@@ and @GENE_IL6 @GENE_3569 @@@<m>IL</m>-6@@@ vaginal cytokines. ",
+                "citations": {
+                    "NLM": "Afifirad R, Darb Emamie A, Golmoradi Zadeh R, Asadollahi P, Ghanavati R, Darbandi A. Effects of Pro/Prebiotics Alone over Pro/Prebiotics Combined with Conventional Antibiotic Therapy to Treat Bacterial Vaginosis: A Systematic Review Int J Clin Pract. 2022;2022():4774783. PMID: 35685517",
+                    "BibTeX": "@article{35685517, title={Effects of Pro/Prebiotics Alone over Pro/Prebiotics Combined with Conventional Antibiotic Therapy to Treat Bacterial Vaginosis: A Systematic Review}, author={Afifirad R and Darb Emamie A and Golmoradi Zadeh R and Asadollahi P and Ghanavati R and Darbandi A}, journal={Int J Clin Pract}, volume={2022}, pages={4774783}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Nutrients",
+                        "type": "int",
+                        "value": 657
+                    },
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 352
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 298
+                    },
+                    {
+                        "name": "Front Microbiol",
+                        "type": "int",
+                        "value": 231
+                    },
+                    {
+                        "name": "Front Nutr",
+                        "type": "int",
+                        "value": 203
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 6919
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 3941
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 169
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 74
+                    },
+                    {
+                        "name": "Clinical Trial",
+                        "type": "int",
+                        "value": 34
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 1258
+                    },
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 1189
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 946
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 900
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 826
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 590
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 351
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 226
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 171
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 150
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 134
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 79
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 44
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 26
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 21
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 19
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 2
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 6993,
+        "total_pages": 700
+    }
+}

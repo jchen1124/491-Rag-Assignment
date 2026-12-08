@@ -1,0 +1,532 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=JAK2&page=1",
+    "retrieved_at": "2026-12-08T01:30:44.622071+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "34756242",
+                "pmid": 34756242,
+                "title": "The JAK2 mutation.",
+                "journal": "Int Rev Cell Mol Biol",
+                "authors": [
+                    "Merchant S"
+                ],
+                "date": "2021-01-01T00:00:00Z",
+                "doi": "10.1016/bs.ircmb.2021.09.002",
+                "meta_date_publication": "2021",
+                "meta_volume": "365",
+                "meta_issue": "",
+                "meta_pages": "117-162",
+                "score": 256.05582,
+                "text_hl": "The @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ mutation.",
+                "citations": {
+                    "NLM": "Merchant S. The JAK2 mutation. Int Rev Cell Mol Biol. 2021;365():117-162. PMID: 34756242",
+                    "BibTeX": "@article{34756242, title={The JAK2 mutation.}, author={Merchant S}, journal={Int Rev Cell Mol Biol}, volume={365}, pages={117-162}}"
+                }
+            },
+            {
+                "_id": "35215273",
+                "pmid": 35215273,
+                "pmcid": "PMC8874480",
+                "title": "JAK2 in Myeloproliferative Neoplasms: Still a Protagonist",
+                "journal": "Pharmaceuticals (Basel)",
+                "authors": [
+                    "Bader MS",
+                    "Meyer SC"
+                ],
+                "date": "2022-01-28T00:00:00Z",
+                "doi": "10.3390/ph15020160",
+                "meta_date_publication": "2022 Jan 28",
+                "meta_volume": "15",
+                "meta_issue": "2",
+                "meta_pages": "",
+                "score": 256.0259,
+                "text_hl": "...2. @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ Structure and Signaling",
+                "citations": {
+                    "NLM": "Bader MS, Meyer SC. JAK2 in Myeloproliferative Neoplasms: Still a Protagonist Pharmaceuticals (Basel). 2022 Jan 28;15(2):. PMID: 35215273",
+                    "BibTeX": "@article{35215273, title={JAK2 in Myeloproliferative Neoplasms: Still a Protagonist}, author={Bader MS and Meyer SC}, journal={Pharmaceuticals (Basel)}, volume={15}, number={2}}"
+                }
+            },
+            {
+                "_id": "34680353",
+                "pmid": 34680353,
+                "pmcid": "PMC8533841",
+                "title": "Second-Generation Jak2 Inhibitors for Advanced Prostate Cancer: Are We Ready for Clinical Development?",
+                "journal": "Cancers (Basel)",
+                "authors": [
+                    "Beinhoff P",
+                    "Sabharwal L",
+                    "Udhane V",
+                    "Maranto C",
+                    "LaViolette PS",
+                    "Jacobsohn KM",
+                    "Tsai S",
+                    "Iczkowski KA",
+                    "Wang L",
+                    "Hall WA",
+                    "Dehm SM",
+                    "Kilari D",
+                    "Nevalainen MT"
+                ],
+                "date": "2021-10-17T00:00:00Z",
+                "doi": "10.3390/cancers13205204",
+                "meta_date_publication": "2021 Oct 17",
+                "meta_volume": "13",
+                "meta_issue": "20",
+                "meta_pages": "",
+                "score": 254.9444,
+                "text_hl": "However, Type II <m>Jak2</m> inhibitors are not in clinical development. ",
+                "citations": {
+                    "NLM": "Beinhoff P, Sabharwal L, Udhane V, Maranto C, LaViolette PS, Jacobsohn KM, Tsai S, Iczkowski KA, Wang L, Hall WA, Dehm SM, Kilari D, Nevalainen MT. Second-Generation Jak2 Inhibitors for Advanced Prostate Cancer: Are We Ready for Clinical Development? Cancers (Basel). 2021 Oct 17;13(20):. PMID: 34680353",
+                    "BibTeX": "@article{34680353, title={Second-Generation Jak2 Inhibitors for Advanced Prostate Cancer: Are We Ready for Clinical Development?}, author={Beinhoff P and Sabharwal L and Udhane V and Maranto C and LaViolette PS and Jacobsohn KM and Tsai S and Iczkowski KA and Wang L and Hall WA and Dehm SM and Kilari D and Nevalainen MT}, journal={Cancers (Basel)}, volume={13}, number={20}}"
+                }
+            },
+            {
+                "_id": "38104968",
+                "pmid": 38104968,
+                "pmcid": "PMC10850816",
+                "title": "A newly identified 45-kDa JAK2 variant with an altered kinase domain structure represents a novel mode of JAK2 kinase inhibitor resistance",
+                "journal": "Mol Oncol",
+                "authors": [
+                    "Gorantla SP",
+                    "Mueller TA",
+                    "Albers-Leischner C",
+                    "Rudelius M",
+                    "von Bubnoff N",
+                    "Duyster J"
+                ],
+                "date": "2023-12-17T00:00:00Z",
+                "doi": "10.1002/1878-0261.13566",
+                "meta_date_publication": "2023 Dec 17",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.58902,
+                "text_hl": "A newly identified 45-kDa @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ variant with an altered kinase domain structure represents a novel mode of @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ kinase inhibitor resistance",
+                "citations": {
+                    "NLM": "Gorantla SP, Mueller TA, Albers-Leischner C, Rudelius M, von Bubnoff N, Duyster J. A newly identified 45-kDa JAK2 variant with an altered kinase domain structure represents a novel mode of JAK2 kinase inhibitor resistance Mol Oncol. 2023 Dec 17;():. PMID: 38104968",
+                    "BibTeX": "@article{38104968, title={A newly identified 45-kDa JAK2 variant with an altered kinase domain structure represents a novel mode of JAK2 kinase inhibitor resistance}, author={Gorantla SP and Mueller TA and Albers-Leischner C and Rudelius M and von Bubnoff N and Duyster J}, journal={Mol Oncol}}"
+                }
+            },
+            {
+                "_id": "33472356",
+                "pmid": 33472356,
+                "pmcid": "PMC8094080",
+                "title": "Persistence of myelofibrosis treated with ruxolitinib: biology and clinical implications",
+                "journal": "Haematologica",
+                "authors": [
+                    "Ross DM",
+                    "Babon JJ",
+                    "Tvorogov D",
+                    "Thomas D"
+                ],
+                "date": "2021-05-01T00:00:00Z",
+                "doi": "10.3324/haematol.2020.262691",
+                "meta_date_publication": "2021 May 1",
+                "meta_volume": "106",
+                "meta_issue": "5",
+                "meta_pages": "1244-1253",
+                "score": 254.39015,
+                "text_hl": "Multiple groups have shown that type 1 inhibitors of @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@, which bind the active conformation of the enzyme, lead to @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ becoming resistant to degradation with consequent accumulation of phospho-@GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@. ",
+                "citations": {
+                    "NLM": "Ross DM, Babon JJ, Tvorogov D, Thomas D. Persistence of myelofibrosis treated with ruxolitinib: biology and clinical implications Haematologica. 2021 May 1;106(5):1244-1253. PMID: 33472356",
+                    "BibTeX": "@article{33472356, title={Persistence of myelofibrosis treated with ruxolitinib: biology and clinical implications}, author={Ross DM and Babon JJ and Tvorogov D and Thomas D}, journal={Haematologica}, volume={106}, number={5}, pages={1244-1253}}"
+                }
+            },
+            {
+                "_id": "34085398",
+                "pmid": 34085398,
+                "pmcid": "PMC8672361",
+                "title": "JAK2 deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis, and fibrosis JAK2 Deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis and fibrosis",
+                "journal": "Andrology",
+                "authors": [
+                    "Li H",
+                    "Xu W",
+                    "Liu X",
+                    "Wang T",
+                    "Wang S",
+                    "Liu J",
+                    "Jiang H"
+                ],
+                "date": "2021-09-01T00:00:00Z",
+                "doi": "10.1111/andr.13061",
+                "meta_date_publication": "2021 Sep",
+                "meta_volume": "9",
+                "meta_issue": "5",
+                "meta_pages": "1662-1671",
+                "score": 254.31667,
+                "text_hl": "...@GENE_JAK2 @GENE_24514 @@@<m>JAK2</m>@@@ gene knockout reduced DM-induced phosphorylation of <m>JAK2</m>",
+                "citations": {
+                    "NLM": "Li H, Xu W, Liu X, Wang T, Wang S, Liu J, Jiang H. JAK2 deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis, and fibrosis JAK2 Deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis and fibrosis Andrology. 2021 Sep;9(5):1662-1671. PMID: 34085398",
+                    "BibTeX": "@article{34085398, title={JAK2 deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis, and fibrosis JAK2 Deficiency improves erectile function in diabetic mice through attenuation of oxidative stress, apoptosis and fibrosis}, author={Li H and Xu W and Liu X and Wang T and Wang S and Liu J and Jiang H}, journal={Andrology}, volume={9}, number={5}, pages={1662-1671}}"
+                }
+            },
+            {
+                "_id": "36157733",
+                "pmid": 36157733,
+                "pmcid": "PMC9494680",
+                "title": "Discovery of JAK2/3 Inhibitors from Quinoxalinone-Containing Compounds",
+                "journal": "ACS Omega",
+                "authors": [
+                    "Sanachai K",
+                    "Mahalapbutr P",
+                    "Tabtimmai L",
+                    "Seetaha S",
+                    "Kittikool T",
+                    "Yotphan S",
+                    "Choowongkomon K",
+                    "Rungrotmongkol T"
+                ],
+                "date": "2022-09-07T00:00:00Z",
+                "doi": "10.1021/acsomega.2c04769",
+                "meta_date_publication": "2022 Sep 20",
+                "meta_volume": "7",
+                "meta_issue": "37",
+                "meta_pages": "33587-33598",
+                "score": 252.78511,
+                "text_hl": "Discovery of <m>JAK2</m>/3 Inhibitors from Quinoxalinone-Containing Compounds",
+                "citations": {
+                    "NLM": "Sanachai K, Mahalapbutr P, Tabtimmai L, Seetaha S, Kittikool T, Yotphan S, Choowongkomon K, Rungrotmongkol T. Discovery of JAK2/3 Inhibitors from Quinoxalinone-Containing Compounds ACS Omega. 2022 Sep 20;7(37):33587-33598. PMID: 36157733",
+                    "BibTeX": "@article{36157733, title={Discovery of JAK2/3 Inhibitors from Quinoxalinone-Containing Compounds}, author={Sanachai K and Mahalapbutr P and Tabtimmai L and Seetaha S and Kittikool T and Yotphan S and Choowongkomon K and Rungrotmongkol T}, journal={ACS Omega}, volume={7}, number={37}, pages={33587-33598}}"
+                }
+            },
+            {
+                "_id": "41139495",
+                "pmid": 41139495,
+                "pmcid": "PMC12979947",
+                "title": " Prevalence of theJAK2 V617F Mutation in Patients with Non-Cardioembolic Stroke ",
+                "journal": "J Atheroscler Thromb",
+                "authors": [
+                    "Oyama N",
+                    "Okazaki T",
+                    "Miura H",
+                    "Doyu K",
+                    "Iwamoto T",
+                    "Matsuzaki J",
+                    "Yagita Y"
+                ],
+                "date": "2025-10-27T00:00:00Z",
+                "doi": "10.5551/jat.65896",
+                "meta_date_publication": "2025 Oct 27",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 252.70654,
+                "text_hl": "...@GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ Mutation Prevalence ",
+                "citations": {
+                    "NLM": "Oyama N, Okazaki T, Miura H, Doyu K, Iwamoto T, Matsuzaki J, Yagita Y.  Prevalence of theJAK2 V617F Mutation in Patients with Non-Cardioembolic Stroke  J Atheroscler Thromb. 2025 Oct 27;():. PMID: 41139495",
+                    "BibTeX": "@article{41139495, title={ Prevalence of theJAK2 V617F Mutation in Patients with Non-Cardioembolic Stroke }, author={Oyama N and Okazaki T and Miura H and Doyu K and Iwamoto T and Matsuzaki J and Yagita Y}, journal={J Atheroscler Thromb}}"
+                }
+            },
+            {
+                "_id": "38505034",
+                "pmid": 38505034,
+                "pmcid": "PMC10944717",
+                "title": "Pirfenidone and nintedanib attenuate pulmonary fibrosis in mice by inhibiting the expression of JAK2",
+                "journal": "J Thorac Dis",
+                "authors": [
+                    "Yang Y",
+                    "Wang X",
+                    "Zhang J"
+                ],
+                "date": "2024-02-29T00:00:00Z",
+                "doi": "10.21037/jtd-23-1057",
+                "meta_date_publication": "2024 Feb 29",
+                "meta_volume": "16",
+                "meta_issue": "2",
+                "meta_pages": "1128-1140",
+                "score": 252.66284,
+                "text_hl": "Expression and location of p-@GENE_JAK2 @GENE_16452 @@@<m>JAK2</m>@@@ in @SPECIES_10090 @@@mouse@@@ lung tissue",
+                "citations": {
+                    "NLM": "Yang Y, Wang X, Zhang J. Pirfenidone and nintedanib attenuate pulmonary fibrosis in mice by inhibiting the expression of JAK2 J Thorac Dis. 2024 Feb 29;16(2):1128-1140. PMID: 38505034",
+                    "BibTeX": "@article{38505034, title={Pirfenidone and nintedanib attenuate pulmonary fibrosis in mice by inhibiting the expression of JAK2}, author={Yang Y and Wang X and Zhang J}, journal={J Thorac Dis}, volume={16}, number={2}, pages={1128-1140}}"
+                }
+            },
+            {
+                "_id": "38457493",
+                "pmid": 38457493,
+                "pmcid": "PMC10923518",
+                "title": "Molecular basis of JAK2 activation in erythropoietin receptor and pathogenic JAK2 signaling",
+                "journal": "Sci Adv",
+                "authors": [
+                    "Abraham BG",
+                    "Haikarainen T",
+                    "Vuorio J",
+                    "Girych M",
+                    "Virtanen AT",
+                    "Kurttila A",
+                    "Karathanasis C",
+                    "Heilemann M",
+                    "Sharma V",
+                    "Vattulainen I",
+                    "Silvennoinen O"
+                ],
+                "date": "2024-03-08T00:00:00Z",
+                "doi": "10.1126/sciadv.adl2097",
+                "meta_date_publication": "2024 Mar 8",
+                "meta_volume": "10",
+                "meta_issue": "10",
+                "meta_pages": "eadl2097",
+                "score": 252.61884,
+                "text_hl": "Molecular basis of @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ activation in @GENE_EPOR @GENE_2057 @@@erythropoietin receptor@@@ and pathogenic @GENE_JAK2 @GENE_3717 @@@<m>JAK2</m>@@@ signaling",
+                "citations": {
+                    "NLM": "Abraham BG, Haikarainen T, Vuorio J, Girych M, Virtanen AT, Kurttila A, Karathanasis C, Heilemann M, Sharma V, Vattulainen I, Silvennoinen O. Molecular basis of JAK2 activation in erythropoietin receptor and pathogenic JAK2 signaling Sci Adv. 2024 Mar 8;10(10):eadl2097. PMID: 38457493",
+                    "BibTeX": "@article{38457493, title={Molecular basis of JAK2 activation in erythropoietin receptor and pathogenic JAK2 signaling}, author={Abraham BG and Haikarainen T and Vuorio J and Girych M and Virtanen AT and Kurttila A and Karathanasis C and Heilemann M and Sharma V and Vattulainen I and Silvennoinen O}, journal={Sci Adv}, volume={10}, number={10}, pages={eadl2097}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Int J Mol Sci",
+                        "type": "int",
+                        "value": 1912
+                    },
+                    {
+                        "name": "Front Immunol",
+                        "type": "int",
+                        "value": 1416
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1213
+                    },
+                    {
+                        "name": "Cancers (Basel)",
+                        "type": "int",
+                        "value": 1070
+                    },
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 947
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 46285
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 14489
+                    },
+                    {
+                        "name": "Letter",
+                        "type": "int",
+                        "value": 766
+                    },
+                    {
+                        "name": "Multicenter Study",
+                        "type": "int",
+                        "value": 330
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 263
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 5860
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 5639
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 5104
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 4253
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4202
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 3804
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 2682
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 2148
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 1955
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 1813
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 1640
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 1508
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1247
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1136
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 973
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 743
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 640
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 539
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 441
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 399
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 337
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 214
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 158
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 157
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 149
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 143
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 142
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 136
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 128
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 121
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 104
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 102
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 61
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 48688,
+        "total_pages": 4869
+    }
+}

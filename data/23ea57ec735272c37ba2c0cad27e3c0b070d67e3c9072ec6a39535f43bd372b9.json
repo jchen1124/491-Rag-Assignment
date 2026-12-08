@@ -1,0 +1,821 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/search/?text=ozone&page=1",
+    "retrieved_at": "2026-12-08T01:31:00.260596+00:00",
+    "response": {
+        "results": [
+            {
+                "_id": "39461159",
+                "pmid": 39461159,
+                "title": "Ozonation and catalytic ozonation - Sources of error. What do we need to know?",
+                "journal": "J Environ Manage",
+                "authors": [
+                    "Fijo\u0142ek L",
+                    "\u015awietlik J",
+                    "Frankowski M"
+                ],
+                "date": "2024-10-25T00:00:00Z",
+                "doi": "10.1016/j.jenvman.2024.123031",
+                "meta_date_publication": "2024 Oct 25",
+                "meta_volume": "370",
+                "meta_issue": "",
+                "meta_pages": "123031",
+                "score": 255.94989,
+                "text_hl": "<m>Ozonation</m> and catalytic <m>ozonation</m> - Sources of error. What do we need to know?",
+                "citations": {
+                    "NLM": "Fijo\u0142ek L, \u015awietlik J, Frankowski M. Ozonation and catalytic ozonation - Sources of error. What do we need to know? J Environ Manage. 2024 Oct 25;370():123031. PMID: 39461159",
+                    "BibTeX": "@article{39461159, title={Ozonation and catalytic ozonation - Sources of error. What do we need to know?}, author={Fijo\u0142ek L and \u015awietlik J and Frankowski M}, journal={J Environ Manage}, volume={370}, pages={123031}}"
+                }
+            },
+            {
+                "_id": "33689327",
+                "pmid": 33689327,
+                "title": "Photoreactions of Ozone-Tetrahydrothiophene, Ozone-Pyrrolidine, and Ozone-Thiazolidine Complexes Studied Using Matrix-Isolation IR and Visible Absorption Spectroscopies.",
+                "journal": "J Phys Chem A",
+                "authors": [
+                    "Kon A",
+                    "Inano N",
+                    "Terada N",
+                    "Kamata K",
+                    "Akai N",
+                    "Nakata M"
+                ],
+                "date": "2021-03-18T00:00:00Z",
+                "doi": "10.1021/acs.jpca.1c00280",
+                "meta_date_publication": "2021 Mar 18",
+                "meta_volume": "125",
+                "meta_issue": "10",
+                "meta_pages": "2114-2120",
+                "score": 254.70288,
+                "text_hl": "Photoreactions of <m>Ozone</m>-Tetrahydrothiophene, <m>Ozone</m>-Pyrrolidine, and <m>Ozone</m>-Thiazolidine Complexes Studied Using Matrix-Isolation IR and Visible Absorption Spectroscopies.",
+                "citations": {
+                    "NLM": "Kon A, Inano N, Terada N, Kamata K, Akai N, Nakata M. Photoreactions of Ozone-Tetrahydrothiophene, Ozone-Pyrrolidine, and Ozone-Thiazolidine Complexes Studied Using Matrix-Isolation IR and Visible Absorption Spectroscopies. J Phys Chem A. 2021 Mar 18;125(10):2114-2120. PMID: 33689327",
+                    "BibTeX": "@article{33689327, title={Photoreactions of Ozone-Tetrahydrothiophene, Ozone-Pyrrolidine, and Ozone-Thiazolidine Complexes Studied Using Matrix-Isolation IR and Visible Absorption Spectroscopies.}, author={Kon A and Inano N and Terada N and Kamata K and Akai N and Nakata M}, journal={J Phys Chem A}, volume={125}, number={10}, pages={2114-2120}}"
+                }
+            },
+            {
+                "_id": "28613502",
+                "pmid": 28613502,
+                "title": "Ozone Toxicity",
+                "journal": "",
+                "authors": [
+                    "Swanson TJ",
+                    "Jamal Z",
+                    "Chapman J"
+                ],
+                "date": "2022-11-15T00:00:00Z",
+                "meta_date_publication": "2022 Jan",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 254.3486,
+                "text_hl": "<m>Ozone</m> Toxicity",
+                "citations": {
+                    "NLM": "Swanson TJ, Jamal Z, Chapman J. Ozone Toxicity . 2022 Jan;():. PMID: 28613502",
+                    "BibTeX": "@article{28613502, title={Ozone Toxicity}, author={Swanson TJ and Jamal Z and Chapman J}}"
+                }
+            },
+            {
+                "_id": "38077259",
+                "pmid": 38077259,
+                "pmcid": "PMC10702908",
+                "title": "COPD deaths attributable to ozone in 2019 and future projections using the WHO AQG 2021 in urban China",
+                "journal": "Eco Environ Health",
+                "authors": [
+                    "Yao M",
+                    "Hu Y",
+                    "Zhang A",
+                    "Ji JS",
+                    "Zhao B"
+                ],
+                "date": "2022-11-28T00:00:00Z",
+                "doi": "10.1016/j.eehl.2022.11.002",
+                "meta_date_publication": "2022 Dec",
+                "meta_volume": "1",
+                "meta_issue": "4",
+                "meta_pages": "251-258",
+                "score": 253.49107,
+                "text_hl": "Therefore, we firstly estimated @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ exposure concentration initiated from indoor and outdoor @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ sources to reflect the actual exposure to @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@. ",
+                "citations": {
+                    "NLM": "Yao M, Hu Y, Zhang A, Ji JS, Zhao B. COPD deaths attributable to ozone in 2019 and future projections using the WHO AQG 2021 in urban China Eco Environ Health. 2022 Dec;1(4):251-258. PMID: 38077259",
+                    "BibTeX": "@article{38077259, title={COPD deaths attributable to ozone in 2019 and future projections using the WHO AQG 2021 in urban China}, author={Yao M and Hu Y and Zhang A and Ji JS and Zhao B}, journal={Eco Environ Health}, volume={1}, number={4}, pages={251-258}}"
+                }
+            },
+            {
+                "_id": "36204785",
+                "pmid": 36204785,
+                "pmcid": "PMC9555023",
+                "title": "Ozone dialysis delivers three or more times the ozone than other forms of ozone blood treatment",
+                "journal": "Med Gas Res",
+                "authors": [
+                    "Rowen RJ",
+                    "Grabovac S",
+                    "Su TB"
+                ],
+                "date": "2023-04-01T00:00:00Z",
+                "doi": "10.4103/2045-9912.356474",
+                "meta_date_publication": "2023 Apr-Jun",
+                "meta_volume": "13",
+                "meta_issue": "2",
+                "meta_pages": "67-71",
+                "score": 253.16699,
+                "text_hl": "@CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>Ozone</m>@@@ dialysis delivers three or more times the @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ than other forms of @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ blood treatment",
+                "citations": {
+                    "NLM": "Rowen RJ, Grabovac S, Su TB. Ozone dialysis delivers three or more times the ozone than other forms of ozone blood treatment Med Gas Res. 2023 Apr-Jun;13(2):67-71. PMID: 36204785",
+                    "BibTeX": "@article{36204785, title={Ozone dialysis delivers three or more times the ozone than other forms of ozone blood treatment}, author={Rowen RJ and Grabovac S and Su TB}, journal={Med Gas Res}, volume={13}, number={2}, pages={67-71}}"
+                }
+            },
+            {
+                "_id": "35864979",
+                "pmid": 35864979,
+                "pmcid": "PMC9286815",
+                "title": "On Recent Large Antarctic Ozone Holes and Ozone Recovery Metrics On recent large Antarctic ozone holes and ozone recovery metrics",
+                "journal": "Geophys Res Lett",
+                "authors": [
+                    "Stone KA",
+                    "Solomon S",
+                    "Kinnison DE",
+                    "Mills MJ"
+                ],
+                "date": "2021-11-28T00:00:00Z",
+                "doi": "10.1029/2021GL095232",
+                "meta_date_publication": "2021 Nov 28",
+                "meta_volume": "48",
+                "meta_issue": "22",
+                "meta_pages": "e2021GL095232",
+                "score": 252.33302,
+                "text_hl": "On Recent Large Antarctic @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>Ozone</m>@@@ Holes and @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>Ozone</m>@@@ Recovery Metrics On recent large Antarctic @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ holes and @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ recovery metrics",
+                "citations": {
+                    "NLM": "Stone KA, Solomon S, Kinnison DE, Mills MJ. On Recent Large Antarctic Ozone Holes and Ozone Recovery Metrics On recent large Antarctic ozone holes and ozone recovery metrics Geophys Res Lett. 2021 Nov 28;48(22):e2021GL095232. PMID: 35864979",
+                    "BibTeX": "@article{35864979, title={On Recent Large Antarctic Ozone Holes and Ozone Recovery Metrics On recent large Antarctic ozone holes and ozone recovery metrics}, author={Stone KA and Solomon S and Kinnison DE and Mills MJ}, journal={Geophys Res Lett}, volume={48}, number={22}, pages={e2021GL095232}}"
+                }
+            },
+            {
+                "_id": "38831682",
+                "pmid": 38831682,
+                "title": "Catalytic ozonation of reverse osmosis membrane concentrates by catalytic ozonation: Properties and mechanisms.",
+                "journal": "Water Environ Res",
+                "authors": [
+                    "Sun W",
+                    "Cheng Y",
+                    "Xiao Z",
+                    "Zhou J",
+                    "Shah KJ",
+                    "Sun Y"
+                ],
+                "date": "2024-06-01T00:00:00Z",
+                "doi": "10.1002/wer.11058",
+                "meta_date_publication": "2024 Jun",
+                "meta_volume": "96",
+                "meta_issue": "6",
+                "meta_pages": "e11058",
+                "score": 252.23082,
+                "text_hl": "Catalytic <m>ozonation</m> of reverse osmosis membrane concentrates by catalytic <m>ozonation</m>: Properties and mechanisms.",
+                "citations": {
+                    "NLM": "Sun W, Cheng Y, Xiao Z, Zhou J, Shah KJ, Sun Y. Catalytic ozonation of reverse osmosis membrane concentrates by catalytic ozonation: Properties and mechanisms. Water Environ Res. 2024 Jun;96(6):e11058. PMID: 38831682",
+                    "BibTeX": "@article{38831682, title={Catalytic ozonation of reverse osmosis membrane concentrates by catalytic ozonation: Properties and mechanisms.}, author={Sun W and Cheng Y and Xiao Z and Zhou J and Shah KJ and Sun Y}, journal={Water Environ Res}, volume={96}, number={6}, pages={e11058}}"
+                }
+            },
+            {
+                "_id": "36527235",
+                "pmid": 36527235,
+                "pmcid": "PMC10333036",
+                "title": "Ozone therapy for skin diseases: Cellular and molecular mechanisms",
+                "journal": "Int Wound J",
+                "authors": [
+                    "Liu L",
+                    "Zeng L",
+                    "Gao L",
+                    "Zeng J",
+                    "Lu J"
+                ],
+                "date": "2022-12-16T00:00:00Z",
+                "doi": "10.1111/iwj.14060",
+                "meta_date_publication": "2022 Dec 16",
+                "meta_volume": "",
+                "meta_issue": "",
+                "meta_pages": "",
+                "score": 252.09146,
+                "text_hl": "@CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>Ozone</m>@@@ therapy can be achieved using ozonated hydrotherapy, ozonated oil, @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ autohemotherapy, and other innovative dosage forms of @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ products. ",
+                "citations": {
+                    "NLM": "Liu L, Zeng L, Gao L, Zeng J, Lu J. Ozone therapy for skin diseases: Cellular and molecular mechanisms Int Wound J. 2022 Dec 16;():. PMID: 36527235",
+                    "BibTeX": "@article{36527235, title={Ozone therapy for skin diseases: Cellular and molecular mechanisms}, author={Liu L and Zeng L and Gao L and Zeng J and Lu J}, journal={Int Wound J}}"
+                }
+            },
+            {
+                "_id": "41068225",
+                "pmid": 41068225,
+                "title": "Tracing the signatures of ozone recovery in the Arctic ozone.",
+                "journal": "Sci Rep",
+                "authors": [
+                    "Anjali S",
+                    "Kuttippurath J"
+                ],
+                "date": "2025-10-09T00:00:00Z",
+                "doi": "10.1038/s41598-025-19373-0",
+                "meta_date_publication": "2025 Oct 9",
+                "meta_volume": "15",
+                "meta_issue": "1",
+                "meta_pages": "35304",
+                "score": 252.07404,
+                "text_hl": "Tracing the signatures of @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ recovery in the Arctic @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@.",
+                "citations": {
+                    "NLM": "Anjali S, Kuttippurath J. Tracing the signatures of ozone recovery in the Arctic ozone. Sci Rep. 2025 Oct 9;15(1):35304. PMID: 41068225",
+                    "BibTeX": "@article{41068225, title={Tracing the signatures of ozone recovery in the Arctic ozone.}, author={Anjali S and Kuttippurath J}, journal={Sci Rep}, volume={15}, number={1}, pages={35304}}"
+                }
+            },
+            {
+                "_id": "36002489",
+                "pmid": 36002489,
+                "title": "Integrated ozone depletion as a metric for ozone recovery.",
+                "journal": "Nature",
+                "authors": [
+                    "Pyle JA",
+                    "Keeble J",
+                    "Abraham NL",
+                    "Chipperfield MP",
+                    "Griffiths PT"
+                ],
+                "date": "2022-08-01T00:00:00Z",
+                "doi": "10.1038/s41586-022-04968-8",
+                "meta_date_publication": "2022 Aug",
+                "meta_volume": "608",
+                "meta_issue": "7924",
+                "meta_pages": "719-723",
+                "score": 252.00153,
+                "text_hl": "Integrated @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ depletion as a metric for @CHEMICAL_Ozone @CHEMICAL_MESH:D010126 @@@<m>ozone</m>@@@ recovery.",
+                "citations": {
+                    "NLM": "Pyle JA, Keeble J, Abraham NL, Chipperfield MP, Griffiths PT. Integrated ozone depletion as a metric for ozone recovery. Nature. 2022 Aug;608(7924):719-723. PMID: 36002489",
+                    "BibTeX": "@article{36002489, title={Integrated ozone depletion as a metric for ozone recovery.}, author={Pyle JA and Keeble J and Abraham NL and Chipperfield MP and Griffiths PT}, journal={Nature}, volume={608}, number={7924}, pages={719-723}}"
+                }
+            }
+        ],
+        "facets": {
+            "facet_queries": {},
+            "facet_fields": {
+                "journal": [
+                    {
+                        "name": "Sci Rep",
+                        "type": "int",
+                        "value": 2705
+                    },
+                    {
+                        "name": "Sci Total Environ",
+                        "type": "int",
+                        "value": 1792
+                    },
+                    {
+                        "name": "Int J Environ Res Public Health",
+                        "type": "int",
+                        "value": 1745
+                    },
+                    {
+                        "name": "Environ Sci Technol",
+                        "type": "int",
+                        "value": 1637
+                    },
+                    {
+                        "name": "PLoS One",
+                        "type": "int",
+                        "value": 1354
+                    }
+                ],
+                "type": [
+                    {
+                        "name": "Journal Article",
+                        "type": "int",
+                        "value": 68986
+                    },
+                    {
+                        "name": "Review",
+                        "type": "int",
+                        "value": 10753
+                    },
+                    {
+                        "name": "Randomized Controlled Trial",
+                        "type": "int",
+                        "value": 522
+                    },
+                    {
+                        "name": "Meta-Analysis",
+                        "type": "int",
+                        "value": 406
+                    },
+                    {
+                        "name": "Editorial",
+                        "type": "int",
+                        "value": 395
+                    }
+                ],
+                "year": [
+                    {
+                        "name": "2022",
+                        "type": "int",
+                        "value": 7362
+                    },
+                    {
+                        "name": "2023",
+                        "type": "int",
+                        "value": 6903
+                    },
+                    {
+                        "name": "2021",
+                        "type": "int",
+                        "value": 6446
+                    },
+                    {
+                        "name": "2024",
+                        "type": "int",
+                        "value": 5311
+                    },
+                    {
+                        "name": "2025",
+                        "type": "int",
+                        "value": 4909
+                    },
+                    {
+                        "name": "2020",
+                        "type": "int",
+                        "value": 4863
+                    },
+                    {
+                        "name": "2019",
+                        "type": "int",
+                        "value": 3625
+                    },
+                    {
+                        "name": "2018",
+                        "type": "int",
+                        "value": 3022
+                    },
+                    {
+                        "name": "2017",
+                        "type": "int",
+                        "value": 2561
+                    },
+                    {
+                        "name": "2016",
+                        "type": "int",
+                        "value": 2259
+                    },
+                    {
+                        "name": "2026",
+                        "type": "int",
+                        "value": 2069
+                    },
+                    {
+                        "name": "2015",
+                        "type": "int",
+                        "value": 2017
+                    },
+                    {
+                        "name": "2014",
+                        "type": "int",
+                        "value": 1669
+                    },
+                    {
+                        "name": "2013",
+                        "type": "int",
+                        "value": 1616
+                    },
+                    {
+                        "name": "2012",
+                        "type": "int",
+                        "value": 1364
+                    },
+                    {
+                        "name": "2011",
+                        "type": "int",
+                        "value": 1178
+                    },
+                    {
+                        "name": "2010",
+                        "type": "int",
+                        "value": 1096
+                    },
+                    {
+                        "name": "2009",
+                        "type": "int",
+                        "value": 1011
+                    },
+                    {
+                        "name": "2007",
+                        "type": "int",
+                        "value": 897
+                    },
+                    {
+                        "name": "2008",
+                        "type": "int",
+                        "value": 883
+                    },
+                    {
+                        "name": "2006",
+                        "type": "int",
+                        "value": 760
+                    },
+                    {
+                        "name": "2005",
+                        "type": "int",
+                        "value": 678
+                    },
+                    {
+                        "name": "2004",
+                        "type": "int",
+                        "value": 630
+                    },
+                    {
+                        "name": "2003",
+                        "type": "int",
+                        "value": 545
+                    },
+                    {
+                        "name": "2001",
+                        "type": "int",
+                        "value": 541
+                    },
+                    {
+                        "name": "2002",
+                        "type": "int",
+                        "value": 509
+                    },
+                    {
+                        "name": "2000",
+                        "type": "int",
+                        "value": 428
+                    },
+                    {
+                        "name": "1999",
+                        "type": "int",
+                        "value": 375
+                    },
+                    {
+                        "name": "1996",
+                        "type": "int",
+                        "value": 324
+                    },
+                    {
+                        "name": "1995",
+                        "type": "int",
+                        "value": 323
+                    },
+                    {
+                        "name": "1998",
+                        "type": "int",
+                        "value": 295
+                    },
+                    {
+                        "name": "1994",
+                        "type": "int",
+                        "value": 294
+                    },
+                    {
+                        "name": "1997",
+                        "type": "int",
+                        "value": 294
+                    },
+                    {
+                        "name": "1990",
+                        "type": "int",
+                        "value": 242
+                    },
+                    {
+                        "name": "1993",
+                        "type": "int",
+                        "value": 239
+                    },
+                    {
+                        "name": "1991",
+                        "type": "int",
+                        "value": 223
+                    },
+                    {
+                        "name": "1992",
+                        "type": "int",
+                        "value": 213
+                    },
+                    {
+                        "name": "1989",
+                        "type": "int",
+                        "value": 190
+                    },
+                    {
+                        "name": "1988",
+                        "type": "int",
+                        "value": 177
+                    },
+                    {
+                        "name": "1987",
+                        "type": "int",
+                        "value": 140
+                    },
+                    {
+                        "name": "1985",
+                        "type": "int",
+                        "value": 127
+                    },
+                    {
+                        "name": "1979",
+                        "type": "int",
+                        "value": 106
+                    },
+                    {
+                        "name": "1986",
+                        "type": "int",
+                        "value": 102
+                    },
+                    {
+                        "name": "1982",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "1983",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "1984",
+                        "type": "int",
+                        "value": 97
+                    },
+                    {
+                        "name": "1976",
+                        "type": "int",
+                        "value": 95
+                    },
+                    {
+                        "name": "1981",
+                        "type": "int",
+                        "value": 90
+                    },
+                    {
+                        "name": "1980",
+                        "type": "int",
+                        "value": 80
+                    },
+                    {
+                        "name": "1975",
+                        "type": "int",
+                        "value": 77
+                    },
+                    {
+                        "name": "1977",
+                        "type": "int",
+                        "value": 66
+                    },
+                    {
+                        "name": "1974",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "1978",
+                        "type": "int",
+                        "value": 65
+                    },
+                    {
+                        "name": "1973",
+                        "type": "int",
+                        "value": 52
+                    },
+                    {
+                        "name": "1971",
+                        "type": "int",
+                        "value": 48
+                    },
+                    {
+                        "name": "1970",
+                        "type": "int",
+                        "value": 47
+                    },
+                    {
+                        "name": "1972",
+                        "type": "int",
+                        "value": 42
+                    },
+                    {
+                        "name": "1968",
+                        "type": "int",
+                        "value": 35
+                    },
+                    {
+                        "name": "1969",
+                        "type": "int",
+                        "value": 29
+                    },
+                    {
+                        "name": "1963",
+                        "type": "int",
+                        "value": 28
+                    },
+                    {
+                        "name": "1967",
+                        "type": "int",
+                        "value": 24
+                    },
+                    {
+                        "name": "1965",
+                        "type": "int",
+                        "value": 23
+                    },
+                    {
+                        "name": "1966",
+                        "type": "int",
+                        "value": 18
+                    },
+                    {
+                        "name": "1948",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1957",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1964",
+                        "type": "int",
+                        "value": 17
+                    },
+                    {
+                        "name": "1958",
+                        "type": "int",
+                        "value": 15
+                    },
+                    {
+                        "name": "1960",
+                        "type": "int",
+                        "value": 13
+                    },
+                    {
+                        "name": "1949",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1959",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1961",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1962",
+                        "type": "int",
+                        "value": 12
+                    },
+                    {
+                        "name": "1951",
+                        "type": "int",
+                        "value": 10
+                    },
+                    {
+                        "name": "1952",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1953",
+                        "type": "int",
+                        "value": 9
+                    },
+                    {
+                        "name": "1950",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1956",
+                        "type": "int",
+                        "value": 8
+                    },
+                    {
+                        "name": "1954",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1955",
+                        "type": "int",
+                        "value": 7
+                    },
+                    {
+                        "name": "1946",
+                        "type": "int",
+                        "value": 5
+                    },
+                    {
+                        "name": "1849",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1947",
+                        "type": "int",
+                        "value": 4
+                    },
+                    {
+                        "name": "1881",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1883",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1927",
+                        "type": "int",
+                        "value": 3
+                    },
+                    {
+                        "name": "1855",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1868",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1879",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1890",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1926",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1928",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1930",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1945",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2027",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "2028",
+                        "type": "int",
+                        "value": 2
+                    },
+                    {
+                        "name": "1854",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1856",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1858",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1864",
+                        "type": "int",
+                        "value": 1
+                    },
+                    {
+                        "name": "1865",
+                        "type": "int",
+                        "value": 1
+                    }
+                ]
+            },
+            "facet_ranges": {},
+            "facet_intervals": {},
+            "facet_heatmaps": {}
+        },
+        "page_size": 10,
+        "current": 1,
+        "count": 70249,
+        "total_pages": 7025
+    }
+}
