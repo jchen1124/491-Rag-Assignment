@@ -159,6 +159,30 @@ def search_relation_articles(relation, page=1):
 
     return search_articles(query, page)
 
+# resolve_entity("JAK1", "Gene") returns the entity ID for the gene JAK1
+def resolve_entity(name, entity_type):
+    results = search_entities(name)
+
+    for entity in results:
+        if (
+            entity["biotype"].lower() == entity_type.lower()
+            and entity["name"].lower() == name.lower()
+        ):
+            return entity["_id"]
+
+    return None
+
+def get_pair_relations(entity1, entity2, relation_type):
+    url = f"{BASE_URL}/relations"
+
+    params = {
+        "e1": entity1,
+        "e2": entity2,
+        "type": relation_type
+    }
+
+    return get_cached_response(url, params)
+
 if __name__ == "__main__":
     results = search_articles("JAK1")
     pmids = extract_pmids(results)
