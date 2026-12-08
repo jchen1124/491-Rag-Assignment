@@ -1,0 +1,15 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=FSHR-1",
+    "retrieved_at": "2026-12-08T01:49:08.314342+00:00",
+    "response": [
+        {
+            "_id": "@GENE_FSHR_1",
+            "biotype": "gene",
+            "db_id": "179381",
+            "db": "ncbi_gene",
+            "name": "fshr-1",
+            "description": "All Species",
+            "match": "Matched on name <m>fshr-1</m>"
+        }
+    ]
+}

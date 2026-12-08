@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=T-cell",
+    "retrieved_at": "2026-12-08T01:52:42.516618+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Leukemia_T_Cell",
+            "biotype": "disease",
+            "db_id": "D015458",
+            "db": "ncbi_mesh",
+            "name": "Leukemia T-Cell",
+            "match": "Matched on synonyms <m>T-Cell Leukemia</m>"
+        },
+        {
+            "_id": "@DISEASE_Precursor_T_Cell_Lymphoblastic_Leukemia_Lymphoma",
+            "biotype": "disease",
+            "db_id": "D054218",
+            "db": "ncbi_mesh",
+            "name": "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+            "match": "Matched on synonyms <m>T-Cell Leukemias, Acute</m>"
+        },
+        {
+            "_id": "@DISEASE_Lymphoma_T_Cell",
+            "biotype": "disease",
+            "db_id": "D016399",
+            "db": "ncbi_mesh",
+            "name": "Lymphoma T-Cell",
+            "match": "Matched on synonyms <m>T-Cell Lymphomas</m>"
+        },
+        {
+            "_id": "@DISEASE_Leukemia_Lymphoma_Adult_T_Cell",
+            "biotype": "disease",
+            "db_id": "D015459",
+            "db": "ncbi_mesh",
+            "name": "Leukemia-Lymphoma Adult T-Cell",
+            "match": "Matched on synonyms <m>T-Cell Leukemias, Adult</m>"
+        },
+        {
+            "_id": "@DISEASE_Lymphoma_T_Cell_Cutaneous",
+            "biotype": "disease",
+            "db_id": "D016410",
+            "db": "ncbi_mesh",
+            "name": "Lymphoma T-Cell Cutaneous",
+            "match": "Matched on synonyms <m>T-Cell Lymphoma, Cutaneous</m>"
+        }
+    ]
+}

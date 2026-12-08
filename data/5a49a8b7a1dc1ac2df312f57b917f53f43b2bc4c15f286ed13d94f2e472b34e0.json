@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=ACSL5",
+    "retrieved_at": "2026-12-08T01:54:44.397358+00:00",
+    "response": [
+        {
+            "_id": "@GENE_ACSL5",
+            "biotype": "gene",
+            "db_id": "51703",
+            "db": "ncbi_gene",
+            "name": "ACSL5",
+            "description": "All Species",
+            "match": "Matched on name <m>ACSL5</m>"
+        },
+        {
+            "_id": "@VARIANT_rs2419621",
+            "biotype": "variant",
+            "db_id": "rs2419621##",
+            "db": "litvar",
+            "name": "rs2419621",
+            "description": "ACSL5 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs58854276",
+            "biotype": "variant",
+            "db_id": "rs58854276##",
+            "db": "litvar",
+            "name": "rs58854276",
+            "description": "ACSL5 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.T453K_ACSL5_human",
+            "biotype": "variant",
+            "db_id": "#51703#p.T453K",
+            "db": "litvar",
+            "name": "p.T453K",
+            "description": "ACSL5 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.1358C>A_ACSL5_human",
+            "biotype": "variant",
+            "db_id": "#51703#c.1358C>A",
+            "db": "litvar",
+            "name": "c.1358C>A",
+            "description": "ACSL5 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

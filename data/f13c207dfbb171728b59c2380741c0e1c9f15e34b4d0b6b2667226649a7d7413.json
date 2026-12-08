@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=JAK2",
+    "retrieved_at": "2026-12-08T01:50:39.568851+00:00",
+    "response": [
+        {
+            "_id": "@GENE_JAK2",
+            "biotype": "gene",
+            "db_id": "3717",
+            "db": "ncbi_gene",
+            "name": "JAK2",
+            "description": "All Species",
+            "match": "Matched on name <m>JAK2</m>"
+        },
+        {
+            "_id": "@VARIANT_p.V61F_JAK2_human",
+            "biotype": "variant",
+            "db_id": "#3717#p.V61F",
+            "db": "litvar",
+            "name": "p.V61F",
+            "description": "JAK2 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.V617F_JAK2_human",
+            "biotype": "variant",
+            "db_id": "rs77375493##",
+            "db": "litvar",
+            "name": "p.F617V",
+            "description": "JAK2 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@GENE_JAK2B",
+            "biotype": "gene",
+            "db_id": "30298",
+            "db": "ncbi_gene",
+            "name": "jak2b",
+            "description": "All Species",
+            "match": "Matched on name <m>jak2b</m>"
+        },
+        {
+            "_id": "@GENE_JAK2A",
+            "biotype": "gene",
+            "db_id": "30307",
+            "db": "ncbi_gene",
+            "name": "jak2a",
+            "description": "All Species",
+            "match": "Matched on name <m>jak2a</m>"
+        }
+    ]
+}

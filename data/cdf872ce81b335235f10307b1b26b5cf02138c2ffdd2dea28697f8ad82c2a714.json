@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=Nacad",
+    "retrieved_at": "2026-12-08T01:52:25.395183+00:00",
+    "response": [
+        {
+            "_id": "@GENE_NACAD",
+            "biotype": "gene",
+            "db_id": "23148",
+            "db": "ncbi_gene",
+            "name": "NACAD",
+            "description": "All Species",
+            "match": "Matched on name <m>NACAD</m>"
+        },
+        {
+            "_id": "@VARIANT_p.V641A_NACAD_human",
+            "biotype": "variant",
+            "db_id": "rs7790844##",
+            "db": "litvar",
+            "name": "p.V641A",
+            "description": "NACAD (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.4C>T_NACAD_human",
+            "biotype": "variant",
+            "db_id": "rs892247058##",
+            "db": "litvar",
+            "name": "c.4C>T",
+            "description": "NACAD (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.1922T>C_NACAD_human",
+            "biotype": "variant",
+            "db_id": "rs7790844##",
+            "db": "litvar",
+            "name": "c.1922T>C",
+            "description": "NACAD (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.P37fsX_NACAD_human",
+            "biotype": "variant",
+            "db_id": "#23148#p.P37fsX",
+            "db": "litvar",
+            "name": "p.P37fsX",
+            "description": "NACAD (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

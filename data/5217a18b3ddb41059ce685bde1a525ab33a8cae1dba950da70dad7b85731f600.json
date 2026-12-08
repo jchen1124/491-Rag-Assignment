@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=TGF-beta",
+    "retrieved_at": "2026-12-08T01:54:11.973485+00:00",
+    "response": [
+        {
+            "_id": "@GENE_TGFB1",
+            "biotype": "gene",
+            "db_id": "7040",
+            "db": "ncbi_gene",
+            "name": "TGFB1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>TGF-beta1</m>"
+        },
+        {
+            "_id": "@GENE_TGFB2",
+            "biotype": "gene",
+            "db_id": "7042",
+            "db": "ncbi_gene",
+            "name": "TGFB2",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>TGF-beta2</m>"
+        },
+        {
+            "_id": "@GENE_DPP",
+            "biotype": "gene",
+            "db_id": "33432",
+            "db": "ncbi_gene",
+            "name": "dpp",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>TGF-beta</m>"
+        },
+        {
+            "_id": "@GENE_TGFB1.L",
+            "biotype": "gene",
+            "db_id": "397778",
+            "db": "ncbi_gene",
+            "name": "tgfb1.L",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>tgf-beta</m>"
+        },
+        {
+            "_id": "@GENE_LOC100136774",
+            "biotype": "gene",
+            "db_id": "100136774",
+            "db": "ncbi_gene",
+            "name": "LOC100136774",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>TGF-beta</m>"
+        }
+    ]
+}

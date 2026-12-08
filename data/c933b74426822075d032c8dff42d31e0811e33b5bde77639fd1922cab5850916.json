@@ -1,0 +1,30 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=acetylcholinesterase",
+    "retrieved_at": "2026-12-08T01:53:05.353053+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Endplate_Acetylcholinesterase_Deficiency",
+            "biotype": "disease",
+            "db_id": "C566415",
+            "db": "ncbi_mesh",
+            "name": "Endplate Acetylcholinesterase Deficiency",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Myasthenia_Congenital_Refractory_to_Acetylcholinesterase_Inhibitors",
+            "biotype": "disease",
+            "db_id": "C564979",
+            "db": "ncbi_mesh",
+            "name": "Myasthenia Congenital Refractory to Acetylcholinesterase Inhibitors",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_AChE_inhibitor_C547",
+            "biotype": "chemical",
+            "db_id": "C000715388",
+            "db": "ncbi_mesh",
+            "name": "AChE inhibitor C547",
+            "match": "Matched on synonyms <m>acetylcholinesterase inhibitor C-547</m>"
+        }
+    ]
+}

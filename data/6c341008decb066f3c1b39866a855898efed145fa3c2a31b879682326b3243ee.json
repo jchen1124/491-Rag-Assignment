@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=unc-10",
+    "retrieved_at": "2026-12-08T01:49:09.436632+00:00",
+    "response": [
+        {
+            "_id": "@GENE_UNC_104",
+            "biotype": "gene",
+            "db_id": "36876",
+            "db": "ncbi_gene",
+            "name": "unc-104",
+            "description": "All Species",
+            "match": "Matched on name <m>unc-104</m>"
+        },
+        {
+            "_id": "@GENE_UNC_10",
+            "biotype": "gene",
+            "db_id": "180990",
+            "db": "ncbi_gene",
+            "name": "unc-10",
+            "description": "All Species",
+            "match": "Matched on name <m>unc-10</m>"
+        },
+        {
+            "_id": "@GENE_UNC_101",
+            "biotype": "gene",
+            "db_id": "173121",
+            "db": "ncbi_gene",
+            "name": "unc-101",
+            "description": "All Species",
+            "match": "Matched on name <m>unc-101</m>"
+        },
+        {
+            "_id": "@GENE_UNC_103",
+            "biotype": "gene",
+            "db_id": "175527",
+            "db": "ncbi_gene",
+            "name": "unc-103",
+            "description": "All Species",
+            "match": "Matched on name <m>unc-103</m>"
+        },
+        {
+            "_id": "@GENE_UNC_108",
+            "biotype": "gene",
+            "db_id": "171956",
+            "db": "ncbi_gene",
+            "name": "unc-108",
+            "description": "All Species",
+            "match": "Matched on name <m>unc-108</m>"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=PD-1",
+    "retrieved_at": "2026-12-08T01:52:36.957368+00:00",
+    "response": [
+        {
+            "_id": "@GENE_PDCD1",
+            "biotype": "gene",
+            "db_id": "5133",
+            "db": "ncbi_gene",
+            "name": "PDCD1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PD-1</m>"
+        },
+        {
+            "_id": "@GENE_VSIR",
+            "biotype": "gene",
+            "db_id": "64115",
+            "db": "ncbi_gene",
+            "name": "VSIR",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PD-1H</m>"
+        },
+        {
+            "_id": "@CHEMICAL_1_3_dipropyl_8_cyclopentylxanthine",
+            "biotype": "chemical",
+            "db_id": "C051360",
+            "db": "ncbi_mesh",
+            "name": "1 3-dipropyl-8-cyclopentylxanthine",
+            "match": "Matched on synonyms <m>PD-116,948</m>"
+        },
+        {
+            "_id": "@CHEMICAL_leptomycin_B",
+            "biotype": "chemical",
+            "db_id": "C038753",
+            "db": "ncbi_mesh",
+            "name": "leptomycin B",
+            "match": "Matched on synonyms <m>PD-114,720</m>"
+        },
+        {
+            "_id": "@CHEMICAL_sparfloxacin",
+            "biotype": "chemical",
+            "db_id": "C061363",
+            "db": "ncbi_mesh",
+            "name": "sparfloxacin",
+            "match": "Matched on synonyms <m>PD-131501</m>"
+        }
+    ]
+}

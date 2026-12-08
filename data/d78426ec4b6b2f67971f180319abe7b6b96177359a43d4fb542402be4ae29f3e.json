@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=SERGEF",
+    "retrieved_at": "2026-12-08T01:54:57.505614+00:00",
+    "response": [
+        {
+            "_id": "@GENE_SERGEF",
+            "biotype": "gene",
+            "db_id": "26297",
+            "db": "ncbi_gene",
+            "name": "SERGEF",
+            "description": "All Species",
+            "match": "Matched on name <m>SERGEF</m>"
+        },
+        {
+            "_id": "@VARIANT_rs1468291",
+            "biotype": "variant",
+            "db_id": "rs1468291##",
+            "db": "litvar",
+            "name": "rs1468291",
+            "description": "SERGEF (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs211135",
+            "biotype": "variant",
+            "db_id": "rs211135##",
+            "db": "litvar",
+            "name": "rs211135",
+            "description": "SERGEF (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs2023902",
+            "biotype": "variant",
+            "db_id": "rs2023902##",
+            "db": "litvar",
+            "name": "rs2023902",
+            "description": "SERGEF (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.30ins_SERGEF_human",
+            "biotype": "variant",
+            "db_id": "#26297#c.30ins",
+            "db": "litvar",
+            "name": "c.30ins",
+            "description": "SERGEF (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

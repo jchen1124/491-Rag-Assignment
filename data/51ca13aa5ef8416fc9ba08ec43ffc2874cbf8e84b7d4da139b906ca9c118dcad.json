@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=2-acetyl-1-methylpyrrole",
+    "retrieved_at": "2026-12-08T01:49:28.491837+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_2_acetyl_1_methylpyrrole",
+            "biotype": "chemical",
+            "db_id": "C549479",
+            "db": "ncbi_mesh",
+            "name": "2-acetyl-1-methylpyrrole",
+            "match": "Matched on name <m>2-acetyl-1-methylpyrrole</m>"
+        }
+    ]
+}

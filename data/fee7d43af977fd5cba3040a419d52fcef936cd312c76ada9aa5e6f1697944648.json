@@ -1,0 +1,22 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=Hepatocellular+carcinoma",
+    "retrieved_at": "2026-12-08T01:54:05.034057+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Carcinoma_Hepatocellular",
+            "biotype": "disease",
+            "db_id": "D006528",
+            "db": "ncbi_mesh",
+            "name": "Carcinoma Hepatocellular",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Fibrolamellar_hepatocellular_carcinoma",
+            "biotype": "disease",
+            "db_id": "C537258",
+            "db": "ncbi_mesh",
+            "name": "Fibrolamellar hepatocellular carcinoma",
+            "match": "Multiple matches"
+        }
+    ]
+}

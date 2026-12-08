@@ -1,0 +1,15 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=PD-L1",
+    "retrieved_at": "2026-12-08T01:51:40.857302+00:00",
+    "response": [
+        {
+            "_id": "@GENE_CD274",
+            "biotype": "gene",
+            "db_id": "29126",
+            "db": "ncbi_gene",
+            "name": "CD274",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PD-L1</m>"
+        }
+    ]
+}

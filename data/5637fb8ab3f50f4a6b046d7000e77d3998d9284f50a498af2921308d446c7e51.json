@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=metformin",
+    "retrieved_at": "2026-12-08T01:51:53.381845+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_Metformin",
+            "biotype": "chemical",
+            "db_id": "D008687",
+            "db": "ncbi_mesh",
+            "name": "Metformin",
+            "match": "Matched on name <m>Metformin</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Sitagliptin_Phosphate_Metformin_Hydrochloride_Drug_Combination",
+            "biotype": "chemical",
+            "db_id": "D000068899",
+            "db": "ncbi_mesh",
+            "name": "Sitagliptin Phosphate Metformin Hydrochloride Drug Combination",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_Glucovance",
+            "biotype": "chemical",
+            "db_id": "C417231",
+            "db": "ncbi_mesh",
+            "name": "Glucovance",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_rosiglitazone_metformin_combination",
+            "biotype": "chemical",
+            "db_id": "C471074",
+            "db": "ncbi_mesh",
+            "name": "rosiglitazone-metformin combination",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_TP_113",
+            "biotype": "chemical",
+            "db_id": "C000624431",
+            "db": "ncbi_mesh",
+            "name": "TP-113",
+            "match": "Multiple matches"
+        }
+    ]
+}

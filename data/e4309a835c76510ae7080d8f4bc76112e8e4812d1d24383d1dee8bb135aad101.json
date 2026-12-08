@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=HIF",
+    "retrieved_at": "2026-12-08T01:52:41.416680+00:00",
+    "response": [
+        {
+            "_id": "@GENE_HIF1A",
+            "biotype": "gene",
+            "db_id": "29560",
+            "db": "ncbi_gene",
+            "name": "Hif1a",
+            "description": "All Species",
+            "match": "Matched on name <m>Hif1a</m>"
+        },
+        {
+            "_id": "@GENE_HIF3A",
+            "biotype": "gene",
+            "db_id": "64344",
+            "db": "ncbi_gene",
+            "name": "HIF3A",
+            "description": "All Species",
+            "match": "Matched on name <m>HIF3A</m>"
+        },
+        {
+            "_id": "@GENE_EPAS1",
+            "biotype": "gene",
+            "db_id": "13819",
+            "db": "ncbi_gene",
+            "name": "Epas1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>HIF2A</m>"
+        },
+        {
+            "_id": "@GENE_HIF1AN",
+            "biotype": "gene",
+            "db_id": "55662",
+            "db": "ncbi_gene",
+            "name": "HIF1AN",
+            "description": "All Species",
+            "match": "Matched on name <m>HIF1AN</m>"
+        },
+        {
+            "_id": "@GENE_ARNT",
+            "biotype": "gene",
+            "db_id": "405",
+            "db": "ncbi_gene",
+            "name": "ARNT",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>HIF1B</m>"
+        }
+    ]
+}

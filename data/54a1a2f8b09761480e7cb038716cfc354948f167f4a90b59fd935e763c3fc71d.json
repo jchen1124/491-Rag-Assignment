@@ -1,0 +1,50 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=DR4",
+    "retrieved_at": "2026-12-08T01:51:08.588630+00:00",
+    "response": [
+        {
+            "_id": "@GENE_HLA_DRB4",
+            "biotype": "gene",
+            "db_id": "3126",
+            "db": "ncbi_gene",
+            "name": "HLA-DRB4",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>DR4</m>"
+        },
+        {
+            "_id": "@GENE_TNFRSF10A",
+            "biotype": "gene",
+            "db_id": "8797",
+            "db": "ncbi_gene",
+            "name": "TNFRSF10A",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>DR4</m>"
+        },
+        {
+            "_id": "@GENE_DR4",
+            "biotype": "gene",
+            "db_id": "843668",
+            "db": "ncbi_gene",
+            "name": "DR4",
+            "description": "All Species",
+            "match": "Matched on name <m>DR4</m>"
+        },
+        {
+            "_id": "@CHEMICAL_DR_4004",
+            "biotype": "chemical",
+            "db_id": "C472242",
+            "db": "ncbi_mesh",
+            "name": "DR-4004",
+            "match": "Matched on synonyms <m>DR4004</m>"
+        },
+        {
+            "_id": "@GENE_OLFCK3",
+            "biotype": "gene",
+            "db_id": "569011",
+            "db": "ncbi_gene",
+            "name": "olfck3",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>Dr4-</m>"
+        }
+    ]
+}

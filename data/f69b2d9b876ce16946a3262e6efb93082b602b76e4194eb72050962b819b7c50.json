@@ -1,0 +1,50 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=AMPK",
+    "retrieved_at": "2026-12-08T01:53:17.361752+00:00",
+    "response": [
+        {
+            "_id": "@GENE_PRKAA2",
+            "biotype": "gene",
+            "db_id": "78975",
+            "db": "ncbi_gene",
+            "name": "Prkaa2",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>Ampk</m>"
+        },
+        {
+            "_id": "@GENE_PRKAA1",
+            "biotype": "gene",
+            "db_id": "5562",
+            "db": "ncbi_gene",
+            "name": "PRKAA1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>AMPK</m>"
+        },
+        {
+            "_id": "@GENE_PRKAB1",
+            "biotype": "gene",
+            "db_id": "5564",
+            "db": "ncbi_gene",
+            "name": "PRKAB1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>AMPK</m>"
+        },
+        {
+            "_id": "@GENE_AMPKALPHA",
+            "biotype": "gene",
+            "db_id": "43904",
+            "db": "ncbi_gene",
+            "name": "AMPKalpha",
+            "description": "All Species",
+            "match": "Matched on name <m>AMPKalpha</m>"
+        },
+        {
+            "_id": "@CHEMICAL_dorsomorphin",
+            "biotype": "chemical",
+            "db_id": "C516138",
+            "db": "ncbi_mesh",
+            "name": "dorsomorphin",
+            "match": "Matched on synonyms <m>AMPK inhibitor, compound C</m>"
+        }
+    ]
+}

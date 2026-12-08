@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=PD0166285",
+    "retrieved_at": "2026-12-08T01:48:48.901882+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_PD_0166285",
+            "biotype": "chemical",
+            "db_id": "C440869",
+            "db": "ncbi_mesh",
+            "name": "PD 0166285",
+            "match": "Matched on synonyms <m>PD0166285</m>"
+        }
+    ]
+}

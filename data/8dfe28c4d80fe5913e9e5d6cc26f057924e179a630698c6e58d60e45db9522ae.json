@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=PKR",
+    "retrieved_at": "2026-12-08T01:52:03.136590+00:00",
+    "response": [
+        {
+            "_id": "@GENE_EIF2AK2",
+            "biotype": "gene",
+            "db_id": "5610",
+            "db": "ncbi_gene",
+            "name": "EIF2AK2",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PKR</m>"
+        },
+        {
+            "_id": "@GENE_PKLR",
+            "biotype": "gene",
+            "db_id": "5313",
+            "db": "ncbi_gene",
+            "name": "PKLR",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PKRL</m>"
+        },
+        {
+            "_id": "@GENE_PROKR2",
+            "biotype": "gene",
+            "db_id": "128674",
+            "db": "ncbi_gene",
+            "name": "PROKR2",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PKR2</m>"
+        },
+        {
+            "_id": "@GENE_PRKAR2A",
+            "biotype": "gene",
+            "db_id": "5576",
+            "db": "ncbi_gene",
+            "name": "PRKAR2A",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PKR2</m>"
+        },
+        {
+            "_id": "@GENE_PROKR1",
+            "biotype": "gene",
+            "db_id": "10887",
+            "db": "ncbi_gene",
+            "name": "PROKR1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PKR1</m>"
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=cancer",
+    "retrieved_at": "2026-12-08T01:52:18.338807+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Neoplasms",
+            "biotype": "disease",
+            "db_id": "D009369",
+            "db": "ncbi_mesh",
+            "name": "Neoplasms",
+            "match": "Matched on synonyms <m>Cancer</m>"
+        },
+        {
+            "_id": "@DISEASE_Breast_Neoplasms",
+            "biotype": "disease",
+            "db_id": "D001943",
+            "db": "ncbi_mesh",
+            "name": "Breast Neoplasms",
+            "match": "Matched on synonyms <m>Cancers, Mammary</m>"
+        },
+        {
+            "_id": "@DISEASE_Cancer_Pain",
+            "biotype": "disease",
+            "db_id": "D000072716",
+            "db": "ncbi_mesh",
+            "name": "Cancer Pain",
+            "match": "Matched on name <m>Cancer Pain</m>"
+        },
+        {
+            "_id": "@DISEASE_Colorectal_Neoplasms",
+            "biotype": "disease",
+            "db_id": "D015179",
+            "db": "ncbi_mesh",
+            "name": "Colorectal Neoplasms",
+            "match": "Matched on synonyms <m>Cancer, Colorectal</m>"
+        },
+        {
+            "_id": "@DISEASE_Lung_Neoplasms",
+            "biotype": "disease",
+            "db_id": "D008175",
+            "db": "ncbi_mesh",
+            "name": "Lung Neoplasms",
+            "match": "Matched on synonyms <m>Cancers, Lung</m>"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=ozone",
+    "retrieved_at": "2026-12-08T01:54:36.475844+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_Ozone",
+            "biotype": "chemical",
+            "db_id": "D010126",
+            "db": "ncbi_mesh",
+            "name": "Ozone",
+            "match": "Matched on name <m>Ozone</m>"
+        },
+        {
+            "_id": "@GENE_CYT1",
+            "biotype": "gene",
+            "db_id": "818562",
+            "db": "ncbi_gene",
+            "name": "CYT1",
+            "description": "All Species",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@GENE_OZS1",
+            "biotype": "gene",
+            "db_id": "837805",
+            "db": "ncbi_gene",
+            "name": "OZS1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>OZONE-SENSITIVE 1</m>"
+        },
+        {
+            "_id": "@GENE_HOL1",
+            "biotype": "gene",
+            "db_id": "818995",
+            "db": "ncbi_gene",
+            "name": "HOL1",
+            "description": "All Species",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@GENE_HOL2",
+            "biotype": "gene",
+            "db_id": "818996",
+            "db": "ncbi_gene",
+            "name": "HOL2",
+            "description": "All Species",
+            "match": "Multiple matches"
+        }
+    ]
+}

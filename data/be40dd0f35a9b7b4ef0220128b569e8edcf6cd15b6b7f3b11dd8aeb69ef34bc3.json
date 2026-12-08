@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=inositol",
+    "retrieved_at": "2026-12-08T01:53:55.273658+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_Inositol",
+            "biotype": "chemical",
+            "db_id": "D007294",
+            "db": "ncbi_mesh",
+            "name": "Inositol",
+            "match": "Matched on name <m>Inositol</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Inositol_1_4_5_Trisphosphate",
+            "biotype": "chemical",
+            "db_id": "D015544",
+            "db": "ncbi_mesh",
+            "name": "Inositol 1 4 5-Trisphosphate",
+            "match": "Matched on name <m>Inositol 1 4 5-Trisphosphate</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Phosphatidylinositols",
+            "biotype": "chemical",
+            "db_id": "D010716",
+            "db": "ncbi_mesh",
+            "name": "Phosphatidylinositols",
+            "match": "Matched on synonyms <m>Inositol Phospholipids</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Inositol_Phosphates",
+            "biotype": "chemical",
+            "db_id": "D007295",
+            "db": "ncbi_mesh",
+            "name": "Inositol Phosphates",
+            "match": "Matched on name <m>Inositol Phosphates</m>"
+        },
+        {
+            "_id": "@CHEMICAL_inositol_1_4_bisphosphate_5_phosphorothioate",
+            "biotype": "chemical",
+            "db_id": "C066055",
+            "db": "ncbi_mesh",
+            "name": "inositol 1 4-bisphosphate 5-phosphorothioate",
+            "match": "Matched on name <m>inositol 1 4-bisphosphate 5-phosphorothioate</m>"
+        }
+    ]
+}

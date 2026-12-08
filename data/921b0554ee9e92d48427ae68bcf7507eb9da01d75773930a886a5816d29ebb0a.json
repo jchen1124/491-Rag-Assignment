@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=C8a",
+    "retrieved_at": "2026-12-08T01:49:48.416005+00:00",
+    "response": [
+        {
+            "_id": "@VARIANT_p.C8A_ANXA2_human",
+            "biotype": "variant",
+            "db_id": "#302#p.C8A",
+            "db": "litvar",
+            "name": "p.C8A",
+            "description": "ANXA2 (human)",
+            "match": "Matched on name <m>p.C8A</m>"
+        },
+        {
+            "_id": "@VARIANT_p.C8A_C8A_human",
+            "biotype": "variant",
+            "db_id": "#731#p.C8A",
+            "db": "litvar",
+            "name": "p.C8A",
+            "description": "C8A (human)",
+            "match": "Matched on name <m>p.C8A</m>"
+        },
+        {
+            "_id": "@VARIANT_p.C8A_EGF_human",
+            "biotype": "variant",
+            "db_id": "#1950#p.C8A",
+            "db": "litvar",
+            "name": "p.C8A",
+            "description": "EGF (human)",
+            "match": "Matched on name <m>p.C8A</m>"
+        },
+        {
+            "_id": "@VARIANT_p.C8A_SLC9A1_human",
+            "biotype": "variant",
+            "db_id": "#6548#p.C8A",
+            "db": "litvar",
+            "name": "p.C8A",
+            "description": "SLC9A1 (human)",
+            "match": "Matched on name <m>p.C8A</m>"
+        },
+        {
+            "_id": "@VARIANT_p.C8A_SLC1A5_human",
+            "biotype": "variant",
+            "db_id": "#6510#p.C8A",
+            "db": "litvar",
+            "name": "p.C8A",
+            "description": "SLC1A5 (human)",
+            "match": "Matched on name <m>p.C8A</m>"
+        }
+    ]
+}

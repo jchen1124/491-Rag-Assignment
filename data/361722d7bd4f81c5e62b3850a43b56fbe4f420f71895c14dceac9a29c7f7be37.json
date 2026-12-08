@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=IL-17",
+    "retrieved_at": "2026-12-08T01:52:55.390815+00:00",
+    "response": [
+        {
+            "_id": "@GENE_IL17A",
+            "biotype": "gene",
+            "db_id": "3605",
+            "db": "ncbi_gene",
+            "name": "IL17A",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-17</m>"
+        },
+        {
+            "_id": "@GENE_IL17F",
+            "biotype": "gene",
+            "db_id": "112744",
+            "db": "ncbi_gene",
+            "name": "IL17F",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-17F</m>"
+        },
+        {
+            "_id": "@GENE_IL17RA",
+            "biotype": "gene",
+            "db_id": "23765",
+            "db": "ncbi_gene",
+            "name": "IL17RA",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-17RA</m>"
+        },
+        {
+            "_id": "@GENE_IL17C",
+            "biotype": "gene",
+            "db_id": "27189",
+            "db": "ncbi_gene",
+            "name": "IL17C",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-17C</m>"
+        },
+        {
+            "_id": "@GENE_IL17B",
+            "biotype": "gene",
+            "db_id": "27190",
+            "db": "ncbi_gene",
+            "name": "IL17B",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-17B</m>"
+        }
+    ]
+}

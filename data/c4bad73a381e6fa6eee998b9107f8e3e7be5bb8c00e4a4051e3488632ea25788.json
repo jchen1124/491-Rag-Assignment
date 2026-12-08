@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=belzutifan",
+    "retrieved_at": "2026-12-08T01:52:35.879884+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_belzutifan",
+            "biotype": "chemical",
+            "db_id": "C000720612",
+            "db": "ncbi_mesh",
+            "name": "belzutifan",
+            "match": "Matched on name <m>belzutifan</m>"
+        }
+    ]
+}

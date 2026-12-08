@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=SLC25A13",
+    "retrieved_at": "2026-12-08T01:55:03.896098+00:00",
+    "response": [
+        {
+            "_id": "@GENE_SLC25A13",
+            "biotype": "gene",
+            "db_id": "10165",
+            "db": "ncbi_gene",
+            "name": "SLC25A13",
+            "description": "All Species",
+            "match": "Matched on name <m>SLC25A13</m>"
+        },
+        {
+            "_id": "@VARIANT_c.1638_1660dup_SLC25A13_human",
+            "biotype": "variant",
+            "db_id": "rs80338725##",
+            "db": "litvar",
+            "name": "p.A555fsX",
+            "description": "SLC25A13 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.851del4_SLC25A13_human",
+            "biotype": "variant",
+            "db_id": "#10165#c.851del4",
+            "db": "litvar",
+            "name": "c.851del4",
+            "description": "SLC25A13 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.851_854delGTAT_SLC25A13_human",
+            "biotype": "variant",
+            "db_id": "rs80338720##",
+            "db": "litvar",
+            "name": "p.M285fsX",
+            "description": "SLC25A13 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c.IVS6+5G>A_SLC25A13_human",
+            "biotype": "variant",
+            "db_id": "#10165#c.IVS6+5G>A",
+            "db": "litvar",
+            "name": "c.IVS6+5G>A",
+            "description": "SLC25A13 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

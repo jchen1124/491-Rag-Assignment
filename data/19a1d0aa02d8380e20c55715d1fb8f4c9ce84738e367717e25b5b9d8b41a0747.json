@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=TGFBR1",
+    "retrieved_at": "2026-12-08T01:54:14.436880+00:00",
+    "response": [
+        {
+            "_id": "@GENE_TGFBR1",
+            "biotype": "gene",
+            "db_id": "7046",
+            "db": "ncbi_gene",
+            "name": "TGFBR1",
+            "description": "All Species",
+            "match": "Matched on name <m>TGFBR1</m>"
+        },
+        {
+            "_id": "@GENE_TGFBR1A",
+            "biotype": "gene",
+            "db_id": "560578",
+            "db": "ncbi_gene",
+            "name": "tgfbr1a",
+            "description": "All Species",
+            "match": "Matched on name <m>tgfbr1a</m>"
+        },
+        {
+            "_id": "@GENE_TGFBR1B",
+            "biotype": "gene",
+            "db_id": "103376883",
+            "db": "ncbi_gene",
+            "name": "tgfbr1b",
+            "description": "All Species",
+            "match": "Matched on name <m>tgfbr1b</m>"
+        },
+        {
+            "_id": "@GENE_TGFBR1.S",
+            "biotype": "gene",
+            "db_id": "399295",
+            "db": "ncbi_gene",
+            "name": "tgfbr1.S",
+            "description": "All Species",
+            "match": "Matched on name <m>tgfbr1.S</m>"
+        },
+        {
+            "_id": "@VARIANT_p.T204D_TGFBR1_human",
+            "biotype": "variant",
+            "db_id": "#7046#p.T204D",
+            "db": "litvar",
+            "name": "p.T204D",
+            "description": "TGFBR1 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

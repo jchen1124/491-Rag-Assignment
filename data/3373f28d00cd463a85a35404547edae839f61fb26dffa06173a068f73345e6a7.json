@@ -1,0 +1,41 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=FXI",
+    "retrieved_at": "2026-12-08T01:48:59.492319+00:00",
+    "response": [
+        {
+            "_id": "@GENE_F11",
+            "biotype": "gene",
+            "db_id": "2160",
+            "db": "ncbi_gene",
+            "name": "F11",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>FXI</m>"
+        },
+        {
+            "_id": "@GENE_DTX1",
+            "biotype": "gene",
+            "db_id": "14357",
+            "db": "ncbi_gene",
+            "name": "Dtx1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>Fxit1</m>"
+        },
+        {
+            "_id": "@GENE_F13B",
+            "biotype": "gene",
+            "db_id": "2165",
+            "db": "ncbi_gene",
+            "name": "F13B",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>FXIIIB</m>"
+        },
+        {
+            "_id": "@CHEMICAL_ISIS_416858",
+            "biotype": "chemical",
+            "db_id": "C572197",
+            "db": "ncbi_mesh",
+            "name": "ISIS 416858",
+            "match": "Matched on synonyms <m>FXI-ASO</m>"
+        }
+    ]
+}

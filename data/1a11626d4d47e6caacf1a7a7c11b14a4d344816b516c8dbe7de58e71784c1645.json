@@ -1,0 +1,12 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/relations?e1=%40GENE_JAK2&e2=%40GENE_TREM2&type=positive_correlate",
+    "retrieved_at": "2026-12-08T01:50:41.802750+00:00",
+    "response": [
+        {
+            "type": "positive_correlate",
+            "source": "@GENE_JAK2",
+            "target": "@GENE_TREM2",
+            "publications": 1
+        }
+    ]
+}

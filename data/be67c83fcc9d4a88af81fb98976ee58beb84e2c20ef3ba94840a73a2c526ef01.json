@@ -1,0 +1,50 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=VHL",
+    "retrieved_at": "2026-12-08T01:52:40.308092+00:00",
+    "response": [
+        {
+            "_id": "@GENE_VHL",
+            "biotype": "gene",
+            "db_id": "22346",
+            "db": "ncbi_gene",
+            "name": "Vhl",
+            "description": "All Species",
+            "match": "Matched on name <m>Vhl</m>"
+        },
+        {
+            "_id": "@DISEASE_von_Hippel_Lindau_Disease",
+            "biotype": "disease",
+            "db_id": "D006623",
+            "db": "ncbi_mesh",
+            "name": "von Hippel-Lindau Disease",
+            "match": "Matched on synonyms <m>VHL Syndromes</m>"
+        },
+        {
+            "_id": "@GENE_VHLL",
+            "biotype": "gene",
+            "db_id": "391104",
+            "db": "ncbi_gene",
+            "name": "VHLL",
+            "description": "All Species",
+            "match": "Matched on name <m>VHLL</m>"
+        },
+        {
+            "_id": "@GENE_VHL_1",
+            "biotype": "gene",
+            "db_id": "181321",
+            "db": "ncbi_gene",
+            "name": "vhl-1",
+            "description": "All Species",
+            "match": "Matched on name <m>vhl-1</m>"
+        },
+        {
+            "_id": "@GENE_VHL_PS1",
+            "biotype": "gene",
+            "db_id": "446100",
+            "db": "ncbi_gene",
+            "name": "Vhl-ps1",
+            "description": "All Species",
+            "match": "Matched on name <m>Vhl-ps1</m>"
+        }
+    ]
+}

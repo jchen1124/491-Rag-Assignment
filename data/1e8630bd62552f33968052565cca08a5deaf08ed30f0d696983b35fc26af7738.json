@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=4%27-hydroxywogonin",
+    "retrieved_at": "2026-12-08T01:49:41.774623+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_4'_hydroxywogonin",
+            "biotype": "chemical",
+            "db_id": "C501636",
+            "db": "ncbi_mesh",
+            "name": "4'-hydroxywogonin",
+            "match": "Matched on name <m>4'-hydroxywogonin</m>"
+        }
+    ]
+}

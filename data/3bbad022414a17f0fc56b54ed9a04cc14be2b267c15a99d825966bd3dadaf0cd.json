@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=DSS",
+    "retrieved_at": "2026-12-08T01:53:26.220088+00:00",
+    "response": [
+        {
+            "_id": "@GENE_NR0B1",
+            "biotype": "gene",
+            "db_id": "190",
+            "db": "ncbi_gene",
+            "name": "NR0B1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>DSS</m>"
+        },
+        {
+            "_id": "@GENE_DSS1",
+            "biotype": "gene",
+            "db_id": "855331",
+            "db": "ncbi_gene",
+            "name": "DSS1",
+            "description": "All Species",
+            "match": "Matched on name <m>DSS1</m>"
+        },
+        {
+            "_id": "@GENE_SEM1",
+            "biotype": "gene",
+            "db_id": "851967",
+            "db": "ncbi_gene",
+            "name": "SEM1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>DSS1</m>"
+        },
+        {
+            "_id": "@GENE_DSS4",
+            "biotype": "gene",
+            "db_id": "856128",
+            "db": "ncbi_gene",
+            "name": "DSS4",
+            "description": "All Species",
+            "match": "Matched on name <m>DSS4</m>"
+        },
+        {
+            "_id": "@GENE_DSS_1",
+            "biotype": "gene",
+            "db_id": "175284",
+            "db": "ncbi_gene",
+            "name": "dss-1",
+            "description": "All Species",
+            "match": "Matched on name <m>dss-1</m>"
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=Disease+SIN",
+    "retrieved_at": "2026-12-08T01:52:14.302900+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Genetic_Diseases_Inborn",
+            "biotype": "disease",
+            "db_id": "D030342",
+            "db": "ncbi_mesh",
+            "name": "Genetic Diseases Inborn",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Idiopathic_Noncirrhotic_Portal_Hypertension",
+            "biotype": "disease",
+            "db_id": "D000094724",
+            "db": "ncbi_mesh",
+            "name": "Idiopathic Noncirrhotic Portal Hypertension",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Sick_Sinus_Syndrome",
+            "biotype": "disease",
+            "db_id": "D012804",
+            "db": "ncbi_mesh",
+            "name": "Sick Sinus Syndrome",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Hepatic_Veno_Occlusive_Disease",
+            "biotype": "disease",
+            "db_id": "D006504",
+            "db": "ncbi_mesh",
+            "name": "Hepatic Veno-Occlusive Disease",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Bicuspid_Aortic_Valve_Disease",
+            "biotype": "disease",
+            "db_id": "D000082882",
+            "db": "ncbi_mesh",
+            "name": "Bicuspid Aortic Valve Disease",
+            "match": "Multiple matches"
+        }
+    ]
+}

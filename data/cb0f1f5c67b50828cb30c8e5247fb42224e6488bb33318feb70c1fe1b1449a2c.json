@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=SIN",
+    "retrieved_at": "2026-12-08T01:52:11.908682+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Sinusitis",
+            "biotype": "disease",
+            "db_id": "D012852",
+            "db": "ncbi_mesh",
+            "name": "Sinusitis",
+            "match": "Matched on name <m>Sinusitis</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Sincalide",
+            "biotype": "chemical",
+            "db_id": "D012844",
+            "db": "ncbi_mesh",
+            "name": "Sincalide",
+            "match": "Matched on name <m>Sincalide</m>"
+        },
+        {
+            "_id": "@DISEASE_Seizures",
+            "biotype": "disease",
+            "db_id": "D012640",
+            "db": "ncbi_mesh",
+            "name": "Seizures",
+            "match": "Matched on synonyms <m>Single Seizure</m>"
+        },
+        {
+            "_id": "@DISEASE_Genetic_Diseases_Inborn",
+            "biotype": "disease",
+            "db_id": "D030342",
+            "db": "ncbi_mesh",
+            "name": "Genetic Diseases Inborn",
+            "match": "Matched on synonyms <m>Single Gene Defects</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Singlet_Oxygen",
+            "biotype": "chemical",
+            "db_id": "D026082",
+            "db": "ncbi_mesh",
+            "name": "Singlet Oxygen",
+            "match": "Matched on name <m>Singlet Oxygen</m>"
+        }
+    ]
+}

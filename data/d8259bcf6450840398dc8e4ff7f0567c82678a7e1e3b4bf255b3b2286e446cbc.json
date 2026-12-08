@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=osocimab",
+    "retrieved_at": "2026-12-08T01:49:01.963711+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_osocimab",
+            "biotype": "chemical",
+            "db_id": "C000657125",
+            "db": "ncbi_mesh",
+            "name": "osocimab",
+            "match": "Matched on name <m>osocimab</m>"
+        }
+    ]
+}

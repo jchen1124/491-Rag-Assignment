@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=BAP1",
+    "retrieved_at": "2026-12-08T01:52:10.761381+00:00",
+    "response": [
+        {
+            "_id": "@GENE_BAP1",
+            "biotype": "gene",
+            "db_id": "8314",
+            "db": "ncbi_gene",
+            "name": "BAP1",
+            "description": "All Species",
+            "match": "Matched on name <m>BAP1</m>"
+        },
+        {
+            "_id": "@GENE_GTF2I",
+            "biotype": "gene",
+            "db_id": "2969",
+            "db": "ncbi_gene",
+            "name": "GTF2I",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>BAP135</m>"
+        },
+        {
+            "_id": "@GENE_MAGI1",
+            "biotype": "gene",
+            "db_id": "9223",
+            "db": "ncbi_gene",
+            "name": "MAGI1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>BAP1</m>"
+        },
+        {
+            "_id": "@GENE_BAP170",
+            "biotype": "gene",
+            "db_id": "35560",
+            "db": "ncbi_gene",
+            "name": "Bap170",
+            "description": "All Species",
+            "match": "Matched on name <m>Bap170</m>"
+        },
+        {
+            "_id": "@GENE_BAP111",
+            "biotype": "gene",
+            "db_id": "31846",
+            "db": "ncbi_gene",
+            "name": "Bap111",
+            "description": "All Species",
+            "match": "Matched on name <m>Bap111</m>"
+        }
+    ]
+}

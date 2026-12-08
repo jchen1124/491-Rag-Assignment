@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=HCC",
+    "retrieved_at": "2026-12-08T01:53:51.718701+00:00",
+    "response": [
+        {
+            "_id": "@GENE_HCCS",
+            "biotype": "gene",
+            "db_id": "3052",
+            "db": "ncbi_gene",
+            "name": "HCCS",
+            "description": "All Species",
+            "match": "Matched on name <m>HCCS</m>"
+        },
+        {
+            "_id": "@GENE_HCC",
+            "biotype": "gene",
+            "db_id": "619501",
+            "db": "ncbi_gene",
+            "name": "HCC",
+            "description": "All Species",
+            "match": "Matched on name <m>HCC</m>"
+        },
+        {
+            "_id": "@GENE_CCL14",
+            "biotype": "gene",
+            "db_id": "6358",
+            "db": "ncbi_gene",
+            "name": "CCL14",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>HCC-1</m>"
+        },
+        {
+            "_id": "@GENE_MCM3",
+            "biotype": "gene",
+            "db_id": "4172",
+            "db": "ncbi_gene",
+            "name": "MCM3",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>HCC5</m>"
+        },
+        {
+            "_id": "@GENE_CCL16",
+            "biotype": "gene",
+            "db_id": "6360",
+            "db": "ncbi_gene",
+            "name": "CCL16",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>HCC-4</m>"
+        }
+    ]
+}

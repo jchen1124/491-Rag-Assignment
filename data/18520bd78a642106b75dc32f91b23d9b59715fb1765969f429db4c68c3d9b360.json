@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=CCL17",
+    "retrieved_at": "2026-12-08T01:55:14.982072+00:00",
+    "response": [
+        {
+            "_id": "@GENE_CCL17",
+            "biotype": "gene",
+            "db_id": "6361",
+            "db": "ncbi_gene",
+            "name": "CCL17",
+            "description": "All Species",
+            "match": "Matched on name <m>CCL17</m>"
+        },
+        {
+            "_id": "@VARIANT_rs223828",
+            "biotype": "variant",
+            "db_id": "rs223828##",
+            "db": "litvar",
+            "name": "rs223828",
+            "description": "CCL17 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_c._431C>T_CCL17_human",
+            "biotype": "variant",
+            "db_id": "#6361#c.-431C>T",
+            "db": "litvar",
+            "name": "c.-431C>T",
+            "description": "CCL17 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@GENE_LOC101120186",
+            "biotype": "gene",
+            "db_id": "101120186",
+            "db": "ncbi_gene",
+            "name": "LOC101120186",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>CCL17</m>"
+        },
+        {
+            "_id": "@VARIANT_rs223899",
+            "biotype": "variant",
+            "db_id": "rs223899##",
+            "db": "litvar",
+            "name": "rs223899",
+            "description": "CCL17 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=SLC6A13",
+    "retrieved_at": "2026-12-08T01:53:45.287653+00:00",
+    "response": [
+        {
+            "_id": "@GENE_SLC6A13",
+            "biotype": "gene",
+            "db_id": "14412",
+            "db": "ncbi_gene",
+            "name": "Slc6a13",
+            "description": "All Species",
+            "match": "Matched on name <m>Slc6a13</m>"
+        },
+        {
+            "_id": "@GENE_SLC6A13.L",
+            "biotype": "gene",
+            "db_id": "398933",
+            "db": "ncbi_gene",
+            "name": "slc6a13.L",
+            "description": "All Species",
+            "match": "Matched on name <m>slc6a13.L</m>"
+        },
+        {
+            "_id": "@VARIANT_rs10774021",
+            "biotype": "variant",
+            "db_id": "rs10774021##",
+            "db": "litvar",
+            "name": "rs10774021",
+            "description": "SLC6A13 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs11613331",
+            "biotype": "variant",
+            "db_id": "rs11613331##",
+            "db": "litvar",
+            "name": "rs11613331",
+            "description": "SLC6A13 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.L314Q_SLC6A13_human",
+            "biotype": "variant",
+            "db_id": "#6540#p.L314Q",
+            "db": "litvar",
+            "name": "p.L314Q",
+            "description": "SLC6A13 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

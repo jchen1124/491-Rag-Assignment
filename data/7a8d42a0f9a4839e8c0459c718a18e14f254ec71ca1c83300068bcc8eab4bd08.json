@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=Yoda1",
+    "retrieved_at": "2026-12-08T01:54:15.527700+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_yoda_1",
+            "biotype": "chemical",
+            "db_id": "C000708435",
+            "db": "ncbi_mesh",
+            "name": "yoda-1",
+            "match": "Matched on synonyms <m>yoda1</m>"
+        }
+    ]
+}

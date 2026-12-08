@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=cedrol",
+    "retrieved_at": "2026-12-08T01:53:04.190462+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_cedrol",
+            "biotype": "chemical",
+            "db_id": "C078669",
+            "db": "ncbi_mesh",
+            "name": "cedrol",
+            "match": "Matched on name <m>cedrol</m>"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=PI3K",
+    "retrieved_at": "2026-12-08T01:54:24.500178+00:00",
+    "response": [
+        {
+            "_id": "@GENE_PIK3CD",
+            "biotype": "gene",
+            "db_id": "5293",
+            "db": "ncbi_gene",
+            "name": "PIK3CD",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PI3K</m>"
+        },
+        {
+            "_id": "@GENE_PIK3CA",
+            "biotype": "gene",
+            "db_id": "5290",
+            "db": "ncbi_gene",
+            "name": "PIK3CA",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PI3K</m>"
+        },
+        {
+            "_id": "@GENE_PIK3CG",
+            "biotype": "gene",
+            "db_id": "298947",
+            "db": "ncbi_gene",
+            "name": "Pik3cg",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>Pi3k</m>"
+        },
+        {
+            "_id": "@GENE_PI3K21B",
+            "biotype": "gene",
+            "db_id": "33203",
+            "db": "ncbi_gene",
+            "name": "Pi3K21B",
+            "description": "All Species",
+            "match": "Matched on name <m>Pi3K21B</m>"
+        },
+        {
+            "_id": "@GENE_PIK3C2A",
+            "biotype": "gene",
+            "db_id": "5286",
+            "db": "ncbi_gene",
+            "name": "PIK3C2A",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>PI3K-C2alpha</m>"
+        }
+    ]
+}

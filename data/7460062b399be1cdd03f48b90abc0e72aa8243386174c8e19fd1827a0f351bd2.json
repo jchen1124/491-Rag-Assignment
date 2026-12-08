@@ -1,0 +1,47 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=K3",
+    "retrieved_at": "2026-12-08T01:52:02.042742+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_potassium_phosphate",
+            "biotype": "chemical",
+            "db_id": "C013216",
+            "db": "ncbi_mesh",
+            "name": "potassium phosphate",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_Tramadol",
+            "biotype": "chemical",
+            "db_id": "D014147",
+            "db": "ncbi_mesh",
+            "name": "Tramadol",
+            "match": "Matched on synonyms <m>K315</m>"
+        },
+        {
+            "_id": "@CHEMICAL_potassium_ferricyanide",
+            "biotype": "chemical",
+            "db_id": "C028033",
+            "db": "ncbi_mesh",
+            "name": "potassium ferricyanide",
+            "match": "Matched on synonyms <m>K3Fe(CN)6</m>"
+        },
+        {
+            "_id": "@CHEMICAL_Vitamin_K_3",
+            "biotype": "chemical",
+            "db_id": "D024483",
+            "db": "ncbi_mesh",
+            "name": "Vitamin K 3",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.P301L_MAPT_human",
+            "biotype": "variant",
+            "db_id": "rs63751273##",
+            "db": "litvar",
+            "name": "p.P301C",
+            "description": "MAPT (human)",
+            "match": "Matched on synonyms <m>p.K301A</m>"
+        }
+    ]
+}

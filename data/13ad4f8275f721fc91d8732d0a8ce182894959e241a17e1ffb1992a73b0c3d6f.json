@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=celecoxib",
+    "retrieved_at": "2026-12-08T01:50:02.042433+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_Celecoxib",
+            "biotype": "chemical",
+            "db_id": "D000068579",
+            "db": "ncbi_mesh",
+            "name": "Celecoxib",
+            "match": "Matched on name <m>Celecoxib</m>"
+        },
+        {
+            "_id": "@CHEMICAL_2_5_dimethylcelecoxib",
+            "biotype": "chemical",
+            "db_id": "C506698",
+            "db": "ncbi_mesh",
+            "name": "2 5-dimethylcelecoxib",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_celecoxib_NBD",
+            "biotype": "chemical",
+            "db_id": "C000608758",
+            "db": "ncbi_mesh",
+            "name": "celecoxib-NBD",
+            "match": "Matched on name <m>celecoxib-NBD</m>"
+        },
+        {
+            "_id": "@CHEMICAL_N_succinylaspart_1_yl_celecoxib",
+            "biotype": "chemical",
+            "db_id": "C573818",
+            "db": "ncbi_mesh",
+            "name": "N-succinylaspart-1-yl celecoxib",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_N_succinylglutam_1_yl_celecoxib",
+            "biotype": "chemical",
+            "db_id": "C000609190",
+            "db": "ncbi_mesh",
+            "name": "N-succinylglutam-1-yl celecoxib",
+            "match": "Multiple matches"
+        }
+    ]
+}

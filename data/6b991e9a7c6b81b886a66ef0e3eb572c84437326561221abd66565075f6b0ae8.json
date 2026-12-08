@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=TREM2",
+    "retrieved_at": "2026-12-08T01:50:40.675238+00:00",
+    "response": [
+        {
+            "_id": "@GENE_TREM2",
+            "biotype": "gene",
+            "db_id": "100757821",
+            "db": "ncbi_gene",
+            "name": "Trem2",
+            "description": "All Species",
+            "match": "Matched on name <m>Trem2</m>"
+        },
+        {
+            "_id": "@VARIANT_p.R47H_TREM2_human",
+            "biotype": "variant",
+            "db_id": "rs75932628##",
+            "db": "litvar",
+            "name": "p.R47E",
+            "description": "TREM2 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.R62H_TREM2_human",
+            "biotype": "variant",
+            "db_id": "rs143332484##",
+            "db": "litvar",
+            "name": "p.R62A",
+            "description": "TREM2 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.T66M_TREM2_human",
+            "biotype": "variant",
+            "db_id": "rs201258663##",
+            "db": "litvar",
+            "name": "p.T66M",
+            "description": "TREM2 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.H157Y_TREM2_human",
+            "biotype": "variant",
+            "db_id": "rs2234255##",
+            "db": "litvar",
+            "name": "p.H157Y",
+            "description": "TREM2 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

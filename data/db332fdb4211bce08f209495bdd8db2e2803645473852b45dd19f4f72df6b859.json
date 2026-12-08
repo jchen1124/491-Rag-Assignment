@@ -1,0 +1,38 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=hypogenitalism",
+    "retrieved_at": "2026-12-08T01:48:44.665313+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Coloboma_Obesity_Hypogenitalism_Mental_Retardation_Syndrome",
+            "biotype": "disease",
+            "db_id": "C566623",
+            "db": "ncbi_mesh",
+            "name": "Coloboma-Obesity-Hypogenitalism-Mental Retardation Syndrome",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_MacDermot_Winter_syndrome",
+            "biotype": "disease",
+            "db_id": "C537714",
+            "db": "ncbi_mesh",
+            "name": "MacDermot Winter syndrome",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_MEHMO_syndrome",
+            "biotype": "disease",
+            "db_id": "C537451",
+            "db": "ncbi_mesh",
+            "name": "MEHMO syndrome",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Ichthyosis_and_male_hypogonadism",
+            "biotype": "disease",
+            "db_id": "C537365",
+            "db": "ncbi_mesh",
+            "name": "Ichthyosis and male hypogonadism",
+            "match": "Multiple matches"
+        }
+    ]
+}

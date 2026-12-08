@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=ascorbic+acid",
+    "retrieved_at": "2026-12-08T01:53:37.806316+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_Ascorbic_Acid",
+            "biotype": "chemical",
+            "db_id": "D001205",
+            "db": "ncbi_mesh",
+            "name": "Ascorbic Acid",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@DISEASE_Ascorbic_Acid_Deficiency",
+            "biotype": "disease",
+            "db_id": "D001206",
+            "db": "ncbi_mesh",
+            "name": "Ascorbic Acid Deficiency",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_ascorbate_2_phosphate",
+            "biotype": "chemical",
+            "db_id": "C011669",
+            "db": "ncbi_mesh",
+            "name": "ascorbate-2-phosphate",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_ascorbic_acid_2_O_glucoside",
+            "biotype": "chemical",
+            "db_id": "C065378",
+            "db": "ncbi_mesh",
+            "name": "ascorbic acid 2-O-glucoside",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@CHEMICAL_docosahexaenoylascorbic_acid",
+            "biotype": "chemical",
+            "db_id": "C111716",
+            "db": "ncbi_mesh",
+            "name": "docosahexaenoylascorbic acid",
+            "match": "Multiple matches"
+        }
+    ]
+}

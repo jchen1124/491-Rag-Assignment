@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=NLRP1",
+    "retrieved_at": "2026-12-08T01:50:03.135676+00:00",
+    "response": [
+        {
+            "_id": "@GENE_NLRP1",
+            "biotype": "gene",
+            "db_id": "22861",
+            "db": "ncbi_gene",
+            "name": "NLRP1",
+            "description": "All Species",
+            "match": "Matched on name <m>NLRP1</m>"
+        },
+        {
+            "_id": "@GENE_NLRP1A",
+            "biotype": "gene",
+            "db_id": "195046",
+            "db": "ncbi_gene",
+            "name": "Nlrp1a",
+            "description": "All Species",
+            "match": "Matched on name <m>Nlrp1a</m>"
+        },
+        {
+            "_id": "@GENE_NLRP12",
+            "biotype": "gene",
+            "db_id": "91662",
+            "db": "ncbi_gene",
+            "name": "NLRP12",
+            "description": "All Species",
+            "match": "Matched on name <m>NLRP12</m>"
+        },
+        {
+            "_id": "@GENE_NLRP1B",
+            "biotype": "gene",
+            "db_id": "637515",
+            "db": "ncbi_gene",
+            "name": "Nlrp1b",
+            "description": "All Species",
+            "match": "Matched on name <m>Nlrp1b</m>"
+        },
+        {
+            "_id": "@GENE_NLRP10",
+            "biotype": "gene",
+            "db_id": "244202",
+            "db": "ncbi_gene",
+            "name": "Nlrp10",
+            "description": "All Species",
+            "match": "Matched on name <m>Nlrp10</m>"
+        }
+    ]
+}

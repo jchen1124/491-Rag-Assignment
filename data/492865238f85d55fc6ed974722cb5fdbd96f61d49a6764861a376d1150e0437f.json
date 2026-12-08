@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=USP50",
+    "retrieved_at": "2026-12-08T01:51:18.995256+00:00",
+    "response": [
+        {
+            "_id": "@GENE_USP50",
+            "biotype": "gene",
+            "db_id": "75083",
+            "db": "ncbi_gene",
+            "name": "Usp50",
+            "description": "All Species",
+            "match": "Matched on name <m>Usp50</m>"
+        },
+        {
+            "_id": "@VARIANT_rs3131609",
+            "biotype": "variant",
+            "db_id": "rs3131609##",
+            "db": "litvar",
+            "name": "rs3131609",
+            "description": "USP50 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs3109882",
+            "biotype": "variant",
+            "db_id": "rs3109882##",
+            "db": "litvar",
+            "name": "rs3109882",
+            "description": "USP50 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs12902819",
+            "biotype": "variant",
+            "db_id": "rs12902819##",
+            "db": "litvar",
+            "name": "rs12902819",
+            "description": "USP50 (human)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_rs3098198",
+            "biotype": "variant",
+            "db_id": "rs3098198##",
+            "db": "litvar",
+            "name": "rs3098198",
+            "description": "USP50 (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}

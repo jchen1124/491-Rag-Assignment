@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=IL-6",
+    "retrieved_at": "2026-12-08T01:50:59.166576+00:00",
+    "response": [
+        {
+            "_id": "@GENE_IL6",
+            "biotype": "gene",
+            "db_id": "3569",
+            "db": "ncbi_gene",
+            "name": "IL6",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-6</m>"
+        },
+        {
+            "_id": "@GENE_CEBPB",
+            "biotype": "gene",
+            "db_id": "12608",
+            "db": "ncbi_gene",
+            "name": "Cebpb",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-6DBP</m>"
+        },
+        {
+            "_id": "@GENE_IL6R",
+            "biotype": "gene",
+            "db_id": "3570",
+            "db": "ncbi_gene",
+            "name": "IL6R",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-6RA</m>"
+        },
+        {
+            "_id": "@GENE_IL6ST",
+            "biotype": "gene",
+            "db_id": "3572",
+            "db": "ncbi_gene",
+            "name": "IL6ST",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>IL-6RB</m>"
+        },
+        {
+            "_id": "@GENE_IL_6",
+            "biotype": "gene",
+            "db_id": "100628202",
+            "db": "ncbi_gene",
+            "name": "IL-6",
+            "description": "All Species",
+            "match": "Matched on name <m>IL-6</m>"
+        }
+    ]
+}

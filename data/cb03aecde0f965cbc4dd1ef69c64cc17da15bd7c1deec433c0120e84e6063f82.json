@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=DDX3X",
+    "retrieved_at": "2026-12-08T01:51:39.759148+00:00",
+    "response": [
+        {
+            "_id": "@GENE_DDX3X",
+            "biotype": "gene",
+            "db_id": "13205",
+            "db": "ncbi_gene",
+            "name": "Ddx3x",
+            "description": "All Species",
+            "match": "Matched on name <m>Ddx3x</m>"
+        },
+        {
+            "_id": "@GENE_DDX3XA",
+            "biotype": "gene",
+            "db_id": "566947",
+            "db": "ncbi_gene",
+            "name": "ddx3xa",
+            "description": "All Species",
+            "match": "Matched on name <m>ddx3xa</m>"
+        },
+        {
+            "_id": "@GENE_DDX3X.S",
+            "biotype": "gene",
+            "db_id": "397935",
+            "db": "ncbi_gene",
+            "name": "ddx3x.S",
+            "description": "All Species",
+            "match": "Matched on name <m>ddx3x.S</m>"
+        },
+        {
+            "_id": "@GENE_DDX3XB",
+            "biotype": "gene",
+            "db_id": "30116",
+            "db": "ncbi_gene",
+            "name": "ddx3xb",
+            "description": "All Species",
+            "match": "Matched on name <m>ddx3xb</m>"
+        },
+        {
+            "_id": "@GENE_DDX3X.L",
+            "biotype": "gene",
+            "db_id": "379975",
+            "db": "ncbi_gene",
+            "name": "ddx3x.L",
+            "description": "All Species",
+            "match": "Matched on name <m>ddx3x.L</m>"
+        }
+    ]
+}

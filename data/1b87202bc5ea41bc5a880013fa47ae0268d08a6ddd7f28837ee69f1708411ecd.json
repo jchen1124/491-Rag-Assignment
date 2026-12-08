@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=ischemia",
+    "retrieved_at": "2026-12-08T01:55:13.881960+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Ischemia",
+            "biotype": "disease",
+            "db_id": "D007511",
+            "db": "ncbi_mesh",
+            "name": "Ischemia",
+            "match": "Matched on name <m>Ischemia</m>"
+        },
+        {
+            "_id": "@DISEASE_Brain_Ischemia",
+            "biotype": "disease",
+            "db_id": "D002545",
+            "db": "ncbi_mesh",
+            "name": "Brain Ischemia",
+            "match": "Matched on synonyms <m>Ischemias, Cerebral</m>"
+        },
+        {
+            "_id": "@DISEASE_Myocardial_Ischemia",
+            "biotype": "disease",
+            "db_id": "D017202",
+            "db": "ncbi_mesh",
+            "name": "Myocardial Ischemia",
+            "match": "Matched on synonyms <m>Ischemia, Myocardial</m>"
+        },
+        {
+            "_id": "@DISEASE_Reperfusion_Injury",
+            "biotype": "disease",
+            "db_id": "D015427",
+            "db": "ncbi_mesh",
+            "name": "Reperfusion Injury",
+            "match": "Matched on synonyms <m>Ischemia Reperfusion Injury</m>"
+        },
+        {
+            "_id": "@DISEASE_Ischemic_Attack_Transient",
+            "biotype": "disease",
+            "db_id": "D002546",
+            "db": "ncbi_mesh",
+            "name": "Ischemic Attack Transient",
+            "match": "Matched on synonyms <m>Ischemia, Transient Cerebral</m>"
+        }
+    ]
+}

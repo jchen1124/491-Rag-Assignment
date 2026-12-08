@@ -1,0 +1,12 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/relations?e1=%40CHEMICAL_belzutifan&e2=%40GENE_VHL&type=negative_correlate",
+    "retrieved_at": "2026-12-08T01:52:44.903173+00:00",
+    "response": [
+        {
+            "type": "negative_correlate",
+            "source": "@CHEMICAL_belzutifan",
+            "target": "@GENE_VHL",
+            "publications": 3
+        }
+    ]
+}

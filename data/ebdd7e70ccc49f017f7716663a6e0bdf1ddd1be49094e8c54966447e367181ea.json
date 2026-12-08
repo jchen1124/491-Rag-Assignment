@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=DNA2",
+    "retrieved_at": "2026-12-08T01:51:17.893523+00:00",
+    "response": [
+        {
+            "_id": "@GENE_DNA2",
+            "biotype": "gene",
+            "db_id": "1763",
+            "db": "ncbi_gene",
+            "name": "DNA2",
+            "description": "All Species",
+            "match": "Matched on name <m>DNA2</m>"
+        },
+        {
+            "_id": "@GENE_DNA2.S",
+            "biotype": "gene",
+            "db_id": "378492",
+            "db": "ncbi_gene",
+            "name": "dna2.S",
+            "description": "All Species",
+            "match": "Matched on name <m>dna2.S</m>"
+        },
+        {
+            "_id": "@GENE_PRT1",
+            "biotype": "gene",
+            "db_id": "854543",
+            "db": "ncbi_gene",
+            "name": "PRT1",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>DNA26</m>"
+        },
+        {
+            "_id": "@VARIANT_p.K1080E_DNA2_Saccharomyces_cerevisiae_S288C",
+            "biotype": "variant",
+            "db_id": "#856569#p.K1080E",
+            "db": "litvar",
+            "name": "p.K1080E",
+            "description": "DNA2 (Saccharomyces cerevisiae S288C)",
+            "match": "Multiple matches"
+        },
+        {
+            "_id": "@VARIANT_p.E675A_DNA2_Saccharomyces_cerevisiae_S288C",
+            "biotype": "variant",
+            "db_id": "#856569#p.E675A",
+            "db": "litvar",
+            "name": "p.E675A",
+            "description": "DNA2 (Saccharomyces cerevisiae S288C)",
+            "match": "Multiple matches"
+        }
+    ]
+}

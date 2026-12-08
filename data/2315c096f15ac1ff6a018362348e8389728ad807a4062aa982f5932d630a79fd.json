@@ -1,0 +1,14 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=spesolimab",
+    "retrieved_at": "2026-12-08T01:52:54.211500+00:00",
+    "response": [
+        {
+            "_id": "@CHEMICAL_spesolimab",
+            "biotype": "chemical",
+            "db_id": "C000712973",
+            "db": "ncbi_mesh",
+            "name": "spesolimab",
+            "match": "Matched on name <m>spesolimab</m>"
+        }
+    ]
+}

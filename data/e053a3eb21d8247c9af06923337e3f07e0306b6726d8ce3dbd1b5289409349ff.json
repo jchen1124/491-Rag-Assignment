@@ -1,0 +1,42 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=COX-2",
+    "retrieved_at": "2026-12-08T01:50:22.926069+00:00",
+    "response": [
+        {
+            "_id": "@GENE_PTGS2",
+            "biotype": "gene",
+            "db_id": "5743",
+            "db": "ncbi_gene",
+            "name": "PTGS2",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>COX-2</m>"
+        },
+        {
+            "_id": "@GENE_COX_2",
+            "biotype": "gene",
+            "db_id": "100136025",
+            "db": "ncbi_gene",
+            "name": "cox-2",
+            "description": "All Species",
+            "match": "Matched on name <m>cox-2</m>"
+        },
+        {
+            "_id": "@GENE_LOC100136456",
+            "biotype": "gene",
+            "db_id": "100136456",
+            "db": "ncbi_gene",
+            "name": "LOC100136456",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>cox-2</m>"
+        },
+        {
+            "_id": "@GENE_PTGS2.S",
+            "biotype": "gene",
+            "db_id": "446781",
+            "db": "ncbi_gene",
+            "name": "ptgs2.S",
+            "description": "All Species",
+            "match": "Matched on synonyms <m>cox-2</m>"
+        }
+    ]
+}

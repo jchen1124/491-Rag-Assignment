@@ -1,0 +1,46 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=inflammation",
+    "retrieved_at": "2026-12-08T01:53:22.587650+00:00",
+    "response": [
+        {
+            "_id": "@DISEASE_Inflammation",
+            "biotype": "disease",
+            "db_id": "D007249",
+            "db": "ncbi_mesh",
+            "name": "Inflammation",
+            "match": "Matched on name <m>Inflammation</m>"
+        },
+        {
+            "_id": "@DISEASE_Pneumonia",
+            "biotype": "disease",
+            "db_id": "D011014",
+            "db": "ncbi_mesh",
+            "name": "Pneumonia",
+            "match": "Matched on synonyms <m>Inflammation, Lung</m>"
+        },
+        {
+            "_id": "@DISEASE_Encephalitis",
+            "biotype": "disease",
+            "db_id": "D004660",
+            "db": "ncbi_mesh",
+            "name": "Encephalitis",
+            "match": "Matched on synonyms <m>Inflammation, Brain</m>"
+        },
+        {
+            "_id": "@DISEASE_Otitis_Media",
+            "biotype": "disease",
+            "db_id": "D010033",
+            "db": "ncbi_mesh",
+            "name": "Otitis Media",
+            "match": "Matched on synonyms <m>Inflammation, Middle Ear</m>"
+        },
+        {
+            "_id": "@DISEASE_Radiculopathy",
+            "biotype": "disease",
+            "db_id": "D011843",
+            "db": "ncbi_mesh",
+            "name": "Radiculopathy",
+            "match": "Matched on synonyms <m>Inflammation, Nerve Root</m>"
+        }
+    ]
+}

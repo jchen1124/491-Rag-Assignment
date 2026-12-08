@@ -1,0 +1,51 @@
+{
+    "url": "https://www.ncbi.nlm.nih.gov/research/pubtator3-api/entity/autocomplete/?query=MSTN",
+    "retrieved_at": "2026-12-08T01:48:37.242683+00:00",
+    "response": [
+        {
+            "_id": "@GENE_MSTN",
+            "biotype": "gene",
+            "db_id": "281187",
+            "db": "ncbi_gene",
+            "name": "MSTN",
+            "description": "All Species",
+            "match": "Matched on name <m>MSTN</m>"
+        },
+        {
+            "_id": "@GENE_MSTNB",
+            "biotype": "gene",
+            "db_id": "798441",
+            "db": "ncbi_gene",
+            "name": "mstnb",
+            "description": "All Species",
+            "match": "Matched on name <m>mstnb</m>"
+        },
+        {
+            "_id": "@GENE_MSTNA",
+            "biotype": "gene",
+            "db_id": "445816",
+            "db": "ncbi_gene",
+            "name": "mstna",
+            "description": "All Species",
+            "match": "Matched on name <m>mstna</m>"
+        },
+        {
+            "_id": "@GENE_MSTN2A",
+            "biotype": "gene",
+            "db_id": "100136340",
+            "db": "ncbi_gene",
+            "name": "mstn2a",
+            "description": "All Species",
+            "match": "Matched on name <m>mstn2a</m>"
+        },
+        {
+            "_id": "@VARIANT_p.K153R_MSTN_human",
+            "biotype": "variant",
+            "db_id": "rs1805086##",
+            "db": "litvar",
+            "name": "p.K153R",
+            "description": "MSTN (human)",
+            "match": "Multiple matches"
+        }
+    ]
+}
